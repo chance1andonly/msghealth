@@ -488,8 +488,8 @@
   "82-gorilla-stamps.mp4": {
     "approved": true,
     "sha1": "15a13aa6af8d97de4cd6036c519d6d7b60368068",
-    "checked_at": "2026-11-28T19:44:59.623Z",
-    "note": "gate: (1) qa.py no flags; whisper-base.en on clips and on final mix hears Message Health, 1966 as 'nineteen sixty six', every line right (S and H heard as letters). (2) flicker.py no A-B-A, cuts only at scene changes; 1-per-second grid: all frames readable, nothing cropped, captions fit. (3) predicted to beat recent: absurd dated hook (two gorillas bought with grocery stamps, 3.2s), number escalation, same F2 shape as the top 3. moral: a reason to come back plus a nudge builds loyalty; pivot: your regulars need way less than a gorilla, Message Health sees who is drifting and sends each one a text; grip: 1966, 5.4 million stamps, 2 gorillas (Antique Trader, Neatorama, Vintage Unscripted)."
+    "checked_at": "2026-11-28T23:22:20.930Z",
+    "note": "validated 2026-11-28 18:25 ET (stats 23:19Z): pronunciation OK (qa.py no flags; whisper-base.en run again on the clips and the final mix hears every line incl. Message Health, 1966 and 5.4 million; S and H heard as letters), frames OK (flicker.py no A-B-A; 19 sampled frames incl. one or more per spoken line: readable, caption zone clear), analytics (judgment): stats top reels unchanged; dated number + two-gorillas hook in 3.2s, illustrated dated true story like the 1,710/1,292/794 winners and the 313-view 62; loyalty-perk topic follows 84 win-back, order unchanged"
   },
   "83-knocker-upper.mp4": {
     "approved": true,
