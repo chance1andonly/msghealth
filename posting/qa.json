@@ -482,7 +482,7 @@
   "81-pudding-miles.mp4": {
     "approved": true,
     "sha1": "0ef168b032af7579d04195cbba5dd4863ba0a0ac",
-    "checked_at": "2026-11-28T08:03:47.586Z",
-    "note": " Checks 2026-11-28: (1) qa.py no flags, whisper on the final mix hears every line incl. Message Health and the years; (2) flicker.py none, 1 fps contact sheets readable, nothing cropped, captions 24 chars or less; (3) judgment call: same true-story family as the 1,709/1,291/794 winners, a number on frame 0, brand only in the last ~11 s. moral: a good reason to come back turns a small habit huge; pivot: your regulars only need a nudge, Message Health tracks them and sends it; grip: 12,000 cups of pudding, 1999."
+    "checked_at": "2026-11-28T19:17:09.045Z",
+    "note": "validated 2026-11-28 14:17 ET (stats 19:14Z): pronunciation OK (whisper-base.en on clips and final mix hears every line incl. Message Health; write-off heard as right off, same sound); frames OK (flicker.py none, per-line and 1 fps sheets: readable, captions clear; crowd walks in from the left edge in the lesson shot); analytics (judgment): number plus odd true scene on frame 0 like the top 3; only eligible reel today, and it follows Hoover flights, a similar promo theme."
   }
 }
