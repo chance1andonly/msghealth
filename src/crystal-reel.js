@@ -40,7 +40,7 @@
       dHead('2015'); line(0, 1220, W, 1220, D_D, 8);
       dMan(330, 1218, 540, D_W); mega(435, 800, 1.15); waves(t, 620, 800, -0.65, 0.65);
       const k = pop(t, ch(L, 3) - 0.15, 0.35); if (k > 0) xf(800, 1000, clamp(k), 0, () => sign(800, 990, ['BRING IT', 'BACK'], 0.08));
-      dStamp('WAR', CX, 460, t, ch(L, 1) + 0.1, 150, -0.08);
+      dStamp('WAR', CX, 500, t, ch(L, 1) + 0.1, 130, -0.07);
       dStamp('HE WANTS IT BACK', CX, 1320, t, ch(L, 3) + 0.15, 66, -0.04, true);
     } },
     { type: 'art', sfx: [[2, 'dtype', 0.18], [3, 'dcount', 0.18], [4, 'dding', 0.22]], draw(t, a, c, L) {
@@ -66,9 +66,9 @@
     } },
     { type: 'art', sfx: [[1, 'dhit', 0.2], [3, 'dthud', 0.2]], draw(t, a, c, L) {
       dHead('PLOT TWIST'); line(0, 1220, W, 1220, D_D, 8);
-      for (let r = 0; r < 3; r++) { const y = 680 + r * 255; fillRR(520, y, 500, 24, 8, D_G); for (let i = 0; i < 4; i++) if (t > a + 0.2 + (r * 4 + i) * 0.17) bottle(590 + i * 120, y - 2, 0.43); }
+      for (let r = 0; r < 3; r++) { const y = 785 + r * 207; fillRR(520, y, 500, 24, 8, D_G); for (let i = 0; i < 4; i++) if (t > a + 0.2 + (r * 4 + i) * 0.17) bottle(590 + i * 120, y - 2, 0.37); }
       const reach = Math.sin(t * 5) * 0.12; dMan(290, 1218, 520, D_W, { rot: reach * 0.4 }); poly([[247, 900], [333, 900], [345, 1060], [235, 1060]], D_G); bottle(455 + reach * 120, 920, 0.45, 0.1);
-      dStamp('FORMER EMPLOYEE', CX, 460, t, ch(L, 2) - 0.05, 72, -0.05);
+      dStamp('FORMER EMPLOYEE', CX, 475, t, ch(L, 2) - 0.05, 72, -0.05);
       dStamp('STOCKED SHELVES', CX, 1320, t, ch(L, 3), 70, -0.04, true);
     } },
     { type: 'art', sfx: [[2, 'dhit', 0.2], [4, 'dglitch', 0.18]], draw(t, a, c, L) {

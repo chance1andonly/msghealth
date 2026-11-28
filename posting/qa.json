@@ -490,5 +490,17 @@
     "sha1": "15a13aa6af8d97de4cd6036c519d6d7b60368068",
     "checked_at": "2026-11-28T19:44:59.623Z",
     "note": "gate: (1) qa.py no flags; whisper-base.en on clips and on final mix hears Message Health, 1966 as 'nineteen sixty six', every line right (S and H heard as letters). (2) flicker.py no A-B-A, cuts only at scene changes; 1-per-second grid: all frames readable, nothing cropped, captions fit. (3) predicted to beat recent: absurd dated hook (two gorillas bought with grocery stamps, 3.2s), number escalation, same F2 shape as the top 3. moral: a reason to come back plus a nudge builds loyalty; pivot: your regulars need way less than a gorilla, Message Health sees who is drifting and sends each one a text; grip: 1966, 5.4 million stamps, 2 gorillas (Antique Trader, Neatorama, Vintage Unscripted)."
+  },
+  "83-knocker-upper.mp4": {
+    "approved": true,
+    "sha1": "28245924f21612d8e49945fdcf826ec29ca84f03",
+    "checked_at": "2026-11-28T19:46:43.347Z",
+    "note": "gate: (1) qa.py no flags; whisper-base.en on clips and final mix hears Message Health and every line (Dock heard Doc, who's heard whose: homophones). (2) flicker.py no A-B-A, cuts only at scene changes; 1-per-second grid: all frames readable, nothing cropped, captions fit. (3) predicted to beat recent: odd job + 1930s London in a 3.2s hook, same shape as the 794-view time lady without remaking it. moral: a small regular nudge keeps people showing up; pivot: your regulars need a tap on the window too, Message Health spots who is overdue and sends each one a text; grip: paid sixpence a week to shoot dried peas at windows, 1930s (Wikipedia, Rare Historical Photos, Mental Floss)."
+  },
+  "84-crystal-pepsi.mp4": {
+    "approved": true,
+    "sha1": "1606cde9aa77c9691a23d77fb9baa390f88012bb",
+    "checked_at": "2026-11-28T19:50:42.711Z",
+    "note": "gate: (1) qa.py no flags; whisper-base.en on clips and final mix hears Message Health and every line, 2015/2016 as pairs. (2) flicker.py no A-B-A, cuts only at scene changes; 1-per-second grid: all frames readable, nothing cropped, captions fit. (3) predicted to beat recent: 2.9s gross-out hook with a number, a reveal (he used to work there), famous brand. moral: people you lose rarely make noise, so reach out first; pivot: this guy yelled, your quiet clients just leave, Message Health spots who has gone quiet and sends each one a text; grip: 20 year old soda, 11 million views, almost 35,000 names, back on shelves 2016 (Mental Floss, Live Science, Know Your Meme, BroBible, Food Dive)."
   }
 }
