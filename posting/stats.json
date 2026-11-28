@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-28T19:14:40.624Z",
+  "updated": "2026-11-28T19:24:05.891Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 93,
+  "reels_analyzed": 94,
   "by_hour": [
     {
       "hour": 23,
@@ -45,6 +45,11 @@
       "median_score": 112
     },
     {
+      "hour": 14,
+      "reels": 5,
+      "median_score": 93
+    },
+    {
       "hour": 12,
       "reels": 2,
       "median_score": 80
@@ -58,11 +63,6 @@
       "hour": 17,
       "reels": 6,
       "median_score": 27
-    },
-    {
-      "hour": 14,
-      "reels": 4,
-      "median_score": 12
     },
     {
       "hour": 11,
@@ -88,7 +88,7 @@
       "median_score": 130
     }
   },
-  "per_day_decision": "trying 8 a day: 7 a day is holding up (median 130 per reel)",
+  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 0)",
   "top_reels": [
     {
       "id": "17912640258490606",
@@ -131,6 +131,20 @@
       "comments": 0,
       "caption": "The woman who sold London the time of day ⏰\n\nHer clients came back every week be",
       "score": 794
+    },
+    {
+      "id": "18066957329795339",
+      "permalink": "https://www.instagram.com/reel/DgN2AiQh9za/",
+      "hour": 14,
+      "posted": "2026-11-26T19:21:46+0000",
+      "views": 313,
+      "reach": 272,
+      "saved": 0,
+      "shares": 0,
+      "likes": 6,
+      "comments": 0,
+      "caption": "In 1814, a London beer vat burst and killed eight people. The hoop had slipped t",
+      "score": 313
     },
     {
       "id": "18419193517084848",
@@ -285,20 +299,6 @@
       "comments": 0,
       "caption": "The smartest customer retention lesson ever came from a WW2 bomber. ✈️\n\nMost bus",
       "score": 152
-    },
-    {
-      "id": "17916280548356460",
-      "permalink": "https://www.instagram.com/reel/Df0t5nfD78r/",
-      "hour": 20,
-      "posted": "2026-11-17T01:10:05+0000",
-      "views": 150,
-      "reach": 127,
-      "saved": 0,
-      "shares": 0,
-      "likes": 1,
-      "comments": 0,
-      "caption": "How many of your Tuesdays used to have a name?\n\nYour calendar shows who's coming",
-      "score": 150
     }
   ]
 }
