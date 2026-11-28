@@ -470,8 +470,8 @@
   "79-schlitz-flakes.mp4": {
     "approved": true,
     "sha1": "a6d20727c7fae5dfeb9c5083e7476a8fa26be321",
-    "checked_at": "2026-11-28T08:03:47.486Z",
-    "note": " Checks 2026-11-28: (1) qa.py no flags, whisper on the final mix hears every line incl. Message Health and the years; (2) flicker.py none, 1 fps contact sheets readable, nothing cropped, captions 24 chars or less; (3) judgment call: same true-story family as the 1,709/1,291/794 winners, a number on frame 0, brand only in the last ~11 s. moral: let quality slip and regulars quietly switch, chasing them late does not save you; pivot: your regulars send no recall notice, Message Health flags who is drifting and texts them; grip: 10 million beers recalled, 1976."
+    "checked_at": "2026-11-28T15:18:59.520Z",
+    "note": "validated 2026-11-28 15:20Z (stats 15:15Z): (a) pronunciation OK: file unchanged (same sha1) since the 08:03Z build check where whisper on the final mix heard every line; ASR NOT re-run now, no speech model in this run; qa.py no wording flags. (b) frames OK: 1 fps sheet plus full-size key frames viewed, caption zone clear, nothing broken; flicker.py none. (c) analytics (judgment, not measured): odd true scene with a number on frame 0, 2.8s hook, brand only at the end, same family as the 1,710/1,292/794 top reels; different topic from the last two posts (funeral stunt, 100-year library book)."
   },
   "80-hoover-flights.mp4": {
     "approved": true,
