@@ -23,12 +23,12 @@
    "gap": 0.4
   },
   {
-   "say": "In 2012, he killed the coupons, and most of the damn sales.",
+   "say": "In 2012, he killed the coupons, and the damn sales tanked hard.",
    "caps": [
     "In *2012,* he killed",
-    "the *coupons* and",
-    "most of the",
-    "*damn sales.*"
+    "the *coupons,* and",
+    "the *damn sales*",
+    "*tanked hard.*"
    ],
    "gap": 0.4
   },

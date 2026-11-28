@@ -81,6 +81,10 @@ Goal: views and new audience. Profanity allowed (no slurs). Original archetypes 
 Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md. Steps with counters (STEP 1: SCORE, STEP 2: TEXT, STEP 3: BOOK), the real app screens, light humor, no profanity, 35-50 s. Reference: src/toyexplain2-reel.js.
 
 ## Daily review
+### 2026-11-28 (14:08 ET posting run, stats 19:14 UTC)
+- Posted 81 pudding. Optimizer moved to 8 a day (slots 8, 10, 11, 13, 15, 17, 18, 20); the posting task text still says 5.
+- Queue ran out for today, so held 77 JCPenney was fixed (line 3 now "the damn sales tanked hard"), re-voiced, re-rendered and approved. After it only 71 (11-29/30) and 73 (from 12-04) remain.
+
 ### 2026-11-28 (night batch run, stats 07:23 UTC)
 - Found: 89 reels analyzed; top 3 unchanged (1,709 / 1,291 / 794, sends/reach 0.07% / 0.17% / 0%); 15th best is 150 and nothing posted after 11-17 is in the top 15. Follows and per-reel views are not in stats.json. Per day: 3 = median 129 (n=7), 5 = 93 (n=23), 6 = 123 (n=15); optimizer holding. Best hours 23, 22, 20, 10, 13. research.json 07:27 UTC: you median 123 over 22 reels, niche median 8,931; hashtag search still refused by Meta.
 - Changed: no strategy change. No holiday in the next 10 days lacks a reel. Built and approved 3 illustrated true stories: 79 Schlitz flakes (silent churn), 80 Hoover flights (promo gone wrong), 81 pudding miles (loyalty math).

@@ -457,9 +457,9 @@
   },
   "77-jcpenney-coupons.mp4": {
     "approved": true,
-    "sha1": "e64f67ac7f70a22a432327ff4df3f210b90e1244",
-    "checked_at": "2026-11-27T19:57:32.136Z",
-    "note": "validated 2026-11-27 14:55 ET batch build (stats 19:22Z): (1) pronunciation OK: whisper-base.en on clips and final mix hears message health, every word and both years (2012, 2013); qa.py flags only the recognizer writing JC Penney and $4 billion, which is correct speech; (2) frames OK: flicker.py no A-B-A, 1fps sheet viewed plus spot frames of the final render, nothing cropped, captions fit; (3) prediction (judgment, not measured): 3.2s money hook with a known name, illustrated true story. moral: the regulars were the business and they left quietly; pivot: Message Health spots who is drifting and texts before they are gone; grip: about 4 billion dollars of sales gone in one year. Facts: SEC FY2012 release, AP, Fortune, NPR, AppleInsider, Retail Dive."
+    "sha1": "6eb059179d6c2b3a654405c9f30805a107c3118e",
+    "checked_at": "2026-11-28T19:26:22.495Z",
+    "note": "validated 2026-11-28 14:26 ET (stats 19:14Z): rewrote line 3 (was 'most of the damn sales'; sales fell about 25%) to 'the damn sales tanked hard', re-voiced and re-rendered. pronunciation OK (whisper-base.en on final mix hears every line incl. Message Health; JC Penney and $4 billion are only spelling differences, damn heard as homophone dam on the clip); frames OK (flicker.py none, 1 fps sheet and spot frames: readable, captions clear); analytics (judgment): money hook with a known name, illustrated true story; the only reel eligible today besides date-locked ones."
   },
   "78-library-100-years.mp4": {
     "approved": true,
