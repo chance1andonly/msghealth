@@ -494,8 +494,8 @@
   "83-knocker-upper.mp4": {
     "approved": true,
     "sha1": "28245924f21612d8e49945fdcf826ec29ca84f03",
-    "checked_at": "2026-11-28T19:46:43.347Z",
-    "note": "gate: (1) qa.py no flags; whisper-base.en on clips and final mix hears Message Health and every line (Dock heard Doc, who's heard whose: homophones). (2) flicker.py no A-B-A, cuts only at scene changes; 1-per-second grid: all frames readable, nothing cropped, captions fit. (3) predicted to beat recent: odd job + 1930s London in a 3.2s hook, same shape as the 794-view time lady without remaking it. moral: a small regular nudge keeps people showing up; pivot: your regulars need a tap on the window too, Message Health spots who is overdue and sends each one a text; grip: paid sixpence a week to shoot dried peas at windows, 1930s (Wikipedia, Rare Historical Photos, Mental Floss)."
+    "checked_at": "2026-11-28T23:29:20.048Z",
+    "note": "validated 2026-11-28 18:32 ET (stats 23:19Z): pronunciation OK (qa.py no flags; whisper-base.en run again on the clips and final mix hears every line incl. Message Health; Dock/Doc and who's/whose are same-sound), frames OK (flicker.py no A-B-A; 21 sampled frames across all lines: readable, caption zone clear), analytics (judgment): odd job + 1930s London in a 3.2s hook, closest in shape to the 794-view London time lady; nudge topic differs from 82 and 84"
   },
   "84-crystal-pepsi.mp4": {
     "approved": true,
