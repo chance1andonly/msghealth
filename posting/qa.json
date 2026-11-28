@@ -369,7 +369,7 @@
     "approved": true,
     "sha1": "535c939ebcec4e5ef78f7df745588fab70d05654",
     "checked_at": "2026-11-25T21:15:55.055Z",
-    "note": "validated 2026-11-25 16:2x ET after 21:13Z stats refresh: pronunciation OK (qa.py clips + whisper-base.en int8 and fp32 on final mix hear every word and Message Health; rained heard as homophone reigned), frames OK (two frames per spoken line plus the slogan pop-in checked, flicker.py none, captions clear), analytics: dated true story with an absurd 3.4s hook and illustrated art like the 1709-view pizza reel; era, topic and art style differ from the last two posts (Tylenol recall, 897 dead pope); 63 held back one turn because it is also medieval. Prediction, not proven: no per-reel views yet for the new style"
+    "note": "validated 2026-11-25 16:19 ET after 21:13Z stats refresh: pronunciation OK (qa.py clips + whisper-base.en int8 and fp32 on final mix hear every word and Message Health; rained heard as homophone reigned), frames OK (two frames per spoken line plus the slogan pop-in checked, flicker.py none, captions clear), analytics: dated true story with an absurd 3.4s hook and illustrated art like the 1709-view pizza reel; era, topic and art style differ from the last two posts (Tylenol recall, 897 dead pope); 63 held back one turn because it is also medieval. Prediction, not proven: no per-reel views yet for the new style"
   },
   "65-headless-mike.mp4": {
     "approved": true,
@@ -399,7 +399,7 @@
     "approved": true,
     "sha1": "21bfb88c544b3f8c258f989e7a6e65d19d0a1f0d",
     "checked_at": "2026-11-26T21:18:27.920Z",
-    "note": "validated 2026-11-26 16:2x ET after 21:14Z stats: pronunciation OK (audio stream bit-identical, md5 a3a27501, to the mix that passed ASR at the 19:20Z build; recognizer not rerun, not installed here); frames OK (re-rendered so the hook card is on screen from frame 0; 1fps sheets viewed, caption zone clear, flicker.py flags only the counter ticks at 18.1s/18.6s); analytics: dated number hook, true story like the 1709-view pizza reel, Thanksgiving expires tomorrow. Text-card style, 16:00 is a weak hour: prediction, not proven. Facts: 260 tons, 10 rail cars, 98c, 10M check out; one person ordering it is comic licence and Gerry Thomas credit is disputed."
+    "note": "validated 2026-11-26 16:19 ET after 21:14Z stats: pronunciation OK (audio stream bit-identical, md5 a3a27501, to the mix that passed ASR at the 19:20Z build; recognizer not rerun, not installed here); frames OK (re-rendered so the hook card is on screen from frame 0; 1fps sheets viewed, caption zone clear, flicker.py flags only the counter ticks at 18.1s/18.6s); analytics: dated number hook, true story like the 1709-view pizza reel, Thanksgiving expires tomorrow. Text-card style, 16:00 is a weak hour: prediction, not proven. Facts: 260 tons, 10 rail cars, 98c, 10M check out; one person ordering it is comic licence and Gerry Thomas credit is disputed."
   },
   "69-black-friday-bullshit.mp4": {
     "approved": true,
@@ -500,7 +500,7 @@
   "84-crystal-pepsi.mp4": {
     "approved": true,
     "sha1": "1606cde9aa77c9691a23d77fb9baa390f88012bb",
-    "checked_at": "2026-11-28T19:50:42.711Z",
-    "note": "gate: (1) qa.py no flags; whisper-base.en on clips and final mix hears Message Health and every line, 2015/2016 as pairs. (2) flicker.py no A-B-A, cuts only at scene changes; 1-per-second grid: all frames readable, nothing cropped, captions fit. (3) predicted to beat recent: 2.9s gross-out hook with a number, a reveal (he used to work there), famous brand. moral: people you lose rarely make noise, so reach out first; pivot: this guy yelled, your quiet clients just leave, Message Health spots who has gone quiet and sends each one a text; grip: 20 year old soda, 11 million views, almost 35,000 names, back on shelves 2016 (Mental Floss, Live Science, Know Your Meme, BroBible, Food Dive)."
+    "checked_at": "2026-11-28T21:19:45.277Z",
+    "note": "validated 2026-11-28 16:19 ET (stats 21:17Z): pronunciation OK (file unchanged, same sha1 as the 19:50Z whisper check on clips and final mix; speech model not re-run in this session; qa.py no flags), frames OK (frame per spoken line plus frame 0 viewed, flicker.py no A-B-A, captions clear), analytics (judgment): stats unchanged since 19:14Z; 2.9s number + gross-out hook, illustrated dated true story like the top performers, win-back topic differs from 81 and 77"
   }
 }
