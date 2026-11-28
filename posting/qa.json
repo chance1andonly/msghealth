@@ -484,5 +484,11 @@
     "sha1": "0ef168b032af7579d04195cbba5dd4863ba0a0ac",
     "checked_at": "2026-11-28T19:17:09.045Z",
     "note": "validated 2026-11-28 14:17 ET (stats 19:14Z): pronunciation OK (whisper-base.en on clips and final mix hears every line incl. Message Health; write-off heard as right off, same sound); frames OK (flicker.py none, per-line and 1 fps sheets: readable, captions clear; crowd walks in from the left edge in the lesson shot); analytics (judgment): number plus odd true scene on frame 0 like the top 3; only eligible reel today, and it follows Hoover flights, a similar promo theme."
+  },
+  "82-gorilla-stamps.mp4": {
+    "approved": true,
+    "sha1": "15a13aa6af8d97de4cd6036c519d6d7b60368068",
+    "checked_at": "2026-11-28T19:44:59.623Z",
+    "note": "gate: (1) qa.py no flags; whisper-base.en on clips and on final mix hears Message Health, 1966 as 'nineteen sixty six', every line right (S and H heard as letters). (2) flicker.py no A-B-A, cuts only at scene changes; 1-per-second grid: all frames readable, nothing cropped, captions fit. (3) predicted to beat recent: absurd dated hook (two gorillas bought with grocery stamps, 3.2s), number escalation, same F2 shape as the top 3. moral: a reason to come back plus a nudge builds loyalty; pivot: your regulars need way less than a gorilla, Message Health sees who is drifting and sends each one a text; grip: 1966, 5.4 million stamps, 2 gorillas (Antique Trader, Neatorama, Vintage Unscripted)."
   }
 }

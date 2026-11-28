@@ -1,0 +1,108 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "This woman got paid to shoot peas at people's fucking windows.",
+   "caps": [
+    "This woman got paid",
+    "to *shoot peas* at",
+    "people's *fucking*",
+    "*windows.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12
+  },
+  {
+   "say": "Her name was Mary Smith, and in East London, she was the alarm clock.",
+   "caps": [
+    "Her name was",
+    "*Mary Smith,*",
+    "and in East London,",
+    "she was *the alarm clock.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Dock workers paid her sixpence a week to get their asses out of bed.",
+   "caps": [
+    "Dock workers paid her",
+    "*sixpence a week*",
+    "to get their *asses*",
+    "*out of bed.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Every morning, she loaded dried peas into a long tube, aimed at your window, and fired.",
+   "caps": [
+    "Every morning,",
+    "she loaded *dried peas*",
+    "into a long tube,",
+    "aimed at your window,",
+    "and *fired.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And some of these human alarm clocks wouldn't leave until your lazy ass was awake.",
+   "caps": [
+    "Some of these",
+    "*human alarm clocks*",
+    "wouldn't leave",
+    "until your lazy ass",
+    "was *awake.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "When Mary hung it up, her daughter took over the damn job.",
+   "caps": [
+    "When Mary hung it up,",
+    "*her daughter*",
+    "took over",
+    "*the damn job.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "A whole living, built on one tiny nudge, over and over again.",
+   "caps": [
+    "A whole living,",
+    "built on *one tiny nudge,*",
+    "over and over",
+    "*again.*"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Your regulars aren't gone yet. All they need is a tap on the window.",
+   "caps": [
+    "Your regulars",
+    "aren't *gone yet.*",
+    "All they need is",
+    "a *tap on the window.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's overdue, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's overdue",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "This man drank a twenty year old soda, and fucking puked.",
+   "caps": [
+    "This man drank a",
+    "*20 year old soda,*",
+    "and *fucking*",
+    "*puked.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12
+  },
+  {
+   "say": "It was Crystal Pepsi, the clear one that died back in the nineties.",
+   "caps": [
+    "It was *Crystal Pepsi,*",
+    "the clear one that",
+    "*died* back",
+    "in the nineties."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "His barf video pulled over eleven million views.",
+   "caps": [
+    "His barf video pulled",
+    "over *11 million*",
+    "*views.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So in twenty fifteen, he started a war to get that shit back.",
+   "caps": [
+    "So in *2015,*",
+    "he *started a war*",
+    "to get",
+    "*that shit back.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "He pushed a hashtag, and a petition with almost thirty five thousand names.",
+   "caps": [
+    "He pushed a hashtag,",
+    "and a petition with",
+    "almost *35,000*",
+    "*names.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "That June, Pepsi sent him a letter. The crazy bastard had won.",
+   "caps": [
+    "That June,",
+    "Pepsi sent him",
+    "*a letter.*",
+    "The crazy bastard",
+    "had *won.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "By twenty sixteen, that clear soda was back on store shelves.",
+   "caps": [
+    "By *2016,*",
+    "that clear soda",
+    "was *back*",
+    "on store shelves."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And get this. He used to work for Pepsi, filling store shelves.",
+   "caps": [
+    "And get this.",
+    "He used to",
+    "*work for Pepsi,*",
+    "filling store shelves."
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Pepsi got lucky, because this guy made noise. Your quiet clients just leave.",
+   "caps": [
+    "Pepsi got lucky,",
+    "because this guy",
+    "*made noise.*",
+    "Your quiet clients",
+    "*just leave.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "These school kids bought two fucking gorillas with grocery stamps.",
+   "caps": [
+    "These school kids",
+    "bought *two fucking*",
+    "*gorillas* with",
+    "*grocery stamps.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12
+  },
+  {
+   "say": "Back then, grocery stores handed out S and H Green Stamps, one per ten cents.",
+   "caps": [
+    "Back then,",
+    "grocery stores",
+    "handed out",
+    "*S&H Green Stamps,*",
+    "one per",
+    "*ten cents.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "You stuck the little bastards in a book, then traded full books for stuff.",
+   "caps": [
+    "You stuck the",
+    "*little bastards*",
+    "in a book,",
+    "then traded full books",
+    "for *stuff.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "In nineteen sixty six, those kids turned in five point four million of them.",
+   "caps": [
+    "In *1966,* those kids",
+    "turned in",
+    "*5.4 million*",
+    "of them."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "At its peak, the company printed more stamps than the damn Post Office.",
+   "caps": [
+    "At its peak,",
+    "the company printed",
+    "*more stamps* than",
+    "the damn *Post Office.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Nearly eight out of ten American homes were saving them.",
+   "caps": [
+    "Nearly *8 out of 10*",
+    "American homes",
+    "were *saving them.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "All that, to keep your ass walking back into the same grocery store.",
+   "caps": [
+    "All that, to keep",
+    "your ass walking back",
+    "into the *same*",
+    "*grocery store.*"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Your regulars need way less than a gorilla. Just a reason to come back, plus a nudge.",
+   "caps": [
+    "Your regulars need",
+    "way less than",
+    "a *gorilla.*",
+    "Just a *reason*",
+    "to come back,",
+    "plus a *nudge.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health sees who's drifting, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "sees who's drifting",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
