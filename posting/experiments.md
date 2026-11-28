@@ -65,3 +65,6 @@ format | reel | views | sends/reach | likes/reach | follows | profile visits | v
 2026-11-28 night | F2 true-story older top 3 | 1,709 / 1,291 / 794 views | sends/reach 0.07% / 0.17% / 0% | follows n/a | unchanged, still the only clear winner
 2026-11-28 night | F2 black/white and F2-art posted over 48h ago | none in top 15 (each under 150) | sends n/a | follows n/a | no win; per-reel views missing, so no kill call
 2026-11-28 night | F2-art 79 Schlitz, 80 Hoover, 81 pudding queued | pending | | | REPLICATE F2 illustrated, rotating story families; judge 48h after each posts, same hour bands
+2026-11-28 afternoon | F2-art 62 meux (posted 11-26 14:00, now over 48h) | 313 views | sends/reach 0% | follows n/a | above the account median in a weak hour: first illustrated win on views (sends 0), replicate dated odd history
+2026-11-28 afternoon | F2 true-story older top 3 | 1,709 / 1,291 / 794 views | sends/reach 0.07% / 0.17% / 0% | follows n/a | unchanged
+2026-11-28 afternoon | F2-art 82 gorillas, 83 knocker-upper, 84 Crystal Pepsi queued | pending | | | REPLICATE F2 illustrated, three story families; judge 48h after each posts, same hour bands
