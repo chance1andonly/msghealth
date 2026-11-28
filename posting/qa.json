@@ -476,8 +476,8 @@
   "80-hoover-flights.mp4": {
     "approved": true,
     "sha1": "fd5121a1ffb2e1a6a0c23739e07987ee0feb66f4",
-    "checked_at": "2026-11-28T08:03:47.536Z",
-    "note": " Checks 2026-11-28: (1) qa.py no flags, whisper on the final mix hears every line incl. Message Health and the years; (2) flicker.py none, 1 fps contact sheets readable, nothing cropped, captions 24 chars or less; (3) judgment call: same true-story family as the 1,709/1,291/794 winners, a number on frame 0, brand only in the last ~11 s. moral: chasing strangers with a gimmick and breaking your word can wreck a trusted name; pivot: your regulars already like you, Message Health spots who went quiet and reaches out first; grip: 100 pound vacuum, two free flights, 1992, about 50 million pounds burned."
+    "checked_at": "2026-11-28T17:20:27.097Z",
+    "note": "validated 2026-11-28 12:20 ET: pronunciation OK (qa.py no flags; whisper-base.en on the clips and the final mix matches the script, years and Message Health included; 'Buy' heard as 'By', same sound), frames OK (flicker none, 2s contact sheet viewed, caption zone clear), analytics (judgment, stats 17:14Z, no change in top reels): illustrated true story like the 1,709/1,291/794 winners, number on frame 0, 53s; stays ahead of 81"
   },
   "81-pudding-miles.mp4": {
     "approved": true,
