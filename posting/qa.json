@@ -494,8 +494,8 @@
   "83-knocker-upper.mp4": {
     "approved": true,
     "sha1": "28245924f21612d8e49945fdcf826ec29ca84f03",
-    "checked_at": "2026-11-28T23:29:20.048Z",
-    "note": "validated 2026-11-28 18:32 ET (stats 23:19Z): pronunciation OK (qa.py no flags; whisper-base.en run again on the clips and final mix hears every line incl. Message Health; Dock/Doc and who's/whose are same-sound), frames OK (flicker.py no A-B-A; 21 sampled frames across all lines: readable, caption zone clear), analytics (judgment): odd job + 1930s London in a 3.2s hook, closest in shape to the 794-view London time lady; nudge topic differs from 82 and 84"
+    "checked_at": "2026-11-29T01:16:04.049Z",
+    "note": "validated 2026-11-28 20:17 ET (stats 01:14Z 11-29): pronunciation OK (qa.py no flags; whisper-base.en on clips and final-mix segments hears every line incl. Message Health; Dock/Doc and who's/whose same sound), frames OK (flicker.py no A-B-A; 21 sampled frames across all lines viewed, readable, in frame, caption zone clear), analytics (judgment): top 4 unchanged and all dated odd-history openers; 3.2s odd-job 1930s London hook closest in shape to the 794-view London time lady; reach-out-first topic differs from 84 and 82; only reel eligible today"
   },
   "84-crystal-pepsi.mp4": {
     "approved": true,
