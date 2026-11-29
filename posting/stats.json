@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-29T07:27:02.075Z",
+  "updated": "2026-11-29T13:12:59.628Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 96,
+  "reels_analyzed": 97,
   "by_hour": [
     {
       "hour": 23,
@@ -58,6 +58,11 @@
       "hour": 16,
       "reels": 5,
       "median_score": 43
+    },
+    {
+      "hour": 6,
+      "reels": 2,
+      "median_score": 32
     },
     {
       "hour": 17,
