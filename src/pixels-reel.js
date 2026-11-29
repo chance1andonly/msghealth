@@ -44,7 +44,7 @@
       line(mx + 150, my + 150, mx + 320, my + 280, D_G, 56); circle(mx, my, 215, '#101010'); ring(mx, my, 215, D_W, 26);
       glow(mx, my, 110, '#ffffff', 0.35); fillRR(mx - 12, my - 12, 24, 24, 3, D_W);
       withFade(dIn(t, ch(L, 1)), () => { line(mx - 120, my - 105, mx - 34, my - 34, D_G, 8); poly([[mx - 20, my - 20], [mx - 62, my - 34], [mx - 34, my - 62]], D_G); text('IT’S THIS', mx - 40, my + 100, 40, 800, D_G, 'center', 0.12); });
-      dStamp('A FUCKING SPECK', 450, 1305, t, ch(L, 3), 62, -0.04);
+      dStamp('ONE TINY SPECK', 450, 1305, t, ch(L, 3), 62, -0.04);
     } },
     { type: 'art', sfx: [[1, 'notification', 0.22], [3, 'punch', 0.28]], draw(t, a, c, L) {
       dHead('JANUARY 2006'); hacker(CX, 590, t);
@@ -53,7 +53,7 @@
       const second = t >= ch(L, 3); if (t >= ch(L, 2) - 0.05) { const e = pop(t, second ? ch(L, 3) : ch(L, 2) - 0.05, 0.35); xf(CX, 1140, clamp(e), 0, () => text(second ? '$50,000' : '$5,000', CX, 1140, second ? 178 : 150, 900, '#000', 'center')); }
       dStamp('RANSOM', 830, 420, t, ch(L, 2), 54, 0.12);
     } },
-    { type: 'art', sfx: [[1, 'punch', 0.26], [3, 'transitionHit', 0.22]], draw(t, a, c, L) {
+    { type: 'art', sfx: [[1, 'punch', 0.26], [3, 'whoosh', 0.2]], draw(t, a, c, L) {
       dHead('HE SAID NO');
       const off = t >= ch(L, 3), j = off ? shake(t, ch(L, 3), 18, 0.5) : 0;
       ctx.save(); ctx.translate(j, 0); win(230, 610, 620, 520);
@@ -67,13 +67,13 @@
       dHead('THE LINKS · 2017'); dBig('1 IN 5', 490, t, ch(L, 3) - 0.1, 240);
       for (let i = 0; i < 25; i++) { const q = i % 5, r = Math.floor(i / 5), x = 220 + q * 160, y = 720 + r * 118, e = pop(t, a + 0.05 + i * 0.025, 0.25); if (e <= 0) continue; const dead = (i % 5 === (r * 2 + 1) % 5) && t >= ch(L, 3) + r * 0.09;
         xf(x, y, clamp(e), 0, () => { fillRR(x - 70, y - 52, 140, 104, 12, dead ? D_W : '#222'); chain(x, y, 54, dead); if (dead) { line(x - 50, y + 36, x + 50, y - 36, '#000', 8); } }); }
-      dStamp('DEAD AS SHIT', CX, 1315, t, ch(L, 4), 62, -0.04, true);
+      dStamp('ALREADY DEAD', CX, 1315, t, ch(L, 4), 62, -0.04, true);
     } },
     { type: 'art', sfx: [[2, 'pop', 0.25], [3, 'punch', 0.26]], draw(t, a, c, L) {
       dHead('CYBER MONDAY · YOUR LIST');
       [['Ava', '3 weeks ago'], ['Marcus', '9 weeks ago'], ['Priya', '5 months ago'], ['Jordan', 'last spring']].forEach(([n, w], i) => { const k = dIn(t, a + 0.1 + i * 0.12), y = 400 + i * 200; if (k <= 0) return; const rot = i ? dIn(t, ch(L, 2) + (i - 1) * 0.35, 0.3) : 0;
         withFade(k, () => { fillRR(110, y, 860, 168, 24, rot > 0.5 ? '#2a2a2a' : 'rgba(255,255,255,0.1)'); strokeRR(110, y, 860, 168, 24, rot > 0.5 ? D_D : D_G, 4); dotPerson(205, y + 80, 100, rot > 0.5 ? D_D : D_W); text(n, 300, y + 62, 56, 800, rot > 0.5 ? D_G : D_W, 'left'); text('last visit: ' + w, 300, y + 120, 34, 600, D_G, 'left', 0); if (rot > 0) xf(855, y + 84, 0.6 + 0.4 * rot, 0, () => { fillRR(770, y + 40, 170, 88, 12, D_W); text('404', 855, y + 87, 58, 900, '#000', 'center'); }); }); });
-      dStamp('SAME DAMN ROT', CX, 1290, t, ch(L, 3), 74, -0.04);
+      dStamp('SAME ROT', CX, 1290, t, ch(L, 3), 74, -0.04);
     } },
     { type: 'art', sfx: [[2, 'notification', 0.22]], draw: dHealth, rows: [['Ava', 94], ['Noor', 82], ['Marcus', 39], ['Jordan', 24]], msg: ['Marcus, been a minute.', 'Want your usual spot?'] },
   ];

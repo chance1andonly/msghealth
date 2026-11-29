@@ -415,9 +415,9 @@
   },
   "71-cyber-monday-pixels.mp4": {
     "approved": true,
-    "sha1": "ce283b1960d9727b942482fdaf31ced45ca1ff0e",
-    "checked_at": "2026-11-26T19:49:08.432Z",
-    "note": "validated 2026-11-26 build: (1) pronunciation OK: ASR on clips and final mix, message health heard (speck is heard as spec, same sound); (2) frames OK: flicker.py no A-B-A, 1fps sheet viewed, caption zone clear; (3) predicted strong: true story with a money number in the first second like the top 3, ad only at the end, Cyber Monday tie (judgment). Facts checked on Wikipedia, TechSpot, InformationWeek."
+    "sha1": "668ebff7389d5b575dc23f539ef79df8a41a5273",
+    "checked_at": "2026-11-29T15:28:08.622Z",
+    "note": "validated 2026-11-29 10:28 ET (stats 15:17Z): re-voiced and re-rendered for owner rules of 11-29 (holiday reel, no cussing; quieter sfx). pronunciation OK: whisper-base.en on clips and final mix hears every word, Message Health and 2005/2017 (speck heard as spec, same sound); qa.py no flags; frames OK: flicker.py no A-B-A, 1fps sheet viewed, captions fit; analytics (judgment): money number in the first second, dated true story like the top reels; Cyber Monday only"
   },
   "72-half-your-customers.mp4": {
     "approved": true,
@@ -427,9 +427,9 @@
   },
   "73-hanukkah-gelt.mp4": {
     "approved": true,
-    "sha1": "e7ba9bbba75d477af23bf32faa0f8be30fbaf9d1",
-    "checked_at": "2026-11-27T07:53:25.612Z",
-    "note": "validated 2026-11-27 build: (1) pronunciation OK: whisper-base.en on clips and final mix hears message health, every word and year (Message Health line heard as 'text them'); (2) frames OK: flicker.py no A-B-A, 1fps sheet viewed, nothing cropped, captions fit; fixed an empty tile scene before approval; (3) prediction (judgment, not measured): dated 3.3s hook and illustrated true story like the top three; calmer topic, so weaker grip than 74 and 75; holiday timed. Respectful, no cussing. Facts: Wikipedia, Forward, Time, Reform Judaism. moral: a small thank-you to the people who showed up keeps the relationship and is easy to forget; pivot: your regulars showed up all year, Message Health spots who has gone quiet and texts them; grip: in the 1700s Hanukkah coins were not only for kids"
+    "sha1": "33155a031073a7c1d931a7cf349798b85cb84a80",
+    "checked_at": "2026-11-29T15:28:28.914Z",
+    "note": "audio re-mixed 2026-11-29 10:28 ET with quieter sfx (owner rule 11-29); video stream and voice unchanged. pronunciation: whisper-base.en on new final mix hears Message Health, every word and year (texts heard as text); frames: unchanged from the 11-27 check; analytics (judgment, 15:17Z stats): holiday timed; waits for 12-04"
   },
   "74-kfc-no-chicken.mp4": {
     "approved": true,

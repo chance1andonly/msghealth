@@ -83,6 +83,11 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-11-29 (10:08 ET posting run, stats 15:17Z)
+- 98 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794). No strategy change. Posted 86 ten minute fire (10:00 slot).
+- 86, 87 and 71 were rendered before the 11-29 owner rules, so all three were re-voiced (less cussing, none on the holiday reel) and re-rendered with the quieter sfx; 73 got the quieter mix only.
+- Order: 87, 71 (from 11-30), 73 (from 12-04). Supply: SHORT. Only 87 can post for the rest of 11-29.
+
 ### 2026-11-29 (night batch run, stats 07:27 UTC)
 - Found: 96 reels analyzed. Top 3 unchanged (1,710 / 1,292 / 794); 62 meux still #4 at 313; 15th best 152, so the other black/white reels past 48h are each at or under about 150. Follows and per-reel views are not in stats.json. Per day: 3 = median 129 (n=7), 5 = 93 (n=23), 6 = 123 (n=15), 7 = 123 (n=6), 8 = none counted yet ("holding"). Best hours 23, 22, 10, 20, 13; worst 11, 17, 16. research.json 07:35 UTC: you median 112 over 22 reels, niche median 8,953.
 - Changed: no strategy change. No holiday in the next 10 days lacks a reel (71 Cyber Monday and 73 Hanukkah queued). Built 3 illustrated true stories, one per family: 85 pizza regular (reaching out / noticing), 86 ten minute fire (missed signal), 87 fired boss (loyalty).
