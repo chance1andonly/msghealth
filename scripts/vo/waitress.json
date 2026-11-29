@@ -1,0 +1,151 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "A diner regular left his fortune to a seventeen year old waitress.",
+   "caps": [
+    "A diner regular",
+    "left his *fortune*",
+    "to a *17 year old*",
+    "*waitress.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.1
+  },
+  {
+   "say": "This was Ohio, nineteen ninety two. Bill was eighty two, widowed, with no kids.",
+   "caps": [
+    "This was *Ohio, 1992.*",
+    "Bill was *82,*",
+    "widowed, with *no kids.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "After his wife died, he ate lunch and dinner at the same diner every day.",
+   "caps": [
+    "After his wife died,",
+    "he ate *lunch and dinner*",
+    "at the same diner",
+    "*every day.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And a waitress named Cara actually paid attention.",
+   "caps": [
+    "And a waitress",
+    "named *Cara*",
+    "actually",
+    "*paid attention.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.08
+  },
+  {
+   "say": "If he was late, she called to make sure he was okay.",
+   "caps": [
+    "If he was *late,*",
+    "she *called*",
+    "to make sure",
+    "he was okay."
+   ],
+   "gap": 0.4,
+   "speed": 1.08
+  },
+  {
+   "say": "She ran his errands, and helped him read his mail and pay his bills.",
+   "caps": [
+    "She ran his *errands,*",
+    "and helped him",
+    "read his mail",
+    "and *pay his bills.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Now here's the cold part. An older will named a different waitress.",
+   "caps": [
+    "Now here's",
+    "the *cold part.*",
+    "An *older will* named",
+    "a *different waitress.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.08
+  },
+  {
+   "say": "She took another job, lost touch, and he wrote a new one.",
+   "caps": [
+    "She took another job,",
+    "*lost touch,*",
+    "and he wrote",
+    "a *new one.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "He died that November, with about half a million damn dollars.",
+   "caps": [
+    "He died that November,",
+    "with about",
+    "*half a million*",
+    "*damn dollars.*"
+   ],
+   "gap": 0.5,
+   "speed": 1.08
+  },
+  {
+   "say": "And most of it went to Cara. His own sister fought it in court.",
+   "caps": [
+    "And *most of it*",
+    "went to *Cara.*",
+    "His own sister",
+    "*fought it* in court."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "They settled, and reports say Cara still walked away with nearly all of it.",
+   "caps": [
+    "They settled,",
+    "and reports say Cara",
+    "still walked away with",
+    "*nearly all of it.*"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Your chair has regulars too. When did you last check on one?",
+   "caps": [
+    "Your chair has",
+    "*regulars* too.",
+    "When did you last",
+    "*check on one?*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

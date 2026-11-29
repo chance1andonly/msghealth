@@ -1,0 +1,131 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "One wrong command, and NASA lost a spacecraft twelve billion miles away.",
+   "caps": [
+    "One *wrong command,*",
+    "and NASA lost",
+    "a spacecraft",
+    "*12 billion miles* away."
+   ],
+   "gap": 0.45,
+   "speed": 1.1
+  },
+  {
+   "say": "This was July twenty twenty three. Voyager Two launched back in nineteen seventy seven.",
+   "caps": [
+    "This was *July 2023.*",
+    "*Voyager 2*",
+    "launched back",
+    "in *1977.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Then a command accidentally tilted its antenna two degrees away from Earth.",
+   "caps": [
+    "Then a command",
+    "accidentally tilted",
+    "its antenna *2 degrees*",
+    "away from Earth."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Just two lousy degrees, and boom, total silence.",
+   "caps": [
+    "Just *two* lousy degrees,",
+    "and boom,",
+    "*total silence.*"
+   ],
+   "gap": 0.6,
+   "speed": 1.05
+  },
+  {
+   "say": "The ship was set to correct itself in October, almost three months out.",
+   "caps": [
+    "The ship was set",
+    "to *correct itself*",
+    "in *October,*",
+    "almost 3 months out."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So the team listened, and picked up a faint signal. It was still alive.",
+   "caps": [
+    "So the team *listened,*",
+    "and picked up",
+    "a *faint signal.*",
+    "It was *still alive.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And they didn't just wait. From Australia, they blasted a big shout at it.",
+   "caps": [
+    "And they",
+    "*didn't just wait.*",
+    "From *Australia,*",
+    "they blasted",
+    "a big *shout* at it."
+   ],
+   "gap": 0.45,
+   "speed": 1.08
+  },
+  {
+   "say": "Then it took thirty seven fucking hours to find out if it worked.",
+   "caps": [
+    "Then it took",
+    "*37 fucking hours*",
+    "to find out",
+    "if it *worked.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "August fourth, Voyager started talking again, after two weeks of silence.",
+   "caps": [
+    "*August 4th,*",
+    "Voyager started",
+    "*talking again,*",
+    "after 2 weeks",
+    "of silence."
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Your quiet regular isn't twelve billion miles away. Have you tried him?",
+   "caps": [
+    "Your quiet regular",
+    "isn't *12 billion*",
+    "miles away.",
+    "Have you *tried him?*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

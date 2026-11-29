@@ -526,5 +526,23 @@
     "sha1": "999092e0c7248cc1d92397a866003ac2a300f312",
     "checked_at": "2026-11-29T18:25:32.516Z",
     "note": "validated 11-29 13:30 ET (18:17Z stats). Pronunciation OK: whisper on clips and muxed mp4 matches all 11 lines. Frames OK: per-line and 1.45s grid checked, flicker none, nothing in caption zone. Analytics (prediction): dated true human story with withheld outcome and a big number, illustrated black/white like #4 meux (313) and the winning story family; one human scene; new topic vs 86 fire and 87 boss; 36s, no cussing (pet death). moral: one noticed gesture keeps a customer; pivot: Message Health spots who's gone quiet and texts them; grip: dead dog, 600,000+ likes. Facts: NBC LA/TODAY, Upworthy, Yahoo/Independent 2022-06."
+  },
+  "89-waitress-fortune.mp4": {
+    "approved": true,
+    "sha1": "12dc652af36620eed11fba5c6fc8be213b82a8b9",
+    "checked_at": "2026-11-29T19:51:59.747Z",
+    "note": "gate: (1) qa.py and ASR on muxed mp4: Message Health, 1992, all numbers right, no flags (line 3 'And a' heard 'An a'; Cara heard Kara); (2) flicker none, frames checked; (3) predicted to compete: dated odd true story with $500,000 and age 17 in the first frame. Sources: AP/Seattle Times 1992-12-28, Washington Post 1992-12-29, lovemoney (settlement, voiced as reports say). moral: the one who stayed in touch was remembered, the one who lost touch was written out; pivot: your chair has regulars too, Message Health spots who's gone quiet and texts them; grip: $500,000 estate, 17 year old, 1992"
+  },
+  "90-aol-cancel.mp4": {
+    "approved": true,
+    "sha1": "bbf87706241ea20a325dbca0896e0661d34fbe9b",
+    "checked_at": "2026-11-29T19:51:59.800Z",
+    "note": "gate: (1) qa.py and ASR on muxed mp4: Message Health, AOL, June 2006, 21 and 15 minutes right, no flags; (2) flicker none, frames checked; (3) predicted to compete: known brand, timed absurd call. Sources: CRM Magazine 2006-06-23 and CNN Money (21 minutes), Marketplace (age 30, 15 minutes, fired), NBC/CNBC transcript (dad claim, voiced as Vincent says). moral: the fight to keep him started after he had already decided to leave; pivot: Message Health spots who's drifting early and sends each one a text; grip: 21 minutes to quit, June 2006"
+  },
+  "91-voyager-shout.mp4": {
+    "approved": true,
+    "sha1": "26a5cc64ca048047b5c6ceff5dd723108ba72a0d",
+    "checked_at": "2026-11-29T19:51:59.847Z",
+    "note": "gate: (1) qa.py and ASR on muxed mp4: Message Health, 2023, 1977, 12 billion, 37 hours right, no flags ('worked' heard right on a tight window); (2) flicker none, frames checked; (3) predicted to compete: huge number in frame 1, one mistake, withheld ending. Sources: JPL mission update 2023-07-28 to 08-04 and NPR 2023-08-02. moral: when someone goes quiet, reach out instead of waiting; pivot: your quiet regular is closer than 12 billion miles, Message Health texts them; grip: 12 billion miles, 2 degrees, 37 hours"
   }
 }

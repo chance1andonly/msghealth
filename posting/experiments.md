@@ -71,3 +71,6 @@ format | reel | views | sends/reach | likes/reach | follows | profile visits | v
 2026-11-29 night | F2 true-story older top 3 | 1,710 / 1,292 / 794 views | sends/reach 0.07% / 0.17% / 0% | follows n/a | unchanged, still the only clear winner
 2026-11-29 night | F2-art 62 meux (posted 11-26) | 313 views | sends/reach 0% | follows n/a | still the best black/white reel; other black/white reels past 48h at or under about 150, per-reel views missing, so no kill call
 2026-11-29 night | F2-art 85 pizza regular, 86 ten minute fire, 87 fired boss queued | pending | | | REPLICATE F2 illustrated, three story families; judge 48h after each posts, same hour bands
+2026-11-29 afternoon | F2 true-story older top 3 | 1,710 / 1,292 / 794 views | sends/reach 0.07% / 0.17% / 0% | follows n/a | unchanged, still the only clear winner
+2026-11-29 afternoon | F2-art 62 meux (posted 11-26) | 313 views | sends/reach 0% | follows n/a | still the best black/white reel; per-reel views for the rest missing, so no kill call
+2026-11-29 afternoon | F2-art 89 waitress, 90 AOL, 91 Voyager queued | pending | | | REPLICATE F2 illustrated, three story families; judge 48h after each posts, same hour bands

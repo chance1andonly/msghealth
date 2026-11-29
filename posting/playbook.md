@@ -83,6 +83,16 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-11-29 (afternoon batch run, stats 19:22 UTC)
+- Found: 101 reels analyzed. Top 3 unchanged (1,710 / 1,292 / 794, sends/reach 0.07% / 0.17% / 0%); 62 meux still #4 at 313; 15th best 152. Follows and per-reel views below the top 15 are not in stats.json. Per day: 3 = median 129 (n=7), 5 = 93 (n=23), 6 = 123 (n=15), 7 = 123 (n=10), 8 not counted yet ("holding"). research.json 14:32 UTC (hashtag search still refused by Meta).
+- Changed: no strategy change. No holiday in the next 10 days lacks a reel (71 and 73 queued). Built 3 illustrated true stories, one per family: 89 waitress (loyalty), 90 AOL cancel call (missed signal), 91 Voyager 2 (win-back). 11-29 owner rules applied: one swear in each of 89 (damn), 90 (damn) and 91 (fucking), none in a hook, quiet sfx.
+- Order: 71 (from 11-30), 89, 90, 91, 73 (from 12-04). Posting runs: re-validate 71 before it posts on 11-30.
+- Supply: SHORT. Schedule is 8 a day and 3 builds a run; evergreen queue is just 89-91.
+- Facts, 89: AP via Seattle Times 1992-12-28 and Washington Post 1992-12-29 (Chagrin Falls, Bill Cruxton 82, childless, Dink's lunch and dinner daily, Cara Wood 17, called when he was late, mail and bills, earlier will named another waitress who lost touch, about $500,000, 86 year old sister challenged); settlement outcome is lovemoney (headline of Chagrin Valley Today agrees she got it), so voiced "reports say". Surnames left out of the voice. 90: CRM Magazine 2006-06-23 and CNN Money (21 minutes), Marketplace (30, about 15 minutes before a human, rep fired, apology), NBC/CNBC transcript (asked for his dad, voiced "Vincent says"). The "18 times" count is CNN only, left out. 91: JPL mission update and NPR 2023-08-02 (July 21, 2 degrees, 12.3 billion miles, Oct 15 reset, signal heard Aug 1, shout from Australia, 37 hours, back Aug 4); launch year 1977 is standard NASA record.
+- Saved for later (not verified in full): JetBlue 2007 Valentine's apology (Valentine's), Microsoft's lapsed Hotmail domain, Christmas 1999, and Phillip Kunz 1974 Christmas cards (Christmas).
+- Process: the speech check on the muxed mp4 caught "But Vincent" heard as "Pervincent" and a riser over "shout"; reworded and removed those cues. Voice and whisper files downloaded again. Render about 1.5 min per reel.
+- Not done: held reels 13-39 not re-rendered (3-reel cap used by new ones).
+
 ### 2026-11-29 (13:08 ET posting run, stats 18:17Z)
 - 101 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794). No strategy change.
 - Queue had only date-locked reels (71, 73), so held 34 Chewy flowers was rebuilt as 88: new script without cussing, illustrated scenes, new end CTA. Dropped the unverified "a week after her dog died". Posted-for slot: 13:00.

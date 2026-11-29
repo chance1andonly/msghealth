@@ -1,0 +1,140 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "It took this man twenty one minutes to quit AOL.",
+   "caps": [
+    "It took this man",
+    "*21 minutes*",
+    "to quit *AOL.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.05
+  },
+  {
+   "say": "This was June two thousand six. Vincent is thirty, and he's done paying for it.",
+   "caps": [
+    "This was *June 2006.*",
+    "Vincent is *30,*",
+    "and he's *done*",
+    "paying for it."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So he calls, and waits about fifteen minutes just to reach a human.",
+   "caps": [
+    "So he calls,",
+    "and waits about",
+    "*15 minutes*",
+    "just to reach a human."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And that human, John, does not want to let him go.",
+   "caps": [
+    "And that human, *John,*",
+    "does *not* want",
+    "to *let him go.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.08
+  },
+  {
+   "say": "Vincent says he doesn't even use it. John argues with him.",
+   "caps": [
+    "Vincent says he",
+    "*doesn't even use it.*",
+    "John *argues* with him."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "He says cancel the account, and John just keeps on talking. Cancel the damn account!",
+   "caps": [
+    "He says",
+    "*cancel the account,*",
+    "and John just",
+    "keeps on *talking.*",
+    "Cancel the *damn* account!"
+   ],
+   "gap": 0.5,
+   "speed": 1.1
+  },
+  {
+   "say": "And Vincent says the guy even asked for his dad. He's thirty!",
+   "caps": [
+    "And Vincent says",
+    "the guy even asked",
+    "for *his dad.*",
+    "He's *30!*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "Now, Vincent had recorded the whole thing, and put it online.",
+   "caps": [
+    "Now, Vincent had",
+    "*recorded* the whole thing",
+    "and put it *online.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.08
+  },
+  {
+   "say": "It became national news. AOL apologized, and John was out of a job.",
+   "caps": [
+    "It became",
+    "*national news.*",
+    "AOL apologized,",
+    "and John was",
+    "*out of a job.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "All that fighting started after the man had already decided to leave.",
+   "caps": [
+    "All that *fighting*",
+    "started after the man",
+    "had *already decided*",
+    "to leave."
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "Your regulars won't even call to quit. They just stop booking.",
+   "caps": [
+    "Your regulars won't",
+    "even *call to quit.*",
+    "They just",
+    "*stop booking.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's drifting early, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's drifting",
+    "early, and sends",
+    "each one *a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
