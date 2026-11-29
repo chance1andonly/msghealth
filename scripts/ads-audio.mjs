@@ -70,7 +70,7 @@ const kinds = Object.keys(SOUNDS).filter((k) => sfx.some((c) => c.kind === k));
 const inputs = ['-i', path.join(TMP, 'music.wav')];
 vo.forEach((v) => inputs.push('-i', path.join(ROOT, v.file)));
 kinds.forEach((k) => inputs.push('-i', path.join(ROOT, 'assets/audio', SOUNDS[k].file)));
-const FX_GAIN = 2.0, VO_GAIN = 1.5, graph = [], voIn = [], fxIn = [];
+const FX_GAIN = 0.9, VO_GAIN = 1.5, graph = [], voIn = [], fxIn = [];
 vo.forEach((v, i) => { const ms = Math.round(v.at * 1000); graph.push(`[${i + 1}:a]aresample=${SR},pan=stereo|c0=c0|c1=c0,volume=${VO_GAIN},adelay=${ms}|${ms}[vo${i}]`); voIn.push(`[vo${i}]`); });
 kinds.forEach((k, ki) => {
   const cues = sfx.filter((c) => c.kind === k), idx = ki + 1 + vo.length;

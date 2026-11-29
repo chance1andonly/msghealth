@@ -3,7 +3,7 @@
 Updated 2026-11-23 am (research.json 2026-11-22, stats.json 2026-11-23, 65 reels, per_day 6). Judged from titles, captions and numbers only; I did not watch the videos.
 
 ## OWNER DIRECTION 2026-11-24
-Story-type reels (src/hist.js: pizza, coffin ship, London time lady) outperform everything; viewer must not know it is an ad until the end. Make them more outlandish, with cussing, black/white theme, captions low, KEEP only at the end. Toy-world max 1 in 5 and without stat counters, pink tags or chip.
+Story-type reels (src/hist.js: pizza, coffin ship, London time lady) outperform everything; viewer must not know it is an ad until the end. Make them more outlandish; cuss only when the story's moment calls for it (owner 2026-11-29: it was excessive; most lines clean, at most one or two swears in a reel), black/white theme, captions low, KEEP only at the end. Toy-world max 1 in 5 and without stat counters, pink tags or chip.
 
 ## Testing system
 See posting/experiments.md: rotate formats F1 to F7, judge after 48h on views, sends/reach and follows, replicate winners, kill after 3 misses. Keep one topic, vary the format.
@@ -76,7 +76,7 @@ Props: door (falls), house/hospital buildings, bed, bowl of soup with bones, hel
 Rendering: never run other heavy jobs while a reel renders (it makes the 3D floor glitch). After every render run python3 scripts/flicker.py on the mp4 and look at frames (python3 scripts/still.mjs / scripts/sheet.py) before approving.
 
 ### Viral reels (about 2 in 3 of a batch)
-Goal: views and new audience. Profanity allowed (no slurs). Original archetypes only (no real people or copyrighted characters). Structure: HOOK = something happens that sets off a chain ("My client stopped coming in, so I kicked his fucking door down"), then each line escalates the absurdity (rule of three: mom, grandma, hospital), counters track the chaos, a deadpan reveal ("I just forgot"), the lesson ("nobody told him to come back"), the product in one line, "no door, no grandma, no soup, just a text", KEEP. A running joke gets a callback at the end (counters back to 0). Reference: src/toydoor-reel.js, src/toymissing-reel.js.
+Goal: views and new audience. Profanity only where the situation earns it, sparingly (no slurs). Original archetypes only (no real people or copyrighted characters). Structure: HOOK = something happens that sets off a chain ("My client stopped coming in, so I kicked his fucking door down"), then each line escalates the absurdity (rule of three: mom, grandma, hospital), counters track the chaos, a deadpan reveal ("I just forgot"), the lesson ("nobody told him to come back"), the product in one line, "no door, no grandma, no soup, just a text", KEEP. A running joke gets a callback at the end (counters back to 0). Reference: src/toydoor-reel.js, src/toymissing-reel.js.
 
 ### Explainer reels (about 1 in 3 of a batch)
 Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md. Steps with counters (STEP 1: SCORE, STEP 2: TEXT, STEP 3: BOOK), the real app screens, light humor, no profanity, 35-50 s. Reference: src/toyexplain2-reel.js.
@@ -222,3 +222,8 @@ Owner's SFX library is copied to assets/sfx/drive/. Story reels (src/hist.js) au
 
 ## Tier-list reel exceptions (owner 2026-11-27)
 src/hist.js scene type 'tier' (F-S board; c.img logo key, c.more reasons only). REEL flags: nosfx (no effects), cta [line1,line2] (custom end-card button), imgs {key:path}. Tier-list reel CTA is "comment RETAIN" with a real (non-automated) DM, not KEEP; Vagaro is spoken "Vah-rah-go". Logos come from owner-supplied files in assets/img/cmp-*.
+
+
+## OWNER RULES (2026-11-29, apply to every reel)
+- Sound effects must be quiet: scripts/ads-audio.mjs FX_GAIN lowered from 2.0 to 0.9 (about 7 dB down); keep per-cue gains <= 0.3 and no big booms/impacts.
+- Cussing: only when it fits the story's situation; never as filler or in the hook by default. Most reels should have zero to two swears. Holiday/respectful reels none.
