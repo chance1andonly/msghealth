@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-29T19:22:35.135Z",
+  "updated": "2026-11-29T22:14:09.981Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 101,
+  "reels_analyzed": 103,
   "by_hour": [
     {
       "hour": 23,
@@ -51,12 +51,12 @@
     },
     {
       "hour": 14,
-      "reels": 5,
+      "reels": 6,
       "median_score": 93
     },
     {
       "hour": 16,
-      "reels": 5,
+      "reels": 6,
       "median_score": 43
     },
     {
@@ -89,7 +89,7 @@
       "median_score": 123
     },
     "7": {
-      "reels": 10,
+      "reels": 12,
       "median_score": 123
     }
   },
@@ -222,6 +222,20 @@
       "score": 171
     },
     {
+      "id": "18135472621787809",
+      "permalink": "https://www.instagram.com/reel/DgQb25Txgbk/",
+      "hour": 14,
+      "posted": "2026-11-27T19:30:57+0000",
+      "views": 170,
+      "reach": 154,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "caption": "40 regulars quit in one winter. The heater was already fixed 🥶\n\n(Made-up story,",
+      "score": 170
+    },
+    {
       "id": "18097736933553760",
       "permalink": "https://www.instagram.com/reel/De32TgKRaRO/",
       "hour": 5,
@@ -290,20 +304,6 @@
       "comments": 0,
       "caption": "In 1975 an ad man sold a million rocks in a box with air holes and a training ma",
       "score": 153
-    },
-    {
-      "id": "17973816749980117",
-      "permalink": "https://www.instagram.com/reel/Dfe1uYqxVos/",
-      "hour": 8,
-      "posted": "2026-11-08T13:14:55+0000",
-      "views": 152,
-      "reach": 133,
-      "saved": 0,
-      "shares": 0,
-      "likes": 4,
-      "comments": 0,
-      "caption": "The smartest customer retention lesson ever came from a WW2 bomber. ✈️\n\nMost bus",
-      "score": 152
     }
   ]
 }
