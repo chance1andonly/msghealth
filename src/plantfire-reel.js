@@ -13,13 +13,13 @@
   const plane = (x, y, s = 1, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-150, -30, 290, 60, 30, D_W); poly([[-20, -10], [-90, -140], [-40, -140], [60, -10]], D_L); poly([[-20, 10], [-90, 140], [-40, 140], [60, 10]], D_L); poly([[-140, -20], [-180, -90], [-140, -90], [-90, -20]], D_W); ctx.restore(); };
   const name = (s, x, y, col = D_W) => text(s, x, y, 56, 900, col, 'center', 0.1);
   const S = [
-    { type: 'art', sfx: [[2, 'dimpact', 0.28], [3, 'dthud', 0.24]], draw(t, a, c, L) {
+    { type: 'art', sfx: [[2, 'dimpact', 0.22], [3, 'dthud', 0.22]], draw(t, a, c, L) {
       dHead('A TEN MINUTE FIRE'); ground();
       mobile(CX, 840, 1.0, D_W, -0.12); smoke(t, CX - 90, 850, 8); fire(t, CX, 1215, 760, 440);
       dStamp('$400 MILLION', CX, 455, t, -0.4, 100, -0.05);
       dStamp('GONE', CX, 1320, t, ch(L, 3) - 0.05, 110, -0.06);
     } },
-    { type: 'art', sfx: [[1, 'dboom', 0.24], [3, 'dimpact', 0.22]], draw(t, a, c, L) {
+    { type: 'art', sfx: [[1, 'dwhooshsoft', 0.2], [3, 'dimpact', 0.22]], draw(t, a, c, L) {
       dHead('NEW MEXICO · MARCH 2000'); ground();
       line(130, 1218, 130, 560, D_G, 26); line(50, 620, 210, 620, D_G, 18); ctx.beginPath(); ctx.moveTo(210, 620); ctx.quadraticCurveTo(300, 800, 360, 870); ctx.strokeStyle = D_D; ctx.lineWidth = 6; ctx.stroke();
       factory(650, 1218, 1.05);
@@ -66,14 +66,14 @@
       dStamp('TOOK THEIR WORD', CX, 470, t, ch(L, 1), 70, -0.04, true);
       dStamp('WAITED', CX, 1320, t, ch(L, 2) - 0.05, 112, -0.06);
     } },
-    { type: 'art', sfx: [[1, 'dcount', 0.16], [3, 'dhit', 0.22]], draw(t, a, c, L) {
+    { type: 'art', sfx: [[1, 'dcount', 0.16], [3, 'dding', 0.18]], draw(t, a, c, L) {
       dHead('ONE WEEK BECAME');
       const quote = dIn(t, ch(L, 2) - 0.15, 0.3);
       withFade(1 - quote, () => { const m = ['MARCH', 'APRIL', 'MAY', 'JUNE'], i = Math.min(3, Math.floor(seg(t, a, ch(L, 2) - 0.2) * 4)); for (let j = 3; j > 0; j--) fillRR(260 + j * 14, 520 + j * 14, 560, 560, 30, ['#222', '#333', '#555', '#777'][j]); fillRR(260, 520, 560, 560, 30, D_W); fillRR(260, 520, 560, 140, 30, D_G); text('2000', CX, 592, 70, 900, '#000', 'center', 0.14); text(m[i], CX, 870, 130, 900, '#000', 'center', 0); });
       if (quote > 0) xf(CX, 800, 0.9 + 0.1 * quote, 0, () => withFade(quote, () => { card(100, 500, 880, 600, { r: 44, stroke: 'rgba(255,255,255,0.7)', lw: 5 }); text('“We did not', CX, 690, 104, 900, D_W, 'center', -0.02); text('have a', CX, 810, 104, 900, D_W, 'center', -0.02); text('Plan B.”', CX, 930, 104, 900, D_W, 'center', -0.02); text('AN ERICSSON MANAGER', CX, 1040, 36, 800, D_G, 'center', 0.14); }));
       dStamp('MONTHS', CX, 1320, t, ch(L, 1) - 0.05, 112, -0.06);
     } },
-    { type: 'art', sfx: [[1, 'dimpact', 0.28], [3, 'dding', 0.22]], draw(t, a, c, L) {
+    { type: 'art', sfx: [[1, 'dimpact', 0.22], [3, 'dding', 0.2]], draw(t, a, c, L) {
       dHead('THE BILL');
       // top: Ericsson's line falls; bottom: Nokia's heartbeat keeps going
       card(90, 410, 900, 400, { r: 30 }); name('ERICSSON', 310, 470, D_L);

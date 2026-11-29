@@ -4,12 +4,12 @@
  "start": 0.3,
  "lines": [
   {
-   "say": "One ten minute fire cost a phone giant four hundred million fucking dollars.",
+   "say": "One ten minute fire cost a phone giant four hundred million dollars.",
    "caps": [
     "One *10 minute fire*",
     "cost a phone giant",
     "*400 million*",
-    "*fucking dollars.*"
+    "*dollars.*"
    ],
    "gap": 0.4,
    "speed": 1.15
@@ -46,10 +46,10 @@
    "gap": 0.5
   },
   {
-   "say": "Nokia won't just trust that shit. They start checking on the factory every single day.",
+   "say": "Nokia doesn't buy it. They start checking on the factory every single day.",
    "caps": [
-    "Nokia won't just",
-    "trust that *shit.*",
+    "Nokia doesn't",
+    "*buy it.*",
     "They start checking",
     "*every single day.*"
    ],

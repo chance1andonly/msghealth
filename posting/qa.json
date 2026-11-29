@@ -511,9 +511,9 @@
   },
   "86-ten-minute-fire.mp4": {
     "approved": true,
-    "sha1": "dcec9679a97446abb51011f30691659979a77f8a",
-    "checked_at": "2026-11-29T08:01:20.384Z",
-    "note": "validated 2026-11-29 build: (1) pronunciation OK: whisper-base.en on clips and final mix hears Message Health, every word and the year 2000 (one Ericsson heard as Erikson, same sound); qa.py no flags; (2) frames OK: flicker.py no A-B-A, 1fps sheet viewed, nothing cropped, captions fit; (3) predicted strong hook (judgment): money number in the first 3s like the top performers, but 52s is the longest of the batch. Facts: WSJ 2001, NC State SCRC, Sheffi summary, Stratrix (low figure at least 400 million). moral: both got the warning and only the one who followed up came through; pivot: your quiet regulars are a warning too, Message Health follows up; grip: 10 minute fire, 400 million dollars"
+    "sha1": "0499abe5e8dfa5435a253df33afc929136b8aadb",
+    "checked_at": "2026-11-29T15:19:38.733Z",
+    "note": "validated 2026-11-29 10:19 ET (stats 15:17Z): re-voiced and re-rendered for owner rules of 11-29 (no cussing in hook, one mild swear, quieter sfx, no boom/cine hit). pronunciation OK: whisper-base.en on clips and final mix hears every word, Message Health and 2000; qa.py one wording flag (single reversal pair, allowed once); frames OK: flicker.py no A-B-A, 1fps sheet viewed, nothing cropped, captions fit; analytics (judgment): dated true story with a money number in the first 3s like the top reels, tech/business topic unlike pizza and knocker-upper"
   },
   "87-fired-boss.mp4": {
     "approved": true,
