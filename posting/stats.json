@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-29T01:14:40.539Z",
+  "updated": "2026-11-29T07:27:02.075Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 95,
+  "reels_analyzed": 96,
   "by_hour": [
     {
       "hour": 23,
@@ -21,8 +21,8 @@
     },
     {
       "hour": 20,
-      "reels": 11,
-      "median_score": 131
+      "reels": 12,
+      "median_score": 127
     },
     {
       "hour": 13,
@@ -84,8 +84,8 @@
       "median_score": 123
     },
     "7": {
-      "reels": 5,
-      "median_score": 130
+      "reels": 6,
+      "median_score": 123
     }
   },
   "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 0)",
