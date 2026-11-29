@@ -506,8 +506,8 @@
   "85-pizza-regular.mp4": {
     "approved": true,
     "sha1": "a8fda9b6b3e6ea98c755bb6743a30adb27a822f8",
-    "checked_at": "2026-11-29T08:01:20.333Z",
-    "note": "validated 2026-11-29 build: (1) pronunciation OK: whisper-base.en on clips and final mix hears Message Health, every word and the year 2016 (Domino's heard as dominoes, same sound); qa.py no flags; (2) frames OK: flicker.py no A-B-A, 1fps sheet viewed, nothing cropped, captions fit; (3) predicted strong (judgment, not measured): 3.7s hook with a number in the first second, a real person rescue with escalation, closest of this batch to the product. Facts: CBC, Global News, KSL (low figure 7 years; stroke detail disputed, left out). moral: a regular went quiet, somebody noticed, and checking on him saved him; pivot: Does your shop notice? Message Health spots who has gone quiet and texts them; grip: 11 days without an order"
+    "checked_at": "2026-11-29T13:15:13.277Z",
+    "note": "validated 2026-11-29 08:15 ET (stats 13:12Z): pronunciation OK on record, whisper ASR of clips and final mix at 08:01Z on this identical file (sha1 unchanged); ASR not rerun in this run (model not installed here), qa.py timing/wording no flags; frames OK: stills across every shot viewed, flicker.py no A-B-A; analytics (judgment): pizza true story with a number in the first second, same family as the top reel (Pentagon pizza 1710 views), unlike the last two posts (gorilla stamps, knocker-upper)"
   },
   "86-ten-minute-fire.mp4": {
     "approved": true,
