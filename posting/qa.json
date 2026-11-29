@@ -536,8 +536,8 @@
   "90-aol-cancel.mp4": {
     "approved": true,
     "sha1": "bbf87706241ea20a325dbca0896e0661d34fbe9b",
-    "checked_at": "2026-11-29T19:51:59.800Z",
-    "note": "gate: (1) qa.py and ASR on muxed mp4: Message Health, AOL, June 2006, 21 and 15 minutes right, no flags; (2) flicker none, frames checked; (3) predicted to compete: known brand, timed absurd call. Sources: CRM Magazine 2006-06-23 and CNN Money (21 minutes), Marketplace (age 30, 15 minutes, fired), NBC/CNBC transcript (dad claim, voiced as Vincent says). moral: the fight to keep him started after he had already decided to leave; pivot: Message Health spots who's drifting early and sends each one a text; grip: 21 minutes to quit, June 2006"
+    "checked_at": "2026-11-29T22:15:54.261Z",
+    "note": "validated 2026-11-29 17:18 ET (stats 22:14Z): pronunciation OK (file unchanged since the 19:51Z batch approval, whose ASR check on this mux heard Message Health, AOL, June 2006, 21 and 15 minutes right; ASR not re-run here, no model reachable; qa.py timing/wording no flags); frames OK: 1 frame per line viewed, flicker.py no A-B-A, captions fit; analytics (judgment, not proven): dated true story like the top reels, 10-word 2.6s hook with a number and a known brand, outcome withheld, topic family (missed signal) differs from last two posts 88 and 89"
   },
   "91-voyager-shout.mp4": {
     "approved": true,
