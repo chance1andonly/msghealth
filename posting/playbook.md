@@ -82,6 +82,15 @@ Goal: views and new audience. Profanity allowed (no slurs). Original archetypes 
 Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md. Steps with counters (STEP 1: SCORE, STEP 2: TEXT, STEP 3: BOOK), the real app screens, light humor, no profanity, 35-50 s. Reference: src/toyexplain2-reel.js.
 
 ## Daily review
+
+### 2026-11-29 (night batch run, stats 07:27 UTC)
+- Found: 96 reels analyzed. Top 3 unchanged (1,710 / 1,292 / 794); 62 meux still #4 at 313; 15th best 152, so the other black/white reels past 48h are each at or under about 150. Follows and per-reel views are not in stats.json. Per day: 3 = median 129 (n=7), 5 = 93 (n=23), 6 = 123 (n=15), 7 = 123 (n=6), 8 = none counted yet ("holding"). Best hours 23, 22, 10, 20, 13; worst 11, 17, 16. research.json 07:35 UTC: you median 112 over 22 reels, niche median 8,953.
+- Changed: no strategy change. No holiday in the next 10 days lacks a reel (71 Cyber Monday and 73 Hanukkah queued). Built 3 illustrated true stories, one per family: 85 pizza regular (reaching out / noticing), 86 ten minute fire (missed signal), 87 fired boss (loyalty).
+- Order: 85, 86, 71, 87. Posting runs: re-validate 71 before it posts (11-29 or 11-30).
+- Supply: SHORT. Schedule is 8 a day and 3 builds a run; only 71 and 85-87 can post before 12-04.
+- Facts, 85: CBC As It Happens, Global News, KSL (11 days, TV on, voicemail, 911, door broken down; "at least seven years" is the low figure; stroke and years conflict, stroke left out). 86: WSJ 2001-01-29, NC State SCRC, Sheffi summary, Stratrix (10 minutes, one week promise, daily checks, "We did not have a Plan B", at least $400 million; division loss figures conflict, left out). 87: Wikipedia, Boston.com, Nashua Telegraph, CBS Boston, AP/Spokesman, Money, PBS (about 70 percent, receipts on windows, family weddings and funerals, $1.5 billion low figure).
+- Process: the cut whoosh masked first words again ("This" heard as "The sky", "They" as "He"); start such lines with And / So and run speech recognition on the muxed mp4. A counting "$1.5 BILLION" in proportional digits tripped flicker.py. Voice and whisper files downloaded again. Render about 1.3 min per reel.
+- Not done: held reels 13-39 not re-rendered (3-reel cap used by new ones).
 ### 2026-11-28 (afternoon batch run, stats 19:24 UTC)
 - Found: 94 reels analyzed. Top 3 unchanged (1,709 / 1,291 / 794). New at #4: 62 meux beer flood, 313 views (reach 272, 0 shares), the first black/white illustrated story in the top 15, posted 11-26 at 14:00, a weak hour (account median about 123). Per day: 3 = median 129 (n=7), 5 = 93 (n=23), 6 = 123 (n=15), 7 = 130 (n=4); the optimizer moved to 8 a day. Follows are not in stats.json. research.json 14:30 UTC: you median 123 over 23 reels, niche median 8,934.
 - Changed: no strategy change. One reel is not a pattern, but dated odd history is still what breaks out, so keep it. No holiday in the next 10 days lacks a reel. Built 3 illustrated true stories: 82 gorillas (loyalty math), 83 knocker-upper (reaching out first), 84 Crystal Pepsi (win-back).

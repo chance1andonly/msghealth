@@ -1,0 +1,120 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "This grocery chain fired its boss, and sales crashed almost seventy fucking percent.",
+   "caps": [
+    "This grocery chain",
+    "*fired its boss,*",
+    "and sales crashed",
+    "almost",
+    "*70 fucking percent.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.15
+  },
+  {
+   "say": "New England, twenty fourteen. Market Basket's board kicks out Arthur T, the CEO.",
+   "caps": [
+    "New England, *2014.*",
+    "*Market Basket's* board",
+    "kicks out *Arthur T,*",
+    "the CEO."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And this guy remembered birthdays, and showed up for family weddings and funerals.",
+   "caps": [
+    "And this guy remembered",
+    "*birthdays,* and showed",
+    "up for family",
+    "*weddings and funerals.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So warehouse crews and drivers said screw that, and quit delivering.",
+   "caps": [
+    "So warehouse crews",
+    "and drivers said",
+    "*screw that,*",
+    "and *quit delivering.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "The shelves went bare, thousands rallied outside, and the shoppers just bailed.",
+   "caps": [
+    "The *shelves went bare,*",
+    "thousands rallied",
+    "outside, and the",
+    "shoppers *just bailed.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "And customers taped receipts from other stores right on the damn windows.",
+   "caps": [
+    "And customers *taped*",
+    "receipts from",
+    "*other stores*",
+    "on the *damn windows.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "By August, the other side caved, and Arthur T got it back for one and a half billion.",
+   "caps": [
+    "By August, the",
+    "other side *caved,*",
+    "and Arthur T",
+    "*got it back* for",
+    "*1.5 billion.*"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Those people weren't loyal to shelves. They were loyal to a guy who gave a damn about them.",
+   "caps": [
+    "Those people weren't",
+    "loyal to *shelves.*",
+    "They were loyal to",
+    "a guy who",
+    "*gave a damn.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Your regulars are loyal like that too, right up until they feel forgotten.",
+   "caps": [
+    "Your regulars are",
+    "*loyal like that* too,",
+    "right up until they",
+    "*feel forgotten.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

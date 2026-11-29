@@ -1,0 +1,130 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "One ten minute fire cost a phone giant four hundred million fucking dollars.",
+   "caps": [
+    "One *10 minute fire*",
+    "cost a phone giant",
+    "*400 million*",
+    "*fucking dollars.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.15
+  },
+  {
+   "say": "March, two thousand. Lightning hits a power line, and a chip factory in New Mexico catches fire.",
+   "caps": [
+    "*March 2000.*",
+    "Lightning hits",
+    "a power line, and a",
+    "*chip factory*",
+    "in New Mexico",
+    "catches fire."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "It's out fast. The factory tells its customers, relax, we'll be back in a week.",
+   "caps": [
+    "It's out fast.",
+    "The factory says,",
+    "*relax,* we'll be",
+    "back in *a week.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Two phone giants get that same news. Nokia, and Ericsson.",
+   "caps": [
+    "Two *phone giants*",
+    "get that same news.",
+    "*Nokia,* and *Ericsson.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Nokia won't just trust that shit. They start checking on the factory every single day.",
+   "caps": [
+    "Nokia won't just",
+    "trust that *shit.*",
+    "They start checking",
+    "*every single day.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Their bosses fly to headquarters, and they grab chips from every other plant they can.",
+   "caps": [
+    "Their bosses fly",
+    "to *headquarters,*",
+    "and they *grab chips*",
+    "from every other",
+    "plant they can."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Ericsson took the factory's word for it, and sat on their ass.",
+   "caps": [
+    "*Ericsson* took",
+    "their word for it,",
+    "and *sat on their ass.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "The week turned into months. One Ericsson manager admitted, we did not have a plan B.",
+   "caps": [
+    "The week turned",
+    "into *months.*",
+    "A manager admitted,",
+    "*we did not have*",
+    "*a plan B.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Ericsson lost at least four hundred million in sales. Nokia barely missed a beat.",
+   "caps": [
+    "Ericsson lost",
+    "at least *400 million*",
+    "in sales.",
+    "Nokia *barely*",
+    "*missed a beat.*"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Same warning, and only one followed up. Your quiet regulars are a warning too.",
+   "caps": [
+    "Same warning.",
+    "Only one *followed up.*",
+    "Your quiet regulars",
+    "are a *warning too.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

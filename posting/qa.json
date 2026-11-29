@@ -502,5 +502,23 @@
     "sha1": "1606cde9aa77c9691a23d77fb9baa390f88012bb",
     "checked_at": "2026-11-28T21:19:45.277Z",
     "note": "validated 2026-11-28 16:19 ET (stats 21:17Z): pronunciation OK (file unchanged, same sha1 as the 19:50Z whisper check on clips and final mix; speech model not re-run in this session; qa.py no flags), frames OK (frame per spoken line plus frame 0 viewed, flicker.py no A-B-A, captions clear), analytics (judgment): stats unchanged since 19:14Z; 2.9s number + gross-out hook, illustrated dated true story like the top performers, win-back topic differs from 81 and 77"
+  },
+  "85-pizza-regular.mp4": {
+    "approved": true,
+    "sha1": "a8fda9b6b3e6ea98c755bb6743a30adb27a822f8",
+    "checked_at": "2026-11-29T08:01:20.333Z",
+    "note": "validated 2026-11-29 build: (1) pronunciation OK: whisper-base.en on clips and final mix hears Message Health, every word and the year 2016 (Domino's heard as dominoes, same sound); qa.py no flags; (2) frames OK: flicker.py no A-B-A, 1fps sheet viewed, nothing cropped, captions fit; (3) predicted strong (judgment, not measured): 3.7s hook with a number in the first second, a real person rescue with escalation, closest of this batch to the product. Facts: CBC, Global News, KSL (low figure 7 years; stroke detail disputed, left out). moral: a regular went quiet, somebody noticed, and checking on him saved him; pivot: Does your shop notice? Message Health spots who has gone quiet and texts them; grip: 11 days without an order"
+  },
+  "86-ten-minute-fire.mp4": {
+    "approved": true,
+    "sha1": "dcec9679a97446abb51011f30691659979a77f8a",
+    "checked_at": "2026-11-29T08:01:20.384Z",
+    "note": "validated 2026-11-29 build: (1) pronunciation OK: whisper-base.en on clips and final mix hears Message Health, every word and the year 2000 (one Ericsson heard as Erikson, same sound); qa.py no flags; (2) frames OK: flicker.py no A-B-A, 1fps sheet viewed, nothing cropped, captions fit; (3) predicted strong hook (judgment): money number in the first 3s like the top performers, but 52s is the longest of the batch. Facts: WSJ 2001, NC State SCRC, Sheffi summary, Stratrix (low figure at least 400 million). moral: both got the warning and only the one who followed up came through; pivot: your quiet regulars are a warning too, Message Health follows up; grip: 10 minute fire, 400 million dollars"
+  },
+  "87-fired-boss.mp4": {
+    "approved": true,
+    "sha1": "f3b49c48162f12b730f6e7e86ba50c3701c7c62d",
+    "checked_at": "2026-11-29T08:01:20.434Z",
+    "note": "validated 2026-11-29 build: (1) pronunciation OK: whisper-base.en on clips and final mix hears Message Health, every word and the year 2014; qa.py one wording flag (single not-X-its-Y pair, allowed once); (2) frames OK: flicker.py no A-B-A, 1fps sheet and shelf stills viewed, nothing cropped, captions fit; (3) predicted solid (judgment): shock percentage in the hook, dated true story with a revolt and a payoff; hook 4.47s. Facts: Wikipedia, Boston.com, Nashua Telegraph, CBS Boston, AP/Spokesman, Money, PBS (about 70 percent, 1.5 billion low figure). moral: loyal people were the whole business and they were loyal to the man who showed up for them; pivot: your regulars are loyal like that until they feel forgotten, Message Health spots who has gone quiet; grip: sales down almost 70 percent"
   }
 }

@@ -1,0 +1,116 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "This man skipped pizza for eleven days. Thank fuck somebody noticed.",
+   "caps": [
+    "This man skipped pizza",
+    "for *11 days.*",
+    "Thank *fuck* somebody",
+    "*noticed.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12
+  },
+  {
+   "say": "Salem, Oregon, twenty sixteen. This guy had ordered Domino's for at least seven years.",
+   "caps": [
+    "Salem, Oregon, *2016.*",
+    "This guy had ordered",
+    "*Domino's* for at least",
+    "*7 years.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Several times a week, like clockwork. Then, nothing. Not one damn order.",
+   "caps": [
+    "*Several times a week,*",
+    "like clockwork.",
+    "Then, *nothing.*",
+    "Not one *damn* order."
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "By day eleven, the crew knew this shit wasn't like him.",
+   "caps": [
+    "By *day 11,*",
+    "the crew knew",
+    "this *shit*",
+    "*wasn't like him.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So the manager sent a driver to his house. Lights on, TV on, nobody at the door.",
+   "caps": [
+    "So the manager sent",
+    "a *driver* to his house.",
+    "*Lights on, TV on,*",
+    "nobody at the door."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "His phone went straight to voicemail, so they called nine one one.",
+   "caps": [
+    "His phone went",
+    "straight to *voicemail,*",
+    "so they called",
+    "*911.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Deputies got there and heard him inside, yelling for help.",
+   "caps": [
+    "*Deputies* got there",
+    "and heard him inside,",
+    "*yelling for help.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "So they broke down the damn door and rushed him to a hospital.",
+   "caps": [
+    "So they broke down",
+    "the *damn door*",
+    "and *rushed him*",
+    "to a hospital."
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "He lived because somebody noticed a regular was gone. Does your shop notice?",
+   "caps": [
+    "He lived because",
+    "somebody *noticed* a",
+    "*regular was gone.*",
+    "*Does your shop notice?*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
