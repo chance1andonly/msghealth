@@ -542,7 +542,7 @@
   "91-voyager-shout.mp4": {
     "approved": true,
     "sha1": "26a5cc64ca048047b5c6ceff5dd723108ba72a0d",
-    "checked_at": "2026-11-29T19:51:59.847Z",
-    "note": "gate: (1) qa.py and ASR on muxed mp4: Message Health, 2023, 1977, 12 billion, 37 hours right, no flags ('worked' heard right on a tight window); (2) flicker none, frames checked; (3) predicted to compete: huge number in frame 1, one mistake, withheld ending. Sources: JPL mission update 2023-07-28 to 08-04 and NPR 2023-08-02. moral: when someone goes quiet, reach out instead of waiting; pivot: your quiet regular is closer than 12 billion miles, Message Health texts them; grip: 12 billion miles, 2 degrees, 37 hours"
+    "checked_at": "2026-11-29T22:22:22.679Z",
+    "note": "validated 2026-11-29 17:23 ET (stats 22:14Z): pronunciation OK (file unchanged since the 19:51Z batch approval, whose ASR check on this mux heard Message Health, 2023, 1977, 12 billion, 37 hours right; ASR not re-run here, no model reachable; qa.py timing/wording no flags); frames OK: 1 frame per line viewed, flicker.py no A-B-A, captions fit; analytics (judgment, not proven): dated true story, huge number in frame 1, 4.2s hook, outcome withheld; win-back family differs from last two posts 89 and 90"
   }
 }
