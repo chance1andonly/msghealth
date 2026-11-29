@@ -83,6 +83,12 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-11-29 (13:08 ET posting run, stats 18:17Z)
+- 101 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794). No strategy change.
+- Queue had only date-locked reels (71, 73), so held 34 Chewy flowers was rebuilt as 88: new script without cussing, illustrated scenes, new end CTA. Dropped the unverified "a week after her dog died". Posted-for slot: 13:00.
+- Facts, 88: NBC LA (TODAY reprint), Upworthy, Yahoo (Independent), June 2022: unopened bag, full refund, told to donate to a shelter, flowers with a note signed by the rep; likes 600,000+ (low figure; Yahoo says 735,000).
+- Supply: SHORT. After 88, nothing but 71 (from 11-30) and 73 (from 12-04) is queued; schedule is 8 a day.
+
 ### 2026-11-29 (10:08 ET posting run, stats 15:17Z)
 - 98 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794). No strategy change. Posted 86 ten minute fire (10:00 slot).
 - 86, 87 and 71 were rendered before the 11-29 owner rules, so all three were re-voiced (less cussing, none on the holiday reel) and re-rendered with the quieter sfx; 73 got the quieter mix only.

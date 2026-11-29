@@ -520,5 +520,11 @@
     "sha1": "3083667d705779076793ce36044bdbb6ce6b7825",
     "checked_at": "2026-11-29T15:25:20.068Z",
     "note": "validated 2026-11-29 10:25 ET (stats 15:17Z): re-voiced and re-rendered for owner rules of 11-29 (no cussing in hook, two mild words, quieter sfx, no cine hit). pronunciation OK: whisper-base.en on clips and final mix hears every word, Message Health and 2014; qa.py one wording flag (single reversal pair, allowed once); frames OK: flicker.py no A-B-A, 1fps sheet viewed, captions fit; analytics (judgment): dated true story with a shock percentage in the hook like the top reels; loyalty topic, unlike pizza and ten minute fire"
+  },
+  "88-chewy-flowers.mp4": {
+    "approved": true,
+    "sha1": "999092e0c7248cc1d92397a866003ac2a300f312",
+    "checked_at": "2026-11-29T18:25:32.516Z",
+    "note": "validated 11-29 13:30 ET (18:17Z stats). Pronunciation OK: whisper on clips and muxed mp4 matches all 11 lines. Frames OK: per-line and 1.45s grid checked, flicker none, nothing in caption zone. Analytics (prediction): dated true human story with withheld outcome and a big number, illustrated black/white like #4 meux (313) and the winning story family; one human scene; new topic vs 86 fire and 87 boss; 36s, no cussing (pet death). moral: one noticed gesture keeps a customer; pivot: Message Health spots who's gone quiet and texts them; grip: dead dog, 600,000+ likes. Facts: NBC LA/TODAY, Upworthy, Yahoo/Independent 2022-06."
   }
 }

@@ -4,55 +4,111 @@
  "start": 0.3,
  "lines": [
   {
-   "say": "A woman tried to return a bag of dog food and got flowers instead.",
+   "say": "Her dog died, so she tried to return his food.",
    "caps": [
-    "She tried to return *dog food*",
-    "and got *flowers instead.*"
+    "Her *dog died,*",
+    "so she tried",
+    "to *return his food.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.05
+  },
+  {
+   "say": "This was June twenty twenty two, and the bag had never been opened.",
+   "caps": [
+    "This was *June 2022,*",
+    "and the bag had",
+    "*never been opened.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So she contacted Chewy about sending it back.",
+   "caps": [
+    "So she contacted *Chewy*",
+    "about *sending it back.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "They gave her a full refund and told her to donate the food to a shelter.",
+   "caps": [
+    "They gave her",
+    "a *full refund*",
+    "and told her to *donate*",
+    "the food to a shelter."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And then a delivery showed up for her.",
+   "caps": [
+    "And then a *delivery*",
+    "showed up for her."
    ],
    "gap": 0.5,
    "speed": 1.08
   },
   {
-   "say": "Anna Brose's dog Gus had died a week earlier. She only wanted a refund.",
+   "say": "Flowers, with a note signed by the person she had talked to.",
    "caps": [
-    "Her dog Gus *had died*",
-    "a week earlier. She wanted *a refund.*"
+    "*Flowers,*",
+    "with a note signed by",
+    "the *person*",
+    "she had talked to."
    ],
-   "gap": 0.4
-  },
-  {
-   "say": "Chewy refunded her, said to donate the food, and sent flowers to her porch.",
-   "caps": [
-    "Chewy *refunded her,*",
-    "and sent *flowers to her porch.*"
-   ],
-   "gap": 0.5,
-   "speed": 1.1
-  },
-  {
-   "say": "More than six hundred thousand people liked her tweet. All Chewy did was notice.",
-   "caps": [
-    "*600,000+ likes* on her tweet.",
-    "All Chewy did was *notice.*"
-   ],
-   "gap": 0.6,
+   "gap": 0.55,
    "speed": 1.05
   },
   {
-   "say": "Been a minute. Chair's open Thursday.",
+   "say": "Then her post about it passed six hundred thousand likes.",
    "caps": [
-    "Been a minute.",
-    "Chair's open *Thursday.*"
+    "Then her post about it",
+    "passed",
+    "*600,000 likes.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.08
+  },
+  {
+   "say": "All because somebody on the other end noticed she was hurting.",
+   "caps": [
+    "All because somebody",
+    "on the other end",
+    "*noticed*",
+    "she was hurting."
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "Your regulars have rough weeks too. Would you know if one went quiet?",
+   "caps": [
+    "Your regulars have",
+    "*rough weeks* too.",
+    "Would you know",
+    "if one *went quiet?*"
    ],
    "gap": 0.4
   },
   {
-   "say": "Comment KEEP and we'll show you who's gone quiet.",
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
    "caps": [
-    "Comment *KEEP* and we'll show",
-    "you who's *gone quiet.*"
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
    ],
-   "gap": 0.3
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
   }
  ]
 }
