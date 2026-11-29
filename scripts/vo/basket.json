@@ -4,13 +4,13 @@
  "start": 0.3,
  "lines": [
   {
-   "say": "This grocery chain fired its boss, and sales crashed almost seventy fucking percent.",
+   "say": "This grocery chain fired its boss, and sales crashed almost seventy percent.",
    "caps": [
     "This grocery chain",
     "*fired its boss,*",
     "and sales crashed",
     "almost",
-    "*70 fucking percent.*"
+    "*70 percent.*"
    ],
    "gap": 0.4,
    "speed": 1.15
@@ -56,12 +56,12 @@
    "gap": 0.5
   },
   {
-   "say": "And customers taped receipts from other stores right on the damn windows.",
+   "say": "And customers taped receipts from other stores right on the windows.",
    "caps": [
     "And customers *taped*",
     "receipts from",
     "*other stores*",
-    "on the *damn windows.*"
+    "on the *windows.*"
    ],
    "gap": 0.4
   },

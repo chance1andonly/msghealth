@@ -9,7 +9,7 @@
   const heart = (x, y, s, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(0, 90); ctx.bezierCurveTo(-190, -30, -90, -170, 0, -60); ctx.bezierCurveTo(90, -170, 190, -30, 0, 90); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); ctx.restore(); };
   const chair = (x, y, s = 1, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-110, -330, 70, 220, 28, col); fillRR(-115, -160, 250, 64, 28, col); line(10, -100, 10, -20, D_G, 34); fillRR(-90, -30, 200, 30, 14, D_G); line(110, -150, 180, -60, D_G, 22); fillRR(40, -215, 110, 26, 13, D_L); fillRR(-130, -400, 90, 52, 24, col); ctx.restore(); };
   const S = [
-    { type: 'art', sfx: [[1, 'dthud', 0.26], [4, 'dimpact', 0.28]], draw(t, a, c, L) {
+    { type: 'art', sfx: [[1, 'dthud', 0.26], [4, 'dimpact', 0.22]], draw(t, a, c, L) {
       dHead('ONE GROCERY CHAIN'); ground();
       const p = ease.inOut(seg(t, a, ch(L, 3) + 0.3)), pts = [[110, 560], [300, 590], [420, 550], [560, 640], [680, 800], [800, 990], [960, 1150]];
       for (let i = 0; i < 5; i++) line(90, 560 + i * 150, 990, 560 + i * 150, 'rgba(255,255,255,0.08)', 4);
@@ -35,7 +35,7 @@
       boss(440, 1215, 320, D_W); dMan(640, 1215, 300, D_G); line(485, 1025, 598, 1033, D_L, 24);
       dStamp('HE SHOWED UP', CX, 1320, t, ch(L, 2), 86, -0.04);
     } },
-    { type: 'art', sfx: [[2, 'dhit', 0.24], [3, 'dthud', 0.26]], draw(t, a, c, L) {
+    { type: 'art', sfx: [[2, 'dthud', 0.22], [3, 'dthud', 0.26]], draw(t, a, c, L) {
       dHead('THE WORKERS'); ground();
       truck(300, 900, 0.9); truck(780, 900, 0.9); line(0, 902, W, 902, D_D, 6);
       const up = t > ch(L, 2) - 0.15;
@@ -56,7 +56,7 @@
       for (let i = 0; i < 16; i++) { const e = pop(t, a + 0.15 + i * 0.17, 0.25); if (e <= 0) continue; const col = i % 4, row = Math.floor(i / 4), x = 215 + col * 215 + (col > 1 ? 10 : 0) + (hash(i) - 0.5) * 50, y = 590 + row * 160 + (hash(i + 4) - 0.5) * 40; xf(x, y, 1.5 - 0.5 * clamp(e), 0, () => withFade(e, () => receipt(x, y, 0.82, (hash(i + 9) - 0.5) * 0.5))); }
       dStamp('SHOPPED ELSEWHERE', CX, 1320, t, ch(L, 2) - 0.05, 66, -0.04);
     } },
-    { type: 'art', sfx: [[2, 'dhit', 0.22], [4, 'dcash', 0.22]], draw(t, a, c, L) {
+    { type: 'art', sfx: [[2, 'dding', 0.18], [4, 'dcash', 0.22]], draw(t, a, c, L) {
       dHead('AUGUST 2014'); ground();
       const back = ease.inOut(seg(t, ch(L, 2) - 0.1, ch(L, 3) + 0.2));
       fillRR(60, 640, 200, 578, 10, '#262626'); strokeRR(60, 640, 200, 578, 10, D_W, 9);

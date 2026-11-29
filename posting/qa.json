@@ -517,8 +517,8 @@
   },
   "87-fired-boss.mp4": {
     "approved": true,
-    "sha1": "f3b49c48162f12b730f6e7e86ba50c3701c7c62d",
-    "checked_at": "2026-11-29T08:01:20.434Z",
-    "note": "validated 2026-11-29 build: (1) pronunciation OK: whisper-base.en on clips and final mix hears Message Health, every word and the year 2014; qa.py one wording flag (single not-X-its-Y pair, allowed once); (2) frames OK: flicker.py no A-B-A, 1fps sheet and shelf stills viewed, nothing cropped, captions fit; (3) predicted solid (judgment): shock percentage in the hook, dated true story with a revolt and a payoff; hook 4.47s. Facts: Wikipedia, Boston.com, Nashua Telegraph, CBS Boston, AP/Spokesman, Money, PBS (about 70 percent, 1.5 billion low figure). moral: loyal people were the whole business and they were loyal to the man who showed up for them; pivot: your regulars are loyal like that until they feel forgotten, Message Health spots who has gone quiet; grip: sales down almost 70 percent"
+    "sha1": "3083667d705779076793ce36044bdbb6ce6b7825",
+    "checked_at": "2026-11-29T15:25:20.068Z",
+    "note": "validated 2026-11-29 10:25 ET (stats 15:17Z): re-voiced and re-rendered for owner rules of 11-29 (no cussing in hook, two mild words, quieter sfx, no cine hit). pronunciation OK: whisper-base.en on clips and final mix hears every word, Message Health and 2014; qa.py one wording flag (single reversal pair, allowed once); frames OK: flicker.py no A-B-A, 1fps sheet viewed, captions fit; analytics (judgment): dated true story with a shock percentage in the hook like the top reels; loyalty topic, unlike pizza and ten minute fire"
   }
 }
