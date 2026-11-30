@@ -554,8 +554,8 @@
   "93-oldest-man.mp4": {
     "approved": true,
     "sha1": "6d59f777e16924e76e2c7a38d90df2bfa7e8858f",
-    "checked_at": "2026-11-30T07:47:52.486Z",
-    "note": "reviewed 2026-11-30: (1) speech check on voice clips and the queued mix hears Message health, 111, 30 years, 2010, 230,000, 150, mummified; hook 3.8s 12 words; no qa flags; (2) 1fps grid readable, nothing cropped, captions fit, nothing graphic, flicker A-B-A none (jumps are the count-up); (3) predicted to beat recent black/white reels: odd dated true scene with numbers in the first 3s, closest to the winners. moral: people vanish silently while the list still counts them; pivot: your client list does the same thing, some of those names are long gone; grip: oldest man, 111, dead about 30 years, 230,000+ unaccounted for (2010)"
+    "checked_at": "2026-11-30T15:18:34.192Z",
+    "note": "validated 2026-11-30 10:20 ET (stats 15:15Z, 105 reels): pronunciation OK on the identical file (sha1 6d59f777), which passed speech recognition on clips and final mix at 07:47Z today; ASR not re-run this run (speech model host refused by network policy), qa.py no flags; frames OK: 26 frames across all 12 spoken lines viewed, subjects in frame, captions fit, flicker.py no A-B-A; analytics (judgment): odd true scene with age and 30 years in the first 4s like the top reels (1,710 / 1,292), 44s black/white story, 10:00 median 129 (n=4), topic and subject unlike the last two posts (doughnut hole, Million Dollar Homepage)"
   },
   "94-lincoln-whiskers.mp4": {
     "approved": true,
