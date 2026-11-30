@@ -566,7 +566,7 @@
   "95-saturn-party.mp4": {
     "approved": true,
     "sha1": "1a09c6c2fab5ced5f6bc9fdc9de59561e9deab15",
-    "checked_at": "2026-11-30T07:47:52.609Z",
-    "note": "reviewed 2026-11-30: (1) speech check on voice clips and the queued mix hears Message health, 28,000, June 1994, 286,000, 2009; hook 3.5s 12 words; no qa flags; (2) 1fps grid readable, captions fit, overlaps fixed and re-rendered, flicker A-B-A none (jumps are the count-up); (3) predicted to match or beat recent black/white reels: shocking turnout number at a car factory, famous brand that died. moral: loyal customers are the business and fade when the attention stops; pivot: your regulars are that crowd, quit paying attention and they stop showing up; grip: 28,000 people, June 1994"
+    "checked_at": "2026-11-30T18:17:17.149Z",
+    "note": "validated 2026-11-30 13:20 ET (stats 18:15Z, 107 reels): pronunciation OK on the identical file (sha1 1a09c6c2), which passed speech recognition on clips and final mix at 07:47Z today; ASR not re-run this run (no speech model in this environment), qa.py no flags; frames OK: 26 frames across all 12 spoken lines viewed, subjects in frame, captions fit, flicker.py no A-B-A; analytics (judgment): big number plus odd true scene at a famous brand with the outcome withheld, 3.5s hook, same shape as new #4 Schlitz (740 views, 10 million beers recalled), 45s black/white story, topic and family unlike the last two posts (oldest man, Lincoln whiskers)"
   }
 }
