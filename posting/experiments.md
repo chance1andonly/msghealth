@@ -77,3 +77,6 @@ format | reel | views | sends/reach | likes/reach | follows | profile visits | v
 2026-11-30 night | F2 true-story older top 3 | 1,710 / 1,292 / 794 views | sends/reach 0.07% / 0.17% / 0% | follows n/a | unchanged, still the only clear winner
 2026-11-30 night | F2-art 62 meux 313, 59 heater 170 (both past 48h, posted 14:00) | 313 / 170 views | sends/reach 0% / 0% | follows n/a | both above the 123 account median in a weak hour: second illustrated result above median, keep replicating; other black/white reels each under 153 or not yet 48h
 2026-11-30 night | F2-art 93 oldest man, 94 Lincoln whiskers, 95 Saturn party queued | pending | | | REPLICATE F2 illustrated, three story families; judge 48h after each posts, same hour bands
+2026-11-30 afternoon | F2-art 79 Schlitz (posted 11-28 10:00, past 48h) | 740 views, reach 623 | sends/reach 0% | follows n/a | above median on views by over 5x (sends 0, so views-only win): replicate the company + shocking number first line
+2026-11-30 afternoon | F2 true-story older top 3 | 1,710 / 1,292 / 794 views | sends/reach 0.07% / 0.17% / 0% | follows n/a | unchanged, still ahead
+2026-11-30 afternoon | F2-art 96 Friendster, 97 boots (Schlitz shape), 98 airport steak queued | pending | | | REPLICATE F2 illustrated, three story families; judge 48h after each posts, same hour bands
