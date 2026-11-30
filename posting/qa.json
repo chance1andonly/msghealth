@@ -584,7 +584,7 @@
   "96-friendster-no.mp4": {
     "approved": true,
     "sha1": "8cf4bfe8da0751d5267b20a9818079f663c63f59",
-    "checked_at": "2026-11-30T22:24:22.780Z",
-    "note": "validated 2026-11-30 17:30 ET (stats 22:15Z, 109 reels): pronunciation OK, whisper-small on all 10 clips and the final mix heard every line as scripted (line 2 'began to choke' reads 'a choke' only in longer greedy/mix passes; correct on the clip and the isolated mix segment), qa.py no flags; frames OK, 2 frames per spoken line plus start and end viewed, captions fit, flicker.py no A-B-A; analytics (judgment): famous company plus refused 30 million dollars in a 3.3s hook, company-plus-number shape like #4 Schlitz (740 views) vs account median about 123, 39s; missed-signal topic differs from 98 reaching-out and 97 win-back"
+    "checked_at": "2026-11-30T23:14:05.585Z",
+    "note": "validated 2026-11-30 18:14 ET (stats 23:12Z, 110 reels): pronunciation OK, whisper-small on all 10 clips heard every line as scripted; final mix matches except line 2 'began to choke' heard as 'a choke' (reduced 'to', voice clip itself reads correctly; qa.py no flags); frames OK, 2 frames per spoken line plus start and end viewed, captions fit, flicker.py no A-B-A; analytics (judgment): famous company plus refused 30 million dollars in a 3.3s hook, company-plus-number shape like #4 Schlitz (740 views) vs account median about 123; missed-signal topic differs from 98 reaching-out and 97 win-back; only eligible reel (73 waits for 12-04)"
   }
 }
