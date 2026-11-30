@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30T15:15:41.804Z",
+  "updated": "2026-11-30T18:15:52.869Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 105,
+  "reels_analyzed": 107,
   "by_hour": [
     {
       "hour": 23,
@@ -16,8 +16,8 @@
     },
     {
       "hour": 10,
-      "reels": 4,
-      "median_score": 129
+      "reels": 5,
+      "median_score": 132
     },
     {
       "hour": 20,
@@ -41,7 +41,7 @@
     },
     {
       "hour": 12,
-      "reels": 3,
+      "reels": 4,
       "median_score": 117
     },
     {
@@ -89,7 +89,7 @@
       "median_score": 123
     },
     "7": {
-      "reels": 14,
+      "reels": 16,
       "median_score": 123
     }
   },
@@ -136,6 +136,20 @@
       "comments": 0,
       "caption": "The woman who sold London the time of day ⏰\n\nHer clients came back every week be",
       "score": 794
+    },
+    {
+      "id": "18225574483345338",
+      "permalink": "https://www.instagram.com/reel/DgSkIP5ATbG/",
+      "hour": 10,
+      "posted": "2026-11-28T15:22:04+0000",
+      "views": 740,
+      "reach": 623,
+      "saved": 0,
+      "shares": 0,
+      "likes": 8,
+      "comments": 0,
+      "caption": "A beer company had to recall 10 million fucking beers 🍺\n\nThe ads came after dri",
+      "score": 740
     },
     {
       "id": "18066957329795339",
@@ -290,20 +304,6 @@
       "comments": 0,
       "caption": "Pepsi offered a fighter jet for 7 million points. A student mailed a $700,000 ch",
       "score": 156
-    },
-    {
-      "id": "18580323853072131",
-      "permalink": "https://www.instagram.com/reel/DfXrStPMwIU/",
-      "hour": 13,
-      "posted": "2026-11-05T18:29:17+0000",
-      "views": 153,
-      "reach": 134,
-      "saved": 0,
-      "shares": 0,
-      "likes": 6,
-      "comments": 0,
-      "caption": "In 1975 an ad man sold a million rocks in a box with air holes and a training ma",
-      "score": 153
     }
   ]
 }
