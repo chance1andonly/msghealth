@@ -83,6 +83,12 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-11-29 (20:08 ET posting run, stats 01:15Z on 11-30)
+- 103 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794). No strategy change.
+- Queue held only date-locked reels (71, 73) with the 20:00 slot due, so held 32 Krispy Kreme was rebuilt as 92: new script, illustrated black/white scenes, one swear, current end CTA. A thud on the last word of line 4 made the final-mix speech check hear "hot" as "heart"; cue removed.
+- Facts, 92: NC DNCR, UNC Libraries and Fox (July 1937, Winston-Salem, sold to local groceries first, passersby asked to buy them hot, hole cut in the wall; the smell is UNC and Fox).
+- Supply: SHORT. After 92 only 71 (11-30) and 73 (from 12-04) are queued; schedule is 8 a day.
+
 ### 2026-11-29 (afternoon batch run, stats 19:22 UTC)
 - Found: 101 reels analyzed. Top 3 unchanged (1,710 / 1,292 / 794, sends/reach 0.07% / 0.17% / 0%); 62 meux still #4 at 313; 15th best 152. Follows and per-reel views below the top 15 are not in stats.json. Per day: 3 = median 129 (n=7), 5 = 93 (n=23), 6 = 123 (n=15), 7 = 123 (n=10), 8 not counted yet ("holding"). research.json 14:32 UTC (hashtag search still refused by Meta).
 - Changed: no strategy change. No holiday in the next 10 days lacks a reel (71 and 73 queued). Built 3 illustrated true stories, one per family: 89 waitress (loyalty), 90 AOL cancel call (missed signal), 91 Voyager 2 (win-back). 11-29 owner rules applied: one swear in each of 89 (damn), 90 (damn) and 91 (fucking), none in a hook, quiet sfx.

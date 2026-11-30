@@ -1,0 +1,126 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "In 1937, a man cut a hole in his own wall for strangers.",
+   "caps": [
+    "In *1937,*",
+    "a man cut *a hole*",
+    "in his own wall",
+    "for *strangers.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.18
+  },
+  {
+   "say": "His name was Vernon Rudolph, and he made doughnuts in Winston-Salem, North Carolina.",
+   "caps": [
+    "His name was",
+    "*Vernon Rudolph,*",
+    "and he made *doughnuts*",
+    "in Winston-Salem,",
+    "North Carolina."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "The plan was to sell them to local grocery stores.",
+   "caps": [
+    "The plan was",
+    "to sell them to",
+    "local *grocery stores.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "But that smell kept drifting right out into the street.",
+   "caps": [
+    "But that *smell*",
+    "kept drifting",
+    "right out into",
+    "the *street.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "People walking by kept stopping to ask if they could buy one hot.",
+   "caps": [
+    "People walking by",
+    "kept *stopping* to ask",
+    "if they could",
+    "buy one *hot.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "He could've just told them to go find a grocery store.",
+   "caps": [
+    "He could've",
+    "just told them",
+    "to go find",
+    "a *grocery store.*"
+   ],
+   "gap": 0.6,
+   "speed": 1.08
+  },
+  {
+   "say": "So he cut a hole in the damn wall.",
+   "caps": [
+    "So he *cut a hole*",
+    "in the damn *wall.*"
+   ],
+   "gap": 0.6,
+   "speed": 1.05
+  },
+  {
+   "say": "And he sold them hot, straight out to the sidewalk.",
+   "caps": [
+    "And he sold them *hot,*",
+    "straight out",
+    "to the *sidewalk.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Today you know that little operation as Krispy Kreme.",
+   "caps": [
+    "Today you know",
+    "that little operation",
+    "as *Krispy Kreme.*"
+   ],
+   "gap": 0.65,
+   "speed": 1.05
+  },
+  {
+   "say": "Your old clients are still out there. Have you given them an opening?",
+   "caps": [
+    "Your old clients",
+    "are *still out there.*",
+    "Have you given them",
+    "an *opening?*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

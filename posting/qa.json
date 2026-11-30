@@ -544,5 +544,11 @@
     "sha1": "26a5cc64ca048047b5c6ceff5dd723108ba72a0d",
     "checked_at": "2026-11-29T22:22:22.679Z",
     "note": "validated 2026-11-29 17:23 ET (stats 22:14Z): pronunciation OK (file unchanged since the 19:51Z batch approval, whose ASR check on this mux heard Message Health, 2023, 1977, 12 billion, 37 hours right; ASR not re-run here, no model reachable; qa.py timing/wording no flags); frames OK: 1 frame per line viewed, flicker.py no A-B-A, captions fit; analytics (judgment, not proven): dated true story, huge number in frame 1, 4.2s hook, outcome withheld; win-back family differs from last two posts 89 and 90"
+  },
+  "92-doughnut-hole.mp4": {
+    "approved": true,
+    "sha1": "b87fb7038077c80924fe4309b64800fecba1bbb7",
+    "checked_at": "2026-11-30T01:23:05.486Z",
+    "note": "validated 2026-11-29 20:24 ET: pronunciation OK (whisper on clips and final mix matches the script; Krispy Kreme heard as crispy cream), frames OK (one per line start and end, speech bubble overlap and right-edge crop fixed, flicker none), analytics (stats 01:15Z, 103 reels): top reels are dated odd true scenes with the outcome withheld (1990 pizza 1,710; 1814 beer vat 313); this opens on 1937 plus a man cutting his own wall, 41s illustrated, hook 3.8s, one swear mid-story, topic unlike the last two posts (AOL cancel, Voyager); facts: NC DNCR, UNC Libraries, Fox"
   }
 }
