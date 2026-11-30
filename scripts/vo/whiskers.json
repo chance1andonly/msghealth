@@ -1,0 +1,140 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "An eleven year old told Abraham Lincoln his face needed help.",
+   "caps": [
+    "An *11 year old* told",
+    "*Abraham Lincoln*",
+    "his face",
+    "*needed help.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.15
+  },
+  {
+   "say": "This was October eighteen sixty. Grace Bedell wrote him from New York.",
+   "caps": [
+    "This was",
+    "*October 1860.*",
+    "*Grace Bedell*",
+    "wrote him",
+    "from *New York.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "She said he'd look a great deal better with whiskers, because his face was so thin.",
+   "caps": [
+    "She said he'd look",
+    "a great deal *better*",
+    "with *whiskers,*",
+    "because his face",
+    "was *so thin.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And she had four brothers. Grow them, and she'd try to win over the rest.",
+   "caps": [
+    "And she had",
+    "*four brothers.*",
+    "Grow them, and she'd",
+    "try to *win over*",
+    "the rest."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Four days later, the guy running for president actually wrote back.",
+   "caps": [
+    "*Four days* later,",
+    "the guy running",
+    "for *president*",
+    "actually *wrote back.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "He wondered if people would call it silly to start now.",
+   "caps": [
+    "He wondered if people",
+    "would call it *silly*",
+    "to start now."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "About a month later, he quit shaving anyway.",
+   "caps": [
+    "About *a month later,*",
+    "he *quit shaving*",
+    "anyway."
+   ],
+   "gap": 0.5,
+   "speed": 1.08
+  },
+  {
+   "say": "So he won, and that February, his train stopped in her little town.",
+   "caps": [
+    "So *he won,*",
+    "and that *February,*",
+    "his train *stopped*",
+    "in her little town."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "He asked if she was there, and told the crowd he grew it partly because of her.",
+   "caps": [
+    "He asked if",
+    "*she was there,*",
+    "and told the crowd",
+    "he grew it partly",
+    "*because of her.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "And that beard ended up on the damn five dollar bill.",
+   "caps": [
+    "And that beard",
+    "ended up on the",
+    "*damn $5 bill.*"
+   ],
+   "gap": 0.5,
+   "speed": 1.1
+  },
+  {
+   "say": "She sent the first message. Have you sent one to your quiet client?",
+   "caps": [
+    "She sent the",
+    "*first message.*",
+    "Have you sent one",
+    "to your *quiet client?*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

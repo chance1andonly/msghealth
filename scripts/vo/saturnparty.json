@@ -1,0 +1,129 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "Twenty eight thousand people showed up at a car factory. To party.",
+   "caps": [
+    "*28,000 people*",
+    "showed up at",
+    "a *car factory.*",
+    "To *party.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.18
+  },
+  {
+   "say": "This was June nineteen ninety four, in Spring Hill, Tennessee.",
+   "caps": [
+    "This was",
+    "*June 1994,*",
+    "in Spring Hill,",
+    "*Tennessee.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Saturn invited the people who'd bought its cars, and they actually fucking came.",
+   "caps": [
+    "*Saturn* invited",
+    "the people who'd",
+    "bought its cars,",
+    "and they actually",
+    "*fucking came.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "They hung around the plant for three days, like one big family reunion.",
+   "caps": [
+    "They hung around",
+    "the plant for",
+    "*three days,*",
+    "like one big",
+    "*family reunion.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "That same year, Saturn sold about two hundred eighty six thousand cars.",
+   "caps": [
+    "That same year,",
+    "Saturn sold about",
+    "*286,000 cars.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Then GM got tight with the money, and the lineup got old.",
+   "caps": [
+    "Then GM got tight",
+    "with the *money,*",
+    "and the lineup",
+    "*got old.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And new designs came slow, while everybody else moved on.",
+   "caps": [
+    "And *new designs*",
+    "came *slow,*",
+    "while everybody else",
+    "moved on."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "By two thousand nine, GM decided to get rid of Saturn completely.",
+   "caps": [
+    "By *2009,*",
+    "GM decided to",
+    "*get rid of Saturn*",
+    "completely."
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "A brand with fans like that. Gone.",
+   "caps": [
+    "A brand with",
+    "*fans like that.*",
+    "*Gone.*"
+   ],
+   "gap": 0.6,
+   "speed": 1.05
+  },
+  {
+   "say": "Your regulars are that crowd. Quit paying attention, and they stop showing up.",
+   "caps": [
+    "*Your regulars*",
+    "are that crowd.",
+    "Quit paying",
+    "attention, and they",
+    "*stop showing up.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

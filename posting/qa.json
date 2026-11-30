@@ -550,5 +550,23 @@
     "sha1": "b87fb7038077c80924fe4309b64800fecba1bbb7",
     "checked_at": "2026-11-30T01:23:05.486Z",
     "note": "validated 2026-11-29 20:24 ET: pronunciation OK (whisper on clips and final mix matches the script; Krispy Kreme heard as crispy cream), frames OK (one per line start and end, speech bubble overlap and right-edge crop fixed, flicker none), analytics (stats 01:15Z, 103 reels): top reels are dated odd true scenes with the outcome withheld (1990 pizza 1,710; 1814 beer vat 313); this opens on 1937 plus a man cutting his own wall, 41s illustrated, hook 3.8s, one swear mid-story, topic unlike the last two posts (AOL cancel, Voyager); facts: NC DNCR, UNC Libraries, Fox"
+  },
+  "93-oldest-man.mp4": {
+    "approved": true,
+    "sha1": "6d59f777e16924e76e2c7a38d90df2bfa7e8858f",
+    "checked_at": "2026-11-30T07:47:52.486Z",
+    "note": "reviewed 2026-11-30: (1) speech check on voice clips and the queued mix hears Message health, 111, 30 years, 2010, 230,000, 150, mummified; hook 3.8s 12 words; no qa flags; (2) 1fps grid readable, nothing cropped, captions fit, nothing graphic, flicker A-B-A none (jumps are the count-up); (3) predicted to beat recent black/white reels: odd dated true scene with numbers in the first 3s, closest to the winners. moral: people vanish silently while the list still counts them; pivot: your client list does the same thing, some of those names are long gone; grip: oldest man, 111, dead about 30 years, 230,000+ unaccounted for (2010)"
+  },
+  "94-lincoln-whiskers.mp4": {
+    "approved": true,
+    "sha1": "91e608df5df18d17888b1d592d0721c10bc05eae",
+    "checked_at": "2026-11-30T07:47:52.546Z",
+    "note": "reviewed 2026-11-30: (1) speech check on voice clips and the queued mix hears Message health, October 1860, 11 year old, four days, $5 bill (Bedell transcribed Biddell, phonemes correct); hook 3.0s 11 words; no qa flags; (2) 1fps grid readable, captions fit, two overlaps fixed and re-rendered, flicker none; (3) predicted to beat recent black/white reels: famous name plus absurd child advice hook, escalation to the $5 bill reveal. moral: one message sent first can change what someone does; pivot: she sent the first message, have you sent one to your quiet client; grip: 11-year-old, Abraham Lincoln, October 1860"
+  },
+  "95-saturn-party.mp4": {
+    "approved": true,
+    "sha1": "1a09c6c2fab5ced5f6bc9fdc9de59561e9deab15",
+    "checked_at": "2026-11-30T07:47:52.609Z",
+    "note": "reviewed 2026-11-30: (1) speech check on voice clips and the queued mix hears Message health, 28,000, June 1994, 286,000, 2009; hook 3.5s 12 words; no qa flags; (2) 1fps grid readable, captions fit, overlaps fixed and re-rendered, flicker A-B-A none (jumps are the count-up); (3) predicted to match or beat recent black/white reels: shocking turnout number at a car factory, famous brand that died. moral: loyal customers are the business and fade when the attention stops; pivot: your regulars are that crowd, quit paying attention and they stop showing up; grip: 28,000 people, June 1994"
   }
 }

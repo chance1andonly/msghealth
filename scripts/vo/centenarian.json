@@ -1,0 +1,130 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "Tokyo's oldest man, one hundred eleven, had been dead for thirty years.",
+   "caps": [
+    "Tokyo's *oldest man,*",
+    "age *111,*",
+    "had been *dead*",
+    "for *30 years.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.18
+  },
+  {
+   "say": "So in twenty ten, officials finally went to check on him.",
+   "caps": [
+    "So in *2010,*",
+    "officials *finally*",
+    "went to",
+    "*check on him.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And for months, his family had been turning visitors away.",
+   "caps": [
+    "And for months,",
+    "his family had been",
+    "*turning visitors*",
+    "*away.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So police went in, and there he was. In bed, in his pajamas, mummified.",
+   "caps": [
+    "So *police* went in,",
+    "and there he was.",
+    "In bed,",
+    "in his *pajamas,*",
+    "*mummified.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.1
+  },
+  {
+   "say": "And the pension money? That kept right on coming.",
+   "caps": [
+    "And the",
+    "*pension money?*",
+    "That kept right",
+    "on *coming.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "So Japan checked the rest of its records. Oh, shit.",
+   "caps": [
+    "So Japan checked",
+    "the rest of",
+    "its *records.*",
+    "*Oh, shit.*"
+   ],
+   "gap": 0.5,
+   "speed": 1.1
+  },
+  {
+   "say": "Over two hundred thirty thousand people listed as a hundred or older could not be found.",
+   "caps": [
+    "Over *230,000 people*",
+    "listed as",
+    "*100 or older*",
+    "could *not be found.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Some of them would be a hundred and fifty years old.",
+   "caps": [
+    "Some of them",
+    "would be",
+    "*150 years old.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "On paper, they still counted. In real life, nobody knew where they were.",
+   "caps": [
+    "*On paper,*",
+    "they still counted.",
+    "In real life,",
+    "*nobody knew*",
+    "where they were."
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Your client list does the same thing. Some of those names are long gone.",
+   "caps": [
+    "Your *client list*",
+    "does the same thing.",
+    "Some of those names",
+    "are *long gone.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and sends each one a text.",
+   "caps": [
+    "*Message Health*",
+    "spots who's gone quiet",
+    "and sends each one",
+    "*a text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

@@ -83,6 +83,15 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-11-30 (night batch run, stats 07:22 UTC)
+- Found: 104 reels analyzed. Top 3 unchanged (1,710 / 1,292 / 794, sends/reach 0.07% / 0.17% / 0%); 62 meux still #4 at 313. 59 heater (illustrated, made-up story about 40 regulars, posted 11-27 14:00) entered the top 15 at 170 in a weak hour (median 93); 15th best is 153. Follows and per-reel views below the top 15 are not in stats.json. Per day: 3 = median 129 (n=7), 5 = 93 (n=23), 6 = 123 (n=15), 7 = 123 (n=13), 8 not counted yet ("holding"). research.json 07:31 UTC: you median 123 over 22 reels, niche median 8,960.
+- Changed: no strategy change (two black/white reels above the pack is not a pattern). No holiday in the next 10 days (through 12-10) lacks a reel: 71 and 73 are queued. Christmas needs 2 reels built about 12-16 to 12-18. Built 3 illustrated true stories, one per family: 93 oldest man (silent churn), 94 Lincoln whiskers (reaching out first), 95 Saturn party (loyalty; rebuild of held 38 in the black/white look). One swear each (93 shit, 94 damn, 95 fucking), none in a hook, quiet sfx.
+- Order: 71, 93, 94, 95, 73 (from 12-04). Posting runs TODAY: re-validate 71 for the first slot (Cyber Monday, it expires after 11-30); by morning every approval is older than 4h, so an unvalidated 71 loses to any fresher reel. Best hours for 93-95 are 10, 20 and 13; 11 and 17 are the weakest.
+- Supply: SHORT. Schedule is 8 a day (routine goal says 5) and a batch adds 3. After 71 and 93-95 only 73 (from 12-04) is queued.
+- Facts, 93: UPI 2010-08-05 and 09-10, Macleans/Telegraph, NPR, Newser (111 on record, dead about 30 years, family chased visitors away, found mummified in bed in pajamas, pension money, over 230,000 listed 100+ unaccounted for, some would be 150). No names voiced; pension totals differ, left out. 94: Wikipedia, Mental Floss, LOC, NPS, Kansas Historical Society (11 years old, letter Oct 15 1860, four brothers, reply Oct 19, beard about a month later, Westfield stop Feb 1861, "partly upon her suggestion"); barber's name is Wikipedia only, the kiss left out. 95: NPR, Ward's, Curbside Classic, CarGurus, Motor1, Fortune (June 1994, three days, 286,000 sold in 1994, money got tight, new designs lagged, GM dropped Saturn 2009); turnout differs (28,000 CarGurus, 40,000+ others), low figure used.
+- Process: Grace Bedell is transcribed "Biddell" by whisper but the phonemes are right. Voice and whisper files downloaded from their GitHub releases again. Render about 1.4 min per reel.
+- Not done: other held reels not re-rendered (3-reel cap).
+
 ### 2026-11-29 (20:08 ET posting run, stats 01:15Z on 11-30)
 - 103 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794). No strategy change.
 - Queue held only date-locked reels (71, 73) with the 20:00 slot due, so held 32 Krispy Kreme was rebuilt as 92: new script, illustrated black/white scenes, one swear, current end CTA. A thud on the last word of line 4 made the final-mix speech check hear "hot" as "heart"; cue removed.
