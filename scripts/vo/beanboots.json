@@ -1,0 +1,112 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "He sold a hundred pairs of boots, and ninety came back broken.",
+   "caps": [
+    "He sold *100 pairs*",
+    "of boots,",
+    "and *90 came back*",
+    "*broken.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.16
+  },
+  {
+   "say": "This was Maine, around nineteen twelve, and the guy was Ell Ell Bean.",
+   "caps": [
+    "This was *Maine,*",
+    "around *1912,*",
+    "and the guy was",
+    "*L.L. Bean.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "The stitching tore through the rubber, and the bottoms came right off.",
+   "caps": [
+    "The stitching tore",
+    "through the *rubber,*",
+    "and the *bottoms*",
+    "came right off."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So now he's got customers with wet socks, and a damn good reason to hate him.",
+   "caps": [
+    "So now he's got",
+    "customers with",
+    "*wet socks,*",
+    "and a damn good reason",
+    "to *hate him.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "But he'd promised their money back, and he actually paid up.",
+   "caps": [
+    "But he'd promised",
+    "their *money back,*",
+    "and he actually",
+    "*paid up.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Then he borrowed from family, and rebuilt that boot with triple stitching.",
+   "caps": [
+    "Then he *borrowed*",
+    "from family,",
+    "and rebuilt that boot",
+    "with",
+    "*triple stitching.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "More than a hundred years later, you can still buy it.",
+   "caps": [
+    "More than",
+    "*100 years later,*",
+    "you can",
+    "*still buy it.*"
+   ],
+   "gap": 0.65,
+   "speed": 1.07
+  },
+  {
+   "say": "Every client who walked off unhappy, or just went quiet, is worth a follow up.",
+   "caps": [
+    "Every client who",
+    "walked off unhappy,",
+    "or just *went quiet,*",
+    "is worth a",
+    "*follow up.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health finds who quit booking, and sends each one a win back text.",
+   "caps": [
+    "*Message Health*",
+    "finds who quit",
+    "booking, and sends",
+    "each one a",
+    "*win-back text.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

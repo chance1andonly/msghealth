@@ -568,5 +568,23 @@
     "sha1": "1a09c6c2fab5ced5f6bc9fdc9de59561e9deab15",
     "checked_at": "2026-11-30T18:17:17.149Z",
     "note": "validated 2026-11-30 13:20 ET (stats 18:15Z, 107 reels): pronunciation OK on the identical file (sha1 1a09c6c2), which passed speech recognition on clips and final mix at 07:47Z today; ASR not re-run this run (no speech model in this environment), qa.py no flags; frames OK: 26 frames across all 12 spoken lines viewed, subjects in frame, captions fit, flicker.py no A-B-A; analytics (judgment): big number plus odd true scene at a famous brand with the outcome withheld, 3.5s hook, same shape as new #4 Schlitz (740 views, 10 million beers recalled), 45s black/white story, topic and family unlike the last two posts (oldest man, Lincoln whiskers)"
+  },
+  "97-bean-boots-90.mp4": {
+    "approved": true,
+    "sha1": "f07085ad036c810ecfc30332f73803a77023e88f",
+    "checked_at": "2026-11-30T20:13:54.783Z",
+    "note": "gate: (1) speech check whisper-small on clips and final mix hears Message Health, 1912 and every line (qa.py no flags); (2) flicker.py no A-B-A flicker, 1/sec contact sheet reviewed, captions fit; (3) predicted to beat: company + shocking number recall shape like 79 Schlitz (740 views, now #4), hook 12 words 3.2s, one swear. moral: an honest follow-up wins back customers who had a bad experience; pivot: Message Health finds who quit booking and sends each one a win-back text; grip: 90 of the first 100 pairs came back (1912). Facts: maine.gov, Footwear News/Yahoo, llbean.ca, global.llbean.com."
+  },
+  "98-airport-steak.mp4": {
+    "approved": true,
+    "sha1": "8a0522a9566dde94a6fa88aef7333a833ec5eafc",
+    "checked_at": "2026-11-30T20:13:54.826Z",
+    "note": "gate: (1) speech check hears Message Health, 2011 and every line (a leading throwaway And on line 7 is soft in the mix; porterhouse and Morton's homophone spellings); (2) flicker.py no A-B-A flicker, 1/sec contact sheet reviewed; (3) predicted: brand + absurd specific object in the first 3s, hook 11 words 2.6s, one swear. moral: a business that knows its regular and shows up first earns loyalty people talk about; pivot: Message Health tracks each client's usual rhythm and shows who is overdue; grip: 24 oz porterhouse met at Newark by a man in a tuxedo, over 20 miles from the restaurant. Facts: TNW, Gizmodo, Consumerist, NBC, SmartBrief."
+  },
+  "96-friendster-no.mp4": {
+    "approved": true,
+    "sha1": "8cf4bfe8da0751d5267b20a9818079f663c63f59",
+    "checked_at": "2026-11-30T20:13:54.879Z",
+    "note": "gate: (1) speech check hears Message Health, 2003 and every line on the clips (mix heard 'began a choke' for 'began to choke'); (2) flicker.py no A-B-A flicker, 1/sec contact sheet reviewed; (3) predicted: famous company + dollar figure refusal in first 3s, hook 11 words 3.6s, one swear. moral: people drift away quietly when the thing they came for stops working and nobody treats it as urgent; pivot: Message Health flags who is drifting and sends each one a win-back text; grip: 30 million dollars refused (2003), 40 second page loads. Facts: Mental Floss, Wikipedia, TechCrunch, Taipei Times/NYT, Viget, Signal v Noise."
   }
 }

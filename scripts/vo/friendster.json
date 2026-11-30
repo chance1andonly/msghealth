@@ -1,0 +1,111 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "Google offered thirty million dollars for Friendster. They said no.",
+   "caps": [
+    "*Google* offered",
+    "*$30 million*",
+    "for *Friendster.*",
+    "They said *no.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.18
+  },
+  {
+   "say": "By that fall, in two thousand three, about three million people had signed up.",
+   "caps": [
+    "By that fall,",
+    "in *2003,*",
+    "about *3 million*",
+    "people had",
+    "*signed up.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "And then the website began to choke. One page could take forty damn seconds to load.",
+   "caps": [
+    "And then the website",
+    "began to *choke.*",
+    "One page could take",
+    "*40 damn seconds*",
+    "to load."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "So picture sitting there that long, just to see one person's profile.",
+   "caps": [
+    "So picture sitting",
+    "there *that long,*",
+    "just to see one",
+    "person's profile."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "But the money people saw lag as a boring problem. They were busy chasing deals.",
+   "caps": [
+    "But the money people",
+    "saw lag as a",
+    "*boring problem.*",
+    "They were busy",
+    "*chasing deals.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So users got fed up, and started drifting over to MySpace.",
+   "caps": [
+    "So users",
+    "got *fed up,*",
+    "and started drifting",
+    "over to *MySpace.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And the site that got there first got buried.",
+   "caps": [
+    "And the site that",
+    "got there *first*",
+    "got *buried.*"
+   ],
+   "gap": 0.65,
+   "speed": 1.05
+  },
+  {
+   "say": "Now, your regulars can drift like that too, quietly booking somewhere else.",
+   "caps": [
+    "Now, *your regulars*",
+    "can drift like that,",
+    "*quietly* booking",
+    "*somewhere else.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's drifting, and sends each one a text to win them back.",
+   "caps": [
+    "*Message Health*",
+    "flags who's drifting",
+    "and sends each one",
+    "a text to",
+    "*win them back.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

@@ -76,17 +76,30 @@ if cap and os.path.exists(cap):
 
 # ---- what the voice actually says -------------------------------------------------------------------------------------------
 asr_dir = os.environ.get('ASR_DIR', '/home/claude/work/ref/sherpa-onnx-whisper-base.en/')
+ct2_dir = os.environ.get('ASR_CT2_DIR', '/home/claude/work/ref/whisper-small-ct2')  # faster-whisper model folder, used when sherpa is unavailable
 try:
-    import numpy as np, sherpa_onnx as so
-    g = lambda p: glob.glob(os.path.join(asr_dir, p))[0]
-    r = so.OfflineRecognizer.from_whisper(encoder=g('*encoder.int8.onnx'), decoder=g('*decoder.int8.onnx'), tokens=g('*tokens.txt'), language='en')
+    import numpy as np
+    if glob.glob(os.path.join(asr_dir, '*tokens.txt')):
+        import sherpa_onnx as so
+        g = lambda p: glob.glob(os.path.join(asr_dir, p))[0]
+        r = so.OfflineRecognizer.from_whisper(encoder=g('*encoder.int8.onnx'), decoder=g('*decoder.int8.onnx'), tokens=g('*tokens.txt'), language='en')
+        def transcribe(path):
+            w = wave.open(path); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+            _e = os.dup(2); _n = os.open(os.devnull, os.O_WRONLY); os.dup2(_n, 2)
+            s = r.create_stream(); s.accept_waveform(w.getframerate(), a); r.decode_stream(s)
+            os.dup2(_e, 2); os.close(_n); os.close(_e)
+            return s.result.text.strip()
+    else:
+        from faster_whisper import WhisperModel
+        if not os.path.isdir(ct2_dir): raise FileNotFoundError(ct2_dir)
+        fw = WhisperModel(ct2_dir, device='cpu', compute_type='int8')
+        def transcribe(path):  # decode with ffmpeg (16 kHz float): faster-whisper's own decoder breaks on newer PyAV
+            a = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32)
+            return ' '.join(x.text.strip() for x in fw.transcribe(a, language='en', beam_size=5, condition_on_previous_text=False)[0])
     norm = lambda s: re.findall(r"[a-z']+", s.lower().replace('-', ' '))
     say('heard (numbers and respelled names are not compared; listen to those):')
     for i in range(len(durs)):
-        w = wave.open(f'assets/audio/{name}/vo-{i:02d}.wav'); a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
-        _e = os.dup(2); _n = os.open(os.devnull, os.O_WRONLY); os.dup2(_n, 2)
-        s = r.create_stream(); s.accept_waveform(w.getframerate(), a); r.decode_stream(s); heard = s.result.text.strip()
-        os.dup2(_e, 2); os.close(_n); os.close(_e)
+        heard = transcribe(f'assets/audio/{name}/vo-{i:02d}.wav')
         NUMW = set('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million oh and a half percent'.split())
         want, got = [x for x in norm(lines[i]['say']) if x not in NUMW], norm(heard)
         miss = [x for x in want if x not in got]

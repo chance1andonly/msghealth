@@ -1,0 +1,123 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "A twenty four ounce steak met this man at the airport.",
+   "caps": [
+    "A *24 ounce steak*",
+    "met this man",
+    "at the *airport.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.12
+  },
+  {
+   "say": "In twenty eleven, Peter Shankman was about to fly from Tampa home to Newark.",
+   "caps": [
+    "In *2011,*",
+    "Peter Shankman",
+    "was about to fly",
+    "from Tampa",
+    "home to *Newark.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Before takeoff, he jokingly tweets at Morton's, asking them to meet him with a porterhouse.",
+   "caps": [
+    "Before takeoff,",
+    "he *jokingly* tweets",
+    "at *Morton's,*",
+    "asking them to meet him",
+    "with a *porterhouse.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "He lands, looks for his driver, and sees a guy in a tuxedo, holding a bag from Morton's.",
+   "caps": [
+    "He lands,",
+    "looks for his driver,",
+    "and sees a guy",
+    "in a *tuxedo,*",
+    "holding a bag",
+    "from *Morton's.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Steak, shrimp, potatoes, bread, even the damn silverware.",
+   "caps": [
+    "*Steak,* shrimp,",
+    "potatoes, bread,",
+    "even the damn",
+    "*silverware.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And the closest Morton's was more than twenty miles away.",
+   "caps": [
+    "And the closest",
+    "*Morton's* was",
+    "more than",
+    "*20 miles away.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Sure, he had a big following. But he was also a regular, and they knew him.",
+   "caps": [
+    "Sure, he had",
+    "a big *following.*",
+    "But he was also",
+    "a *regular,*",
+    "and they *knew him.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And people still tell that story, fifteen years later.",
+   "caps": [
+    "And people still tell",
+    "that story,",
+    "*15 years later.*"
+   ],
+   "gap": 0.65,
+   "speed": 1.05
+  },
+  {
+   "say": "Skip the tuxedo. Just notice when one of your regulars goes quiet.",
+   "caps": [
+    "Skip the *tuxedo.*",
+    "Just notice",
+    "when one of",
+    "your regulars",
+    "*goes quiet.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health tracks each client's usual rhythm, and shows you who's overdue.",
+   "caps": [
+    "*Message Health*",
+    "tracks each client's",
+    "usual rhythm,",
+    "and shows you",
+    "who's *overdue.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
