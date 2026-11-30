@@ -584,7 +584,7 @@
   "96-friendster-no.mp4": {
     "approved": true,
     "sha1": "8cf4bfe8da0751d5267b20a9818079f663c63f59",
-    "checked_at": "2026-11-30T20:13:54.879Z",
-    "note": "gate: (1) speech check hears Message Health, 2003 and every line on the clips (mix heard 'began a choke' for 'began to choke'); (2) flicker.py no A-B-A flicker, 1/sec contact sheet reviewed; (3) predicted: famous company + dollar figure refusal in first 3s, hook 11 words 3.6s, one swear. moral: people drift away quietly when the thing they came for stops working and nobody treats it as urgent; pivot: Message Health flags who is drifting and sends each one a win-back text; grip: 30 million dollars refused (2003), 40 second page loads. Facts: Mental Floss, Wikipedia, TechCrunch, Taipei Times/NYT, Viget, Signal v Noise."
+    "checked_at": "2026-11-30T22:24:22.780Z",
+    "note": "validated 2026-11-30 17:30 ET (stats 22:15Z, 109 reels): pronunciation OK, whisper-small on all 10 clips and the final mix heard every line as scripted (line 2 'began to choke' reads 'a choke' only in longer greedy/mix passes; correct on the clip and the isolated mix segment), qa.py no flags; frames OK, 2 frames per spoken line plus start and end viewed, captions fit, flicker.py no A-B-A; analytics (judgment): famous company plus refused 30 million dollars in a 3.3s hook, company-plus-number shape like #4 Schlitz (740 views) vs account median about 123, 39s; missed-signal topic differs from 98 reaching-out and 97 win-back"
   }
 }
