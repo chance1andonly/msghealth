@@ -416,8 +416,8 @@
   "71-cyber-monday-pixels.mp4": {
     "approved": true,
     "sha1": "668ebff7389d5b575dc23f539ef79df8a41a5273",
-    "checked_at": "2026-11-29T15:28:08.622Z",
-    "note": "validated 2026-11-29 10:28 ET (stats 15:17Z): re-voiced and re-rendered for owner rules of 11-29 (holiday reel, no cussing; quieter sfx). pronunciation OK: whisper-base.en on clips and final mix hears every word, Message Health and 2005/2017 (speck heard as spec, same sound); qa.py no flags; frames OK: flicker.py no A-B-A, 1fps sheet viewed, captions fit; analytics (judgment): money number in the first second, dated true story like the top reels; Cyber Monday only"
+    "checked_at": "2026-11-30T13:22:47.292Z",
+    "note": "validated 2026-11-30 08:25 ET (stats 13:21Z): pronunciation OK on the identical file (sha1 668ebff7), which passed whisper on clips and final mix 11-29; ASR NOT re-run today (speech model download refused by network policy), qa.py no flags; frames OK: 20 frames across all 11 spoken lines viewed, captions fit, flicker.py no A-B-A; analytics (judgment): dated true story with a money number in the first second like the top reels, topic differs from the last two posts, only day it can post (expires 12-01)"
   },
   "72-half-your-customers.mp4": {
     "approved": true,
