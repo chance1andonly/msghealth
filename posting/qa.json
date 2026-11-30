@@ -578,8 +578,8 @@
   "98-airport-steak.mp4": {
     "approved": true,
     "sha1": "8a0522a9566dde94a6fa88aef7333a833ec5eafc",
-    "checked_at": "2026-11-30T20:13:54.826Z",
-    "note": "gate: (1) speech check hears Message Health, 2011 and every line (a leading throwaway And on line 7 is soft in the mix; porterhouse and Morton's homophone spellings); (2) flicker.py no A-B-A flicker, 1/sec contact sheet reviewed; (3) predicted: brand + absurd specific object in the first 3s, hook 11 words 2.6s, one swear. moral: a business that knows its regular and shows up first earns loyalty people talk about; pivot: Message Health tracks each client's usual rhythm and shows who is overdue; grip: 24 oz porterhouse met at Newark by a man in a tuxedo, over 20 miles from the restaurant. Facts: TNW, Gizmodo, Consumerist, NBC, SmartBrief."
+    "checked_at": "2026-11-30T22:18:48.370Z",
+    "note": "validated 2026-11-30 17:25 ET (stats 22:15Z, 109 reels): pronunciation OK, whisper-small ran on all 11 clips and the final mix, every line heard as scripted, qa.py no flags; frames OK, 2 frames per spoken line plus start and end viewed, captions fit, flicker.py no A-B-A; analytics (judgment): number plus absurd food object at a known brand in a 2.6s hook, close to top Pentagon pizza (1,710) and #4 Schlitz (740) shapes vs account median about 123, 43s black/white story; Morton's/reaching-out topic differs from 97 win-back and 95 loyalty"
   },
   "96-friendster-no.mp4": {
     "approved": true,
