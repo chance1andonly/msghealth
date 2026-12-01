@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-01T19:24:07.191Z",
+  "updated": "2026-12-01T21:14:49.128Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 116,
+  "reels_analyzed": 117,
   "by_hour": [
     {
       "hour": 23,
@@ -30,6 +30,11 @@
       "median_score": 132
     },
     {
+      "hour": 15,
+      "reels": 7,
+      "median_score": 127
+    },
+    {
       "hour": 20,
       "reels": 14,
       "median_score": 123
@@ -43,11 +48,6 @@
       "hour": 12,
       "reels": 4,
       "median_score": 117
-    },
-    {
-      "hour": 15,
-      "reels": 6,
-      "median_score": 112
     },
     {
       "hour": 14,
@@ -93,7 +93,7 @@
       "median_score": 123
     },
     "8": {
-      "reels": 9,
+      "reels": 10,
       "median_score": 139
     }
   },
