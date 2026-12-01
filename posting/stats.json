@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30T23:12:46.867Z",
+  "updated": "2026-12-01T01:11:55.905Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 110,
+  "reels_analyzed": 111,
   "by_hour": [
     {
       "hour": 23,
@@ -36,7 +36,7 @@
     },
     {
       "hour": 18,
-      "reels": 3,
+      "reels": 4,
       "median_score": 122
     },
     {
@@ -93,11 +93,11 @@
       "median_score": 123
     },
     "8": {
-      "reels": 3,
+      "reels": 4,
       "median_score": 139
     }
   },
-  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 3)",
+  "per_day_decision": "trying 9 a day: 8 a day is holding up (median 139 per reel)",
   "top_reels": [
     {
       "id": "17912640258490606",
@@ -140,6 +140,20 @@
       "comments": 0,
       "caption": "The woman who sold London the time of day ⏰\n\nHer clients came back every week be",
       "score": 794
+    },
+    {
+      "id": "18128770753686751",
+      "permalink": "https://www.instagram.com/reel/DgTba7BTx6v/",
+      "hour": 18,
+      "posted": "2026-11-28T23:24:54+0000",
+      "views": 783,
+      "reach": 697,
+      "saved": 1,
+      "shares": 0,
+      "likes": 9,
+      "comments": 0,
+      "caption": "In 1966, school kids traded 5.4 million grocery stamps for two gorillas 🦍\n\nA re",
+      "score": 783
     },
     {
       "id": "18225574483345338",
@@ -293,20 +307,6 @@
       "likes": 4,
       "comments": 0,
       "caption": "Quick test: name 3 customers who haven’t been in for a while. 🦆\n\nIf you can’t, ",
-      "score": 156
-    },
-    {
-      "id": "18209732626370602",
-      "permalink": "https://www.instagram.com/reel/DfXrbeJx3jQ/",
-      "hour": 13,
-      "posted": "2026-11-05T18:30:24+0000",
-      "views": 156,
-      "reach": 135,
-      "saved": 0,
-      "shares": 0,
-      "likes": 7,
-      "comments": 0,
-      "caption": "Pepsi offered a fighter jet for 7 million points. A student mailed a $700,000 ch",
       "score": 156
     }
   ]
