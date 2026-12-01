@@ -634,5 +634,11 @@
     "sha1": "1cbb8f0d4d7a9d7833ffd5483d94589d69b9f40b",
     "checked_at": "2026-12-01T19:40:10.228Z",
     "note": "validated 2026-12-01 14:45 ET: pronunciation OK (whisper small on the final mix matches the script, 'Message health' heard, no QA flags); frames OK (contact sheet checked, caption band clear, flicker none, chunks 24 chars or fewer); analytics: date + odd scene hook like Pentagon pizza (1,710) and coffin ship (1,292), 12-word hook in 3.7s, true story with two to three sources agreeing (Smithsonian, History.com, National Geographic), one swear (damn) not in the hook; moral: nobody noticed it was gone because everyone assumed it was just out; pivot: you assume a missing regular is busy, Message Health flags who is overdue; grip: Mona Lisa stolen Aug 21 1911, unnoticed for more than 24 hours, thousands stared at the empty wall"
+  },
+  "107-domino-tattoo.mp4": {
+    "approved": true,
+    "sha1": "ac4dc56499d9bd8ed7bd6476b8fe760038875ad6",
+    "checked_at": "2026-12-01T19:47:45.885Z",
+    "note": "validated 2026-12-01 14:55 ET: pronunciation OK (whisper small on clips and final mix match the script, 'Message health' heard, years and numbers right, no QA flags); frames OK (contact sheet checked, nothing cropped, caption band clear, flicker none except one deliberate camera flash, chunks 24 chars or fewer, no real logo drawn); analytics: absurd offer + shocking number in the first line like 82 gorillas (783) and 79 Schlitz (740), 10-word hook in 3.1s, true story (Domino's Russia Aug 31 2018; Fortune, Euronews, Moscow Times, Marketing Dive; low figures: within 5 days, about 350), one swear (fucking) not in the hook; moral: nothing holds a customer to you, a regular can quit any week without a word; pivot: your clients never tattooed your name on themselves, Message Health flags who is overdue; grip: 100 free pizzas a year for 100 years for one tattoo"
   }
 }

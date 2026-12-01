@@ -84,3 +84,7 @@ format | reel | views | sends/reach | likes/reach | follows | profile visits | v
 2026-12-01 night | F2-art 82 gorillas (posted 11-28 18:00, past 48h) | 783 views, reach 697 | sends/reach 0% | follows n/a | views-only win, over 6x median: replicate the bulk absurd object + number first line (102)
 2026-12-01 night | F2-art 79 Schlitz / 62 meux | 740 / 313 views | sends/reach 0% / 0% | follows n/a | still above median; replicate company + number (101)
 2026-12-01 night | F2-art 100 kidney, 101 Tropicana, 102 Jericho queued | pending | | | REPLICATE F2 illustrated, three story families; judge 48h after each posts, same hour bands
+2026-12-01 afternoon | F2 true-story older top 3 | 1,710 / 1,292 / 794 views | sends/reach 0.07% / 0.17% / 0% | follows n/a | unchanged, still ahead
+2026-12-01 afternoon | F2-art 82 gorillas 783, 79 Schlitz 740, 62 meux 313 | views-only wins, sends 0 | | follows n/a | keep replicating company/object + odd number first line
+2026-12-01 afternoon | F2-art 105 Whopper Sacrifice, 106 Mona Lisa, 107 Domino's tattoo queued | pending | | | REPLICATE F2 illustrated, three families (silent churn, missed signal, absurd history); judge 48h after each posts, same hour bands
+
