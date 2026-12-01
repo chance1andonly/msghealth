@@ -4,58 +4,76 @@
  "start": 0.3,
  "lines": [
   {
-   "say": "Hundreds lined up for a McDonald's sauce. One store had twenty packets.",
+   "say": "Hundreds lined up for a McDonald's sauce. Some stores had twenty packets.",
    "caps": [
     "*Hundreds* lined up for a",
     "McDonald's sauce.",
-    "One store had *20 packets.*"
+    "Some stores had *20 packets.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.12
+  },
+  {
+   "say": "It was 2017, and fans wanted a sauce back from 1998.",
+   "caps": [
+    "It was *2017,*",
+    "and fans wanted",
+    "a *sauce back*",
+    "from *1998.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Police got called, all over a damn dipping sauce.",
+   "caps": [
+    "*Police got called,*",
+    "all over a damn",
+    "*dipping sauce.*"
    ],
    "gap": 0.5,
    "speed": 1.08
   },
   {
-   "say": "Police cleared the crowd. It was a nineties sauce that fans had begged for.",
+   "say": "McDonald's admitted its little batch clearly wasn't enough, and promised more.",
    "caps": [
-    "Police *cleared the crowd.*",
-    "A nineties sauce fans had *begged for.*"
-   ],
-   "gap": 0.5
-  },
-  {
-   "say": "The next day, McDonald's said its batch wasn't near enough to meet that demand.",
-   "caps": [
-    "Next day, McDonald's said its batch",
-    "*wasn't near enough*",
-    "to meet that demand."
-   ],
-   "gap": 0.5,
-   "speed": 1.05
-  },
-  {
-   "say": "Your quiet clients liked you too. They're just waiting for somebody to ask.",
-   "caps": [
-    "Your quiet clients *liked you too.*",
-    "They're just waiting",
-    "*for somebody to ask.*"
+    "McDonald's admitted",
+    "its *little batch*",
+    "*clearly wasn't enough,*",
+    "and *promised more.*"
    ],
    "gap": 0.6,
-   "speed": 1.0
+   "speed": 1.08
   },
   {
-   "say": "Been a minute. Chair's open Thursday.",
+   "say": "Some of your quiet clients might still want you. Has anybody asked them?",
    "caps": [
-    "Been a minute.",
-    "Chair's open *Thursday.*"
+    "Some of your",
+    "*quiet clients*",
+    "might *still want you.*",
+    "Has anybody",
+    "*asked them?*"
    ],
    "gap": 0.4
   },
   {
-   "say": "Comment KEEP and we'll show you who's gone quiet.",
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
    "caps": [
-    "Comment *KEEP* and we'll show",
-    "you who's *gone quiet.*"
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
    ],
-   "gap": 0.3
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
   }
  ]
 }

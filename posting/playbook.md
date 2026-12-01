@@ -83,6 +83,13 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-01 (14:08 ET posting run, stats 19:16 UTC)
+- 116 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794). No strategy change. schedule.json runs 9 slots; the posting task text still says 5.
+- Queue held only 73 (from 12-04) with the 14:00 slot due, so held 30 McDonald's sauce was rebuilt as 104: new script, illustrated scenes, one swear. Do not rebuild 30 again.
+- Facts, 104: New Statesman, Fox News, Refinery29 (7 Oct 2017, some stores 20 packets, crowds in the hundreds, police called, sauce first out 1998); WGN and Fox News (statement: super limited batch "clearly wasn't enough to meet that demand", sauce returning that winter). The earlier "wasn't near enough" wording appears in none of these, do not use it.
+- Supply: SHORT. After 104 only 73 (from 12-04) is queued.
+- A thud on "Has anybody" made the full-mix speech check hear "as anybody"; cue removed.
+
 ### 2026-12-01 (13:08 ET posting run, stats 18:14 UTC)
 - 115 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794); 82 gorillas 783 and 79 Schlitz 740 next. No strategy change. schedule.json runs 9 slots; the posting task text still says 5.
 - Queue held only 73 (from 12-04) with the 13:00 slot due, so built 103 Lego spill (bulk object + number shape, one swear, none in the hook).

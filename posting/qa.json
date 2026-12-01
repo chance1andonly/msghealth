@@ -616,5 +616,11 @@
     "sha1": "40ecea1d8aa1ba8da7d3c15fd24349785f3893be",
     "checked_at": "2026-12-01T18:22:00.314Z",
     "note": "validated 2026-12-01 13:21 ET: pronunciation OK (whisper small on clips and on the final mix matches the script, no QA flags); frames OK (shot sheet checked, nothing in the caption band, no flicker); analytics (stats 18:14 UTC): bulk absurd object + huge number in the first line, the shape of 82 gorillas (783) and 79 Schlitz (740), over 4x the best of the recent text-style reels; dated true story, 11-word hook in 3.3s; new topic and a missed-signal family after Jericho (win-back) and Tropicana (silent churn); caption follows the rules"
+  },
+  "104-szechuan-sauce.mp4": {
+    "approved": true,
+    "sha1": "1843d4637cd9974499d5b68174fece2b502a387d",
+    "checked_at": "2026-12-01T19:21:23.102Z",
+    "note": "validated 2026-12-01 14:21 ET: pronunciation OK (clip and full-mix speech check), frames OK, analytics (stats 19:16Z): company + shocking number hook like Schlitz 740 and gorillas 783, 4.0s hook, 28s, different topic and look from Tropicana and Lego"
   }
 }
