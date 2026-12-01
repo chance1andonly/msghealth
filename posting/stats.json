@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-01T01:11:55.905Z",
+  "updated": "2026-12-01T07:23:06.998Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 111,
+  "reels_analyzed": 112,
   "by_hour": [
     {
       "hour": 23,
@@ -20,11 +20,6 @@
       "median_score": 132
     },
     {
-      "hour": 20,
-      "reels": 13,
-      "median_score": 127
-    },
-    {
       "hour": 13,
       "reels": 18,
       "median_score": 126
@@ -32,6 +27,11 @@
     {
       "hour": 8,
       "reels": 18,
+      "median_score": 123
+    },
+    {
+      "hour": 20,
+      "reels": 14,
       "median_score": 123
     },
     {
@@ -93,11 +93,11 @@
       "median_score": 123
     },
     "8": {
-      "reels": 4,
+      "reels": 5,
       "median_score": 139
     }
   },
-  "per_day_decision": "trying 9 a day: 8 a day is holding up (median 139 per reel)",
+  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 0)",
   "top_reels": [
     {
       "id": "17912640258490606",
