@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-01T13:14:46.619Z",
+  "updated": "2026-12-01T15:14:24.709Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 112,
+  "reels_analyzed": 113,
   "by_hour": [
     {
       "hour": 23,
@@ -15,6 +15,11 @@
       "median_score": 156
     },
     {
+      "hour": 8,
+      "reels": 19,
+      "median_score": 134
+    },
+    {
       "hour": 10,
       "reels": 5,
       "median_score": 132
@@ -23,11 +28,6 @@
       "hour": 13,
       "reels": 18,
       "median_score": 126
-    },
-    {
-      "hour": 8,
-      "reels": 18,
-      "median_score": 123
     },
     {
       "hour": 20,
@@ -93,7 +93,7 @@
       "median_score": 123
     },
     "8": {
-      "reels": 5,
+      "reels": 6,
       "median_score": 139
     }
   },
@@ -226,6 +226,20 @@
       "score": 188
     },
     {
+      "id": "18086551316710699",
+      "permalink": "https://www.instagram.com/reel/DgU6yHHvx7N/",
+      "hour": 8,
+      "posted": "2026-11-29T13:18:38+0000",
+      "views": 175,
+      "reach": 164,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "caption": "He skipped pizza for 11 days, and somebody actually noticed 🍕\n\nHow long could y",
+      "score": 175
+    },
+    {
       "id": "18224183008357334",
       "permalink": "https://www.instagram.com/reel/Df2AWYBEgdd/",
       "hour": 8,
@@ -294,20 +308,6 @@
       "comments": 1,
       "caption": "They don’t tell you when they stop booking. MsgHealth does.\n\nmsghealth.net • 50%",
       "score": 158
-    },
-    {
-      "id": "18641032735001741",
-      "permalink": "https://www.instagram.com/reel/DfYrXizxYaM/",
-      "hour": 22,
-      "posted": "2026-11-06T03:49:20+0000",
-      "views": 156,
-      "reach": 125,
-      "saved": 0,
-      "shares": 0,
-      "likes": 4,
-      "comments": 0,
-      "caption": "Quick test: name 3 customers who haven’t been in for a while. 🦆\n\nIf you can’t, ",
-      "score": 156
     }
   ]
 }
