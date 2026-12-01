@@ -610,5 +610,11 @@
     "sha1": "267cde61976e599b1d9a7fb9ca9a8b8e724036b4",
     "checked_at": "2026-12-01T15:17:41.573Z",
     "note": "validated 2026-12-01 10:22 ET (stats 15:14 UTC, 113 reels, top reels unchanged): pronunciation OK, whisper-small on all 10 clips and the final mix hears every line and number, qa.py no flags; frames OK, 18 stills covering every spoken line, subjects in frame, captions fit, flicker.py no A-B-A; caption OK; analytics (judgment, not measured): dated true story with an absurd bulk object and a number in a 4.1s hook, the shape of #4 gorilla stamps (783 views) and #5 Schlitz (740) vs account median about 123; win-back topic differs from 99 and 100"
+  },
+  "103-lego-spill.mp4": {
+    "approved": true,
+    "sha1": "40ecea1d8aa1ba8da7d3c15fd24349785f3893be",
+    "checked_at": "2026-12-01T18:22:00.314Z",
+    "note": "validated 2026-12-01 13:21 ET: pronunciation OK (whisper small on clips and on the final mix matches the script, no QA flags); frames OK (shot sheet checked, nothing in the caption band, no flicker); analytics (stats 18:14 UTC): bulk absurd object + huge number in the first line, the shape of 82 gorillas (783) and 79 Schlitz (740), over 4x the best of the recent text-style reels; dated true story, 11-word hook in 3.3s; new topic and a missed-signal family after Jericho (win-back) and Tropicana (silent churn); caption follows the rules"
   }
 }

@@ -1,0 +1,102 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "One wave knocked almost five million Lego pieces into the sea.",
+   "caps": [
+    "One wave knocked",
+    "*almost 5 million*",
+    "*Lego pieces*",
+    "into the sea."
+   ],
+   "gap": 0.45,
+   "speed": 1.1
+  },
+  {
+   "say": "In 1997, it rocked a cargo ship off England, and sixty two containers went over the side.",
+   "caps": [
+    "In *1997,*",
+    "it rocked a cargo ship",
+    "off *England,*",
+    "and *62 containers*",
+    "went over the side."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And a bunch of those pieces were ocean stuff, little flippers, life jackets, octopuses.",
+   "caps": [
+    "And a bunch of those",
+    "pieces were *ocean stuff,*",
+    "little *flippers,*",
+    "*life jackets,*",
+    "*octopuses.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Almost thirty years later, that damn Lego is still washing up on beaches.",
+   "caps": [
+    "Almost *30 years* later,",
+    "that damn Lego",
+    "is *still washing up*",
+    "on beaches."
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "One woman spent years picking it up, and even wrote a book about it.",
+   "caps": [
+    "One woman spent years",
+    "*picking it up,*",
+    "and even",
+    "*wrote a book* about it."
+   ],
+   "gap": 0.65
+  },
+  {
+   "say": "Your clients can drift off too. No goodbye, just a longer gap between cuts.",
+   "caps": [
+    "Your clients can",
+    "*drift off* too.",
+    "No goodbye,",
+    "just a *longer gap*",
+    "between cuts."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And don't count on them washing back up on their own.",
+   "caps": [
+    "And *don't count* on them",
+    "washing back up",
+    "*on their own.*"
+   ],
+   "gap": 0.5,
+   "speed": 1.08
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
