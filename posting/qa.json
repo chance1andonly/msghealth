@@ -596,8 +596,8 @@
   "100-barista-kidney.mp4": {
     "approved": true,
     "sha1": "6b07b1e68b25a24f29b6252e2ebd0e1d9cf76246",
-    "checked_at": "2026-12-01T07:52:42.033Z",
-    "note": "batch run 2026-12-01 07:55 UTC (stats 07:23 UTC, 112 reels): pronunciation OK, whisper-small on all 10 clips and the final mix hears every line and year, 'Message Health' heard, qa.py no flags (Sandie Andersen transcribed as Sandy Anderson, same sound); frames OK, 1/sec contact sheet and 2 stills per line reviewed, captions fit, flicker.py no A-B-A; analytics (judgment, not measured): dated odd true scene in a 10-word 3.7s hook, close to the time-lady (794) and pizza (1,710) shape vs account median about 123. moral: knowing your regulars as people is worth showing up for; pivot: you know your regulars too, until one quits showing up and you are too busy to notice; grip: 2008, barista gives a customer of 3 years her kidney. family: reaching out first. facts: ABC News, NBC News."
+    "checked_at": "2026-12-01T13:16:55.517Z",
+    "note": "validated 2026-12-01 08:18 ET (stats 13:14 UTC, 112 reels, top reels unchanged): pronunciation OK, whisper-small on all 10 clips and the final mix hears every line (Sandie Andersen heard as Sandy Anderson, same sound), qa.py no flags; frames OK, one frame per spoken line reviewed, captions fit, flicker.py no A-B-A; caption OK; analytics (judgment, not measured): dated true story with a surprising stake in a 10-word 3.7s hook, the shape of the top reels (1710/794/783) vs account median about 123; kept first, differs in topic from 96 and 99"
   },
   "101-tropicana-carton.mp4": {
     "approved": true,
