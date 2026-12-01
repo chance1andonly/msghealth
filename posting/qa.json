@@ -602,8 +602,8 @@
   "101-tropicana-carton.mp4": {
     "approved": true,
     "sha1": "c81d2772f70a7c4f083397d17fe65e7e40ceee71",
-    "checked_at": "2026-12-01T07:52:42.093Z",
-    "note": "batch run 2026-12-01 07:55 UTC (stats 07:23 UTC, 112 reels): pronunciation OK, whisper-small on all 10 clips and the final mix, 'Message Health' heard, qa.py no flags (full-pass mix hears 'The clients' and 'A minute made' for 'Your clients' and 'And Minute Maid'; clip and windowed passes hear 'Your clients'); frames OK, 1/sec contact sheet and 2 stills per line reviewed, captions fit, flicker.py no A-B-A; analytics (judgment): known company plus shocking number in a 3.6s hook, the Schlitz shape (740 views) vs account median about 123. moral: customers drift away without complaining; pivot: your clients can leave that quietly too, just another barber's chair; grip: one picture, unit sales down 20 percent, redesign reportedly 35 million dollars. family: silent churn. facts: Bloomberg/Ad Age, Fortune, Mashed."
+    "checked_at": "2026-12-01T15:22:59.941Z",
+    "note": "validated 2026-12-01 10:23 ET (stats 15:14 UTC, 113 reels, top reels unchanged): pronunciation OK, whisper-small on all 10 clips and the final mix; windowed pass hears 'Your clients can leave that quietly too'; line 5 'And Minute Maid' heard as 'A minute made' (same sound, linking word elided); qa.py no flags; frames OK, 14 stills covering every spoken line, captions fit, flicker.py no A-B-A; caption OK; analytics (judgment, not measured): known brand plus shocking number in a 3.6s hook, the Schlitz shape (740 views, #5) vs account median about 123; silent-churn topic differs from 100 and 102"
   },
   "102-jericho-peanuts.mp4": {
     "approved": true,
