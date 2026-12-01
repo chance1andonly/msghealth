@@ -608,7 +608,7 @@
   "102-jericho-peanuts.mp4": {
     "approved": true,
     "sha1": "267cde61976e599b1d9a7fb9ca9a8b8e724036b4",
-    "checked_at": "2026-12-01T07:52:42.154Z",
-    "note": "batch run 2026-12-01 07:55 UTC (stats 07:23 UTC, 112 reels): pronunciation OK, whisper-small on all 10 clips and the final mix hears every line and year, 'Message Health' heard, qa.py no flags; frames OK, 1/sec contact sheet and 2 stills per line reviewed, captions fit, flicker.py no A-B-A (peanut pile scene is busy motion, not flicker); analytics (judgment): absurd bulk object plus a number in a 4.1s hook, the gorilla stamps shape (783 views) vs account median about 123. moral: loud fans can win something back, but the quiet drift decides how it ends; pivot: your clients won't mail you peanuts when they drift, they go quiet; grip: 2007, nearly 20 tons of peanuts. family: win-back. facts: CBS News, ABC News, Spokesman-Review."
+    "checked_at": "2026-12-01T15:17:41.573Z",
+    "note": "validated 2026-12-01 10:22 ET (stats 15:14 UTC, 113 reels, top reels unchanged): pronunciation OK, whisper-small on all 10 clips and the final mix hears every line and number, qa.py no flags; frames OK, 18 stills covering every spoken line, subjects in frame, captions fit, flicker.py no A-B-A; caption OK; analytics (judgment, not measured): dated true story with an absurd bulk object and a number in a 4.1s hook, the shape of #4 gorilla stamps (783 views) and #5 Schlitz (740) vs account median about 123; win-back topic differs from 99 and 100"
   }
 }
