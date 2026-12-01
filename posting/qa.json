@@ -626,8 +626,8 @@
   "105-whopper-friends.mp4": {
     "approved": true,
     "sha1": "e7411fd542002660b4c17b015094a0741bbc0738",
-    "checked_at": "2026-12-01T19:40:10.181Z",
-    "note": "validated 2026-12-01 14:45 ET: pronunciation OK (whisper small on clips and the final mix match the script, 'Message health' heard, no QA flags); frames OK (contact sheet checked, nothing in the caption band, flicker none, caption chunks 24 chars or fewer); analytics (stats 19:24 UTC): company + shocking number in the first line, the shape of 79 Schlitz (740) and 82 gorillas (783), 9-word hook in 3.5s, dated true story (Jan 2009), one swear (damn) not in the hook; moral: people drop you silently and nothing tells you; pivot: your clients drop you the same quiet way, Message Health flags who is overdue; grip: 233,000 friends dumped for burgers, 82,000 people, 10 friends = 1 Whopper"
+    "checked_at": "2026-12-01T22:15:02.290Z",
+    "note": "validated 2026-12-01 17:16 ET after stats 22:13Z refresh: file unchanged since the 14:45 check (sha same), pronunciation OK and frames OK per that check, caption follows playbook (hook line, one emoji, question, KEEP CTA, 3 hashtags); analytics: top reels unchanged, company + shocking number first line like 82 gorillas (783) and 79 Schlitz (740); last post 106 was a museum theft, 105 is a different topic"
   },
   "106-mona-lisa-theft.mp4": {
     "approved": true,
