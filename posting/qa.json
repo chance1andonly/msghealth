@@ -632,8 +632,8 @@
   "106-mona-lisa-theft.mp4": {
     "approved": true,
     "sha1": "1cbb8f0d4d7a9d7833ffd5483d94589d69b9f40b",
-    "checked_at": "2026-12-01T19:40:10.228Z",
-    "note": "validated 2026-12-01 14:45 ET: pronunciation OK (whisper small on the final mix matches the script, 'Message health' heard, no QA flags); frames OK (contact sheet checked, caption band clear, flicker none, chunks 24 chars or fewer); analytics: date + odd scene hook like Pentagon pizza (1,710) and coffin ship (1,292), 12-word hook in 3.7s, true story with two to three sources agreeing (Smithsonian, History.com, National Geographic), one swear (damn) not in the hook; moral: nobody noticed it was gone because everyone assumed it was just out; pivot: you assume a missing regular is busy, Message Health flags who is overdue; grip: Mona Lisa stolen Aug 21 1911, unnoticed for more than 24 hours, thousands stared at the empty wall"
+    "checked_at": "2026-12-01T21:17:01.583Z",
+    "note": "validated 2026-12-01 16:25 ET after 16:14 stats refresh: pronunciation OK (file sha1 unchanged since the whisper check, 'Message health' heard), frames OK (contact sheet: subject centered, caption band clear, readable); analytics: history scene hook like the top reels Pentagon pizza (1,710) and coffin ship (1,292), 12-word hook, true story; different topic and style from the last two brand-promo posts (Szechuan sauce, Lego), so it goes before the Whopper and Domino promos"
   },
   "107-domino-tattoo.mp4": {
     "approved": true,
