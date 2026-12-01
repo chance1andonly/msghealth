@@ -1,0 +1,113 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "In 1911, the Mona Lisa vanished, and nobody noticed for a day.",
+   "caps": [
+    "In *1911,*",
+    "the *Mona Lisa* vanished,",
+    "and nobody noticed",
+    "*for a day.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.15
+  },
+  {
+   "say": "Somebody walked it out of the Louvre on a Monday morning.",
+   "caps": [
+    "Somebody *walked it out*",
+    "of the *Louvre*",
+    "on a Monday morning."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Paintings got pulled for photos all the time, so people walked right past the empty spot.",
+   "caps": [
+    "Paintings got pulled",
+    "for photos all the time,",
+    "so people",
+    "*walked right past*",
+    "the empty spot."
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "More than a day later, a visiting artist asked a guard to track the damn thing down.",
+   "caps": [
+    "*More than a day* later,",
+    "a visiting artist",
+    "asked a guard",
+    "to *track* the",
+    "*damn thing* down."
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "And it wasn't out getting its picture taken. It was gone.",
+   "caps": [
+    "And it wasn't out",
+    "getting its",
+    "picture taken.",
+    "It was *gone.*"
+   ],
+   "gap": 0.6,
+   "speed": 1.08
+  },
+  {
+   "say": "When the museum reopened, thousands of people showed up to stare at the empty wall.",
+   "caps": [
+    "When the museum",
+    "reopened, *thousands*",
+    "of people showed up",
+    "to stare at the",
+    "*empty wall.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "The painting stayed missing for about two years, until the thief tried to sell it to a dealer.",
+   "caps": [
+    "It stayed missing",
+    "for about *2 years,*",
+    "until the thief",
+    "tried to *sell it*",
+    "to a dealer."
+   ],
+   "gap": 0.65
+  },
+  {
+   "say": "Your regulars can vanish like that. You figure they're busy, and walk right past the gap.",
+   "caps": [
+    "Your regulars can",
+    "*vanish* like that.",
+    "You figure",
+    "they're *busy,*",
+    "and walk past the gap."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

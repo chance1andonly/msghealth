@@ -1,0 +1,100 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "Domino's once offered a lifetime of pizza for one tattoo.",
+   "caps": [
+    "*Domino's* once offered",
+    "a *lifetime of pizza*",
+    "for *one tattoo.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.12
+  },
+  {
+   "say": "In Russia in 2018, you inked their logo somewhere people could see it, and posted a photo.",
+   "caps": [
+    "In *Russia* in *2018,*",
+    "you inked their logo",
+    "somewhere people",
+    "could *see it,*",
+    "and posted a photo."
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "The prize was a hundred free pizzas a year, for a hundred fucking years.",
+   "caps": [
+    "The prize was",
+    "*100 free pizzas*",
+    "a year,",
+    "for *100 fucking years.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "The deal was supposed to run for two whole months.",
+   "caps": [
+    "The deal was",
+    "supposed to run for",
+    "*2 whole months.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "But people actually did it, and the tattoos kept rolling in.",
+   "caps": [
+    "But people",
+    "*actually did it,*",
+    "and the tattoos",
+    "*kept rolling in.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Within five days, Domino's slammed it shut, and capped it at about three hundred fifty people.",
+   "caps": [
+    "Within *5 days,*",
+    "Domino's",
+    "*slammed it shut*",
+    "and capped it at",
+    "about *350 people.*"
+   ],
+   "gap": 0.65
+  },
+  {
+   "say": "Your clients never got your name tattooed on them. They can quit any week, without a word.",
+   "caps": [
+    "Your clients never",
+    "got your name",
+    "*tattooed* on them.",
+    "They can *quit* any week",
+    "without a word."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

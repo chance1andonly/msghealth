@@ -1,0 +1,98 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "People once dumped two hundred thirty three thousand friends for free burgers.",
+   "caps": [
+    "People once dumped",
+    "*233,000 friends*",
+    "for *free burgers.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.15
+  },
+  {
+   "say": "In 2009, Burger King had a deal. Unfriend ten people, get one free Whopper.",
+   "caps": [
+    "In *2009,*",
+    "Burger King had a deal.",
+    "*Unfriend 10* people,",
+    "get *1 free Whopper.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "So more than eighty two thousand people went down their friend list and picked lunch.",
+   "caps": [
+    "So more than",
+    "*82,000 people*",
+    "went down",
+    "their friend list",
+    "and *picked lunch.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "That made each friend worth one tenth of a damn burger.",
+   "caps": [
+    "That made each friend",
+    "worth *one tenth*",
+    "of a *damn burger.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "And the app actually told people they got dumped.",
+   "caps": [
+    "And the app",
+    "actually *told people*",
+    "they *got dumped.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Facebook stepped in, because over there, dropping somebody is supposed to be silent.",
+   "caps": [
+    "*Facebook stepped in,*",
+    "because over there,",
+    "dropping somebody",
+    "is supposed to be",
+    "*silent.*"
+   ],
+   "gap": 0.65
+  },
+  {
+   "say": "Your clients drop you that quiet way too. No notice, just an empty chair.",
+   "caps": [
+    "Your clients drop you",
+    "that *quiet way* too.",
+    "*No notice,*",
+    "just an *empty chair.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
