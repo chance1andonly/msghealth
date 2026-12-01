@@ -182,6 +182,6 @@ SC.push([END, 999, (t) => finale(t, END)]);
 if (!R.nosfx) R.scenes.forEach((c, i) => { if (c.type === 'chat') c.msgs.forEach((m) => cue(VO_AT[i] + m.at, 'notification', 0.22)); });
 if (!R.nosfx) R.scenes.forEach((c, i) => (c.sfx || []).forEach(([k, kind, gain, d = 0]) => cue(ch(i, k) + 0.05 + d, kind, gain)));
 // Drive SFX defaults (quiet): soft whoosh on each cut, thud on stat/versus reveals, hit on the opener, cash on the end card
-if (!R.nosfx) R.scenes.forEach((c, i) => { if (i) cue(VO_AT[i] - 0.08, 'dwhooshsoft', 0.3); if (c.type === 'stat') cue(VO_AT[i] + 0.05, 'dimpact', 0.3); if (c.type === 'versus') cue(VO_AT[i] + 0.1, 'dthud', 0.3); if (c.type === 'tier') cue(VO_AT[i] + 0.12, c.row === 'S' ? 'dhit' : 'dthud', 0.3); });
+if (!R.nosfx) R.scenes.forEach((c, i) => { if (i && !c.noWhoosh) cue(VO_AT[i] - 0.08, 'dwhooshsoft', 0.3); if (c.type === 'stat') cue(VO_AT[i] + 0.05, 'dimpact', 0.3); if (c.type === 'versus') cue(VO_AT[i] + 0.1, 'dthud', 0.3); if (c.type === 'tier') cue(VO_AT[i] + 0.12, c.row === 'S' ? 'dhit' : 'dthud', 0.3); });
 if (!R.nosfx) { cue(0.12, 'dimpact2', 0.3); cue(END + 0.35, 'dcash', 0.25); cue(END + 1.25, 'tap', 0.3); }
 boot({ duration: DURATION, scenes: SC, brandAt: END, hideCaption: (t) => t >= END, preload: async () => { window.IMG = {}; await Promise.all(Object.entries(R.imgs || {}).map(([k, src]) => new Promise((res) => { const im = new Image(); im.onload = () => { if (k === 'squire') im.zoom = 0.55; if (k === 'imsg') im.zoom = 0.88; window.IMG[k] = im; res(); }; im.onerror = res; im.src = src; }))); } }, R.name);

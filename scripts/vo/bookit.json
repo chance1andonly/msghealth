@@ -6,54 +6,96 @@
   {
    "say": "In 1984, Pizza Hut started paying kids in pizza to read.",
    "caps": [
-    "In 1984, Pizza Hut started",
-    "paying kids *in pizza* to read."
+    "In *1984,*",
+    "Pizza Hut started",
+    "paying kids",
+    "*in pizza* to read."
    ],
-   "gap": 0.5,
+   "gap": 0.45,
+   "speed": 1.12
+  },
+  {
+   "say": "The company president's own son had struggled with reading.",
+   "caps": [
+    "The company",
+    "*president's* own son",
+    "had *struggled*",
+    "with reading."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "So kids got a goal every month, and hitting it got them a free personal pan pizza.",
+   "caps": [
+    "So kids got",
+    "a goal *every month,*",
+    "and hitting it",
+    "got them a *free*",
+    "*personal pan pizza.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "You even got a button, and wore it like a damn Olympic medal.",
+   "caps": [
+    "You even got",
+    "a *button,*",
+    "and wore it",
+    "like a damn *Olympic medal.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Then a new month showed up, with a new goal, and a reason to go back.",
+   "caps": [
+    "Then a new month",
+    "showed up,",
+    "with a *new goal,*",
+    "and a reason",
+    "to *go back.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Millions of kids joined, and plenty of grown adults still talk about it.",
+   "caps": [
+    "*Millions* of kids",
+    "joined, and plenty",
+    "of grown adults",
+    "still *talk about it.*"
+   ],
+   "gap": 0.65,
    "speed": 1.08
   },
   {
-   "say": "Hit your teacher's reading goal, and you got a free personal pan pizza.",
+   "say": "Your regulars need a reason too, and one quick text can be it.",
    "caps": [
-    "Hit the teacher's *reading goal,*",
-    "get a *free personal pizza.*"
+    "Your regulars",
+    "need a *reason* too,",
+    "and one *quick text*",
+    "can be it."
    ],
    "gap": 0.4
   },
   {
-   "say": "And the goals reset every month, up to six a year.",
+   "say": "Message Health tracks each client's usual rhythm, and shows you who's overdue.",
    "caps": [
-    "The goals *reset every month,*",
-    "up to *six a year.*"
+    "*MsgHealth*",
+    "tracks each client's",
+    "usual rhythm,",
+    "and shows you",
+    "who's *overdue.*"
    ],
-   "gap": 0.5,
-   "speed": 1.1
+   "gap": 0.35
   },
   {
-   "say": "Pizza Hut says about sixty million kids joined over thirty years. A reason to come back, every month.",
+   "say": "Comment KEEP to get a full retention audit.",
    "caps": [
-    "Pizza Hut says *60 million kids*",
-    "joined over 30 years. *Every month,*",
-    "a reason to come back."
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
    ],
-   "gap": 0.6,
-   "speed": 1.05
-  },
-  {
-   "say": "Been a minute. Chair's open Thursday.",
-   "caps": [
-    "Been a minute.",
-    "Chair's open *Thursday.*"
-   ],
-   "gap": 0.4
-  },
-  {
-   "say": "Comment KEEP and we'll show you who's gone quiet.",
-   "caps": [
-    "Comment *KEEP* and we'll show",
-    "you who's *gone quiet.*"
-   ],
-   "gap": 0.3
+   "gap": 0.5
   }
  ]
 }

@@ -83,6 +83,14 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-11-30 (20:08 ET posting run, stats 01:11Z on 12-01)
+- 111 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794). NEW #4: 82 gorillas 783 views, then 79 Schlitz 740. No strategy change. Optimizer moved to 9 a day (slots 8, 10, 11, 13, 14, 16, 17, 19, 20); the posting task text still says 5.
+- Queue held only 73 (from 12-04) with the 20:00 slot due, so held 35 Book It was rebuilt as 99: new script, illustrated scenes, one swear. Do not rebuild 35 again.
+- Facts, 99: Mental Floss, CSMonitor, The Takeout, Food Republic (1984, president Arthur Gunther's son struggled with reading, monthly goal, free personal pan pizza, buttons). Participant totals differ (60 million, 14 million), so voiced "millions".
+- hist.js: a scene can set noWhoosh: true to drop the cut whoosh in front of its line.
+- Supply: SHORT. After 99 only 73 (from 12-04) is queued.
+- Voice and whisper files came from npm (kokoro-q8-shards, kokoro-js, @skillninja model parts), third-party repackages.
+
 ### 2026-11-30 (afternoon batch run, stats 19:24 UTC)
 - Found: 108 reels analyzed. Top 3 unchanged (1,710 / 1,292 / 794). NEW #4: 79 Schlitz flakes at 740 views (reach 623, 0 shares, posted 11-28 10:00), more than 5x the account median: the first black/white illustrated reel close to the older winners. 62 meux 313 (#5), 59 heater 170; 15th best 156. Follows and per-reel views below the top 15 are not in stats.json. Per day: 3 = median 129 (n=7), 5 = 93 (n=23), 6 = 123 (n=15), 7 = 123 (n=16), 8 = 111 (n=1). Best hours 23, 22, 10, 20, 13; worst 11, 17, 16. research.json 17:25 UTC: you median 123 over 22 reels, niche median 8,964; hashtag search still refused by Meta.
 - Changed: no format change. Replicating the Schlitz shape once (company + a shocking number of things gone wrong in the first line): 97. No holiday in the next 10 days lacks a reel (73 Hanukkah queued, not before 12-04). "Holiday cut rush" (Dec 14-24) enters the 10-day window on 12-04, so build it from then; Christmas needs 2 about 12-16 to 12-18.

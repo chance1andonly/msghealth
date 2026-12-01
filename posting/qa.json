@@ -586,5 +586,11 @@
     "sha1": "8cf4bfe8da0751d5267b20a9818079f663c63f59",
     "checked_at": "2026-11-30T23:14:05.585Z",
     "note": "validated 2026-11-30 18:14 ET (stats 23:12Z, 110 reels): pronunciation OK, whisper-small on all 10 clips heard every line as scripted; final mix matches except line 2 'began to choke' heard as 'a choke' (reduced 'to', voice clip itself reads correctly; qa.py no flags); frames OK, 2 frames per spoken line plus start and end viewed, captions fit, flicker.py no A-B-A; analytics (judgment): famous company plus refused 30 million dollars in a 3.3s hook, company-plus-number shape like #4 Schlitz (740 views) vs account median about 123; missed-signal topic differs from 98 reaching-out and 97 win-back; only eligible reel (73 waits for 12-04)"
+  },
+  "99-book-it-pizza.mp4": {
+    "approved": true,
+    "sha1": "6662507a02bb1c6f6a0c760e18cf50e53d3fd17e",
+    "checked_at": "2026-12-01T01:28:36.326Z",
+    "note": "validated 2026-11-30 20:25 ET (stats 01:11Z on 12-01, 111 reels): pronunciation OK, whisper-small on all 9 clips heard every line as scripted (line 6 'too' written 'to', same sound); final mix matches, one full-file pass dropped 'Message' at its 30s window edge but five windowed passes hear 'Message Health'; frames OK, 1/sec contact sheet plus 2 stills per line reviewed, captions fit, flicker.py no A-B-A; analytics (judgment): dated odd true scene with kids and a known brand in an 11-word 4.0s hook, same shape as new #4 gorilla stamps (783 views) and pizza like #1 (1,710) vs account median about 139; 35s black/white story; loyalty topic unlike last two posts (missed signal, reaching out); one swear mid-story. Facts: Mental Floss, CSMonitor, The Takeout, Food Republic."
   }
 }
