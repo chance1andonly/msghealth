@@ -1,0 +1,112 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "In 2007, fans shipped CBS nearly twenty tons of peanuts.",
+   "caps": [
+    "In *2007,*",
+    "fans shipped CBS",
+    "nearly *20 tons*",
+    "of *peanuts.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.12
+  },
+  {
+   "say": "CBS had just canceled their show, Jericho, after about two million viewers drifted off.",
+   "caps": [
+    "CBS had just canceled",
+    "their show, *Jericho,*",
+    "after about",
+    "*2 million viewers*",
+    "drifted off."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "In the last episode, a hero answered a call to surrender with one word. Nuts.",
+   "caps": [
+    "In the last episode,",
+    "a hero answered",
+    "a call to *surrender*",
+    "with one word.",
+    "*Nuts.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "So the fans took that literally, and the damn peanuts just kept coming.",
+   "caps": [
+    "So the fans",
+    "took that *literally,*",
+    "and the damn peanuts",
+    "just *kept coming.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "CBS folded, ordered seven more episodes, and wrote, please stop sending us nuts.",
+   "caps": [
+    "*CBS folded,*",
+    "ordered *seven more*",
+    "episodes, and wrote,",
+    "*please stop sending*",
+    "*us nuts.*"
+   ],
+   "gap": 0.65
+  },
+  {
+   "say": "And the show came back, but the ratings never did.",
+   "caps": [
+    "And the show",
+    "*came back,*",
+    "but the ratings",
+    "*never did.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "After those seven episodes, CBS killed it again.",
+   "caps": [
+    "After those",
+    "*seven episodes,*",
+    "CBS *killed it* again."
+   ],
+   "gap": 0.65,
+   "speed": 1.08
+  },
+  {
+   "say": "Your clients won't mail you peanuts when they drift. Most of them just go quiet.",
+   "caps": [
+    "Your clients won't",
+    "mail you *peanuts*",
+    "when they drift.",
+    "Most of them",
+    "just *go quiet.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "In 2008, a Starbucks barista gave a regular her kidney.",
+   "caps": [
+    "In *2008,*",
+    "a Starbucks barista",
+    "gave a regular",
+    "*her kidney.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.12
+  },
+  {
+   "say": "Her name is Sandie Andersen, and this woman had come in for coffee for three years.",
+   "caps": [
+    "Her name is",
+    "*Sandie Andersen,*",
+    "and this woman",
+    "had come in for coffee",
+    "for *three years.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Then it came out that the woman's kidneys were failing, and her husband and son didn't match.",
+   "caps": [
+    "Then it came out",
+    "the woman's *kidneys*",
+    "were *failing,*",
+    "and her husband and son",
+    "*didn't match.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "To Sandie, this was a customer. She went and got her damn blood tested anyway.",
+   "caps": [
+    "To Sandie, this was",
+    "*a customer.*",
+    "She went and got",
+    "her damn *blood tested*",
+    "anyway."
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "And she was a match.",
+   "caps": [
+    "And she was",
+    "*a match.*"
+   ],
+   "gap": 0.6,
+   "speed": 1.05
+  },
+  {
+   "say": "That March, surgeons moved Sandie's kidney into her customer, and it worked.",
+   "caps": [
+    "That *March,*",
+    "surgeons moved",
+    "Sandie's kidney",
+    "into her customer,",
+    "and *it worked.*"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "All that, because she knew the person on the other side of the counter.",
+   "caps": [
+    "All that, because",
+    "she *knew* the person",
+    "across the *counter.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "You know your regulars too, until one quits showing up and you're too busy to notice.",
+   "caps": [
+    "You know your",
+    "*regulars* too,",
+    "until one quits",
+    "showing up and you're",
+    "too busy to *notice.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health tracks each client's usual rhythm, and shows you who's overdue.",
+   "caps": [
+    "*MsgHealth*",
+    "tracks each client's",
+    "usual rhythm,",
+    "and shows you",
+    "who's *overdue.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "Tropicana changed one picture, and sales crashed twenty percent.",
+   "caps": [
+    "Tropicana changed",
+    "*one picture,*",
+    "and sales crashed",
+    "*20 percent.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.1
+  },
+  {
+   "say": "In 2009, they yanked the orange with a straw in it, and put a glass of juice there.",
+   "caps": [
+    "In *2009,*",
+    "they yanked the",
+    "*orange with a straw,*",
+    "and put a",
+    "*glass of juice* there."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "The new look reportedly cost thirty five million dollars.",
+   "caps": [
+    "The new look",
+    "reportedly cost",
+    "*35 million dollars.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "Then shoppers saw it, and said their juice looked like a cheap store brand.",
+   "caps": [
+    "Then shoppers saw it,",
+    "and said their juice",
+    "looked like a",
+    "*cheap store brand.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Some complained. Others didn't say a damn word, they just grabbed another carton.",
+   "caps": [
+    "Some *complained.*",
+    "Others didn't say",
+    "a damn word,",
+    "they just grabbed",
+    "*another carton.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "And Minute Maid and Florida's Natural happily took the money.",
+   "caps": [
+    "And *Minute Maid*",
+    "and *Florida's Natural*",
+    "happily took",
+    "the money."
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "In under two months, Tropicana surrendered and brought the orange back.",
+   "caps": [
+    "In *under two months,*",
+    "Tropicana surrendered",
+    "and brought",
+    "the *orange back.*"
+   ],
+   "gap": 0.65,
+   "speed": 1.08
+  },
+  {
+   "say": "Your clients can leave that quietly too. No complaint, just another barber's chair.",
+   "caps": [
+    "Your clients can",
+    "leave that *quietly* too.",
+    "No complaint,",
+    "just *another chair.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
