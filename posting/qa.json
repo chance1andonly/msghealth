@@ -638,7 +638,7 @@
   "107-domino-tattoo.mp4": {
     "approved": true,
     "sha1": "ac4dc56499d9bd8ed7bd6476b8fe760038875ad6",
-    "checked_at": "2026-12-01T19:47:45.885Z",
-    "note": "validated 2026-12-01 14:55 ET: pronunciation OK (whisper small on clips and final mix match the script, 'Message health' heard, years and numbers right, no QA flags); frames OK (contact sheet checked, nothing cropped, caption band clear, flicker none except one deliberate camera flash, chunks 24 chars or fewer, no real logo drawn); analytics: absurd offer + shocking number in the first line like 82 gorillas (783) and 79 Schlitz (740), 10-word hook in 3.1s, true story (Domino's Russia Aug 31 2018; Fortune, Euronews, Moscow Times, Marketing Dive; low figures: within 5 days, about 350), one swear (fucking) not in the hook; moral: nothing holds a customer to you, a regular can quit any week without a word; pivot: your clients never tattooed your name on themselves, Message Health flags who is overdue; grip: 100 free pizzas a year for 100 years for one tattoo"
+    "checked_at": "2026-12-02T00:09:32.518Z",
+    "note": "validated 2026-12-01 19:15 ET after 18:14 ET stats refresh: pronunciation OK (file sha1 unchanged since the whisper check on clips and final mix, no QA flags); frames OK (fresh contact sheet: subject centered, caption band clear, readable, no broken shot); analytics: absurd offer + shocking number first line like 82 gorillas (783) and 79 Schlitz (740), 10-word hook in 3.1s, 38s, true story; different topic from last post Mona Lisa/Whopper; caption follows playbook"
   }
 }
