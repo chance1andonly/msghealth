@@ -981,5 +981,15 @@
     "trial": null,
     "per_day": 9,
     "posted_at": "2026-12-03T16:22:22.547Z"
+  },
+  {
+    "date": "2026-12-03",
+    "slot": 13,
+    "hour": 13,
+    "file": "113-chickfila-snow.mp4",
+    "media_id": "17920940622265567",
+    "trial": null,
+    "per_day": 10,
+    "posted_at": "2026-12-03T18:24:38.728Z"
   }
 ]
