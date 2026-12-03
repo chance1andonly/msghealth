@@ -154,7 +154,7 @@ async function post(force) {
     if (!trial || !/trial/i.test(e.message + JSON.stringify(e.data || {}))) throw e;
     say('Instagram refused the trial setting, posting as a normal reel:', e.message); trial = null; id = await publish(uid, file, caption, null);
   }
-  fs.mkdirSync(POSTED, { recursive: true }); fs.renameSync(file, path.join(POSTED, next)); if (fs.existsSync(capFile)) fs.renameSync(capFile, path.join(POSTED, path.basename(capFile)));
+  fs.mkdirSync(POSTED, { recursive: true }); fs.renameSync(file, path.join(POSTED, next)); if (fs.existsSync(capFile)) fs.renameSync(capFile, path.join(POSTED, path.basename(capFile))); { const mf = file.replace(/\.mp4$/, '.meta.json'); if (fs.existsSync(mf)) fs.copyFileSync(mf, path.join(POSTED, path.basename(mf))); }
   log.push({ date: now.date, slot: due ?? null, hour: now.hour, file: next, media_id: id, trial, per_day: sch.per_day || slots.length, posted_at: new Date().toISOString() }); writeJson(LOG, log);
   say('published, media id', id);
 }
@@ -166,10 +166,14 @@ async function optimize() {
   const reels = media.filter((m) => m.media_product_type === 'REELS' && Date.now() - Date.parse(m.timestamp) > 2 * 864e5); // ignore reels under 2 days old
   const rows = []; let insErr = '', insOk = 0;
   for (const m of reels) {
-    const ins = await api('GET', `/${m.id}/insights`, { metric: 'views,reach,saved,shares' }).catch((e) => { insErr ||= e.message; return null; });
+    const FULL = 'views,reach,saved,shares,likes,comments,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time';
+    const ins = await api('GET', `/${m.id}/insights`, { metric: FULL }).catch(() => api('GET', `/${m.id}/insights`, { metric: 'views,reach,saved,shares' })).catch((e) => { insErr ||= e.message; return null; });
     const v = ins ? Object.fromEntries(ins.data.map((d) => [d.name, d.values?.[0]?.value ?? d.total_value?.value ?? 0])) : {};
     if (ins) insOk++;
-    rows.push({ id: m.id, permalink: m.permalink, hour: hourIn(m.timestamp, tz), posted: m.timestamp, views: v.views ?? null, reach: v.reach ?? null, saved: v.saved ?? null, shares: v.shares ?? null, likes: m.like_count || 0, comments: m.comments_count || 0, caption: (m.caption || '').slice(0, 80) });
+    const entry = log.find((l) => l.media_id === m.id), base = entry ? entry.file.replace(/\.mp4$/, '') : '', meta = readJson(path.join(POSTED, base + '.meta.json'), {}), mp = path.join(POSTED, base + '.mp4');
+    let dur = null; try { dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp]).toString().trim() || null; } catch {}
+    const avgWatch = v.ig_reels_avg_watch_time != null ? v.ig_reels_avg_watch_time / 1000 : null;
+    rows.push({ id: m.id, file: base, tags: meta.tags || {}, dur, avg_watch_s: avgWatch, retention: avgWatch && dur ? +(avgWatch / dur).toFixed(3) : null, share_rate: v.reach ? +((v.shares || 0) / v.reach).toFixed(4) : null, save_rate: v.reach ? +((v.saved || 0) / v.reach).toFixed(4) : null, interactions: v.total_interactions ?? null, permalink: m.permalink, hour: hourIn(m.timestamp, tz), posted: m.timestamp, views: v.views ?? null, reach: v.reach ?? null, saved: v.saved ?? null, shares: v.shares ?? null, likes: m.like_count || 0, comments: m.comments_count || 0, caption: (m.caption || '').slice(0, 80) });
   }
   // Score = views when Instagram shares insights with this token, otherwise likes + 2 x comments (always available).
   const metric = insOk ? 'views' : 'engagement';
@@ -200,7 +204,14 @@ async function optimize() {
   const pick = []; for (const r of ranked) if (pick.length < n && r.reels >= 4 && r.median_score > overall && r.hour >= 7 && r.hour <= 21 && pick.every((h) => Math.abs(h - r.hour) >= gap)) pick.push(r.hour);
   for (const h of defaults) if (pick.length < n && !pick.includes(h) && pick.every((p) => Math.abs(p - h) >= 1)) pick.push(h);
   const slots = pick.sort((a, b) => a - b);
-  writeJson(STATS, { updated: new Date().toISOString(), timezone: tz, metric, reels_analyzed: rows.length, by_hour: ranked, per_day_scores: Object.fromEntries(Object.entries(groups).map(([d, v]) => [d, { reels: v.length, median_score: med(v) }])), per_day_decision: why, top_reels: rows.slice().sort((a, b) => b.score - a.score).slice(0, 15) });
+  // Group by experiment tags (hook_type, family, voice, format, length bucket) so the builder can see which choices win. Needs >= 3 reels per value.
+  const bucket = (r) => (r.dur == null ? null : r.dur < 30 ? 'under30' : r.dur < 45 ? '30-45' : r.dur < 60 ? '45-60' : 'over60');
+  const tagVals = { hook_type: (r) => r.tags.hook_type, family: (r) => r.tags.family, voice: (r) => r.tags.voice, format: (r) => r.tags.format, length: bucket, experiment: (r) => r.tags.experiment };
+  const by_tag = {}; for (const [k, f] of Object.entries(tagVals)) { const g = {}; rows.forEach((r) => { const v = f(r); if (v) (g[v] ||= []).push(r); }); by_tag[k] = Object.entries(g).map(([v, a]) => ({ value: v, reels: a.length, median_views: med(a.map((x) => x.views || 0)), median_share_rate: med(a.map((x) => x.share_rate || 0)), median_retention: med(a.map((x) => x.retention || 0)) })).sort((x, y) => y.median_views - x.median_views); }
+  const leaders = { by_shares: rows.slice().sort((a, b) => (b.share_rate || 0) - (a.share_rate || 0)).slice(0, 10).map((r) => ({ file: r.file, share_rate: r.share_rate, views: r.views })), by_retention: rows.filter((r) => r.retention).sort((a, b) => b.retention - a.retention).slice(0, 10).map((r) => ({ file: r.file, retention: r.retention, avg_watch_s: r.avg_watch_s, views: r.views })), by_saves: rows.slice().sort((a, b) => (b.save_rate || 0) - (a.save_rate || 0)).slice(0, 5).map((r) => ({ file: r.file, save_rate: r.save_rate, views: r.views })) };
+  // Account level: followers and profile visits per day over the last 30 days, so growth can be tied to posting days.
+  let account = null; try { const since = Math.floor(Date.now() / 1000) - 28 * 86400; const a = await api('GET', `/${uid}/insights`, { metric: 'reach,profile_views,follows_and_unfollows', period: 'day', metric_type: 'total_value', since: String(since) }); account = Object.fromEntries((a.data || []).map((d) => [d.name, d.total_value?.value ?? null])); } catch (e) { account = { error: String(e.message).slice(0, 120) }; }
+  writeJson(STATS, { by_tag, leaders, account_28d: account, updated: new Date().toISOString(), timezone: tz, metric, reels_analyzed: rows.length, by_hour: ranked, per_day_scores: Object.fromEntries(Object.entries(groups).map(([d, v]) => [d, { reels: v.length, median_score: med(v) }])), per_day_decision: why, top_reels: rows.slice().sort((a, b) => b.score - a.score).slice(0, 15) });
   say(`best hours by ${metric}: ${ranked.slice(0, 5).map((r) => `${r.hour}:00 (${r.median_score}, ${r.reels} reels)`).join(', ') || 'not enough data yet'}`);
   if (DRY) return say('DRY_RUN: would set per_day', perDay, 'slots', slots);
   writeJson(SCHEDULE, { ...sch, timezone: tz, per_day: perDay, slots, slots_updated: new Date().toISOString(), basis: ranked.length ? `median ${metric} of your own reels by posting hour` : 'defaults spread over the day (not enough data yet)' });

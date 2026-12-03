@@ -340,3 +340,7 @@ src/hist.js scene type 'tier' (F-S board; c.img logo key, c.more reasons only). 
 - Christmas candidates for the 12-16 to 12-18 builds (checked 12-03, not used): (a) Christmas 1999, Microsoft missed the $35 passport.com fee, Hotmail disrupted, Linux programmer Michael Chaney paid it (CNET via LinuxToday, Wide Open News, Bloomingpedia); the $500 refund check and 52 million user figure are single-source. (b) Phillip Kunz's Christmas cards to strangers: sources conflict (SciAm: 578 cards, 117 replies, study published 1976; Dayton Daily News: 1974, 600 names, over 200 replies, 15 years), so say "more than a hundred wrote back" and leave the 15 years out unless a second source is found.
 - Process: model files from npm again (kokoro-q8-shards, kokoro-js voices, @skillninja whisper parts; checksums matched the published ones; third-party repackages). Line starting "So" can be heard as "though" after the whoosh: use "And".
 
+
+
+## GROWTH ENGINE
+Read posting/GROWTH.md before building or choosing any reel: win metrics (share_rate, retention), required tags in meta.json, crazier first-3-second hooks, explore/exploit mix, one-variable experiments, kill/scale rules.
