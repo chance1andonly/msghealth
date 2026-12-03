@@ -1,8 +1,102 @@
 {
-  "updated": "2026-12-03T19:24:51.436Z",
+  "by_tag": {
+    "hook_type": [],
+    "family": [],
+    "voice": [],
+    "format": [],
+    "length": [],
+    "experiment": []
+  },
+  "leaders": {
+    "by_shares": [
+      {
+        "file": "",
+        "share_rate": 0.0696,
+        "views": 158
+      },
+      {
+        "file": "",
+        "share_rate": 0.0017,
+        "views": 1292
+      },
+      {
+        "file": "",
+        "share_rate": 0.0007,
+        "views": 1710
+      },
+      {
+        "file": "104-szechuan-sauce",
+        "share_rate": 0,
+        "views": 127
+      },
+      {
+        "file": "103-lego-spill",
+        "share_rate": 0,
+        "views": 116
+      },
+      {
+        "file": "101-tropicana-carton",
+        "share_rate": 0,
+        "views": 130
+      },
+      {
+        "file": "102-jericho-peanuts",
+        "share_rate": 0,
+        "views": 158
+      },
+      {
+        "file": "100-barista-kidney",
+        "share_rate": 0,
+        "views": 77
+      },
+      {
+        "file": "99-book-it-pizza",
+        "share_rate": 0,
+        "views": 153
+      },
+      {
+        "file": "96-friendster-no",
+        "share_rate": 0,
+        "views": 145
+      }
+    ],
+    "by_retention": [],
+    "by_saves": [
+      {
+        "file": "",
+        "save_rate": 0.0261,
+        "views": 158
+      },
+      {
+        "file": "",
+        "save_rate": 0.0238,
+        "views": 63
+      },
+      {
+        "file": "",
+        "save_rate": 0.0171,
+        "views": 134
+      },
+      {
+        "file": "",
+        "save_rate": 0.0153,
+        "views": 159
+      },
+      {
+        "file": "",
+        "save_rate": 0.0137,
+        "views": 98
+      }
+    ]
+  },
+  "account_28d": {
+    "reach": 12858,
+    "profile_views": 27
+  },
+  "updated": "2026-12-03T20:08:49.601Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 132,
+  "reels_analyzed": 133,
   "by_hour": [
     {
       "hour": 23,
@@ -61,7 +155,7 @@
     },
     {
       "hour": 14,
-      "reels": 7,
+      "reels": 8,
       "median_score": 111
     },
     {
@@ -97,14 +191,22 @@
       "median_score": 141
     },
     "9": {
-      "reels": 5,
-      "median_score": 130
+      "reels": 6,
+      "median_score": 127
     }
   },
   "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 0)",
   "top_reels": [
     {
       "id": "17912640258490606",
+      "file": "",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 16.955,
+      "retention": null,
+      "share_rate": 0.0007,
+      "save_rate": 0.0021,
+      "interactions": 30,
       "permalink": "https://www.instagram.com/reel/De3UzsMRrlY/",
       "hour": 0,
       "posted": "2026-10-24T04:58:01+0000",
@@ -119,6 +221,14 @@
     },
     {
       "id": "17868924792676158",
+      "file": "",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 11.212,
+      "retention": null,
+      "share_rate": 0.0017,
+      "save_rate": 0.0025,
+      "interactions": 25,
       "permalink": "https://www.instagram.com/reel/DfyeOZgRy2Z/",
       "hour": 23,
       "posted": "2026-11-16T04:17:13+0000",
@@ -133,6 +243,14 @@
     },
     {
       "id": "18081932513384598",
+      "file": "",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 10.828,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 9,
       "permalink": "https://www.instagram.com/reel/Dfe2YIyRjL_/",
       "hour": 8,
       "posted": "2026-11-08T13:21:16+0000",
@@ -147,6 +265,14 @@
     },
     {
       "id": "18128770753686751",
+      "file": "82-gorilla-stamps",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 14.359,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0.0014,
+      "interactions": 10,
       "permalink": "https://www.instagram.com/reel/DgTba7BTx6v/",
       "hour": 18,
       "posted": "2026-11-28T23:24:54+0000",
@@ -161,6 +287,14 @@
     },
     {
       "id": "18225574483345338",
+      "file": "79-schlitz-flakes",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 18.597,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 8,
       "permalink": "https://www.instagram.com/reel/DgSkIP5ATbG/",
       "hour": 10,
       "posted": "2026-11-28T15:22:04+0000",
@@ -175,6 +309,14 @@
     },
     {
       "id": "18066957329795339",
+      "file": "",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 11.433,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 6,
       "permalink": "https://www.instagram.com/reel/DgN2AiQh9za/",
       "hour": 14,
       "posted": "2026-11-26T19:21:46+0000",
@@ -189,6 +331,14 @@
     },
     {
       "id": "18419193517084848",
+      "file": "",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 72.345,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 3,
       "permalink": "https://www.instagram.com/reel/Dfe2sN5xUuM/",
       "hour": 8,
       "posted": "2026-11-08T13:23:24+0000",
@@ -203,6 +353,14 @@
     },
     {
       "id": "18117558605588351",
+      "file": "",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 7.462,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0.006,
+      "interactions": 2,
       "permalink": "https://www.instagram.com/reel/DfydD39x5YU/",
       "hour": 23,
       "posted": "2026-11-16T04:05:30+0000",
@@ -217,6 +375,14 @@
     },
     {
       "id": "18130034861511032",
+      "file": "",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 6.685,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 0,
       "permalink": "https://www.instagram.com/reel/Dfu4BfTN-Di/",
       "hour": 13,
       "posted": "2026-11-14T18:42:50+0000",
@@ -231,6 +397,14 @@
     },
     {
       "id": "18117566174174348",
+      "file": "97-bean-boots-90",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 13.21,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 1,
       "permalink": "https://www.instagram.com/reel/DgYPmo8SpdA/",
       "hour": 15,
       "posted": "2026-11-30T20:17:50+0000",
@@ -245,6 +419,14 @@
     },
     {
       "id": "18086551316710699",
+      "file": "85-pizza-regular",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 8.687,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 1,
       "permalink": "https://www.instagram.com/reel/DgU6yHHvx7N/",
       "hour": 8,
       "posted": "2026-11-29T13:18:38+0000",
@@ -259,6 +441,14 @@
     },
     {
       "id": "18224183008357334",
+      "file": "04-gaps",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 8.254,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 2,
       "permalink": "https://www.instagram.com/reel/Df2AWYBEgdd/",
       "hour": 8,
       "posted": "2026-11-17T13:10:18+0000",
@@ -273,6 +463,14 @@
     },
     {
       "id": "18118227647062066",
+      "file": "",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 10.812,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 3,
       "permalink": "https://www.instagram.com/reel/DfYrPTlxPbs/",
       "hour": 22,
       "posted": "2026-11-06T03:47:47+0000",
@@ -287,6 +485,14 @@
     },
     {
       "id": "18135472621787809",
+      "file": "59-heater-sign",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 23.192,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 0,
       "permalink": "https://www.instagram.com/reel/DgQb25Txgbk/",
       "hour": 14,
       "posted": "2026-11-27T19:30:57+0000",
@@ -301,6 +507,14 @@
     },
     {
       "id": "18380705221245966",
+      "file": "93-oldest-man",
+      "tags": {},
+      "dur": null,
+      "avg_watch_s": 15.189,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 1,
       "permalink": "https://www.instagram.com/reel/DgXtoYjAbXp/",
       "hour": 10,
       "posted": "2026-11-30T15:21:05+0000",
