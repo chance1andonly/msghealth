@@ -662,8 +662,8 @@
   "111-snapple-lady.mp4": {
     "approved": true,
     "sha1": "5cfd37aa4ba6257b595f588f3e2adbe2bcf2f62c",
-    "checked_at": "2026-12-03T07:49:50.501Z",
-    "note": "validated 2026-12-03: pronunciation OK (ASR on final audio: 1994, 1.7 billion, 27 months, 300 million right, Message Health heard, no flags; opening 'A' not transcribed); frames OK (contact sheet, flicker.py no A-B-A); analytics (judgment): company + odd money number first line like Schlitz (740). moral: when the people who answer the regulars are shut off, the loyalty goes with them; pivot: when a regular texts you, don't leave him sitting there; grip: about 1.6 million dollars a day, 27 months. Family: silent churn."
+    "checked_at": "2026-12-03T14:21:38.931Z",
+    "note": "validated 2026-12-03 09:21 ET: pronunciation OK (file unchanged since 07:49Z ASR pass, same sha1; ASR model host blocked this run, not re-transcribed); frames OK (one per spoken line); analytics (judgment, stats 14:19Z): company + odd money number first line, closest to Schlitz (740) and gorillas (783) among black/white stories"
   },
   "112-sriracha-farm.mp4": {
     "approved": true,
