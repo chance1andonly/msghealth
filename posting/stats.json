@@ -7,10 +7,10 @@
     "length": [
       {
         "value": "30-45",
-        "reels": 37,
+        "reels": 39,
         "median_views": 132,
         "median_share_rate": 0,
-        "median_retention": 0.309
+        "median_retention": 0.31
       },
       {
         "value": "45-60",
@@ -47,6 +47,16 @@
         "views": 1710
       },
       {
+        "file": "105-whopper-friends",
+        "share_rate": 0,
+        "views": 139
+      },
+      {
+        "file": "106-mona-lisa-theft",
+        "share_rate": 0,
+        "views": 21
+      },
+      {
         "file": "104-szechuan-sauce",
         "share_rate": 0,
         "views": 127
@@ -70,16 +80,6 @@
         "file": "100-barista-kidney",
         "share_rate": 0,
         "views": 77
-      },
-      {
-        "file": "99-book-it-pizza",
-        "share_rate": 0,
-        "views": 153
-      },
-      {
-        "file": "96-friendster-no",
-        "share_rate": 0,
-        "views": 145
       }
     ],
     "by_retention": [
@@ -88,6 +88,12 @@
         "retention": 1.389,
         "avg_watch_s": 30.704,
         "views": 122
+      },
+      {
+        "file": "106-mona-lisa-theft",
+        "retention": 0.812,
+        "avg_watch_s": 34.41,
+        "views": 21
       },
       {
         "file": "61-formosus-dead-pope",
@@ -136,12 +142,6 @@
         "retention": 0.384,
         "avg_watch_s": 13.807,
         "views": 143
-      },
-      {
-        "file": "82-gorilla-stamps",
-        "retention": 0.375,
-        "avg_watch_s": 14.359,
-        "views": 783
       }
     ],
     "by_saves": [
@@ -173,13 +173,13 @@
     ]
   },
   "account_28d": {
-    "reach": 12895,
+    "reach": 12921,
     "profile_views": 27
   },
-  "updated": "2026-12-03T21:20:22.316Z",
+  "updated": "2026-12-03T23:16:31.627Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 133,
+  "reels_analyzed": 135,
   "by_hour": [
     {
       "hour": 23,
@@ -218,7 +218,7 @@
     },
     {
       "hour": 17,
-      "reels": 9,
+      "reels": 10,
       "median_score": 122
     },
     {
@@ -243,7 +243,7 @@
     },
     {
       "hour": 16,
-      "reels": 6,
+      "reels": 7,
       "median_score": 43
     },
     {
@@ -274,7 +274,7 @@
       "median_score": 141
     },
     "9": {
-      "reels": 6,
+      "reels": 8,
       "median_score": 127
     }
   },
