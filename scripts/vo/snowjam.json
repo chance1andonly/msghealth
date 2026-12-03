@@ -1,0 +1,94 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "One Chickfil A handed out hundreds of free sandwiches on a highway.",
+   "caps": [
+    "One *Chick-fil-A*",
+    "handed out *hundreds*",
+    "of *free sandwiches*",
+    "on a *highway.*"
+   ],
+   "gap": 0.4,
+   "show": "One Chick-fil-A handed out hundreds of free sandwiches on a highway."
+  },
+  {
+   "say": "In January 2014, snow trapped drivers outside Birmingham, some for almost seven hours.",
+   "caps": [
+    "In January *2014,*",
+    "snow trapped drivers",
+    "outside *Birmingham,*",
+    "some for almost",
+    "*seven hours.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "The owner down the road tried to send his crew home, and they stayed to help.",
+   "caps": [
+    "The owner there tried",
+    "to send his crew home,",
+    "and they",
+    "*stayed to help.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So they walked out to both sides of Highway 280 and fed anyone they could reach.",
+   "caps": [
+    "So they walked out",
+    "to both sides of",
+    "*Highway 280*",
+    "and fed *anyone*",
+    "they could reach."
+   ],
+   "gap": 0.45,
+   "show": "So they walked out to both sides of Highway 280 and fed anyone they could reach."
+  },
+  {
+   "say": "Damn, dinner showed up right there in the traffic jam.",
+   "caps": [
+    "*Damn,* dinner",
+    "showed up right there",
+    "in the *traffic jam.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "But your quiet regular won't flag you down. So text him first. Got a chair Thursday, want it?",
+   "caps": [
+    "But your quiet regular",
+    "won't *flag you down.*",
+    "So *text him first.*",
+    "*Got a chair Thursday,*",
+    "want it?"
+   ],
+   "gap": 0.4,
+   "speed": 1.12
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35,
+   "show": "MsgHealth flags who's overdue for their usual visit, so you can text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

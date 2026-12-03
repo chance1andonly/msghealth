@@ -83,6 +83,12 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-03 (13:08 ET posting run, stats 18:15 UTC)
+- No strategy change. schedule.json runs 9 slots; the posting task text still says 5. Queue held only 73 (from 12-04) with the 13:00 slot due, so held 39 Chick-fil-A snow was rebuilt as 113: new script, illustrated scenes, one swear, none in the hook. Do not rebuild 39 again.
+- Facts, 113: Washington Times and NBC News, Jan 2014 (hundreds of free sandwiches along the highway outside Birmingham). Highway 280, both sides of the road, nearly seven hours, owner trying to send staff home: Washington Times only.
+- Voice and speech-check files from npm again (same packages, published checksums matched). "Chickfil A" in say is heard right; "Chick fil A" came out "chick filler".
+- Supply: SHORT. After 113 only 73 is queued.
+
 ### 2026-12-02 (20:08 ET posting run, stats 00:14 UTC on 12-03)
 - Not refreshed: last post (108) was under an hour old. No strategy change.
 - Queue held only 73 (from 12-04) with the 20:00 slot due, so held 33 Harley was rebuilt as 109: new script, illustrated scenes, one swear, none in the hook. Do not rebuild 33 again. Facts as verified 2026-11-22.

@@ -670,5 +670,11 @@
     "sha1": "f2f2dc18845de7f292ec16bebdcb2d5b85e04a7c",
     "checked_at": "2026-12-03T16:17:08.299Z",
     "note": "validated 2026-12-03 11:18 ET: pronunciation OK (file unchanged since 07:49Z ASR pass, same sha1; ASR model host blocked this run, not re-transcribed); frames OK (one per spoken line, no A-B-A flicker); analytics (judgment, stats 16:15Z): known product + number first line like Schlitz (740) and gorillas (783), different topic from Stanley and Snapple"
+  },
+  "113-chickfila-snow.mp4": {
+    "approved": true,
+    "sha1": "9bedb809ea444da3c350656d573582ce9729f5e9",
+    "checked_at": "2026-12-03T18:19:58.873Z",
+    "note": "validated 2026-12-03 13:2x ET: pronunciation OK (whisper-small on clips and final mix), frames OK (contact sheet, flicker.py none), analytics: company + free-things number in line 1, the shape of the top black/white reels (gorillas 783, Schlitz 740); reaching-out-first family after Snapple (churn) and Sriracha (loyalty). moral: showing up unasked is remembered; pivot: text your quiet regular first; grip: hundreds of free sandwiches, almost seven hours. Facts: Washington Times, NBC News (Jan 2014)."
   }
 }
