@@ -155,6 +155,7 @@ async function post(force) {
     say('Instagram refused the trial setting, posting as a normal reel:', e.message); trial = null; id = await publish(uid, file, caption, null);
   }
   fs.mkdirSync(POSTED, { recursive: true }); fs.renameSync(file, path.join(POSTED, next)); if (fs.existsSync(capFile)) fs.renameSync(capFile, path.join(POSTED, path.basename(capFile))); { const mf = file.replace(/\.mp4$/, '.meta.json'); if (fs.existsSync(mf)) fs.copyFileSync(mf, path.join(POSTED, path.basename(mf))); }
+  { const dj = path.join(DIR, 'durations.json'), D = readJson(dj, {}); try { D[next.replace(/\.mp4$/, '')] = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path.join(POSTED, next)]).toString().trim(); writeJson(dj, D); } catch {} }
   log.push({ date: now.date, slot: due ?? null, hour: now.hour, file: next, media_id: id, trial, per_day: sch.per_day || slots.length, posted_at: new Date().toISOString() }); writeJson(LOG, log);
   say('published, media id', id);
 }
@@ -171,7 +172,7 @@ async function optimize() {
     const v = ins ? Object.fromEntries(ins.data.map((d) => [d.name, d.values?.[0]?.value ?? d.total_value?.value ?? 0])) : {};
     if (ins) insOk++;
     const entry = log.find((l) => l.media_id === m.id), base = entry ? entry.file.replace(/\.mp4$/, '') : '', meta = readJson(path.join(POSTED, base + '.meta.json'), {}), mp = path.join(POSTED, base + '.mp4');
-    let dur = null; try { dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp]).toString().trim() || null; } catch {}
+    const DUR = readJson(path.join(DIR, 'durations.json'), {}); let dur = DUR[base] ?? null; if (dur == null) try { dur = +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp]).toString().trim() || null; } catch {}
     const avgWatch = v.ig_reels_avg_watch_time != null ? v.ig_reels_avg_watch_time / 1000 : null;
     rows.push({ id: m.id, file: base, tags: meta.tags || {}, dur, avg_watch_s: avgWatch, retention: avgWatch && dur ? +(avgWatch / dur).toFixed(3) : null, share_rate: v.reach ? +((v.shares || 0) / v.reach).toFixed(4) : null, save_rate: v.reach ? +((v.saved || 0) / v.reach).toFixed(4) : null, interactions: v.total_interactions ?? null, permalink: m.permalink, hour: hourIn(m.timestamp, tz), posted: m.timestamp, views: v.views ?? null, reach: v.reach ?? null, saved: v.saved ?? null, shares: v.shares ?? null, likes: m.like_count || 0, comments: m.comments_count || 0, caption: (m.caption || '').slice(0, 80) });
   }
