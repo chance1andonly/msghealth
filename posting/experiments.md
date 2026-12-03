@@ -90,4 +90,7 @@ format | reel | views | sends/reach | likes/reach | follows | profile visits | v
 2026-12-03 night | F2 true-story older top 3 | 1,710 / 1,292 / 794 views | sends/reach 0.07% / 0.17% / 0% | follows n/a | unchanged, still ahead
 2026-12-03 night | F2-art 82 gorillas 783, 79 Schlitz 740, 62 meux 313; 97 boots 175, 85 pizza 175 | views-only | sends 0 | follows n/a | keep replicating object/company + odd number first line
 2026-12-03 night | F2-art 110 Stanley fire, 111 Snapple lady, 112 Sriracha farm queued | pending | | | REPLICATE F2 illustrated, three families; judge 48h after each posts, same hour bands
+2026-12-03 afternoon | F2 true-story older top 3 | 1,710 / 1,292 / 794 views | sends/reach 0.07% / 0.17% / 0% | follows n/a | unchanged, still ahead
+2026-12-03 afternoon | F2-art 82 gorillas 783, 79 Schlitz 740 | views-only | sends 0 | follows n/a | keep replicating company/object + odd number first line
+2026-12-03 afternoon | F2-art 114 Filet-O-Fish, 115 Klondike, 116 Packers queued | pending | | | REPLICATE F2 illustrated, three families; judge 48h after each posts, same hour bands
 

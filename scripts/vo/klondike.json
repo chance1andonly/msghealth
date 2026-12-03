@@ -1,0 +1,104 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "So a cereal company gave away land. 21 million deeds.",
+   "caps": [
+    "So a *cereal* company",
+    "gave away *land.*",
+    "*21 million*",
+    "deeds."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "In nineteen fifty five, Quaker Oats put Yukon land deeds in its cereal boxes.",
+   "caps": [
+    "In *1955,*",
+    "*Quaker Oats*",
+    "put *Yukon*",
+    "land *deeds* in",
+    "its cereal boxes."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Each one was for a single square inch. And people ate that shit up.",
+   "caps": [
+    "Each one was for",
+    "a single",
+    "*square inch.*",
+    "And people ate",
+    "that shit up."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "But none of those deeds were ever registered. Legally, nobody owned a thing.",
+   "caps": [
+    "But none of them",
+    "were ever",
+    "*registered.*",
+    "Legally, nobody",
+    "*owned a thing.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Then Quaker never paid the property tax. And in nineteen sixty five, the land went back to Canada.",
+   "caps": [
+    "Then Quaker never",
+    "paid the *tax.*",
+    "And in *1965,*",
+    "the land went",
+    "*back to Canada.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "The unpaid bill? 37 dollars and 20 cents. People kept writing about their land for decades.",
+   "caps": [
+    "The unpaid bill?",
+    "*$37.20.*",
+    "People kept writing",
+    "about their *land*",
+    "for *decades.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And your client list can slip away like that. All because of one tiny follow-up you never got around to.",
+   "caps": [
+    "Your *client list*",
+    "can slip away",
+    "like that.",
+    "All because of one",
+    "tiny *follow-up*",
+    "you never got to."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

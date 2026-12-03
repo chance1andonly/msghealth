@@ -1,0 +1,103 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "And the Green Bay Packers got saved by stock that pays nothing.",
+   "caps": [
+    "And the *Packers*",
+    "got saved by",
+    "stock that pays",
+    "*nothing.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "In nineteen fifty, this small town team was struggling to hang on in the N F L.",
+   "caps": [
+    "In *1950,*",
+    "this small town team",
+    "was struggling",
+    "to *hang on*",
+    "in the NFL."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So they asked regular people to buy shares. 25 bucks each.",
+   "caps": [
+    "So they asked",
+    "*regular people*",
+    "to buy shares.",
+    "*$25* each."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "No dividends. The price can't ever go up. It doesn't even get you a ticket.",
+   "caps": [
+    "No *dividends.*",
+    "The price can't",
+    "ever *go up.*",
+    "It doesn't even",
+    "get you a *ticket.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And people bought it anyway. Over a hundred thousand dollars worth.",
+   "caps": [
+    "And people bought it",
+    "*anyway.*",
+    "Over *$100,000*",
+    "worth."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "The team survived. And that little town now has 13 N F L titles, more than anybody. Hell of a deal.",
+   "caps": [
+    "The team *survived.*",
+    "And that little town",
+    "now has *13*",
+    "NFL titles,",
+    "more than anybody.",
+    "Hell of a deal."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And your regulars are those shareholders. They carry you through slow months. So notice when one goes missing.",
+   "caps": [
+    "Your regulars are",
+    "*those shareholders.*",
+    "They carry you",
+    "through slow months.",
+    "So *notice* when",
+    "one goes missing."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

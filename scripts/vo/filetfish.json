@@ -1,0 +1,106 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "And this McDonald's was taking in 75 bucks on a Friday.",
+   "caps": [
+    "And this *McDonald's*",
+    "was taking in",
+    "*75 bucks*",
+    "on a Friday."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Near Cincinnati, early sixties. Owner Lou Groen's neighborhood was about 87 percent Catholic.",
+   "caps": [
+    "Near *Cincinnati,*",
+    "early sixties.",
+    "Owner Lou Groen's",
+    "area was about",
+    "*87% Catholic.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And on Fridays, a lot of them didn't eat meat. So they quietly stayed away.",
+   "caps": [
+    "And on *Fridays,*",
+    "a lot of them",
+    "didn't eat *meat.*",
+    "So they quietly",
+    "*stayed away.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And his fix? A fish sandwich. But big boss, Ray Kroc, didn't want his stores stinking of fish.",
+   "caps": [
+    "And his fix?",
+    "A *fish sandwich.*",
+    "But big boss",
+    "*Ray Kroc* didn't want",
+    "his stores",
+    "*stinking of fish.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Kroc had his own idea. The Hula Burger. Grilled pineapple and cheese on a bun.",
+   "caps": [
+    "Kroc had his own",
+    "idea: the",
+    "*Hula Burger.*",
+    "Grilled *pineapple*",
+    "and cheese on a bun."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Then on Good Friday, nineteen sixty two, they went head to head. Pineapple sold 6. Fish sold 350.",
+   "caps": [
+    "Then on Good Friday,",
+    "*1962,*",
+    "they went",
+    "head to head.",
+    "Pineapple sold *6.*",
+    "Fish sold *350.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Now your regulars can have a Friday too. A reason they stopped coming that nobody ever asked about.",
+   "caps": [
+    "Now your regulars",
+    "can have a *Friday* too.",
+    "A reason they",
+    "*stopped coming*",
+    "that nobody",
+    "ever asked about."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

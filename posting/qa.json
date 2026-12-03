@@ -676,5 +676,23 @@
     "sha1": "9bedb809ea444da3c350656d573582ce9729f5e9",
     "checked_at": "2026-12-03T18:19:58.873Z",
     "note": "validated 2026-12-03 13:2x ET: pronunciation OK (whisper-small on clips and final mix), frames OK (contact sheet, flicker.py none), analytics: company + free-things number in line 1, the shape of the top black/white reels (gorillas 783, Schlitz 740); reaching-out-first family after Snapple (churn) and Sriracha (loyalty). moral: showing up unasked is remembered; pivot: text your quiet regular first; grip: hundreds of free sandwiches, almost seven hours. Facts: Washington Times, NBC News (Jan 2014)."
+  },
+  "114-filet-o-fish.mp4": {
+    "approved": true,
+    "sha1": "0c9b6022d651222231d2c1de605d9e2e841e547e",
+    "checked_at": "2026-12-03T19:50:17.522Z",
+    "note": "checks: qa.py + ASR on the muxed mp4 hear every word, year and Message Health; flicker none, contact sheets readable; predicted competitive (company/object + odd number first line, like gorillas 783 / Schlitz 740; sends still 0). moral: customers can drift away for a reason you never asked about; pivot: your regulars can have a Friday too; grip: 75 dollar Friday, 350 to 6. Family: silent churn."
+  },
+  "115-klondike-inch.mp4": {
+    "approved": true,
+    "sha1": "c24307c5a556499b354e16e16e7c41e8a03f8f7b",
+    "checked_at": "2026-12-03T19:50:17.571Z",
+    "note": "checks: qa.py + ASR on the muxed mp4 hear every word, year and Message Health; flicker none, contact sheets readable; predicted competitive (company/object + odd number first line, like gorillas 783 / Schlitz 740; sends still 0). moral: a small forgotten follow-up can lose the whole thing; pivot: your client list can slip away like that; grip: 21 million deeds, $37.20. Family: missed signals."
+  },
+  "116-packers-shares.mp4": {
+    "approved": true,
+    "sha1": "97cdde3a08ff5cd7251d55b39d47691b94cc9635",
+    "checked_at": "2026-12-03T19:50:17.612Z",
+    "note": "checks: qa.py + ASR on the muxed mp4 hear every word, year and Message Health; flicker none, contact sheets readable; predicted competitive (company/object + odd number first line, like gorillas 783 / Schlitz 740; sends still 0). moral: the loyal regulars are the business; pivot: your regulars are those shareholders; grip: stock that pays nothing, 13 titles. Family: loyalty."
   }
 }
