@@ -680,8 +680,8 @@
   "114-filet-o-fish.mp4": {
     "approved": true,
     "sha1": "0c9b6022d651222231d2c1de605d9e2e841e547e",
-    "checked_at": "2026-12-03T19:50:17.522Z",
-    "note": "checks: qa.py + ASR on the muxed mp4 hear every word, year and Message Health; flicker none, contact sheets readable; predicted competitive (company/object + odd number first line, like gorillas 783 / Schlitz 740; sends still 0). moral: customers can drift away for a reason you never asked about; pivot: your regulars can have a Friday too; grip: 75 dollar Friday, 350 to 6. Family: silent churn."
+    "checked_at": "2026-12-03T23:19:10.627Z",
+    "note": "validated 2026-12-03 18:2x ET against 23:16 UTC stats: pronunciation OK (file unchanged, same sha1 as the 19:50 UTC ASR pass; not re-run), frames OK (new contact sheet, flicker none), analytics: company + odd number first line like gorillas 783 / Schlitz 740, different topic from 116 and 115; sends still 0"
   },
   "115-klondike-inch.mp4": {
     "approved": true,
