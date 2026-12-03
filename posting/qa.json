@@ -668,7 +668,7 @@
   "112-sriracha-farm.mp4": {
     "approved": true,
     "sha1": "f2f2dc18845de7f292ec16bebdcb2d5b85e04a7c",
-    "checked_at": "2026-12-03T07:49:50.553Z",
-    "note": "validated 2026-12-03: pronunciation OK (ASR on final audio: 28 years, 2017, 23 million, 50 bucks right, Message Health heard, no flags; Underwood heard as two words); frames OK (contact sheet, flicker.py no A-B-A); analytics (judgment): known product + number first line like Schlitz (740). moral: the 28-year relationship was the supply and it could not be reordered; pivot: your longtime regulars are that farm; grip: 28 years, 23 million dollars, 50 dollar bottles. Family: loyal regulars are the business. Shortage not blamed on the split (weather credited in script)."
+    "checked_at": "2026-12-03T16:17:08.299Z",
+    "note": "validated 2026-12-03 11:18 ET: pronunciation OK (file unchanged since 07:49Z ASR pass, same sha1; ASR model host blocked this run, not re-transcribed); frames OK (one per spoken line, no A-B-A flicker); analytics (judgment, stats 16:15Z): known product + number first line like Schlitz (740) and gorillas (783), different topic from Stanley and Snapple"
   }
 }
