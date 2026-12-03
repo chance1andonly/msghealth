@@ -4,7 +4,29 @@
     "family": [],
     "voice": [],
     "format": [],
-    "length": [],
+    "length": [
+      {
+        "value": "30-45",
+        "reels": 37,
+        "median_views": 132,
+        "median_share_rate": 0,
+        "median_retention": 0.309
+      },
+      {
+        "value": "45-60",
+        "reels": 21,
+        "median_views": 127,
+        "median_share_rate": 0,
+        "median_retention": 0.247
+      },
+      {
+        "value": "under30",
+        "reels": 29,
+        "median_views": 118,
+        "median_share_rate": 0,
+        "median_retention": 0.286
+      }
+    ],
     "experiment": []
   },
   "leaders": {
@@ -60,7 +82,68 @@
         "views": 145
       }
     ],
-    "by_retention": [],
+    "by_retention": [
+      {
+        "file": "08b-razor",
+        "retention": 1.389,
+        "avg_watch_s": 30.704,
+        "views": 122
+      },
+      {
+        "file": "61-formosus-dead-pope",
+        "retention": 0.535,
+        "avg_watch_s": 18.902,
+        "views": 3
+      },
+      {
+        "file": "59-heater-sign",
+        "retention": 0.522,
+        "avg_watch_s": 23.192,
+        "views": 170
+      },
+      {
+        "file": "60-tylenol-31-million",
+        "retention": 0.499,
+        "avg_watch_s": 24.291,
+        "views": 3
+      },
+      {
+        "file": "57-onoda-29-years",
+        "retention": 0.475,
+        "avg_watch_s": 20.836,
+        "views": 1
+      },
+      {
+        "file": "102-jericho-peanuts",
+        "retention": 0.409,
+        "avg_watch_s": 17.443,
+        "views": 158
+      },
+      {
+        "file": "07-cut-two",
+        "retention": 0.404,
+        "avg_watch_s": 8.481,
+        "views": 122
+      },
+      {
+        "file": "65-headless-mike",
+        "retention": 0.396,
+        "avg_watch_s": 15.377,
+        "views": 9
+      },
+      {
+        "file": "88-chewy-flowers",
+        "retention": 0.384,
+        "avg_watch_s": 13.807,
+        "views": 143
+      },
+      {
+        "file": "82-gorilla-stamps",
+        "retention": 0.375,
+        "avg_watch_s": 14.359,
+        "views": 783
+      }
+    ],
     "by_saves": [
       {
         "file": "",
@@ -93,7 +176,7 @@
     "reach": 12858,
     "profile_views": 27
   },
-  "updated": "2026-12-03T20:08:49.601Z",
+  "updated": "2026-12-03T20:14:41.552Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 133,
@@ -267,9 +350,9 @@
       "id": "18128770753686751",
       "file": "82-gorilla-stamps",
       "tags": {},
-      "dur": null,
+      "dur": 38.3,
       "avg_watch_s": 14.359,
-      "retention": null,
+      "retention": 0.375,
       "share_rate": 0,
       "save_rate": 0.0014,
       "interactions": 10,
@@ -289,9 +372,9 @@
       "id": "18225574483345338",
       "file": "79-schlitz-flakes",
       "tags": {},
-      "dur": null,
+      "dur": 49.6,
       "avg_watch_s": 18.597,
-      "retention": null,
+      "retention": 0.375,
       "share_rate": 0,
       "save_rate": 0,
       "interactions": 8,
@@ -399,9 +482,9 @@
       "id": "18117566174174348",
       "file": "97-bean-boots-90",
       "tags": {},
-      "dur": null,
+      "dur": 37.5,
       "avg_watch_s": 13.21,
-      "retention": null,
+      "retention": 0.352,
       "share_rate": 0,
       "save_rate": 0,
       "interactions": 1,
@@ -421,9 +504,9 @@
       "id": "18086551316710699",
       "file": "85-pizza-regular",
       "tags": {},
-      "dur": null,
+      "dur": 42.7,
       "avg_watch_s": 8.687,
-      "retention": null,
+      "retention": 0.203,
       "share_rate": 0,
       "save_rate": 0,
       "interactions": 1,
@@ -443,9 +526,9 @@
       "id": "18224183008357334",
       "file": "04-gaps",
       "tags": {},
-      "dur": null,
+      "dur": 24.5,
       "avg_watch_s": 8.254,
-      "retention": null,
+      "retention": 0.337,
       "share_rate": 0,
       "save_rate": 0,
       "interactions": 2,
@@ -487,9 +570,9 @@
       "id": "18135472621787809",
       "file": "59-heater-sign",
       "tags": {},
-      "dur": null,
+      "dur": 44.4,
       "avg_watch_s": 23.192,
-      "retention": null,
+      "retention": 0.522,
       "share_rate": 0,
       "save_rate": 0,
       "interactions": 0,
@@ -509,9 +592,9 @@
       "id": "18380705221245966",
       "file": "93-oldest-man",
       "tags": {},
-      "dur": null,
+      "dur": 44,
       "avg_watch_s": 15.189,
-      "retention": null,
+      "retention": 0.345,
       "share_rate": 0,
       "save_rate": 0,
       "interactions": 1,
