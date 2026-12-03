@@ -1,0 +1,102 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "Her car burned to a shell, and her cup still had ice in it.",
+   "caps": [
+    "Her car *burned*",
+    "to a *shell,*",
+    "and her cup",
+    "still had *ice in it.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "In November 2023, she filmed the melted inside, grabbed her Stanley cup, and shook it. Ice. Holy shit.",
+   "caps": [
+    "In *November 2023,*",
+    "she filmed the",
+    "*melted* inside,",
+    "grabbed her *Stanley,*",
+    "and *shook it.*",
+    "*Ice.* Holy shit."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "That video blew past 60 million views.",
+   "caps": [
+    "That video",
+    "blew past",
+    "*60 million views.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Stanley could have just enjoyed the free ad. Instead, their president answered her himself.",
+   "caps": [
+    "Stanley could have",
+    "just enjoyed",
+    "the *free ad.*",
+    "Instead, their",
+    "*president* answered",
+    "her *himself.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So he sent word he'd get her new cups, and replace her damn car too.",
+   "caps": [
+    "So he sent word",
+    "he'd get her *new cups,*",
+    "and replace",
+    "her damn *car* too."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "One customer, one bad day, one fast answer, and the internet couldn't shut up about it.",
+   "caps": [
+    "*One* customer,",
+    "*one* bad day,",
+    "*one* fast answer,",
+    "and the internet",
+    "*couldn't shut up.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Reaching out to your client costs a whole lot less than a car.",
+   "caps": [
+    "*Reaching out*",
+    "to your client",
+    "costs a whole lot",
+    "*less than a car.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.18
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

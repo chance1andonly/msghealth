@@ -1,0 +1,104 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "Sriracha broke up with its pepper farmer of 28 years. Big mistake.",
+   "caps": [
+    "Sriracha *broke up* with",
+    "its pepper farmer of",
+    "*28 years.*",
+    "*Big mistake.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "For 28 years, one California farm, Underwood Ranches, grew the red peppers for that hot sauce.",
+   "caps": [
+    "For *28 years,*",
+    "one California farm,",
+    "*Underwood Ranches,*",
+    "grew the red peppers",
+    "for that *hot sauce.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Then in 2017, they fought over money, and just like that, it was over.",
+   "caps": [
+    "Then in *2017,*",
+    "they fought",
+    "over *money,*",
+    "and just like that,",
+    "*it was over.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "It went to court. A jury sided with the farm. 23 million dollars.",
+   "caps": [
+    "It went to *court.*",
+    "A jury sided",
+    "with *the farm.*",
+    "*$23 million.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "A few years later, the sauce was vanishing from shelves. Bad weather got a lot of the blame.",
+   "caps": [
+    "A few years later,",
+    "the sauce was",
+    "*vanishing* from shelves.",
+    "Bad *weather* got",
+    "a lot of the blame."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And some people were asking over 50 bucks a bottle. For hot sauce. Holy shit.",
+   "caps": [
+    "Some people asked",
+    "over *50 bucks*",
+    "a bottle.",
+    "For *hot sauce.*",
+    "Holy shit."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Your longtime regulars are that farm. Lose one, and you can't just order another.",
+   "caps": [
+    "Your *longtime*",
+    "regulars are",
+    "*that farm.*",
+    "Lose one, and you",
+    "can't just",
+    "*order another.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.18
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

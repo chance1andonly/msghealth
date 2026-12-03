@@ -319,3 +319,10 @@ src/hist.js scene type 'tier' (F-S board; c.img logo key, c.more reasons only). 
 ## OWNER RULES (2026-11-29, apply to every reel)
 - Sound effects must be quiet: scripts/ads-audio.mjs FX_GAIN lowered from 2.0 to 0.9 (about 7 dB down); keep per-cue gains <= 0.3 and no big booms/impacts.
 - Cussing: only when it fits the story's situation; never as filler or in the hook by default. Most reels should have zero to two swears. Holiday/respectful reels none.
+
+### 2026-12-03 (night batch run, stats 07:24 UTC)
+- Found: 128 reels analyzed. Top 3 unchanged (1,710 / 1,292 / 794); gorillas 783 and Schlitz 740 still lead the black/white reels, 62 meux 313; 15th best 164, so other black/white reels past 48h are at or under about 175. per_day 9 has one scored reel (153), too few to read. Follows and per-reel views are not in stats.json. research: Instagram niche endpoints refused (needs Meta app review), and ig.mjs research needs IG_TOKEN, so no new niche data.
+- Supply: only 2 reels went out on 12-02 (log.json); before this run the only approved reel waiting was 73, not before 12-04.
+- Changed: no strategy change. No holiday in the next 10 days lacks a reel (Hanukkah 73 queued). Holiday cut rush starts 12-14 and Christmas needs 2 reels built about 12-16 to 12-18. Built 3 illustrated true stories: 110 Stanley car fire (reaching out first), 111 Snapple lady (silent churn), 112 Sriracha farm (loyal regulars). Held reels 13-39 not re-rendered (3-per-run limit used).
+- Facts, 110: ABC7 LA, Entrepreneur, ABC15, BYU Daily Universe (Nov 2023, ice still in cup, 60M+ views low figure, Terence Reilly, cups and car replacement). 111: Moscow Times, HBS Working Knowledge, Mental Floss, Encyclopedia.com (1.7B in 1994, 300M after 27 months, 1.6M a day is one analyst's estimate and captioned as such; Kaufman dropped and brought back; stop-answering order is Encyclopedia.com with Mental Floss saying she was gone; later sale about 1B low figure). 112: CNBC 2019 and 2023, NBC, ABC7 (28 years, 2017 split, 23.3M jury award, appeal outcome not checked); over 50 dollar bottles per CNBC and CBS News headline.
+

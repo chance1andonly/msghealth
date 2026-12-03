@@ -1,0 +1,100 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "A company lost about 1.6 million dollars a day on iced tea.",
+   "caps": [
+    "A company lost",
+    "about *$1.6 million*",
+    "*a day* on iced tea."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Back in 1994, Quaker Oats paid 1.7 billion dollars for Snapple.",
+   "caps": [
+    "Back in *1994,*",
+    "Quaker Oats paid",
+    "*$1.7 billion*",
+    "for *Snapple.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Snapple had Wendy, from the shipping department, who started answering the fan mail. People loved her.",
+   "caps": [
+    "Snapple had *Wendy,*",
+    "from *shipping,*",
+    "who started answering",
+    "the *fan mail.*",
+    "People *loved her.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Under Quaker, Wendy was out. They even told her to stop answering the mail. What the hell?",
+   "caps": [
+    "Under Quaker,",
+    "Wendy was *out.*",
+    "They told her to",
+    "*stop answering*",
+    "the mail.",
+    "What the *hell?*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Sales sank, and 27 months later, Quaker dumped Snapple for 300 million.",
+   "caps": [
+    "Sales *sank,*",
+    "and *27 months* later,",
+    "Quaker dumped it",
+    "for *$300 million.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "The new owners brought Wendy right back, and later sold Snapple for about a billion.",
+   "caps": [
+    "The new owners",
+    "brought *Wendy back,*",
+    "and later sold it",
+    "for about *a billion.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So when a regular texts you, don't leave him sitting there.",
+   "caps": [
+    "So when a *regular*",
+    "*texts you,*",
+    "don't leave him",
+    "*sitting there.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.18
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
