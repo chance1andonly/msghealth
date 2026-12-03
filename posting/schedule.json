@@ -2,18 +2,19 @@
   "ig_user_id": "17841449627448338",
   "timezone": "America/New_York",
   "slots": [
+    7,
     8,
+    9,
     10,
     11,
+    12,
     13,
-    14,
-    16,
+    15,
     17,
-    19,
-    20
+    19
   ],
-  "per_day": 9,
+  "per_day": 10,
   "trial": null,
   "basis": "median views of your own reels by posting hour",
-  "slots_updated": "2026-12-03T16:15:53.160Z"
+  "slots_updated": "2026-12-03T18:15:43.715Z"
 }
