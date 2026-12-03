@@ -692,7 +692,7 @@
   "116-packers-shares.mp4": {
     "approved": true,
     "sha1": "97cdde3a08ff5cd7251d55b39d47691b94cc9635",
-    "checked_at": "2026-12-03T19:50:17.612Z",
-    "note": "checks: qa.py + ASR on the muxed mp4 hear every word, year and Message Health; flicker none, contact sheets readable; predicted competitive (company/object + odd number first line, like gorillas 783 / Schlitz 740; sends still 0). moral: the loyal regulars are the business; pivot: your regulars are those shareholders; grip: stock that pays nothing, 13 titles. Family: loyalty."
+    "checked_at": "2026-12-03T21:22:12.212Z",
+    "note": "validated 2026-12-03 16:2x ET (stats 21:20 UTC): pronunciation OK (qa.py + ASR on muxed mp4 at 14:50 ET, same sha1, not re-run), frames OK (15-frame sheet re-checked, flicker none), analytics: company + impossible-fact hook like the black/white leaders (gorillas 783, Schlitz 740), 38.8s in the 30-45 band with the best median views and retention; sports topic breaks up two food stories (113, 115). Not predicted to beat the 1,710 top reel."
   }
 }
