@@ -686,8 +686,8 @@
   "115-klondike-inch.mp4": {
     "approved": true,
     "sha1": "c24307c5a556499b354e16e16e7c41e8a03f8f7b",
-    "checked_at": "2026-12-03T19:50:17.571Z",
-    "note": "checks: qa.py + ASR on the muxed mp4 hear every word, year and Message Health; flicker none, contact sheets readable; predicted competitive (company/object + odd number first line, like gorillas 783 / Schlitz 740; sends still 0). moral: a small forgotten follow-up can lose the whole thing; pivot: your client list can slip away like that; grip: 21 million deeds, $37.20. Family: missed signals."
+    "checked_at": "2026-12-03T20:13:37.220Z",
+    "note": "validated 2026-12-03 15:20 ET (stats 20:08 UTC): pronunciation OK (qa.py + whisper on muxed mp4; cereal/serial homophone only), frames OK (10-frame sheet), analytics: company + big odd number like gorillas 783 / Schlitz 740; moved ahead of 114 so a fast-food story does not follow 113 Chick-fil-A"
   },
   "116-packers-shares.mp4": {
     "approved": true,
