@@ -83,6 +83,11 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-02 (19:08 ET posting run, stats 00:14 UTC on 12-03)
+- 127 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794). No strategy change.
+- Nothing posted on 12-02 before this run: the queue held only 73 (from 12-04). Held 36 Twinkies was rebuilt as 108 (illustrated, one swear). Do not rebuild 36 again. Facts as verified 2026-11-22.
+- Supply: SHORT. After 108 only 73 is queued.
+
 ### 2026-12-01 (afternoon batch run, stats 19:24 UTC)
 - Found: 116 reels analyzed. Top 3 unchanged (1,710 / 1,292 / 794); #4 82 gorillas 783, #5 79 Schlitz 740, #6 62 meux 313; 15th best 156. Follows and per-reel views below the top 15 are not in stats.json. Per day: 3 = 129 (n=7), 5 = 93 (n=23), 6 = 123 (n=15), 7 = 123 (n=16), 8 = 139 (n=9); optimizer holding, schedule 9 slots. 104 szechuan posted by the posting run during this batch.
 - Changed: no strategy change. No holiday in the next 10 days (through 12-11) lacks a reel (73 Hanukkah queued from 12-04); Dec 14-24 rush and Christmas (2 reels, about 12-16 to 12-18) are next. Replicate the company/odd-number first line: built 105 Whopper Sacrifice (silent churn), 106 Mona Lisa 1911 (missed signal), 107 Domino's Russia tattoo (absurd history / loyalty). Order: 105, 106, 107, 73. One swear in 105 (damn), 106 (damn), 107 (fucking), none in a hook, quiet sfx.

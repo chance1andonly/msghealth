@@ -1,0 +1,79 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "In 2012, three boxes of Twinkies were listed for three hundred dollars.",
+   "caps": [
+    "In *2012,*",
+    "three boxes of *Twinkies*",
+    "were listed for *$300.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.18
+  },
+  {
+   "say": "And a box normally cost about five. But Hostess had just said it was closing.",
+   "caps": [
+    "And a box normally",
+    "cost *about $5.*",
+    "But *Hostess* had just",
+    "said it was *closing.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "So one guy hit a Walgreens Friday night, then Target and a grocery store Saturday.",
+   "caps": [
+    "So one guy hit a",
+    "*Walgreens* Friday night,",
+    "then *Target* and a",
+    "*grocery store* Saturday."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "All for some damn Twinkies he could've bought any week. Now they might disappear.",
+   "caps": [
+    "All for some",
+    "damn *Twinkies*",
+    "he could've bought *any week.*",
+    "Now they might *disappear.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "But one of your regulars can disappear too. Would you notice before he's gone for good?",
+   "caps": [
+    "But one of *your regulars*",
+    "can disappear too.",
+    "Would you notice",
+    "before he's *gone for good?*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
