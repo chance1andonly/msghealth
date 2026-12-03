@@ -646,5 +646,11 @@
     "sha1": "7d0b437a7b5cb91c68d0219ba19dec63acdf6252",
     "checked_at": "2026-12-03T00:17:47.535Z",
     "note": "validated 2026-12-02 19:18 ET: pronunciation OK (whisper small on clips and final mix; Twinkies, Hostess, Message Health right; end CTA 'Comment KEEP' heard from 26.9s, the full-file pass dropped 'Comment'); frames OK (one per spoken line, flicker.py clean); analytics (judgment, stats 00:14Z): company + odd number first line like the 82 gorillas (783) and 79 Schlitz (740) reels, one swear not in hook, differs in topic from tattoo and Mona Lisa"
+  },
+  "109-harley-club.mp4": {
+    "approved": true,
+    "sha1": "9bb42bf7121dafdf178a6e302a72c28ff88f8e9f",
+    "checked_at": "2026-12-03T01:16:49.022Z",
+    "note": "validated 2026-12-02 20:17 ET: pronunciation OK (ASR on clips and final mix; Rider heard as homophone Ryder), frames OK (9 stills, flicker no A-B-A), analytics: company + year + odd number hook like the winning black/white reels (Schlitz 740, gorillas 783), loyalty topic, not food after Domino's and Twinkies"
   }
 }

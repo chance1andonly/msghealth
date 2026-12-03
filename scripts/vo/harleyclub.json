@@ -1,0 +1,79 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "In 1983, Harley hoped about 25,000 people would join its club.",
+   "caps": [
+    "In *1983,* Harley hoped",
+    "about *25,000* people",
+    "would join *its club.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.18
+  },
+  {
+   "say": "And the one rule to get in was that you had to own a Harley.",
+   "caps": [
+    "And the *one rule*",
+    "to get in was that",
+    "you had to *own a Harley.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So buying the bike was only the start. Now owners had a damn reason to come back.",
+   "caps": [
+    "So buying the bike",
+    "was *only the start.*",
+    "Now owners had a",
+    "*damn reason*",
+    "to *come back.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And by 2013, Rider magazine counted about a million members.",
+   "caps": [
+    "And by *2013,*",
+    "*Rider* magazine counted",
+    "about *a million members.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.08
+  },
+  {
+   "say": "But when your client leaves the chair, does he hear from you before his next cut?",
+   "caps": [
+    "But when your client",
+    "*leaves the chair,*",
+    "does he *hear from you*",
+    "before his *next cut?*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*MsgHealth*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35,
+   "show": "MsgHealth flags who's overdue for their usual visit, so you can text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
