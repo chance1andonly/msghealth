@@ -698,8 +698,8 @@
   "117-hojo-vanished.mp4": {
     "approved": true,
     "sha1": "cafdd7733b5cff3c9378a426ddad058bb07b6ec4",
-    "checked_at": "2026-12-04T07:47:47.181Z",
-    "note": "Gate: (1) ASR on the final mp4 hears Message Health, names and years right (qa flags only the '1960s' number normalisation on the HoJo cuts); (2) flicker.py none, contact sheets readable, nothing cropped; (3) prediction only: company + big number shape of Schlitz/gorillas (783/740 views), 33 s, loop ending. moral: customers drift away one at a time with no goodbye; pivot: your chair empties the same way, Message Health flags who is overdue; grip: about 1,000 restaurants, last closed 2022; hook_type: absurd-action; experiment: E-hook-01 (A, vivid hook)"
+    "checked_at": "2026-12-04T13:17:31.759Z",
+    "note": "validated 2026-12-04 13:2x UTC (stats 13:14 UTC): pronunciation OK (whisper on voice lines and final mix; only 1960s/70s number formatting differs), frames OK (14-frame contact sheet, nothing cropped), analytics (prediction only): company + big number like Schlitz/gorillas (740/783), 33 s in the best length bucket 30-45 (130 median views, 0.309 retention), different topic from the last holiday post; E-hook-01 arm A"
   },
   "119-hojo-biggest.mp4": {
     "approved": true,
