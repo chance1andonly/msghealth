@@ -718,5 +718,11 @@
     "sha1": "98432629dbf896384acae8ba066ff29fd8b59322",
     "checked_at": "2026-12-04T18:22:09.951Z",
     "note": "validated 2026-12-04 13:25 ET: pronunciation OK, frames OK, analytics: company + odd number first line like the top story reels (Schlitz 740, gorillas 783), ~35s in the best length bucket (30-45 median 130), seasonal Christmas, new topic vs HoJo/Rudolph"
+  },
+  "121-frosty-tag.mp4": {
+    "approved": true,
+    "sha1": "db4dc3cfde61a10d7cfdf22e72e6fd190e42be6d",
+    "checked_at": "2026-12-04T19:26:46.064Z",
+    "note": "validated 2026-12-04 14:3x ET after 19:24 UTC stats: pronunciation OK (clip and final-mix ASR match; frosties = Frostys), frames OK (10-frame sheet, no flicker), analytics: company + small number hook like the Schlitz/gorilla winners, 27s, loyalty angle differs from last two posts; predicted, not proven"
   }
 }

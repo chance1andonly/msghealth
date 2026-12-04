@@ -1,0 +1,14 @@
+{
+ "voice": "am_adam",
+ "speed": 1.17,
+ "start": 0.2,
+ "lines": [
+  {"say": "Three dollars gets you free Frostys at Wendy's for a year.", "caps": ["*Three dollars*", "gets you", "*free Frostys*", "at Wendy's", "for a year."], "gap": 0.34, "speed": 1.12},
+  {"say": "It's a little plastic key tag, good all the way through twenty twenty seven.", "caps": ["It's a little", "plastic *key tag,*", "good all the way", "through *2027.*"], "show": "It's a little plastic key tag, good all the way through 2027.", "gap": 0.34},
+  {"say": "But you've gotta buy something each visit to get that free junior Frosty.", "caps": ["But you've gotta", "*buy something*", "each visit", "to get that free", "junior Frosty."], "gap": 0.34},
+  {"say": "And that's pretty damn smart, because now you've got a reason to pull in again.", "caps": ["And that's", "*pretty damn smart,*", "because now", "you've got a reason", "to *pull in again.*"], "gap": 0.45, "speed": 1.1},
+  {"say": "Your version of that tag is the next visit, booked before he leaves the chair.", "caps": ["Your version", "of that tag", "is the *next visit,*", "booked before", "he *leaves the chair.*"], "gap": 0.34},
+  {"say": "Message Health flags who's overdue for their usual visit, so you can text them first.", "caps": ["*Message Health*", "flags who's *overdue*", "for their usual visit,", "so you can", "*text them first.*"], "gap": 0.34},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get", "a full", "*retention audit.*"], "gap": 0.34}
+ ]
+}
