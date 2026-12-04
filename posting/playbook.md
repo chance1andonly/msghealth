@@ -83,6 +83,11 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-04 (13:08 ET posting run, stats 16:14 UTC)
+- Queue held only 119 (not before 12-05), so the 10-12 slots were missed. Built 120 Hotmail $35 bill (Christmas 1999, company + odd number, one swear, none in the hook).
+- Facts, 120: Wikipedia (Microsoft account) and Slashdot 25 Dec 1999 (passport.com 35 dollar fee unpaid, Hotmail sign in broke, Linux consultant Michael Chaney paid it, service returned). Outage start differs (Dec 24 vs 25), so only "Christmas" is said. A reimbursement check was not verified, left out.
+- Supply: SHORT. After 120 only 119 is queued.
+
 ### 2026-12-04 (night batch run, stats 07:22 UTC)
 - Found: 136 reels analyzed. Top by views unchanged (1,710 / 1,292 / 794; 82 gorillas 783, 79 Schlitz 740). Length medians: under30 118 views / 0.286 retention (29 reels), 30-45 130 / 0.309 (40), 45-60 127 / 0.247 (21); share_rate median 0 in all. account_28d: reach 13,122, profile views 27; follows are missing from stats.json. ig.mjs research needs IG_TOKEN (not here); research.json hashtag calls are refused by Meta.
 - Supply: SHORT. Only 73 was waiting, with per_day at 10 (the task goal says 5; the optimizer raised it). 3 builds a run cannot keep 5 ahead at 10 a day.

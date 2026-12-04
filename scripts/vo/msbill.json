@@ -1,0 +1,98 @@
+{
+ "voice": "am_adam",
+ "speed": 1.17,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Some stranger paid Microsoft's thirty five dollar bill on Christmas.",
+   "caps": [
+    "Some *stranger* paid",
+    "Microsoft's",
+    "*$35 bill*",
+    "on Christmas."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "This was nineteen ninety nine, and people couldn't sign in to Hotmail.",
+   "caps": [
+    "This was *1999,*",
+    "and people",
+    "couldn't sign in",
+    "to *Hotmail.*"
+   ],
+   "gap": 0.34,
+   "show": "This was 1999, and people couldn't sign in to Hotmail."
+  },
+  {
+   "say": "Microsoft hadn't paid for passport dot com, the address that logged everybody in.",
+   "caps": [
+    "Microsoft hadn't paid",
+    "for *passport.com,*",
+    "the address that",
+    "*logged everybody in.*"
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "And Michael Chaney, a Linux consultant, just fucking paid it himself.",
+   "caps": [
+    "And *Michael Chaney,*",
+    "a Linux consultant,",
+    "just *fucking paid it*",
+    "himself."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "And Hotmail came back.",
+   "caps": [
+    "And Hotmail",
+    "*came back.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.05
+  },
+  {
+   "say": "One small bill had slipped right past one of the biggest tech companies around.",
+   "caps": [
+    "One *small bill*",
+    "had slipped right past",
+    "one of the biggest",
+    "tech companies around."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "And your follow-up texts can slip the same way, until a regular goes somewhere else.",
+   "caps": [
+    "And your *follow-up*",
+    "texts can slip",
+    "the same way,",
+    "until a regular",
+    "goes *somewhere else.*"
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.34
+  }
+ ]
+}

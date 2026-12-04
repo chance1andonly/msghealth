@@ -712,5 +712,11 @@
     "sha1": "2d8cb70e04247248690127e88fe91b76e90f3782",
     "checked_at": "2026-12-04T14:15:15.020Z",
     "note": "validated 2026-12-04 14:15 UTC: pronunciation OK (file byte-identical to the 07:47 gate that ran ASR; ASR not rerun, model host blocked here), frames OK (1 fps sheet + flicker.py none; falling bills briefly cover the man's face in the opener), analytics: prediction only; top 3 unchanged after 14:13 refresh; 21s female-voice holiday-rush story, different topic from the last two posts, only reel eligible today (119 is not before 12-05 and repeats HoJo)"
+  },
+  "120-hotmail-bill.mp4": {
+    "approved": true,
+    "sha1": "98432629dbf896384acae8ba066ff29fd8b59322",
+    "checked_at": "2026-12-04T18:22:09.951Z",
+    "note": "validated 2026-12-04 13:25 ET: pronunciation OK, frames OK, analytics: company + odd number first line like the top story reels (Schlitz 740, gorillas 783), ~35s in the best length bucket (30-45 median 130), seasonal Christmas, new topic vs HoJo/Rudolph"
   }
 }
