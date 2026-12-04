@@ -1021,5 +1021,15 @@
     "trial": null,
     "per_day": 10,
     "posted_at": "2026-12-04T00:12:49.024Z"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": 7,
+    "hour": 7,
+    "file": "73-hanukkah-gelt.mp4",
+    "media_id": "18152758441602732",
+    "trial": null,
+    "per_day": 10,
+    "posted_at": "2026-12-04T12:12:27.981Z"
   }
 ]
