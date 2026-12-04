@@ -734,8 +734,8 @@
   "122-penny-cds.mp4": {
     "approved": true,
     "sha1": "a03522b9a1981ecced708e580c64837fb29d56b8",
-    "checked_at": "2026-12-04T19:36:15.502Z",
-    "note": "gate: (1) qa.py no blocking flags, final-mix ASR hears Message health, words and years right; (2) flicker.py no A-B-A, contact sheets checked; (3) predicted: object plus number shape of 82/79 and nostalgia may draw shares; unproven. moral: deals get people in, they drift off silently; pivot: a deal gets them in, it can't keep them; grip: 8 CDs for 1 cent, 1.4B 1996; hook_type: impossible-number; experiment: none. Facts: NPR, Fox Business/AP, The Hustle"
+    "checked_at": "2026-12-04T22:17:46.752Z",
+    "note": "validated 2026-12-04 ~17:25 ET: (1) pronunciation: file byte-identical to the 19:36 UTC gate pass (sha a03522b9) whose final-mix ASR was OK; ASR not re-run here (model host blocked); (2) contact sheet one frame per line OK, flicker.py none; (3) prediction only: object plus number hook like 82/79, nostalgia, differs from last two (Hotmail, Frosty loyalty); stats 22:15 UTC top reels unchanged; caption trimmed to 3 hashtags"
   },
   "123-lost-satellite.mp4": {
     "approved": true,
