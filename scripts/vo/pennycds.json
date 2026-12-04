@@ -1,0 +1,112 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "A company sold you eight CDs for one penny.",
+   "caps": [
+    "A company sold you",
+    "*eight CDs*",
+    "for *one penny.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "You mailed in the card to Columbia House, and a box showed up.",
+   "caps": [
+    "You mailed in the card",
+    "to *Columbia House,*",
+    "and a box showed up."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "The catch was that you had to buy more at full price.",
+   "caps": [
+    "The *catch* was that",
+    "you had to *buy more*",
+    "at full price."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "And if you forgot to say no, another one shipped, with the bill.",
+   "caps": [
+    "And if you forgot",
+    "to *say no,*",
+    "another one shipped,",
+    "with the *bill.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "In 1996, they pulled in one point four billion dollars.",
+   "caps": [
+    "In *1996,*",
+    "they pulled in",
+    "*$1.4 billion.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "But then downloads and streaming showed up, and people quietly drifted off.",
+   "caps": [
+    "But then downloads",
+    "and streaming",
+    "showed up,",
+    "and people quietly",
+    "*drifted off.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "By 2014, it was down to about seventeen million. Damn.",
+   "caps": [
+    "By *2014,*",
+    "it was down to",
+    "about *$17 million.*",
+    "Damn."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "In 2015, the parent company filed for bankruptcy.",
+   "caps": [
+    "In *2015,*",
+    "the parent company",
+    "filed for *bankruptcy.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "A penny deal gets people in. It can't keep them.",
+   "caps": [
+    "A penny deal",
+    "*gets* people in.",
+    "It can't *keep* them."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.28
+  }
+ ]
+}

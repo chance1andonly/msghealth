@@ -724,5 +724,23 @@
     "sha1": "db4dc3cfde61a10d7cfdf22e72e6fd190e42be6d",
     "checked_at": "2026-12-04T19:26:46.064Z",
     "note": "validated 2026-12-04 14:3x ET after 19:24 UTC stats: pronunciation OK (clip and final-mix ASR match; frosties = Frostys), frames OK (10-frame sheet, no flicker), analytics: company + small number hook like the Schlitz/gorilla winners, 27s, loyalty angle differs from last two posts; predicted, not proven"
+  },
+  "124-carwash-stamps.mp4": {
+    "approved": true,
+    "sha1": "48b45a125ea5d7677e1894933437dd10756e0ce8",
+    "checked_at": "2026-12-04T19:36:15.464Z",
+    "note": "gate: (1) qa.py no blocking flags, final-mix ASR hears Message health, words and years right; (2) flicker.py no A-B-A, contact sheets checked; (3) predicted: ~27s tight cut, odd-number hook, saveable stat; unproven, not a measured win. moral: a head start keeps people coming back; pivot: your regulars already started with you, flag who stalls; grip: 300 drivers, 2 stamps, 34 vs 19; hook_type: accusation; experiment: none. Facts: Coglode, PsychologyOfGames, Silicon Canals headline, citing Nunes & Dreze 2006"
+  },
+  "122-penny-cds.mp4": {
+    "approved": true,
+    "sha1": "a03522b9a1981ecced708e580c64837fb29d56b8",
+    "checked_at": "2026-12-04T19:36:15.502Z",
+    "note": "gate: (1) qa.py no blocking flags, final-mix ASR hears Message health, words and years right; (2) flicker.py no A-B-A, contact sheets checked; (3) predicted: object plus number shape of 82/79 and nostalgia may draw shares; unproven. moral: deals get people in, they drift off silently; pivot: a deal gets them in, it can't keep them; grip: 8 CDs for 1 cent, 1.4B 1996; hook_type: impossible-number; experiment: none. Facts: NPR, Fox Business/AP, The Hustle"
+  },
+  "123-lost-satellite.mp4": {
+    "approved": true,
+    "sha1": "c0d69936173b5d945a9cfde1f4224d97036cb81a",
+    "checked_at": "2026-12-04T19:36:15.535Z",
+    "note": "gate: (1) qa.py no blocking flags, final-mix ASR hears Message health, words and years right; (2) flicker.py no A-B-A, contact sheets checked; (3) predicted: POV wild-format test with female voice; unproven. moral: gone quiet is not gone, someone has to check; pivot: who have you written off as dead; grip: 12 years, Dec 2005 to Jan 2018; hook_type: absurd-action; experiment: none. Facts: NPR, NASA timeline"
   }
 }

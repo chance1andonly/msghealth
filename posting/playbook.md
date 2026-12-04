@@ -88,6 +88,13 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 - Facts, 121: wendys.com Frosty Key Tags blog (2026 edition: $3, free Jr. Frosty with purchase) and Living On The Cheap 2026-11-17 (2027 tag: $3, free Jr. Classic Frosty with any purchase each visit through 12-31-27).
 - Supply: SHORT. After 121 only 119 (from 12-05) is queued.
 
+### 2026-12-04 (afternoon batch run, stats 19:20 UTC)
+- See experiments.md for the section 7 review. No strategy change. No holiday in the next 10 days lacks a reel (Hanukkah posted; 118 covers the cut rush, a second rush reel inside 12-14 to 12-24 is still open). Christmas needs 2 about 12-16 to 12-18.
+- Built: 124 car wash stamps (explore: accusation hook, loyalty math, ~24 s), 122 penny CD club (exploit: object + number, silent churn), 123 lost satellite (wild: POV, female voice, win-back).
+- Facts, 124: Coglode and Psychology of Games on Nunes & Dreze 2006 (8 empty vs 10 with 2 stamped, 19% vs 34%; 300 customers is Coglode and the Silicon Canals headline as shown in search results). The paper itself could not be fetched. "Tricked" is our framing of the study. 122: NPR and Fox Business/AP (eight CDs for a penny, required purchases, $1.4B in 1996, about $17M in 2014, parent filed 2015); the miss-the-reply-and-it-ships detail is NPR "negative option" plus The Hustle. 123: NPR and NASA timeline (last contact Dec 2005, found Jan 2018 by an amateur in Canada looking for a spy satellite; spy-satellite detail is NPR).
+- Supply: SHORT. per_day is 10 (task goal says 5). Queue after this run: 122-124, 121 Frosty plus 119 (from 12-05).
+- Process: voice and speech-check files from npm again (checksums matched the ones the packages publish; third-party repackages). ig.mjs research not run (needs IG_TOKEN).
+
 ### 2026-12-04 (13:08 ET posting run, stats 16:14 UTC)
 - Queue held only 119 (not before 12-05), so the 10-12 slots were missed. Built 120 Hotmail $35 bill (Christmas 1999, company + odd number, one swear, none in the hook).
 - Facts, 120: Wikipedia (Microsoft account) and Slashdot 25 Dec 1999 (passport.com 35 dollar fee unpaid, Hotmail sign in broke, Linux consultant Michael Chaney paid it, service returned). Outage start differs (Dec 24 vs 25), so only "Christmas" is said. A reimbursement check was not verified, left out.

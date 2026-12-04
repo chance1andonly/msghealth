@@ -106,3 +106,15 @@ format | reel | views | sends/reach | likes/reach | follows | profile visits | v
 STOP: calling a winner on views alone, and posting untagged reels.
 START: E-hook-01; one 20-25 s ultra-short (118) to compare retention.
 SCALE: nothing yet (no tag clears 1.5x).
+
+## Daily review 2026-12-04, afternoon batch (stats 19:20 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292 views) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel listed is 0.
+- Top 3 retention: 08b-razor 1.389 (122 views), 106-mona-lisa-theft 0.812 (21 views), 61-formosus 0.535 (3 views). With real reach: 59-heater-sign 0.522 (170 views).
+- Bottom 3: no full per-reel list in stats.json, so not available. Lowest views visible in leader lists: 57-onoda 1, 60-tylenol 3, 61-formosus 3.
+- Tags: hook_type, family, voice, format, experiment tables still empty (no tagged reel is 48 h old). Length only: 30-45 s 130 views / 0.309 retention (40 reels), under30 118 / 0.286 (29), 45-60 127 / 0.247 (21). No winner or loser by the 1.5x rule.
+- Account 28d: reach 13,311, profile views 28. Follows data missing.
+- Sequel rule: nothing inside the 48 h window qualifies.
+- Live experiment E-hook-01: A (117) posted 12-04 about 09:19 ET; B (119) not before 12-05, first in order. Post B in the 7-10 ET band, verdict 48 h later.
+STOP: reading anything into tag tables until tagged reels are 48 h old.
+START: POV format (123, female voice) as the wild slot; a ~24 s cut (124) for the length data.
+SCALE: nothing yet (no tag clears 1.5x).

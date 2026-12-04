@@ -1,0 +1,90 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "A car wash tricked three hundred drivers with two stamps.",
+   "caps": [
+    "A car wash tricked",
+    "*300 drivers*",
+    "with *two stamps.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Some people got a card with eight empty spots.",
+   "caps": [
+    "Some people got a card",
+    "with *eight*",
+    "empty spots."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "The others got ten spots, with two already stamped.",
+   "caps": [
+    "The others got",
+    "*ten spots,* with two",
+    "*already stamped.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Both needed eight washes for a free one.",
+   "caps": [
+    "Both needed",
+    "*eight washes*",
+    "for a free one."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "But the head start crowd finished almost twice as often.",
+   "caps": [
+    "But the *head start*",
+    "crowd finished",
+    "almost *twice* as often."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "It's easier to keep going than to start from zero.",
+   "caps": [
+    "It's easier to",
+    "*keep going*",
+    "than to start",
+    "from zero."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Your regulars already have their two stamps. Don't let them stall.",
+   "caps": [
+    "Your regulars already",
+    "have their *two stamps.*",
+    "Don't let them *stall.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Message Health flags who's overdue, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue,*",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.26
+  }
+ ]
+}

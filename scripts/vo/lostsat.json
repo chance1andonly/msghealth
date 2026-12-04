@@ -1,0 +1,102 @@
+{
+ "voice": "af_heart",
+ "speed": 1.16,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "You're a NASA satellite, and NASA thinks you're dead.",
+   "caps": [
+    "You're a *NASA*",
+    "satellite, and NASA",
+    "thinks you're *dead.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "In December 2005, your signal just stops.",
+   "caps": [
+    "In *December 2005,*",
+    "your signal",
+    "just *stops.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "They try to reach you. Nothing. So the mission is declared over.",
+   "caps": [
+    "They try to reach you.",
+    "*Nothing.*",
+    "So the mission",
+    "is declared *over.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "But somewhere up there, you wake back up and start talking.",
+   "caps": [
+    "But somewhere up there,",
+    "you *wake back up*",
+    "and start *talking.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Years later, a guy in Canada is hunting for a secret spy satellite.",
+   "caps": [
+    "Years later,",
+    "a guy in *Canada*",
+    "is hunting for a",
+    "*secret spy satellite.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "And instead of that spy, he picks up you.",
+   "caps": [
+    "And instead",
+    "of that spy,",
+    "he picks up *you.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "It's January 2018. Twelve damn years, and you were still calling.",
+   "caps": [
+    "It's *January 2018.*",
+    "*Twelve* damn years,",
+    "and you were",
+    "*still calling.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "So who have you written off as dead?",
+   "caps": [
+    "So who have you",
+    "written off",
+    "as *dead?*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.28
+  }
+ ]
+}
