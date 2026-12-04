@@ -1041,5 +1041,15 @@
     "trial": null,
     "per_day": 10,
     "posted_at": "2026-12-04T13:19:32.257Z"
+  },
+  {
+    "date": "2026-12-04",
+    "slot": 9,
+    "hour": 9,
+    "file": "118-rudolph-giveaway.mp4",
+    "media_id": "18659022238060112",
+    "trial": null,
+    "per_day": 10,
+    "posted_at": "2026-12-04T14:18:15.833Z"
   }
 ]
