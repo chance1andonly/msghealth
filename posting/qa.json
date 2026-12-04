@@ -710,7 +710,7 @@
   "118-rudolph-giveaway.mp4": {
     "approved": true,
     "sha1": "2d8cb70e04247248690127e88fe91b76e90f3782",
-    "checked_at": "2026-12-04T07:47:47.266Z",
-    "note": "Gate: (1) ASR on the final mp4 hears Message Health, names and years right (qa flags only the '1960s' number normalisation on the HoJo cuts); (2) flicker.py none, contact sheets readable, nothing cropped; (3) prediction only: 21 s ultra-short with female voice, shorter than anything recent, so retention should beat the 0.25-0.31 length medians. moral: give people a reason to come back; pivot: give your December crowd one, Message Health flags who is overdue; grip: broke ad man, 1939, over 2 million; hook_type: secret-reveal; experiment: none (wild format)"
+    "checked_at": "2026-12-04T14:15:15.020Z",
+    "note": "validated 2026-12-04 14:15 UTC: pronunciation OK (file byte-identical to the 07:47 gate that ran ASR; ASR not rerun, model host blocked here), frames OK (1 fps sheet + flicker.py none; falling bills briefly cover the man's face in the opener), analytics: prediction only; top 3 unchanged after 14:13 refresh; 21s female-voice holiday-rush story, different topic from the last two posts, only reel eligible today (119 is not before 12-05 and repeats HoJo)"
   }
 }
