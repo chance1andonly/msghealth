@@ -1,0 +1,102 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "America's biggest restaurant chain had about a thousand locations.",
+   "caps": [
+    "America's *biggest*",
+    "restaurant chain",
+    "had about",
+    "a *thousand*",
+    "locations."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "Howard Johnson's had orange roofs and 28 flavors of ice cream.",
+   "caps": [
+    "*Howard Johnson's*",
+    "had orange roofs",
+    "and *28 flavors*",
+    "of ice cream."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "In the nineteen sixties and seventies, nobody was bigger.",
+   "caps": [
+    "In the *1960s*",
+    "and *1970s,*",
+    "nobody was bigger."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "And then McDonald's and fast food got quicker, and families drifted over.",
+   "caps": [
+    "And then *McDonald's*",
+    "and fast food",
+    "got *quicker,*",
+    "and families",
+    "*drifted* over."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "There was no big goodbye. Just one empty booth, and then another.",
+   "caps": [
+    "There was",
+    "no big *goodbye.*",
+    "Just one",
+    "*empty booth,*",
+    "and then another."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "By 2022, even the very last one, in Lake George, New York, had closed.",
+   "caps": [
+    "By *2022,*",
+    "even the",
+    "*very last one,*",
+    "in Lake George,",
+    "New York,",
+    "had *closed.*"
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "And your chair can empty the same way. One regular at a time.",
+   "caps": [
+    "And your chair",
+    "can empty",
+    "the *same way.*",
+    "One regular",
+    "*at a time.*"
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue*",
+    "for their usual visit,",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.34
+  }
+ ]
+}

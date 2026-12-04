@@ -94,3 +94,15 @@ format | reel | views | sends/reach | likes/reach | follows | profile visits | v
 2026-12-03 afternoon | F2-art 82 gorillas 783, 79 Schlitz 740 | views-only | sends 0 | follows n/a | keep replicating company/object + odd number first line
 2026-12-03 afternoon | F2-art 114 Filet-O-Fish, 115 Klondike, 116 Packers queued | pending | | | REPLICATE F2 illustrated, three families; judge 48h after each posts, same hour bands
 
+
+## Daily review 2026-12-04 (stats 07:22 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); unnamed (coffin ship era, 1,292 views) 0.17%; unnamed (Pentagon pizza era, 1,710) 0.07%. Every named autoposted reel in the leader list is 0.
+- Top 3 retention: 08b-razor 1.389 (122 views), 106-mona-lisa-theft 0.812 (only 21 views), 61-formosus-dead-pope 0.535 (only 3 views). With real reach: 59-heater-sign 0.522 (170 views).
+- Bottom 3: stats.json has no full per-reel list, so a true bottom 3 is not available. Lowest views visible in the leader lists: 57-onoda 1, 60-tylenol 3, 61-formosus 3; also 107-domino-tattoo 14 and 106-mona-lisa 21 (posted 12-01).
+- Tags: hook_type, family, voice, format, experiment tables are empty (no tagged reel is 48 h old). Only length has data: 30-45 s leads (130 views, 0.309 retention), under30 118 / 0.286, 45-60 127 / 0.247. No value is 1.5x ahead, so no kill or scale rule fires.
+- Account 28d: reach 13,122, profile views 27. Follows data missing.
+- Sequel rule: no recent reel is over 2x median with 48 h of data beyond 82/79 (already past the 48 h sequel window). 117/119 reuse their company + number shape.
+- Live experiment: E-hook-01 STARTED. A = 117-hojo-vanished (vivid hook, can post 12-04), B = 119-hojo-biggest (factual hook, not_before 12-05, first in order). Only line 1, its two stamps and the caption's first lines differ. Aim for the same hour band 12+ h apart; check log.json hours before judging, verdict 48 h after B posts. E-len-01 and E-voice-01 not started (118 is female voice but has no male twin).
+STOP: calling a winner on views alone, and posting untagged reels.
+START: E-hook-01; one 20-25 s ultra-short (118) to compare retention.
+SCALE: nothing yet (no tag clears 1.5x).

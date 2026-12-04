@@ -1,0 +1,67 @@
+{
+ "voice": "af_heart",
+ "speed": 1.16,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "A broke ad man invented Santa's ninth reindeer.",
+   "caps": [
+    "A *broke* ad man",
+    "invented Santa's",
+    "*ninth reindeer.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "In 1939, Montgomery Ward wanted its own free book for holiday shoppers.",
+   "caps": [
+    "In *1939,*",
+    "Montgomery Ward",
+    "wanted its own",
+    "*free book*",
+    "for holiday shoppers."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "It gave away over two million, and that reindeer still comes back every year.",
+   "caps": [
+    "It gave away",
+    "over *2 million,*",
+    "and that reindeer",
+    "still *comes back*",
+    "every year."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "So give your December crowd a reason to come back.",
+   "caps": [
+    "So give your",
+    "*December crowd*",
+    "a reason to",
+    "*come back.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Message Health flags who's overdue, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue,*",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.26
+  }
+ ]
+}

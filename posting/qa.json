@@ -428,8 +428,8 @@
   "73-hanukkah-gelt.mp4": {
     "approved": true,
     "sha1": "33155a031073a7c1d931a7cf349798b85cb84a80",
-    "checked_at": "2026-11-29T15:28:28.914Z",
-    "note": "audio re-mixed 2026-11-29 10:28 ET with quieter sfx (owner rule 11-29); video stream and voice unchanged. pronunciation: whisper-base.en on new final mix hears Message Health, every word and year (texts heard as text); frames: unchanged from the 11-27 check; analytics (judgment, 15:17Z stats): holiday timed; waits for 12-04"
+    "checked_at": "2026-12-04T07:48:14.689Z",
+    "note": "Re-validated 12-04 against 07:22 stats, first day of Hanukkah: (1) ASR on the mp4 hears Message Health and years right; (2) flicker.py none, contact sheet readable; (3) holiday timing, no stronger claim. Caption tag changed from atlantabarber to barbershop. No cussing. moral: thank the ones who show up; pivot: Message Health spots who has gone quiet; grip: 1700s coins for teachers; hook_type: secret-reveal; experiment: none"
   },
   "74-kfc-no-chicken.mp4": {
     "approved": true,
@@ -694,5 +694,23 @@
     "sha1": "97cdde3a08ff5cd7251d55b39d47691b94cc9635",
     "checked_at": "2026-12-03T21:22:12.212Z",
     "note": "validated 2026-12-03 16:2x ET (stats 21:20 UTC): pronunciation OK (qa.py + ASR on muxed mp4 at 14:50 ET, same sha1, not re-run), frames OK (15-frame sheet re-checked, flicker none), analytics: company + impossible-fact hook like the black/white leaders (gorillas 783, Schlitz 740), 38.8s in the 30-45 band with the best median views and retention; sports topic breaks up two food stories (113, 115). Not predicted to beat the 1,710 top reel."
+  },
+  "117-hojo-vanished.mp4": {
+    "approved": true,
+    "sha1": "cafdd7733b5cff3c9378a426ddad058bb07b6ec4",
+    "checked_at": "2026-12-04T07:47:47.181Z",
+    "note": "Gate: (1) ASR on the final mp4 hears Message Health, names and years right (qa flags only the '1960s' number normalisation on the HoJo cuts); (2) flicker.py none, contact sheets readable, nothing cropped; (3) prediction only: company + big number shape of Schlitz/gorillas (783/740 views), 33 s, loop ending. moral: customers drift away one at a time with no goodbye; pivot: your chair empties the same way, Message Health flags who is overdue; grip: about 1,000 restaurants, last closed 2022; hook_type: absurd-action; experiment: E-hook-01 (A, vivid hook)"
+  },
+  "119-hojo-biggest.mp4": {
+    "approved": true,
+    "sha1": "5814ca1a141f6be56d565200570d643125ecafff",
+    "checked_at": "2026-12-04T07:47:47.222Z",
+    "note": "Gate: (1) ASR on the final mp4 hears Message Health, names and years right (qa flags only the '1960s' number normalisation on the HoJo cuts); (2) flicker.py none, contact sheets readable, nothing cropped; (3) prediction only: same as 117 with only the first line and its two stamps changed. moral: customers drift away one at a time with no goodbye; pivot: your chair empties the same way, Message Health flags who is overdue; grip: about 1,000 restaurants, last closed 2022; hook_type: impossible-number; experiment: E-hook-01 (B, factual hook, not before 12-05)"
+  },
+  "118-rudolph-giveaway.mp4": {
+    "approved": true,
+    "sha1": "2d8cb70e04247248690127e88fe91b76e90f3782",
+    "checked_at": "2026-12-04T07:47:47.266Z",
+    "note": "Gate: (1) ASR on the final mp4 hears Message Health, names and years right (qa flags only the '1960s' number normalisation on the HoJo cuts); (2) flicker.py none, contact sheets readable, nothing cropped; (3) prediction only: 21 s ultra-short with female voice, shorter than anything recent, so retention should beat the 0.25-0.31 length medians. moral: give people a reason to come back; pivot: give your December crowd one, Message Health flags who is overdue; grip: broke ad man, 1939, over 2 million; hook_type: secret-reveal; experiment: none (wild format)"
   }
 }

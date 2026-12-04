@@ -83,6 +83,14 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-04 (night batch run, stats 07:22 UTC)
+- Found: 136 reels analyzed. Top by views unchanged (1,710 / 1,292 / 794; 82 gorillas 783, 79 Schlitz 740). Length medians: under30 118 views / 0.286 retention (29 reels), 30-45 130 / 0.309 (40), 45-60 127 / 0.247 (21); share_rate median 0 in all. account_28d: reach 13,122, profile views 27; follows are missing from stats.json. ig.mjs research needs IG_TOKEN (not here); research.json hashtag calls are refused by Meta.
+- Supply: SHORT. Only 73 was waiting, with per_day at 10 (the task goal says 5; the optimizer raised it). 3 builds a run cannot keep 5 ahead at 10 a day.
+- Changed: started E-hook-01. Built 117 HoJo (vivid hook), 118 Rudolph giveaway book (holiday rush, 21 s, female voice, no character art), 119 HoJo (factual hook, not before 12-05).
+- Facts, HoJo: ABC7/CNN 2022 and Food Republic (about 1,000 restaurants in the 1960s-70s, largest US chain, 28 flavors, fast food drew diners, last one Lake George NY 2022). Rudolph: Wikipedia, NPR, Smithsonian (1939, Robert L. May, copywriter in debt, Montgomery Ward free holiday book, over 2 million low figure).
+- Process: renders took about 1 min each; model files from npm again (checksums matched the published ones; third-party repackages).
+
+
 ### 2026-12-03 (13:08 ET posting run, stats 18:15 UTC)
 - No strategy change. schedule.json runs 9 slots; the posting task text still says 5. Queue held only 73 (from 12-04) with the 13:00 slot due, so held 39 Chick-fil-A snow was rebuilt as 113: new script, illustrated scenes, one swear, none in the hook. Do not rebuild 39 again.
 - Facts, 113: Washington Times and NBC News, Jan 2014 (hundreds of free sandwiches along the highway outside Birmingham). Highway 280, both sides of the road, nearly seven hours, owner trying to send staff home: Washington Times only.
