@@ -7,10 +7,10 @@
     "length": [
       {
         "value": "30-45",
-        "reels": 39,
-        "median_views": 132,
+        "reels": 40,
+        "median_views": 130,
         "median_share_rate": 0,
-        "median_retention": 0.31
+        "median_retention": 0.309
       },
       {
         "value": "45-60",
@@ -47,6 +47,11 @@
         "views": 1710
       },
       {
+        "file": "107-domino-tattoo",
+        "share_rate": 0,
+        "views": 14
+      },
+      {
         "file": "105-whopper-friends",
         "share_rate": 0,
         "views": 139
@@ -75,11 +80,6 @@
         "file": "102-jericho-peanuts",
         "share_rate": 0,
         "views": 158
-      },
-      {
-        "file": "100-barista-kidney",
-        "share_rate": 0,
-        "views": 77
       }
     ],
     "by_retention": [
@@ -173,13 +173,13 @@
     ]
   },
   "account_28d": {
-    "reach": 12921,
+    "reach": 13055,
     "profile_views": 27
   },
-  "updated": "2026-12-03T23:16:31.627Z",
+  "updated": "2026-12-04T01:13:10.600Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 135,
+  "reels_analyzed": 136,
   "by_hour": [
     {
       "hour": 23,
@@ -250,6 +250,11 @@
       "hour": 6,
       "reels": 2,
       "median_score": 32
+    },
+    {
+      "hour": 19,
+      "reels": 2,
+      "median_score": 14
     }
   ],
   "per_day_scores": {
@@ -274,7 +279,7 @@
       "median_score": 141
     },
     "9": {
-      "reels": 8,
+      "reels": 9,
       "median_score": 127
     }
   },
