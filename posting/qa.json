@@ -770,8 +770,8 @@
   "129-hachiko.mp4": {
     "approved": true,
     "sha1": "1bd7fa0529f9772d68ea10e01ef6f298ae6379ef",
-    "checked_at": "2026-12-05T19:31:31.622Z",
-    "note": "release gate: (1) qa.py + whisper on the muxed file hear every word incl Message Health; (2) flicker.py no flicker frames, contact sheets read, nothing cropped; (3) predicted share_rate: famous loyal-dog story, 2.1 s hook with number. moral: even the most loyal waiting has no equal in your regulars, go to them first; pivot: shows who is overdue so you go get them; grip: 9 years, dead man; hook_type: impossible-number; experiment: none. Facts: Wikipedia + nippon.com (Ueno died May 1925, dog returned until March 1935, 1932 newspaper, 1934 statue while alive). Flag 'hah chee ko' is the respelling, heard as Hachiko; no swearing"
+    "checked_at": "2026-12-05T21:18:52.313Z",
+    "note": "validated 2026-12-05 16:2x ET after 21:16 UTC stats: pronunciation OK (whisper on muxed file), frames OK, flicker none, caption trimmed to 3 hashtags; analytics (prediction): 2.1 s number hook, true story like the top reels, 31 s in the best-median 30-45 length band, new topic vs 125/128"
   },
   "130-gym-quit.mp4": {
     "approved": true,
