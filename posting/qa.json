@@ -728,8 +728,8 @@
   "124-carwash-stamps.mp4": {
     "approved": true,
     "sha1": "48b45a125ea5d7677e1894933437dd10756e0ce8",
-    "checked_at": "2026-12-05T02:15:24.753Z",
-    "note": "validated 2026-12-04 ~21:15 ET: pronunciation: file byte-identical to the 19:36 UTC gate pass (sha 48b45a12) whose final-mix ASR was OK; ASR not re-run here. Frames: 0.5 fps contact sheet OK, flicker.py none. Analytics (stats 02:12 UTC): prediction only, ~25s odd-number story, differs from last two (POV lost satellite, penny CDs); caption trimmed to 3 hashtags"
+    "checked_at": "2026-12-05T15:14:26.142Z",
+    "note": "validated 2026-12-05 10:2x ET (after 15:13 UTC stats refresh): pronunciation: file byte-identical (sha1 48b45a12) to the 12-04 final-mix ASR pass, ASR not re-run (speech model not available this run), qa.py no flags; frames: 0.6 fps contact sheet viewed, readable, nothing cropped or in caption zone, flicker.py none; analytics: prediction only, object+number hook close to 82 gorilla stamps (783 views vs ~130 median), loyalty topic differs from last two posts, 25s"
   },
   "122-penny-cds.mp4": {
     "approved": true,
