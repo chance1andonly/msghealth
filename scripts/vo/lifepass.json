@@ -1,0 +1,79 @@
+{
+ "voice": "am_adam",
+ "speed": 1.16,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "One airline pass. Twenty four million miles.",
+   "caps": [
+    "*One* airline pass.",
+    "*24 million miles.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "In nineteen ninety, Tom Stoo-ker paid United two hundred ninety grand.",
+   "caps": [
+    "In *1990,*",
+    "Tom Stuker paid United",
+    "*$290,000.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "That bought him first class flights for life.",
+   "caps": [
+    "That bought him",
+    "*first class flights*",
+    "for life."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "In twenty nineteen alone, he took three hundred seventy three flights.",
+   "caps": [
+    "In *2019* alone,",
+    "he took",
+    "*373 flights.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "When he hit ten million miles, the airline threw him a party.",
+   "caps": [
+    "When he hit",
+    "*10 million miles,*",
+    "they threw him a party."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "That's one regular. If your best one vanished, how long until you noticed?",
+   "caps": [
+    "That's *one regular.*",
+    "If your best one vanished,",
+    "how long till you *noticed?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows who's overdue, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "shows who's *overdue,*",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

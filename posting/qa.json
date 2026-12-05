@@ -742,5 +742,23 @@
     "sha1": "c0d69936173b5d945a9cfde1f4224d97036cb81a",
     "checked_at": "2026-12-05T00:15:40.239Z",
     "note": "validated 2026-12-04 ~19:25 ET: (1) pronunciation: file byte-identical to the 19:36 UTC gate pass (sha c0d69936) whose final-mix ASR was OK; ASR not re-run here; (2) one frame per line checked, flicker.py none; (3) prediction only (unproven POV test): odd number 12 years plus withheld outcome, differs from last two (Frosty loyalty, penny CDs); stats 00:13 UTC top reels unchanged; caption trimmed to 3 hashtags"
+  },
+  "125-card-strangers.mp4": {
+    "approved": true,
+    "sha1": "b7471a048c907ba96ee0b5eeedd514392c41e35b",
+    "checked_at": "2026-12-05T07:36:05.924Z",
+    "note": "gate: (1) qa no flags, ASR on final mix hears Message health, 1974/600/200 right (name heard Coontz, correct sound for Kunz); (2) flicker none, contact sheet readable; (3) predicted at or above recent median on retention: 31s, impossible-number hook 2.8s, holiday-season mail story. moral: reaching out first gets answered; pivot: Message Health flags who's gone quiet so you text first; grip: 200+ strangers wrote back, 1974; hook_type: impossible-number; experiment: E-voice-01 A (male). Sources: NPR via GBH/WGBH 2012, nowiknow."
+  },
+  "126-card-strangers-her.mp4": {
+    "approved": true,
+    "sha1": "5a85fc7cbf9461fd302205adad9b8e18a9095b1f",
+    "checked_at": "2026-12-05T07:36:05.969Z",
+    "note": "gate: (1) qa no flags, ASR on mix hears Message health, years/numbers right; (2) flicker none, contact sheet readable; (3) twin of 125, loudness matched (-13 vs -12.8 LUFS). moral: reaching out first gets answered; pivot: Message Health flags who's gone quiet so you text first; grip: 200+ strangers wrote back; hook_type: impossible-number; experiment: E-voice-01 B (female af_heart), not before 12-06, same hour band."
+  },
+  "127-lifetime-pass.mp4": {
+    "approved": true,
+    "sha1": "6f7ddba670085fcf777e363ada135669789eecd2",
+    "checked_at": "2026-12-05T07:36:06.007Z",
+    "note": "gate: (1) ASR hears Message Health, 1990/2019/290/24M/373/10M right; one qa flag is from the phonetic respelling Stoo-ker, which ASR hears as Stuker; (2) flicker none, contact sheet readable; (3) 26s ultra-short, number hook 2.4s, expected retention above 30-45s median. moral: one loyal regular is worth noticing and keeping; pivot: Message Health shows who is overdue so you text first; grip: 24 million miles on one pass; hook_type: impossible-number; experiment: none (ultra-short length data). Sources: One Mile at a Time, Simple Flying, KVIA/ABC."
   }
 }

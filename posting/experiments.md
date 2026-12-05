@@ -118,3 +118,14 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: reading anything into tag tables until tagged reels are 48 h old.
 START: POV format (123, female voice) as the wild slot; a ~24 s cut (124) for the length data.
 SCALE: nothing yet (no tag clears 1.5x).
+
+## Daily review 2026-12-05, night batch (stats 07:21 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel listed is 0.
+- Top 3 retention: 08b-razor 1.389 (122 views), 106-mona-lisa-theft 0.812 (21 views), 61-formosus 0.535 (3 views). With real reach: 59-heater-sign 0.522 (170 views).
+- Bottom 3: stats.json has no full per-reel list, so not available. Lowest views visible in leader lists: 57-onoda 1, 60-tylenol 3, 61-formosus 3.
+- Tags: hook_type, family, voice, format, experiment tables still empty (no tagged reel is 48 h old). Length only: 30-45 s 130 views / 0.31 retention (41), under30 118 / 0.286 (30), 45-60 127 / 0.247 (21). No winner or loser by the 1.5x rule.
+- Account 28d: reach 13,494, profile views 29. Follows data missing.
+- Live: E-hook-01 (A 117 posted 12-04 about 09:19 ET; B 119 due 12-05 morning, verdict 48 h after). E-voice-01 STARTED: A 125 male (due 12-05 morning), B 126 female (not before 12-06, first in order); only the voice differs (speed 1.18 vs 1.16, loudness matched). E-len-01 not started.
+STOP: reading anything into tag tables until tagged reels are 48 h old.
+START: E-voice-01; a second ultra-short (127) for length data.
+SCALE: nothing yet (no tag clears 1.5x).

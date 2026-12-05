@@ -369,3 +369,10 @@ src/hist.js scene type 'tier' (F-S board; c.img logo key, c.more reasons only). 
 
 ## GROWTH ENGINE
 Read posting/GROWTH.md before building or choosing any reel: win metrics (share_rate, retention), required tags in meta.json, crazier first-3-second hooks, explore/exploit mix, one-variable experiments, kill/scale rules.
+
+## Daily review 2026-12-05, night batch (stats 07:21 UTC)
+- Found: 138 reels analyzed. Account 28d reach 13,494, profile views 29; follows missing. Top views unchanged: 1,710 / 1,292 / 794, then 82 gorillas 783, 79 Schlitz 740. No reel from the last 48 h shows in the leader lists; by_tag has only length rows. No kill, scale or sequel rule fires.
+- Built: 125/126 Phillip Kunz 1974 Christmas cards (male/female twins, E-voice-01; female audio raised 3.4 dB to match loudness), 127 Tom Stuker lifetime pass (26 s ultra-short). Order: 126 (from 12-06), 119, 125, 124, 127.
+- Facts (verified 2026-12-05): Kunz 1974, about 600 names from directories, 200+ replies, first after about five days, some 3-4 pages, cards for years (NPR via GBH; nowiknow gives 15 years, single source, not used). Stuker: pass 1990 $290,000, 24M+ miles by 2024, 373 flights in 2019, party at 10M miles (One Mile at a Time, Simple Flying). An unconfirmed 2024 rumor says the pass was cancelled: the reel uses past tense and claims nothing about today.
+- Story bank add (never repeat): Kunz Christmas cards, Stuker lifetime pass.
+- Process: models again from npm (kokoro-q8-shards sha matched its README, kokoro-js voices packed with np.savez, @skillninja whisper parts, sha matched). WORKERS=2 renders in under 1 min. Fast-moving envelopes trip flicker.py "large jumps": keep falling objects near 250 px/s.

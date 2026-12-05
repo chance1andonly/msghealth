@@ -1,0 +1,89 @@
+{
+ "voice": "am_adam",
+ "speed": 1.18,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Two hundred strangers sent this man their family news.",
+   "caps": [
+    "*200 strangers*",
+    "sent this man",
+    "their family news."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "In nineteen seventy four, a professor picked about six hundred random people.",
+   "caps": [
+    "In *1974,* a professor",
+    "picked about",
+    "*600 random people.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "And Phillip Koonts mailed each one a Christmas note, like an old friend.",
+   "caps": [
+    "Phillip Kunz mailed",
+    "each a *Christmas note,*",
+    "like an *old friend.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Five days later, replies hit his mailbox. Sometimes fifteen at once.",
+   "caps": [
+    "*Five days* later,",
+    "replies hit his mailbox.",
+    "Sometimes *15* at once."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Some people wrote him three and four pages about their lives.",
+   "caps": [
+    "Some people wrote him",
+    "*3 and 4 pages*",
+    "about their lives."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "More than two hundred answered. And for years, cards kept coming.",
+   "caps": [
+    "*More than 200* answered.",
+    "And for *years,*",
+    "cards kept coming."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Those were strangers. Your quiet regulars already know your name.",
+   "caps": [
+    "Those were *strangers.*",
+    "Your quiet regulars",
+    "*already know* your name."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health flags who's gone quiet, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *gone quiet,*",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}
