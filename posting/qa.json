@@ -740,7 +740,7 @@
   "123-lost-satellite.mp4": {
     "approved": true,
     "sha1": "c0d69936173b5d945a9cfde1f4224d97036cb81a",
-    "checked_at": "2026-12-04T19:36:15.535Z",
-    "note": "gate: (1) qa.py no blocking flags, final-mix ASR hears Message health, words and years right; (2) flicker.py no A-B-A, contact sheets checked; (3) predicted: POV wild-format test with female voice; unproven. moral: gone quiet is not gone, someone has to check; pivot: who have you written off as dead; grip: 12 years, Dec 2005 to Jan 2018; hook_type: absurd-action; experiment: none. Facts: NPR, NASA timeline"
+    "checked_at": "2026-12-05T00:15:40.239Z",
+    "note": "validated 2026-12-04 ~19:25 ET: (1) pronunciation: file byte-identical to the 19:36 UTC gate pass (sha c0d69936) whose final-mix ASR was OK; ASR not re-run here; (2) one frame per line checked, flicker.py none; (3) prediction only (unproven POV test): odd number 12 years plus withheld outcome, differs from last two (Frosty loyalty, penny CDs); stats 00:13 UTC top reels unchanged; caption trimmed to 3 hashtags"
   }
 }
