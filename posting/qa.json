@@ -745,9 +745,9 @@
   },
   "125-card-strangers.mp4": {
     "approved": true,
-    "sha1": "b7471a048c907ba96ee0b5eeedd514392c41e35b",
-    "checked_at": "2026-12-05T07:36:05.924Z",
-    "note": "gate: (1) qa no flags, ASR on final mix hears Message health, 1974/600/200 right (name heard Coontz, correct sound for Kunz); (2) flicker none, contact sheet readable; (3) predicted at or above recent median on retention: 31s, impossible-number hook 2.8s, holiday-season mail story. moral: reaching out first gets answered; pivot: Message Health flags who's gone quiet so you text first; grip: 200+ strangers wrote back, 1974; hook_type: impossible-number; experiment: E-voice-01 A (male). Sources: NPR via GBH/WGBH 2012, nowiknow."
+    "sha1": "d5f1db181aff6bedc39b966a4bddf7ed94b5f15e",
+    "checked_at": "2026-12-05T16:20:44.017Z",
+    "note": "validated 2026-12-05 11:2x ET (after 16:19 UTC stats refresh): fixed the source conflict that held it and re-rendered. pronunciation OK (whisper-base.en on clips and final mix; surname heard as Coons from respelling Koonts, as expected); frames OK (9-shot sheet readable, flicker none); analytics: number + stranger-mail hook, 3.1s, ~32s length (30-45s is the best median bucket), a different topic and family from 124 and 127; only non-posted topic available. Facts: SciAm 578 cards/117 replies/several-page letters; NPR about 600/200+; so about 600, more than 100."
   },
   "126-card-strangers-her.mp4": {
     "approved": true,

@@ -4,19 +4,19 @@
  "start": 0.2,
  "lines": [
   {
-   "say": "Two hundred strangers sent this man their family news.",
+   "say": "More than a hundred strangers sent this man their family news.",
    "caps": [
-    "*200 strangers*",
+    "*100+ strangers*",
     "sent this man",
     "their family news."
    ],
    "gap": 0.24
   },
   {
-   "say": "In nineteen seventy four, a professor picked about six hundred random people.",
+   "say": "In the nineteen seventies, a professor picked about six hundred random people.",
    "caps": [
-    "In *1974,* a professor",
-    "picked about",
+    "In the *1970s,*",
+    "a professor picked about",
     "*600 random people.*"
    ],
    "gap": 0.24
@@ -31,29 +31,29 @@
    "gap": 0.24
   },
   {
-   "say": "Five days later, replies hit his mailbox. Sometimes fifteen at once.",
+   "say": "Then the replies started landing in his own mailbox.",
    "caps": [
-    "*Five days* later,",
-    "replies hit his mailbox.",
-    "Sometimes *15* at once."
+    "Then the *replies*",
+    "started landing",
+    "in his own mailbox."
    ],
    "gap": 0.24
   },
   {
-   "say": "Some people wrote him three and four pages about their lives.",
+   "say": "Some people wrote him several pages about their lives.",
    "caps": [
     "Some people wrote him",
-    "*3 and 4 pages*",
+    "*several pages*",
     "about their lives."
    ],
    "gap": 0.24
   },
   {
-   "say": "More than two hundred answered. And for years, cards kept coming.",
+   "say": "More than a hundred answered a man they had never even met.",
    "caps": [
-    "*More than 200* answered.",
-    "And for *years,*",
-    "cards kept coming."
+    "*More than 100* answered",
+    "a man they had",
+    "*never even met.*"
    ],
    "gap": 0.24
   },

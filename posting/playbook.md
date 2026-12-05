@@ -380,3 +380,7 @@ Read posting/GROWTH.md before building or choosing any reel: win metrics (share_
 ### 2026-12-05 (08:08 ET posting run, stats 13:19 UTC)
 - Held 125/126 (Kunz cards) before posting: sources conflict on the headline number. Scientific American, citing the 1976 paper: 578 cards, 117 replies. Dayton Daily News, summarizing NPR: about 600, more than 200. To fix: hook and on-screen text become "more than a hundred", drop "600"/"200+" (scripts/vo/xmascards*.json, src/xmascards-reel.js, captions), re-voice and re-render both, then back to queue (E-voice-01 has not started; expires 12-26).
 - Optimizer slots now 7,9,10,11,12,13,15,17,19,20 (8:00 dropped at this refresh). Next: 127, then 124. Supply: SHORT, 2 queued at 10 a day.
+
+### 2026-12-05 (11:08 ET posting run, stats 16:19 UTC)
+- Queue was empty at 11:09 ET. Fixed held 125/126 (Kunz): about 600 cards, "more than 100" replies, "several pages", "1970s"; dropped "five days", "15 at once" and "for years" (sources do not agree). Re-voiced, re-rendered, back in queue; 126 audio raised 3.3 dB. 126 keeps not_before 12-06 and still needs its own approval after a fresh stats refresh.
+- Supply: EMPTY after 125 apart from 126 (not before 12-06) at 10 slots a day. A build batch is needed.
