@@ -7,10 +7,10 @@
     "length": [
       {
         "value": "30-45",
-        "reels": 40,
+        "reels": 41,
         "median_views": 130,
         "median_share_rate": 0,
-        "median_retention": 0.309
+        "median_retention": 0.31
       },
       {
         "value": "45-60",
@@ -21,7 +21,7 @@
       },
       {
         "value": "under30",
-        "reels": 29,
+        "reels": 30,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.286
@@ -47,6 +47,16 @@
         "views": 1710
       },
       {
+        "file": "109-harley-club",
+        "share_rate": 0,
+        "views": 119
+      },
+      {
+        "file": "108-twinkie-rush",
+        "share_rate": 0,
+        "views": 23
+      },
+      {
         "file": "107-domino-tattoo",
         "share_rate": 0,
         "views": 14
@@ -70,16 +80,6 @@
         "file": "103-lego-spill",
         "share_rate": 0,
         "views": 116
-      },
-      {
-        "file": "101-tropicana-carton",
-        "share_rate": 0,
-        "views": 130
-      },
-      {
-        "file": "102-jericho-peanuts",
-        "share_rate": 0,
-        "views": 158
       }
     ],
     "by_retention": [
@@ -146,6 +146,11 @@
     ],
     "by_saves": [
       {
+        "file": "108-twinkie-rush",
+        "save_rate": 0.0417,
+        "views": 23
+      },
+      {
         "file": "",
         "save_rate": 0.0261,
         "views": 158
@@ -164,22 +169,17 @@
         "file": "",
         "save_rate": 0.0153,
         "views": 159
-      },
-      {
-        "file": "",
-        "save_rate": 0.0137,
-        "views": 98
       }
     ]
   },
   "account_28d": {
-    "reach": 13366,
-    "profile_views": 28
+    "reach": 13451,
+    "profile_views": 29
   },
-  "updated": "2026-12-05T00:13:26.322Z",
+  "updated": "2026-12-05T02:12:47.172Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 136,
+  "reels_analyzed": 138,
   "by_hour": [
     {
       "hour": 23,
@@ -213,7 +213,7 @@
     },
     {
       "hour": 20,
-      "reels": 16,
+      "reels": 17,
       "median_score": 127
     },
     {
@@ -253,8 +253,8 @@
     },
     {
       "hour": 19,
-      "reels": 2,
-      "median_score": 14
+      "reels": 3,
+      "median_score": 23
     }
   ],
   "per_day_scores": {
@@ -279,8 +279,8 @@
       "median_score": 141
     },
     "9": {
-      "reels": 9,
-      "median_score": 127
+      "reels": 11,
+      "median_score": 119
     }
   },
   "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 0)",
