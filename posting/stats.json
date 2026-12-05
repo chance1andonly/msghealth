@@ -7,7 +7,7 @@
     "length": [
       {
         "value": "30-45",
-        "reels": 42,
+        "reels": 43,
         "median_views": 130,
         "median_share_rate": 0,
         "median_retention": 0.31
@@ -47,6 +47,11 @@
         "views": 1710
       },
       {
+        "file": "111-snapple-lady",
+        "share_rate": 0,
+        "views": 122
+      },
+      {
         "file": "110-stanley-fire",
         "share_rate": 0,
         "views": 113
@@ -75,11 +80,6 @@
         "file": "106-mona-lisa-theft",
         "share_rate": 0,
         "views": 21
-      },
-      {
-        "file": "104-szechuan-sauce",
-        "share_rate": 0,
-        "views": 127
       }
     ],
     "by_retention": [
@@ -173,13 +173,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13740,
+    "reach": 13822,
     "profile_views": 27
   },
-  "updated": "2026-12-05T15:13:12.882Z",
+  "updated": "2026-12-05T16:19:20.442Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 139,
+  "reels_analyzed": 140,
   "by_hour": [
     {
       "hour": 23,
@@ -193,7 +193,7 @@
     },
     {
       "hour": 10,
-      "reels": 8,
+      "reels": 9,
       "median_score": 135
     },
     {
@@ -279,8 +279,8 @@
       "median_score": 141
     },
     "9": {
-      "reels": 12,
-      "median_score": 116
+      "reels": 13,
+      "median_score": 119
     }
   },
   "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 0)",
