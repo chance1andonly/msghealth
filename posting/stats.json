@@ -7,7 +7,7 @@
     "length": [
       {
         "value": "30-45",
-        "reels": 44,
+        "reels": 45,
         "median_views": 130,
         "median_share_rate": 0,
         "median_retention": 0.31
@@ -47,6 +47,11 @@
         "views": 1710
       },
       {
+        "file": "113-chickfila-snow",
+        "share_rate": 0,
+        "views": 116
+      },
+      {
         "file": "112-sriracha-farm",
         "share_rate": 0,
         "views": 137
@@ -75,11 +80,6 @@
         "file": "107-domino-tattoo",
         "share_rate": 0,
         "views": 14
-      },
-      {
-        "file": "105-whopper-friends",
-        "share_rate": 0,
-        "views": 139
       }
     ],
     "by_retention": [
@@ -176,10 +176,10 @@
     "reach": 13902,
     "profile_views": 27
   },
-  "updated": "2026-12-05T18:11:38.710Z",
+  "updated": "2026-12-05T19:21:44.942Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 141,
+  "reels_analyzed": 142,
   "by_hour": [
     {
       "hour": 23,
@@ -197,11 +197,6 @@
       "median_score": 135
     },
     {
-      "hour": 13,
-      "reels": 21,
-      "median_score": 127
-    },
-    {
       "hour": 15,
       "reels": 8,
       "median_score": 127
@@ -210,6 +205,11 @@
       "hour": 20,
       "reels": 17,
       "median_score": 127
+    },
+    {
+      "hour": 13,
+      "reels": 22,
+      "median_score": 126
     },
     {
       "hour": 8,
@@ -281,9 +281,13 @@
     "9": {
       "reels": 14,
       "median_score": 119
+    },
+    "10": {
+      "reels": 1,
+      "median_score": 116
     }
   },
-  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 0)",
+  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 1)",
   "top_reels": [
     {
       "id": "17912640258490606",
