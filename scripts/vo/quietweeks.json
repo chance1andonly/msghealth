@@ -1,0 +1,81 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "You just lost a client. Did you hear it?",
+   "caps": [
+    "You just *lost a client.*",
+    "Did you *hear it?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Week four. He's due. You figure he's busy.",
+   "caps": [
+    "*Week 4.*",
+    "He's due.",
+    "You figure he's *busy.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Week six. He tries a place by his job. Just this once.",
+   "caps": [
+    "*Week 6.*",
+    "He tries a place",
+    "by his job.",
+    "*Just this once.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Week eight. The new place remembers his name.",
+   "caps": [
+    "*Week 8.*",
+    "The new place",
+    "*remembers his name.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Week twelve. He sees you at the gas station and hides behind the damn chips.",
+   "caps": [
+    "*Week 12.*",
+    "He sees you",
+    "at the gas station",
+    "and *hides*",
+    "behind the damn chips."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "He never said goodbye. So, did you hear it?",
+   "caps": [
+    "He never said *goodbye.*",
+    "So, did you *hear it?*"
+   ],
+   "gap": 0.32
+  },
+  {
+   "say": "Message Health flags who's overdue, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *overdue,*",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

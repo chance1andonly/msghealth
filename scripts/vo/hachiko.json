@@ -1,0 +1,86 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "A dog waited nine years for a dead man.",
+   "caps": [
+    "A dog waited",
+    "*9 years*",
+    "for a *dead man.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "In Tokyo, Hah-chee-ko used to meet his owner at the train station.",
+   "caps": [
+    "In Tokyo,",
+    "*Hachiko* used to meet",
+    "his owner",
+    "at the *train station.*"
+   ],
+   "gap": 0.24,
+   "show": "In Tokyo, Hachiko used to meet his owner at the train station."
+  },
+  {
+   "say": "In nineteen twenty five, the man died at work. He never got off that train.",
+   "caps": [
+    "In *1925,*",
+    "the man *died* at work.",
+    "He never got off",
+    "that train."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "The dog came back anyway. Day after day, for more than nine years.",
+   "caps": [
+    "The dog came back",
+    "*anyway.*",
+    "Day after day,",
+    "for *9+ years.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Then a newspaper told his story, and he got a statue while he was still alive.",
+   "caps": [
+    "Then a *newspaper*",
+    "told his story,",
+    "and he got a *statue*",
+    "while still alive."
+   ],
+   "gap": 0.32
+  },
+  {
+   "say": "Your regulars won't wait nine years for you. Most won't even say goodbye.",
+   "caps": [
+    "Your regulars won't wait",
+    "*9 years* for you.",
+    "Most won't even",
+    "say *goodbye.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows who's overdue, so you can go get them first.",
+   "caps": [
+    "*Message Health*",
+    "shows who's *overdue,*",
+    "so you can",
+    "*go get them first.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

@@ -384,3 +384,10 @@ Read posting/GROWTH.md before building or choosing any reel: win metrics (share_
 ### 2026-12-05 (11:08 ET posting run, stats 16:19 UTC)
 - Queue was empty at 11:09 ET. Fixed held 125/126 (Kunz): about 600 cards, "more than 100" replies, "several pages", "1970s"; dropped "five days", "15 at once" and "for years" (sources do not agree). Re-voiced, re-rendered, back in queue; 126 audio raised 3.3 dB. 126 keeps not_before 12-06 and still needs its own approval after a fresh stats refresh.
 - Supply: EMPTY after 125 apart from 126 (not before 12-06) at 10 slots a day. A build batch is needed.
+
+## Daily review 2026-12-05, afternoon batch (stats 18:11 UTC)
+- Found: 141 reels analyzed. Account 28d reach 13,902, profile views 27; follows missing. Top views unchanged (1,710 / 1,292 / 794, then 82 gorillas 783). by_tag still has only length rows. No kill, scale or sequel rule fires. Queue held only 126 (not before 12-06).
+- Built: 128 quiet weeks (wild: 23 s countdown, hypothetical), 129 Hachiko (loyal regular), 130 gym quit (silent churn, female voice). Order 128, 129, 130, 126. Holiday cut rush (12-14 to 12-24) still has only 118, already posted: build one with not_before 12-14, and 2 Christmas reels about 12-16 to 12-18.
+- Facts: Hachiko (Wikipedia, nippon.com; sources differ on cause of death and months together, so neither is said). Gym (DellaVigna and Malmendier, AER 2006; NBER w10819).
+- Story bank add (never repeat): Hachiko, paying not to go to the gym.
+- Process: models from npm again (kokoro and whisper model.bin checksums matched the published ones; third-party repackages). ig.mjs has no research command here.

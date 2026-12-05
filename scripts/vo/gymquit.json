@@ -1,0 +1,84 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "They quit the gym, then paid for two more months.",
+   "caps": [
+    "They *quit* the gym,",
+    "then paid for",
+    "*2 more months.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Two economists tracked over seven thousand members at three New England gyms.",
+   "caps": [
+    "2 economists tracked",
+    "*7,000+ members*",
+    "at 3 New England gyms."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Monthly members paid over seventy dollars, and went about four times a month.",
+   "caps": [
+    "Monthly members paid",
+    "*$70+,*",
+    "and went about",
+    "*4 times* a month."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "That's over seventeen dollars a visit, when they could have paid ten.",
+   "caps": [
+    "That's *$17+*",
+    "a visit,",
+    "when they could",
+    "have paid *$10.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "And after the last workout, the average one took two point three months to cancel.",
+   "caps": [
+    "And after",
+    "the *last workout,*",
+    "the average one took",
+    "*2.3 months* to cancel."
+   ],
+   "gap": 0.32
+  },
+  {
+   "say": "Someone on your books may have quit already. They just haven't told you.",
+   "caps": [
+    "Someone on your books",
+    "may have *quit* already.",
+    "They just",
+    "*haven't told you.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows who's overdue, so you can text them first.",
+   "caps": [
+    "*Message Health*",
+    "shows who's *overdue,*",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

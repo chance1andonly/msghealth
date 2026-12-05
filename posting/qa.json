@@ -760,5 +760,23 @@
     "sha1": "6f7ddba670085fcf777e363ada135669789eecd2",
     "checked_at": "2026-12-05T13:22:27.205Z",
     "note": "validated 2026-12-05 08:3x ET (after 13:19 UTC stats refresh): pronunciation: file byte-identical (sha1 6f7ddba6) to the night-batch final-mix ASR pass, ASR not re-run (qa.py no flags); frames: 0.5 fps contact sheet viewed, readable, nothing cropped or in caption zone, flicker.py A-B-A none; analytics: prediction only, no data proves it beats recent reels: impossible-number hook 2.5s, 26s ultra-short length test, topic differs from last two posts"
+  },
+  "128-quiet-weeks.mp4": {
+    "approved": true,
+    "sha1": "950aba417f1c13db699c507265e5f88544a20568",
+    "checked_at": "2026-12-05T19:31:31.575Z",
+    "note": "release gate: (1) qa.py + whisper on the muxed file hear every word incl Message Health; (2) flicker.py no flicker frames, contact sheets read, nothing cropped; (3) predicted to compete on retention: 23 s countdown with direct-address hook 1.8 s (a prediction, no data yet). moral: clients drift off silently and nobody notices; pivot: flags who is overdue so you text first; grip: you just lost a client, week 4 to week 12; hook_type: direct-warning; experiment: none (wild format, clearly hypothetical; one mild swear)"
+  },
+  "129-hachiko.mp4": {
+    "approved": true,
+    "sha1": "1bd7fa0529f9772d68ea10e01ef6f298ae6379ef",
+    "checked_at": "2026-12-05T19:31:31.622Z",
+    "note": "release gate: (1) qa.py + whisper on the muxed file hear every word incl Message Health; (2) flicker.py no flicker frames, contact sheets read, nothing cropped; (3) predicted share_rate: famous loyal-dog story, 2.1 s hook with number. moral: even the most loyal waiting has no equal in your regulars, go to them first; pivot: shows who is overdue so you go get them; grip: 9 years, dead man; hook_type: impossible-number; experiment: none. Facts: Wikipedia + nippon.com (Ueno died May 1925, dog returned until March 1935, 1932 newspaper, 1934 statue while alive). Flag 'hah chee ko' is the respelling, heard as Hachiko; no swearing"
+  },
+  "130-gym-quit.mp4": {
+    "approved": true,
+    "sha1": "eff7a2345bcc517f3fecb6fd901bbc6ac258d8ae",
+    "checked_at": "2026-12-05T19:31:31.682Z",
+    "note": "release gate: (1) qa.py + whisper on the muxed file hear every word incl Message Health; (2) flicker.py no flicker frames, contact sheets read, nothing cropped; (3) predicted: money hook 2.4 s, female voice. moral: people stop showing up long before they cancel; pivot: shows who is overdue so you text first; grip: quit then paid 2 more months; hook_type: absurd-action; experiment: none. Facts: DellaVigna and Malmendier, AER 2006 and NBER w10819 (same authors): 7,752 members, 3 New England clubs, $70+, about 4 visits, $17+ vs $10, 2.3 months; audio +3.4 dB"
   }
 }
