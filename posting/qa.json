@@ -728,8 +728,8 @@
   "124-carwash-stamps.mp4": {
     "approved": true,
     "sha1": "48b45a125ea5d7677e1894933437dd10756e0ce8",
-    "checked_at": "2026-12-04T19:36:15.464Z",
-    "note": "gate: (1) qa.py no blocking flags, final-mix ASR hears Message health, words and years right; (2) flicker.py no A-B-A, contact sheets checked; (3) predicted: ~27s tight cut, odd-number hook, saveable stat; unproven, not a measured win. moral: a head start keeps people coming back; pivot: your regulars already started with you, flag who stalls; grip: 300 drivers, 2 stamps, 34 vs 19; hook_type: accusation; experiment: none. Facts: Coglode, PsychologyOfGames, Silicon Canals headline, citing Nunes & Dreze 2006"
+    "checked_at": "2026-12-05T02:15:24.753Z",
+    "note": "validated 2026-12-04 ~21:15 ET: pronunciation: file byte-identical to the 19:36 UTC gate pass (sha 48b45a12) whose final-mix ASR was OK; ASR not re-run here. Frames: 0.5 fps contact sheet OK, flicker.py none. Analytics (stats 02:12 UTC): prediction only, ~25s odd-number story, differs from last two (POV lost satellite, penny CDs); caption trimmed to 3 hashtags"
   },
   "122-penny-cds.mp4": {
     "approved": true,
