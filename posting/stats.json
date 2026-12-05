@@ -7,7 +7,7 @@
     "length": [
       {
         "value": "30-45",
-        "reels": 43,
+        "reels": 44,
         "median_views": 130,
         "median_share_rate": 0,
         "median_retention": 0.31
@@ -47,6 +47,11 @@
         "views": 1710
       },
       {
+        "file": "112-sriracha-farm",
+        "share_rate": 0,
+        "views": 137
+      },
+      {
         "file": "111-snapple-lady",
         "share_rate": 0,
         "views": 122
@@ -75,11 +80,6 @@
         "file": "105-whopper-friends",
         "share_rate": 0,
         "views": 139
-      },
-      {
-        "file": "106-mona-lisa-theft",
-        "share_rate": 0,
-        "views": 21
       }
     ],
     "by_retention": [
@@ -173,13 +173,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13822,
+    "reach": 13902,
     "profile_views": 27
   },
-  "updated": "2026-12-05T16:19:20.442Z",
+  "updated": "2026-12-05T18:11:38.710Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 140,
+  "reels_analyzed": 141,
   "by_hour": [
     {
       "hour": 23,
@@ -228,7 +228,7 @@
     },
     {
       "hour": 11,
-      "reels": 9,
+      "reels": 10,
       "median_score": 117
     },
     {
@@ -279,7 +279,7 @@
       "median_score": 141
     },
     "9": {
-      "reels": 13,
+      "reels": 14,
       "median_score": 119
     }
   },
