@@ -1,23 +1,55 @@
 {
   "by_tag": {
-    "hook_type": [],
-    "family": [],
-    "voice": [],
-    "format": [],
-    "length": [
+    "hook_type": [
       {
-        "value": "30-45",
-        "reels": 45,
-        "median_views": 130,
+        "value": "impossible-number",
+        "reels": 1,
+        "median_views": 108,
         "median_share_rate": 0,
-        "median_retention": 0.31
-      },
+        "median_retention": 0.229
+      }
+    ],
+    "family": [
+      {
+        "value": "missed-signal",
+        "reels": 1,
+        "median_views": 108,
+        "median_share_rate": 0,
+        "median_retention": 0.229
+      }
+    ],
+    "voice": [
+      {
+        "value": "male",
+        "reels": 1,
+        "median_views": 108,
+        "median_share_rate": 0,
+        "median_retention": 0.229
+      }
+    ],
+    "format": [
+      {
+        "value": "story",
+        "reels": 1,
+        "median_views": 108,
+        "median_share_rate": 0,
+        "median_retention": 0.229
+      }
+    ],
+    "length": [
       {
         "value": "45-60",
         "reels": 21,
         "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.247
+      },
+      {
+        "value": "30-45",
+        "reels": 46,
+        "median_views": 123,
+        "median_share_rate": 0,
+        "median_retention": 0.309
       },
       {
         "value": "under30",
@@ -27,7 +59,15 @@
         "median_retention": 0.286
       }
     ],
-    "experiment": []
+    "experiment": [
+      {
+        "value": "none",
+        "reels": 1,
+        "median_views": 108,
+        "median_share_rate": 0,
+        "median_retention": 0.229
+      }
+    ]
   },
   "leaders": {
     "by_shares": [
@@ -45,6 +85,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "115-klondike-inch",
+        "share_rate": 0,
+        "views": 108
       },
       {
         "file": "113-chickfila-snow",
@@ -75,11 +120,6 @@
         "file": "108-twinkie-rush",
         "share_rate": 0,
         "views": 23
-      },
-      {
-        "file": "107-domino-tattoo",
-        "share_rate": 0,
-        "views": 14
       }
     ],
     "by_retention": [
@@ -173,13 +213,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13902,
+    "reach": 13912,
     "profile_views": 27
   },
-  "updated": "2026-12-05T19:21:44.942Z",
+  "updated": "2026-12-05T21:16:04.331Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 142,
+  "reels_analyzed": 143,
   "by_hour": [
     {
       "hour": 23,
@@ -198,7 +238,7 @@
     },
     {
       "hour": 15,
-      "reels": 8,
+      "reels": 9,
       "median_score": 127
     },
     {
@@ -283,11 +323,11 @@
       "median_score": 119
     },
     "10": {
-      "reels": 1,
-      "median_score": 116
+      "reels": 2,
+      "median_score": 108
     }
   },
-  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 1)",
+  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 2)",
   "top_reels": [
     {
       "id": "17912640258490606",
