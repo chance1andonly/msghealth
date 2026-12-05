@@ -376,3 +376,7 @@ Read posting/GROWTH.md before building or choosing any reel: win metrics (share_
 - Facts (verified 2026-12-05): Kunz 1974, about 600 names from directories, 200+ replies, first after about five days, some 3-4 pages, cards for years (NPR via GBH; nowiknow gives 15 years, single source, not used). Stuker: pass 1990 $290,000, 24M+ miles by 2024, 373 flights in 2019, party at 10M miles (One Mile at a Time, Simple Flying). An unconfirmed 2024 rumor says the pass was cancelled: the reel uses past tense and claims nothing about today.
 - Story bank add (never repeat): Kunz Christmas cards, Stuker lifetime pass.
 - Process: models again from npm (kokoro-q8-shards sha matched its README, kokoro-js voices packed with np.savez, @skillninja whisper parts, sha matched). WORKERS=2 renders in under 1 min. Fast-moving envelopes trip flicker.py "large jumps": keep falling objects near 250 px/s.
+
+### 2026-12-05 (08:08 ET posting run, stats 13:19 UTC)
+- Held 125/126 (Kunz cards) before posting: sources conflict on the headline number. Scientific American, citing the 1976 paper: 578 cards, 117 replies. Dayton Daily News, summarizing NPR: about 600, more than 200. To fix: hook and on-screen text become "more than a hundred", drop "600"/"200+" (scripts/vo/xmascards*.json, src/xmascards-reel.js, captions), re-voice and re-render both, then back to queue (E-voice-01 has not started; expires 12-26).
+- Optimizer slots now 7,9,10,11,12,13,15,17,19,20 (8:00 dropped at this refresh). Next: 127, then 124. Supply: SHORT, 2 queued at 10 a day.

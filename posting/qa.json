@@ -758,7 +758,7 @@
   "127-lifetime-pass.mp4": {
     "approved": true,
     "sha1": "6f7ddba670085fcf777e363ada135669789eecd2",
-    "checked_at": "2026-12-05T07:36:06.007Z",
-    "note": "gate: (1) ASR hears Message Health, 1990/2019/290/24M/373/10M right; one qa flag is from the phonetic respelling Stoo-ker, which ASR hears as Stuker; (2) flicker none, contact sheet readable; (3) 26s ultra-short, number hook 2.4s, expected retention above 30-45s median. moral: one loyal regular is worth noticing and keeping; pivot: Message Health shows who is overdue so you text first; grip: 24 million miles on one pass; hook_type: impossible-number; experiment: none (ultra-short length data). Sources: One Mile at a Time, Simple Flying, KVIA/ABC."
+    "checked_at": "2026-12-05T13:22:27.205Z",
+    "note": "validated 2026-12-05 08:3x ET (after 13:19 UTC stats refresh): pronunciation: file byte-identical (sha1 6f7ddba6) to the night-batch final-mix ASR pass, ASR not re-run (qa.py no flags); frames: 0.5 fps contact sheet viewed, readable, nothing cropped or in caption zone, flicker.py A-B-A none; analytics: prediction only, no data proves it beats recent reels: impossible-number hook 2.5s, 26s ultra-short length test, topic differs from last two posts"
   }
 }
