@@ -704,8 +704,8 @@
   "119-hojo-biggest.mp4": {
     "approved": true,
     "sha1": "5814ca1a141f6be56d565200570d643125ecafff",
-    "checked_at": "2026-12-04T07:47:47.222Z",
-    "note": "Gate: (1) ASR on the final mp4 hears Message Health, names and years right (qa flags only the '1960s' number normalisation on the HoJo cuts); (2) flicker.py none, contact sheets readable, nothing cropped; (3) prediction only: same as 117 with only the first line and its two stamps changed. moral: customers drift away one at a time with no goodbye; pivot: your chair empties the same way, Message Health flags who is overdue; grip: about 1,000 restaurants, last closed 2022; hook_type: impossible-number; experiment: E-hook-01 (B, factual hook, not before 12-05)"
+    "checked_at": "2026-12-05T12:15:44.535Z",
+    "note": "validated 2026-12-05 07:2x ET (after 12:13 UTC stats refresh): pronunciation: file byte-identical (sha1 5814ca1a) to the 12-04 final-mix ASR pass, ASR not re-run; frames: 0.5 fps contact sheet viewed, readable, nothing cropped or in caption zone, flicker.py none; analytics: prediction only, no data proves it beats recent reels: B arm of live E-hook-01 (factual impossible-number hook) due in the 7-10 ET band, 34s in the 30-45 length band with the highest median views (130), topic differs from last two posts"
   },
   "118-rudolph-giveaway.mp4": {
     "approved": true,
