@@ -1,0 +1,78 @@
+{
+ "voice": "am_adam",
+ "speed": 1.14,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Eight hundred thousand people quietly quit Netflix in twenty eleven.",
+   "caps": [
+    "*800,000* people",
+    "quietly *quit Netflix*",
+    "in *2011.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It split its plan in two. Customers saw a price hike.",
+   "caps": [
+    "It *split* its plan.",
+    "Customers saw",
+    "a *price hike.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Then it announced a new DVD company called Qwikster.",
+   "caps": [
+    "Then came",
+    "*Qwikster.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Customers called it a betrayal. About eight hundred thousand of twelve million cancelled.",
+   "caps": [
+    "Called a *betrayal.*",
+    "*800,000*",
+    "of *12 million*",
+    "cancelled."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "In October, it dropped Qwikster.",
+   "caps": [
+    "In *October,*",
+    "it dropped *it.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Eight hundred thousand quiet exits. Did anyone see them leave?",
+   "caps": [
+    "*800,000* quiet exits.",
+    "Did anyone",
+    "see them *leave?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows who is drifting before they go.",
+   "caps": [
+    "*Message Health*",
+    "shows who's *drifting*",
+    "before they *go.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

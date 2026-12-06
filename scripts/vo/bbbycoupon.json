@@ -1,0 +1,92 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Nearly a billion coupons a year. Then the store stopped mailing them.",
+   "caps": [
+    "*Nearly a billion*",
+    "coupons a year.",
+    "Then it *stopped.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Bed Bath and Beyond mailed blue coupons for twenty percent off.",
+   "caps": [
+    "*Bed Bath & Beyond*",
+    "mailed blue coupons",
+    "for *20% off.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "In twenty twenty, the new CEO said the store leaned on them too much.",
+   "caps": [
+    "In *2020,* the CEO",
+    "said it leaned on",
+    "coupons *too much.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "So the mailers shrank. The reminders to come back went quiet.",
+   "caps": [
+    "So the *mailers*",
+    "*shrank.*",
+    "Reminders to return",
+    "went *quiet.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "In January twenty twenty-two, he admitted the cut was too severe. It hurt traffic and sales.",
+   "caps": [
+    "*Jan 2022:*",
+    "\"too severe.\"",
+    "It hurt *traffic*",
+    "and *sales.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "April twenty twenty-three. The store stopped honoring the coupons for good.",
+   "caps": [
+    "*April 2023.*",
+    "It stopped honoring",
+    "the coupons",
+    "for *good.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Nearly a billion reminders, then silence. Who have you stopped reminding?",
+   "caps": [
+    "Nearly a *billion*",
+    "reminders, then *silence.*",
+    "Who have you",
+    "stopped *reminding?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows which regulars are overdue, so you text first.",
+   "caps": [
+    "*Message Health*",
+    "shows who's *overdue,*",
+    "so you *text first.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

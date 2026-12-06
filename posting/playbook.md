@@ -397,3 +397,10 @@ Read posting/GROWTH.md before building or choosing any reel: win metrics (share_
 - Facts: Hachiko (Wikipedia, nippon.com; sources differ on cause of death and months together, so neither is said). Gym (DellaVigna and Malmendier, AER 2006; NBER w10819).
 - Story bank add (never repeat): Hachiko, paying not to go to the gym.
 - Process: models from npm again (kokoro and whisper model.bin checksums matched the published ones; third-party repackages). ig.mjs has no research command here.
+
+## Daily review 2026-12-06, evening batch (stats 19:23 UTC)
+- Found: 149 reels analyzed. Account 28d reach 13,158, profile views 25; follows missing. Top views unchanged (1,710 / 1,292 / 794). Tagged reels with 48 h of data: 5, every tag row n<=2, so no kill/scale/sequel rule fires. Queue held one approved reel (132, not before 12-07) at 10 slots a day: supply EMPTY.
+- Built (3): 134 Bed Bath & Beyond coupons (stopped reaching out), 135 Kmart layaway angels 2011 (holiday cut rush, not before 12-14), 136 Netflix 2011 ultra-short (wild).
+- Facts: BBBY (CBS/CNN 2023, Fortune 2020, Fox Business 2022): 20% blue mailers, "nearly a billion coupons a year" per the NYT as cited by CBS (single source for the figure, said "reportedly"), cut 2020, Tritton Jan 2022 "too severe", coupons stopped for good April 2023. Kmart layaway Dec 2011 (AP via Spokesman, NPR, Consumerist): Omaha nurse Dona Bremser $70 balance on nearly $200 of toys for her 4-year-old; Indianapolis count conflicts (several vs 50), so unnumbered. Netflix 2011 (Wikipedia + widely reported): July 2011 plan split, about 800,000 of 12 million cancelled, Qwikster dropped October 2011.
+- Story bank add (never repeat): BBBY coupons, Kmart layaway angels, Netflix Qwikster.
+- Process: Kokoro model files fetched from the kokoro-onnx GitHub release this time.

@@ -152,3 +152,15 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: judging on views alone.
 START: E-len-01 (131 vs 132).
 SCALE: nothing yet (no tag clears 1.5x).
+
+## Daily review 2026-12-06, evening batch (stats 19:23 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel is 0.
+- Top 3 retention: 08b-razor 1.389 (122 views), 106-mona-lisa-theft 0.812 (21), 61-formosus 0.535 (3). With real reach: 59-heater-sign 0.522 (170).
+- Bottom 3: no full per-reel list in stats.json; lowest visible: 120-hotmail-bill 3 views (fresh), 57-onoda 1, 60-tylenol 3.
+- Tags (n<=2 each, no rule fires): family loyalty-thank-you 155 views / ret 0.328 (1), silent-churn 125 (1), reason-to-come-back 114 (1), missed-signal 3 (2, fresh). hook_type absurd-action 125, secret-reveal 114, impossible-number 108. Voice male 3 reels / female 1. Format story 3 / ultra-short 1.
+- Account 28d: reach 13,158, profile views 25. Follows data missing.
+- Sequel rule: nothing over 2x median in 48 h.
+- Live: E-hook-01 (117 vs 119), E-voice-01 (125 vs 126), E-len-01 (131 27 s vs 132 37 s, 132 not before 12-07) all awaiting 48 h data.
+STOP: judging on views alone; leaving queue below 5.
+START: a 20 s ultra-short on a non-churn family (136) for retention data.
+SCALE: nothing yet (no tag clears 1.5x).

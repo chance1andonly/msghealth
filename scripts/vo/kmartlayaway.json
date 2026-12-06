@@ -1,0 +1,98 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Strangers paid off other people's Christmas toys, then walked out.",
+   "caps": [
+    "Strangers *paid off*",
+    "other people's",
+    "*Christmas toys,*",
+    "then walked out."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "December twenty eleven. Kmart stores in several states saw it happen.",
+   "caps": [
+    "*December 2011.*",
+    "Kmart stores in",
+    "several states",
+    "saw it *happen.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "In Omaha, a nurse got a call. Her seventy dollar balance was paid.",
+   "caps": [
+    "In *Omaha,* a nurse",
+    "got a call.",
+    "Her *$70* balance",
+    "was *paid.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "The gifts were for her four year old. She said it made her believe in Christmas again.",
+   "caps": [
+    "Gifts for her",
+    "*four year old.*",
+    "\"It made me believe",
+    "in *Christmas* again.\""
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "In Indianapolis, a woman paid strangers' orders. She asked them to remember Ben.",
+   "caps": [
+    "In *Indianapolis,*",
+    "a woman paid",
+    "strangers' orders.",
+    "\"Remember *Ben.*\""
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Every layaway was a customer one visit short of finishing. Someone reached out first.",
+   "caps": [
+    "Every layaway:",
+    "a customer *one visit*",
+    "*short.*",
+    "Someone *reached out*",
+    "first."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Strangers paid off Christmas, then walked out. Who is one visit short?",
+   "caps": [
+    "Strangers *paid off*",
+    "*Christmas,*",
+    "then walked out.",
+    "Who is *one visit*",
+    "*short?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows which regulars went quiet, so you text first, before the holiday rush.",
+   "caps": [
+    "*Message Health*",
+    "shows who *went quiet,*",
+    "so you *text first,*",
+    "before the *rush.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

@@ -796,5 +796,23 @@
     "sha1": "799bca6935f22555efa6abb97b4b269b2d5baa9b",
     "checked_at": "2026-12-06T14:14:26.038Z",
     "note": "validated 2026-12-06 09:20 ET (stats 14:12 UTC): pronunciation OK per earlier ASR on same sha1 (sources not in this checkout so no re-render possible), frames OK (contact sheet: one per line, nothing cropped, caption zone clear, count-up mid-frame only), caption trimmed to 3 hashtags + KEEP CTA; analytics: impossible-number hook ~4s like top reels, ~33s in 30-45 best-median band, female voice and loyalty-math topic differ from last posts 130 gym and 131 blockbuster"
+  },
+  "134-bbby-coupons.mp4": {
+    "approved": true,
+    "sha1": "1fd817684c5e4cbb9a33bde66fb2ca2c322c4a49",
+    "checked_at": "2026-12-06T19:41:03.187Z",
+    "note": "release gate: (1) qa.py no flags, whisper ASR hears message health + every word and year right (2020, 2022, 2023); (2) flicker none, contact sheet read, nothing cropped; (3) predicted: 12-word number hook 3.4 s, 34 s in best-median 30-45 band, new family vs recent silent-churn/loyalty posts (prediction, no data). moral: when you stop reaching out the regulars' habit dies; pivot: Message Health shows who is overdue so you text first; grip: nearly a billion coupons a year (NYT via CBS, single source, said as nearly); hook_type: impossible-number; experiment: none"
+  },
+  "135-kmart-layaway.mp4": {
+    "approved": true,
+    "sha1": "c6b27d1e8cc04a50526a2a1fa19bce0fe61fc6ab",
+    "checked_at": "2026-12-06T19:41:03.243Z",
+    "note": "release gate: (1) qa.py no flags, ASR hears message health, years right, toys reworded to gifts after ASR misheard; (2) flicker none, contact sheet read; (3) predicted: absurd hook 3.4 s, respectful Christmas story, female voice. HOLIDAY cut rush, not_before 12-14, expires 12-25, no cussing. moral: someone reaching out first changes the holiday; pivot: Message Health shows who went quiet so you text before the rush; grip: Omaha nurse 70 dollar balance, Dec 2011 (AP, NPR, Consumerist; Indianapolis count conflicts so unnumbered); hook_type: absurd-action; experiment: none"
+  },
+  "136-netflix-exit.mp4": {
+    "approved": true,
+    "sha1": "3a3f5ae53102976b3d9de97bed439e32e297eb19",
+    "checked_at": "2026-12-06T19:41:03.292Z",
+    "note": "release gate: (1) qa.py no flags, ASR hears message health, 2011 right; (2) flicker none, contact sheet read; (3) predicted: 25 s ultra-short, 9-word number hook 3.5 s, retention data point (wild format; 800,000 of 12 million per Wikipedia Netflix article and widely reported). moral: customers leave quietly after a change nobody explained; pivot: Message Health shows who is drifting before they go; grip: 800,000 cancelled 2011; hook_type: impossible-number; experiment: none"
   }
 }
