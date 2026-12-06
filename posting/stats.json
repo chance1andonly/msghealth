@@ -17,8 +17,8 @@
       },
       {
         "value": "impossible-number",
-        "reels": 2,
-        "median_views": 3,
+        "reels": 3,
+        "median_views": 102,
         "median_share_rate": 0,
         "median_retention": 0
       }
@@ -40,8 +40,8 @@
       },
       {
         "value": "reason-to-come-back",
-        "reels": 1,
-        "median_views": 114,
+        "reels": 2,
+        "median_views": 102,
         "median_share_rate": 0,
         "median_retention": 0
       },
@@ -63,7 +63,7 @@
       },
       {
         "value": "male",
-        "reels": 4,
+        "reels": 5,
         "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0
@@ -79,7 +79,7 @@
       },
       {
         "value": "story",
-        "reels": 4,
+        "reels": 5,
         "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0
@@ -118,7 +118,7 @@
       },
       {
         "value": "none",
-        "reels": 4,
+        "reels": 5,
         "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0
@@ -141,6 +141,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "121-frosty-tag",
+        "share_rate": 0,
+        "views": 102
       },
       {
         "file": "120-hotmail-bill",
@@ -171,11 +176,6 @@
         "file": "116-packers-shares",
         "share_rate": 0,
         "views": 116
-      },
-      {
-        "file": "115-klondike-inch",
-        "share_rate": 0,
-        "views": 108
       }
     ],
     "by_retention": [
@@ -269,13 +269,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13158,
-    "profile_views": 25
+    "reach": 13245,
+    "profile_views": 26
   },
-  "updated": "2026-12-06T19:23:44.906Z",
+  "updated": "2026-12-06T22:11:35.989Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 149,
+  "reels_analyzed": 150,
   "by_hour": [
     {
       "hour": 23,
@@ -291,11 +291,6 @@
       "hour": 10,
       "reels": 9,
       "median_score": 135
-    },
-    {
-      "hour": 15,
-      "reels": 9,
-      "median_score": 127
     },
     {
       "hour": 20,
@@ -331,6 +326,11 @@
       "hour": 12,
       "reels": 4,
       "median_score": 117
+    },
+    {
+      "hour": 15,
+      "reels": 10,
+      "median_score": 112
     },
     {
       "hour": 14,
@@ -379,7 +379,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 8,
+      "reels": 9,
       "median_score": 116
     }
   },
