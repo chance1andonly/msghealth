@@ -2,16 +2,16 @@
   "by_tag": {
     "hook_type": [
       {
-        "value": "secret-reveal",
-        "reels": 1,
-        "median_views": 155,
-        "median_share_rate": 0,
-        "median_retention": 0.328
-      },
-      {
         "value": "absurd-action",
         "reels": 1,
         "median_views": 125,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
+      {
+        "value": "secret-reveal",
+        "reels": 2,
+        "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0
       },
@@ -39,6 +39,13 @@
         "median_retention": 0
       },
       {
+        "value": "reason-to-come-back",
+        "reels": 1,
+        "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
+      {
         "value": "missed-signal",
         "reels": 1,
         "median_views": 108,
@@ -53,6 +60,13 @@
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.229
+      },
+      {
+        "value": "female",
+        "reels": 1,
+        "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0
       }
     ],
     "format": [
@@ -62,6 +76,13 @@
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.229
+      },
+      {
+        "value": "ultra-short",
+        "reels": 1,
+        "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0
       }
     ],
     "length": [
@@ -97,8 +118,8 @@
       },
       {
         "value": "none",
-        "reels": 2,
-        "median_views": 108,
+        "reels": 3,
+        "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.229
       }
@@ -120,6 +141,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "118-rudolph-giveaway",
+        "share_rate": 0,
+        "views": 114
       },
       {
         "file": "117-hojo-vanished",
@@ -150,11 +176,6 @@
         "file": "113-chickfila-snow",
         "share_rate": 0,
         "views": 116
-      },
-      {
-        "file": "112-sriracha-farm",
-        "share_rate": 0,
-        "views": 137
       }
     ],
     "by_retention": [
@@ -248,13 +269,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13107,
+    "reach": 13133,
     "profile_views": 25
   },
-  "updated": "2026-12-06T14:12:42.048Z",
+  "updated": "2026-12-06T15:13:37.334Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 147,
+  "reels_analyzed": 148,
   "by_hour": [
     {
       "hour": 23,
@@ -358,7 +379,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 6,
+      "reels": 7,
       "median_score": 116
     }
   },
