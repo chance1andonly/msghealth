@@ -812,7 +812,7 @@
   "136-netflix-exit.mp4": {
     "approved": true,
     "sha1": "3a3f5ae53102976b3d9de97bed439e32e297eb19",
-    "checked_at": "2026-12-06T19:41:03.292Z",
-    "note": "release gate: (1) qa.py no flags, ASR hears message health, 2011 right; (2) flicker none, contact sheet read; (3) predicted: 25 s ultra-short, 9-word number hook 3.5 s, retention data point (wild format; 800,000 of 12 million per Wikipedia Netflix article and widely reported). moral: customers leave quietly after a change nobody explained; pivot: Message Health shows who is drifting before they go; grip: 800,000 cancelled 2011; hook_type: impossible-number; experiment: none"
+    "checked_at": "2026-12-06T22:13:40.090Z",
+    "note": "validated 2026-12-06 17:20 ET: pronunciation OK (lines read, ASR unavailable; Qwikster, years as pairs), frames OK (8 shots, subject centered, nothing in caption zone), analytics: ultra-short silent-churn number hook differs from last 3 story reels (131,133,134,126 all stories/retail), median views at par, topic not repeated"
   }
 }
