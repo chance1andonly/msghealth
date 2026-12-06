@@ -46,7 +46,7 @@
       },
       {
         "value": "30-45",
-        "reels": 46,
+        "reels": 47,
         "median_views": 123,
         "median_share_rate": 0,
         "median_retention": 0.309
@@ -87,6 +87,11 @@
         "views": 1710
       },
       {
+        "file": "116-packers-shares",
+        "share_rate": 0,
+        "views": 116
+      },
+      {
         "file": "115-klondike-inch",
         "share_rate": 0,
         "views": 108
@@ -115,11 +120,6 @@
         "file": "109-harley-club",
         "share_rate": 0,
         "views": 119
-      },
-      {
-        "file": "108-twinkie-rush",
-        "share_rate": 0,
-        "views": 23
       }
     ],
     "by_retention": [
@@ -213,13 +213,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13912,
+    "reach": 13975,
     "profile_views": 27
   },
-  "updated": "2026-12-05T21:16:04.331Z",
+  "updated": "2026-12-06T00:15:02.595Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 143,
+  "reels_analyzed": 144,
   "by_hour": [
     {
       "hour": 23,
@@ -258,7 +258,7 @@
     },
     {
       "hour": 17,
-      "reels": 10,
+      "reels": 11,
       "median_score": 122
     },
     {
@@ -323,11 +323,11 @@
       "median_score": 119
     },
     "10": {
-      "reels": 2,
-      "median_score": 108
+      "reels": 3,
+      "median_score": 116
     }
   },
-  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 2)",
+  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 3)",
   "top_reels": [
     {
       "id": "17912640258490606",
