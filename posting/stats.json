@@ -46,10 +46,10 @@
       },
       {
         "value": "30-45",
-        "reels": 47,
+        "reels": 48,
         "median_views": 123,
         "median_share_rate": 0,
-        "median_retention": 0.309
+        "median_retention": 0.306
       },
       {
         "value": "under30",
@@ -87,6 +87,11 @@
         "views": 1710
       },
       {
+        "file": "114-filet-o-fish",
+        "share_rate": 0,
+        "views": 124
+      },
+      {
         "file": "116-packers-shares",
         "share_rate": 0,
         "views": 116
@@ -115,11 +120,6 @@
         "file": "110-stanley-fire",
         "share_rate": 0,
         "views": 113
-      },
-      {
-        "file": "109-harley-club",
-        "share_rate": 0,
-        "views": 119
       }
     ],
     "by_retention": [
@@ -213,13 +213,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13975,
+    "reach": 14037,
     "profile_views": 27
   },
-  "updated": "2026-12-06T00:15:02.595Z",
+  "updated": "2026-12-06T02:13:35.688Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 144,
+  "reels_analyzed": 145,
   "by_hour": [
     {
       "hour": 23,
@@ -293,7 +293,7 @@
     },
     {
       "hour": 19,
-      "reels": 3,
+      "reels": 4,
       "median_score": 23
     }
   ],
@@ -323,11 +323,11 @@
       "median_score": 119
     },
     "10": {
-      "reels": 3,
+      "reels": 4,
       "median_score": 116
     }
   },
-  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 3)",
+  "per_day_decision": "holding at 10 a day (the maximum)",
   "top_reels": [
     {
       "id": "17912640258490606",
