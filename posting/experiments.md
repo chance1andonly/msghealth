@@ -139,3 +139,16 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: reading anything into tag tables until tagged reels show up in by_tag.
 START: countdown format (128) as the wild slot.
 SCALE: nothing yet (no tag clears 1.5x).
+
+## Daily review 2026-12-06, night batch (stats 07:21 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel listed is 0.
+- Top 3 retention: 08b-razor 1.389 (122 views), 106-mona-lisa-theft 0.812 (21 views), 61-formosus 0.535 (3 views). With real reach: 59-heater-sign 0.522 (170 views).
+- Bottom 3: stats.json has no full per-reel list, so not available. Lowest views visible: 57-onoda 1, 60-tylenol 3, 61-formosus 3.
+- Tags: only one tagged reel has 48 h of data (missed-signal / impossible-number / male / story, 108 views, 0.229 retention); every table has n=1, so no kill or scale rule fires. Length: 45-60 s 127 views / 0.247 (21), 30-45 s 123 / 0.306 (48), under30 118 / 0.286 (30).
+- Account 28d: reach 14,376, profile views 27. Follows data missing.
+- Sequel rule: nothing over 2x median inside 48 h.
+- Live: E-hook-01 (117 vs 119) and E-voice-01 (125 male vs 126 female, 126 posts 12-06) await 48 h data. E-len-01 STARTED: same Blockbuster story, A 131 (27 s) vs B 132 (37 s, not before 12-07, so 12+ h apart); only length differs. The 55 s target was not reached, so read it as 27 vs 37 s.
+- Built: 131 + 132 Blockbuster 9,000 to 1 (silent churn), 133 United MileagePlus $5B loan (loyalty math, female voice).
+STOP: judging on views alone.
+START: E-len-01 (131 vs 132).
+SCALE: nothing yet (no tag clears 1.5x).

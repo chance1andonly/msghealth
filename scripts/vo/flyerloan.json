@@ -1,0 +1,83 @@
+{
+ "voice": "af_heart",
+ "speed": 1.16,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "An airline borrowed five billion dollars using frequent flyers as collateral.",
+   "caps": [
+    "An airline borrowed",
+    "*$5 billion*",
+    "using *frequent flyers*",
+    "as collateral."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "In June twenty twenty, planes sat empty. United expected revenue down eighty eight percent.",
+   "caps": [
+    "In *June 2020,*",
+    "planes sat *empty.*",
+    "Revenue: *down 88%.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "So it pledged its Mileage Plus program as collateral.",
+   "caps": [
+    "So it pledged",
+    "its *MileagePlus*",
+    "program."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "United valued that program at almost twenty two billion dollars.",
+   "caps": [
+    "United valued it",
+    "at almost",
+    "*$22 billion.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "American Airlines followed, with ten billion dollars secured by its own program.",
+   "caps": [
+    "*American Airlines*",
+    "followed, with",
+    "*$10 billion*",
+    "secured by its program."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Planes sat empty. The regulars were the asset. Who have you stopped hearing from?",
+   "caps": [
+    "Planes sat empty.",
+    "The *regulars*",
+    "were the *asset.*",
+    "Who *went quiet?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows who's overdue, so your frequent flyers keep flying.",
+   "caps": [
+    "*Message Health*",
+    "shows who's *overdue,*",
+    "so your *frequent flyers*",
+    "keep flying."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

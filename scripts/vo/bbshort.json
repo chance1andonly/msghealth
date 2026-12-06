@@ -1,0 +1,81 @@
+{
+ "voice": "am_adam",
+ "speed": 1.16,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Blockbuster had nine thousand American stores. Then it had one.",
+   "caps": [
+    "*Blockbuster* had",
+    "*9,000* stores.",
+    "Then it had *one.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Streaming took the customers, quietly, one at a time.",
+   "caps": [
+    "*Streaming* took",
+    "the customers,",
+    "*quietly.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "By twenty eighteen, the last one stood in Bend, Oregon.",
+   "caps": [
+    "By *2018,*",
+    "the last one stood",
+    "in *Bend, Oregon.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Its manager said a core group of regulars came in every week.",
+   "caps": [
+    "Its manager said",
+    "a core group of *regulars*",
+    "came in *every week.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Tourists came for photos. The regulars came to rent.",
+   "caps": [
+    "Tourists came",
+    "for *photos.*",
+    "The *regulars*",
+    "came to *rent.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Your regulars are your whole store. Who stopped coming?",
+   "caps": [
+    "Your regulars are",
+    "your *whole store.*",
+    "Who *stopped* coming?"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows who's overdue, so you can be the one still open.",
+   "caps": [
+    "*Message Health*",
+    "shows who's *overdue,*",
+    "so you can be",
+    "the one *still open.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

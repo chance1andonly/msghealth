@@ -83,6 +83,12 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-06 (night batch run, stats 07:21 UTC)
+- See experiments.md for the section 7 review. 145 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794); account_28d reach 14,376, profile views 27, follows missing. No strategy change.
+- Supply was 1 approved reel (126). Built 131 + 132 Blockbuster (E-len-01: 27 s vs 37 s, same hook) and 133 United loyalty-program loan (female voice). Order: 126, 131, 133, 132 (132 not before 12-07). No holiday in the next 10 days lacks a reel; a second Dec 14-24 rush reel and 2 Christmas reels are still open.
+- Facts, 131/132: Oregon Encyclopedia and ABC7 (over 9,000 stores, 2004), Fortune 2019 (company stores closed 2014, Anchorage and Fairbanks closed 2018, 10 Barrel beer), Oregon Encyclopedia (Bend last in 2018, manager Sandi Harding, regulars every week, Walmart/Target titles). Sources differ on 2013 vs 2014 and on July vs August 2018; "2014" and "2018" used. Current open status unverified, so past tense only; Perth, Australia store left unsaid ("American stores"). 133: Aviation Week and Skift 2020-06-15 ($5B loan, valued about $21.9B, Q2 revenue expected down 88%), Davis Polk ($10B AAdvantage-secured financings). The pages gave no market cap comparison, so none is said; later upsizing to $6.8B skipped.
+- Process: voice model from the kokoro-onnx GitHub release, whisper from npm skillninja parts (checksum matched); node_modules is a dangling symlink, replaced locally with a playwright link (not committed). Render about 1 min.
+
 ### 2026-12-04 (14:08 ET posting run, stats 19:24 UTC)
 - No strategy change. Nothing could post today (119 waits for 12-05), so held 29 Wendy's key tag was rebuilt as 121: new script, illustrated scenes, one swear, none in the hook. Do not rebuild 29 again.
 - Facts, 121: wendys.com Frosty Key Tags blog (2026 edition: $3, free Jr. Frosty with purchase) and Living On The Cheap 2026-11-17 (2027 tag: $3, free Jr. Classic Frosty with any purchase each visit through 12-31-27).

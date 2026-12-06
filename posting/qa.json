@@ -778,5 +778,23 @@
     "sha1": "eff7a2345bcc517f3fecb6fd901bbc6ac258d8ae",
     "checked_at": "2026-12-06T00:16:13.375Z",
     "note": "validated 2026-12-05 19:16 ET (stats 00:15 UTC 12-06): pronunciation OK (qa no flags, whisper-small on clips and muxed file hears every line incl Message Health and KEEP); frames OK (one per line, nothing cropped, count-ups land on 2.3 and 4 visits); analytics: money-loss hook in 2.4 s, black/white story, about 31 s, female voice, topic differs from 128 and 129. Prediction is weak evidence: top reels not beaten on any measured proof."
+  },
+  "131-blockbuster-short.mp4": {
+    "approved": true,
+    "sha1": "16c9df542d5d624e95be8d8a9cafc5fc6c22c97f",
+    "checked_at": "2026-12-06T07:37:49.895Z",
+    "note": "QA ok (ASR hears message health, all words/years right, no flags); flicker none, contact sheet read, captions fit; 27s hook 3.4s 10 words, predicted above median retention (short, 9 scenes of stats). moral: regulars are the business, the rest drift away silently; pivot: Message Health shows who's overdue so you're the one still open; grip: 9,000 stores to 1 (Oregon Encyclopedia, ABC7, Fortune); hook_type: impossible-number; experiment: E-len-01 A (27s) vs 132 (37s), same story, only length differs"
+  },
+  "132-blockbuster-long.mp4": {
+    "approved": true,
+    "sha1": "d4097b8affba32db1274ecd960882bcd303a6882",
+    "checked_at": "2026-12-06T07:37:49.939Z",
+    "note": "QA ok (ASR hears message health, years right, no flags); flicker none, contact sheet read; 37s version adds 2014, Alaska 2018, Sandi Harding, Walmart/Target, brewery beer (Fortune, Oregon Encyclopedia). moral: regulars are the business; pivot: Message Health shows who's overdue; grip: 9,000 stores to 1; hook_type: impossible-number; experiment: E-len-01 B (37s, not before 12-07 so >=12h after A; post same hour band; note 37 vs 27s not the 55s planned)"
+  },
+  "133-flyer-loan.mp4": {
+    "approved": true,
+    "sha1": "799bca6935f22555efa6abb97b4b269b2d5baa9b",
+    "checked_at": "2026-12-06T07:37:49.986Z",
+    "note": "QA ok (ASR hears message health, numbers right, no flags); flicker none, contact sheet read, captions fit; hook 4.3s 11 words. moral: loyal regulars are the asset when everything else is grounded; pivot: Message Health shows who's overdue so your frequent flyers keep flying; grip: $5 billion borrowed against a frequent flyer program, valued almost $22 billion (Aviation Week, Skift, Davis Polk); hook_type: impossible-number; female voice, family loyalty-math (new vs recent posts)"
   }
 }
