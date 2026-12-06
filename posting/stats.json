@@ -17,10 +17,10 @@
       },
       {
         "value": "impossible-number",
-        "reels": 1,
-        "median_views": 108,
+        "reels": 2,
+        "median_views": 3,
         "median_share_rate": 0,
-        "median_retention": 0.229
+        "median_retention": 0
       }
     ],
     "family": [
@@ -47,40 +47,40 @@
       },
       {
         "value": "missed-signal",
-        "reels": 1,
-        "median_views": 108,
+        "reels": 2,
+        "median_views": 3,
         "median_share_rate": 0,
-        "median_retention": 0.229
+        "median_retention": 0
       }
     ],
     "voice": [
-      {
-        "value": "male",
-        "reels": 3,
-        "median_views": 125,
-        "median_share_rate": 0,
-        "median_retention": 0.229
-      },
       {
         "value": "female",
         "reels": 1,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0
+      },
+      {
+        "value": "male",
+        "reels": 4,
+        "median_views": 108,
+        "median_share_rate": 0,
+        "median_retention": 0
       }
     ],
     "format": [
       {
-        "value": "story",
-        "reels": 3,
-        "median_views": 125,
-        "median_share_rate": 0,
-        "median_retention": 0.229
-      },
-      {
         "value": "ultra-short",
         "reels": 1,
         "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
+      {
+        "value": "story",
+        "reels": 4,
+        "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0
       }
@@ -118,10 +118,10 @@
       },
       {
         "value": "none",
-        "reels": 3,
-        "median_views": 114,
+        "reels": 4,
+        "median_views": 108,
         "median_share_rate": 0,
-        "median_retention": 0.229
+        "median_retention": 0
       }
     ]
   },
@@ -141,6 +141,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "120-hotmail-bill",
+        "share_rate": 0,
+        "views": 3
       },
       {
         "file": "118-rudolph-giveaway",
@@ -171,11 +176,6 @@
         "file": "115-klondike-inch",
         "share_rate": 0,
         "views": 108
-      },
-      {
-        "file": "113-chickfila-snow",
-        "share_rate": 0,
-        "views": 116
       }
     ],
     "by_retention": [
@@ -269,13 +269,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13137,
+    "reach": 13158,
     "profile_views": 25
   },
-  "updated": "2026-12-06T17:12:56.609Z",
+  "updated": "2026-12-06T19:23:44.906Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 148,
+  "reels_analyzed": 149,
   "by_hour": [
     {
       "hour": 23,
@@ -304,7 +304,7 @@
     },
     {
       "hour": 13,
-      "reels": 22,
+      "reels": 23,
       "median_score": 126
     },
     {
@@ -379,7 +379,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 7,
+      "reels": 8,
       "median_score": 116
     }
   },
