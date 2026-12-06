@@ -2,6 +2,20 @@
   "by_tag": {
     "hook_type": [
       {
+        "value": "secret-reveal",
+        "reels": 1,
+        "median_views": 155,
+        "median_share_rate": 0,
+        "median_retention": 0.328
+      },
+      {
+        "value": "absurd-action",
+        "reels": 1,
+        "median_views": 125,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
+      {
         "value": "impossible-number",
         "reels": 1,
         "median_views": 108,
@@ -10,6 +24,20 @@
       }
     ],
     "family": [
+      {
+        "value": "loyalty-thank-you",
+        "reels": 1,
+        "median_views": 155,
+        "median_share_rate": 0,
+        "median_retention": 0.328
+      },
+      {
+        "value": "silent-churn",
+        "reels": 1,
+        "median_views": 125,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
       {
         "value": "missed-signal",
         "reels": 1,
@@ -21,8 +49,8 @@
     "voice": [
       {
         "value": "male",
-        "reels": 1,
-        "median_views": 108,
+        "reels": 3,
+        "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.229
       }
@@ -30,8 +58,8 @@
     "format": [
       {
         "value": "story",
-        "reels": 1,
-        "median_views": 108,
+        "reels": 3,
+        "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.229
       }
@@ -46,10 +74,10 @@
       },
       {
         "value": "30-45",
-        "reels": 48,
-        "median_views": 123,
+        "reels": 49,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.306
+        "median_retention": 0.309
       },
       {
         "value": "under30",
@@ -61,8 +89,15 @@
     ],
     "experiment": [
       {
-        "value": "none",
+        "value": "E-hook-01",
         "reels": 1,
+        "median_views": 125,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
+      {
+        "value": "none",
+        "reels": 2,
         "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0.229
@@ -85,6 +120,16 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "117-hojo-vanished",
+        "share_rate": 0,
+        "views": 125
+      },
+      {
+        "file": "73-hanukkah-gelt",
+        "share_rate": 0,
+        "views": 155
       },
       {
         "file": "114-filet-o-fish",
@@ -110,16 +155,6 @@
         "file": "112-sriracha-farm",
         "share_rate": 0,
         "views": 137
-      },
-      {
-        "file": "111-snapple-lady",
-        "share_rate": 0,
-        "views": 122
-      },
-      {
-        "file": "110-stanley-fire",
-        "share_rate": 0,
-        "views": 113
       }
     ],
     "by_retention": [
@@ -213,13 +248,13 @@
     ]
   },
   "account_28d": {
-    "reach": 14376,
-    "profile_views": 27
+    "reach": 13107,
+    "profile_views": 25
   },
-  "updated": "2026-12-06T07:21:35.778Z",
+  "updated": "2026-12-06T14:12:42.048Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 145,
+  "reels_analyzed": 147,
   "by_hour": [
     {
       "hour": 23,
@@ -253,8 +288,8 @@
     },
     {
       "hour": 8,
-      "reels": 22,
-      "median_score": 123
+      "reels": 23,
+      "median_score": 125
     },
     {
       "hour": 17,
@@ -323,7 +358,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 4,
+      "reels": 6,
       "median_score": 116
     }
   },
