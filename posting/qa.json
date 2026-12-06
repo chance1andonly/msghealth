@@ -751,9 +751,9 @@
   },
   "126-card-strangers-her.mp4": {
     "approved": true,
-    "sha1": "5a85fc7cbf9461fd302205adad9b8e18a9095b1f",
-    "checked_at": "2026-12-05T07:36:05.969Z",
-    "note": "gate: (1) qa no flags, ASR on mix hears Message health, years/numbers right; (2) flicker none, contact sheet readable; (3) twin of 125, loudness matched (-13 vs -12.8 LUFS). moral: reaching out first gets answered; pivot: Message Health flags who's gone quiet so you text first; grip: 200+ strangers wrote back; hook_type: impossible-number; experiment: E-voice-01 B (female af_heart), not before 12-06, same hour band."
+    "sha1": "e540416f97d0d9b7f22b3142ad3c920e0ee098d9",
+    "checked_at": "2026-12-06T02:15:49.047Z",
+    "note": "validated 2026-12-05 21:2x ET after stats 02:13 UTC: pronunciation OK (whisper base.en matches; Kunz heard as expected), frames OK (one per line + cut check, flicker none), analytics: ~30s (30-45 band has best median views/retention), impossible-number hook with human story; no proof it will beat top reels; E-voice-01 B, post 10-12 ET on 12-06"
   },
   "127-lifetime-pass.mp4": {
     "approved": true,
