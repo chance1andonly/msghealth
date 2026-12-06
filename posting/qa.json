@@ -752,8 +752,8 @@
   "126-card-strangers-her.mp4": {
     "approved": true,
     "sha1": "e540416f97d0d9b7f22b3142ad3c920e0ee098d9",
-    "checked_at": "2026-12-06T02:15:49.047Z",
-    "note": "validated 2026-12-05 21:2x ET after stats 02:13 UTC: pronunciation OK (whisper base.en matches; Kunz heard as expected), frames OK (one per line + cut check, flicker none), analytics: ~30s (30-45 band has best median views/retention), impossible-number hook with human story; no proof it will beat top reels; E-voice-01 B, post 10-12 ET on 12-06"
+    "checked_at": "2026-12-06T15:15:18.489Z",
+    "note": "validated 2026-12-06 10:2x ET (stats 15:13 UTC): pronunciation OK (same sha1 as the whisper check 12-05; sources not in checkout so no re-render), frames OK (contact sheet: one per line, nothing cropped, caption zone clear, flicker none), caption has hook line, one emoji, question, KEEP CTA, 3 hashtags; analytics: impossible-number hook with true story, ~30s in 30-45 band, topic and female voice differ from last posts 131 blockbuster and 133 flyer-loan; E-voice-01 B vs 125, no proof it beats top reels"
   },
   "127-lifetime-pass.mp4": {
     "approved": true,
