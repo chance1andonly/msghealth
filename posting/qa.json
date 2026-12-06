@@ -794,7 +794,7 @@
   "133-flyer-loan.mp4": {
     "approved": true,
     "sha1": "799bca6935f22555efa6abb97b4b269b2d5baa9b",
-    "checked_at": "2026-12-06T07:37:49.986Z",
-    "note": "QA ok (ASR hears message health, numbers right, no flags); flicker none, contact sheet read, captions fit; hook 4.3s 11 words. moral: loyal regulars are the asset when everything else is grounded; pivot: Message Health shows who's overdue so your frequent flyers keep flying; grip: $5 billion borrowed against a frequent flyer program, valued almost $22 billion (Aviation Week, Skift, Davis Polk); hook_type: impossible-number; female voice, family loyalty-math (new vs recent posts)"
+    "checked_at": "2026-12-06T14:14:26.038Z",
+    "note": "validated 2026-12-06 09:20 ET (stats 14:12 UTC): pronunciation OK per earlier ASR on same sha1 (sources not in this checkout so no re-render possible), frames OK (contact sheet: one per line, nothing cropped, caption zone clear, count-up mid-frame only), caption trimmed to 3 hashtags + KEEP CTA; analytics: impossible-number hook ~4s like top reels, ~33s in 30-45 best-median band, female voice and loyalty-math topic differ from last posts 130 gym and 131 blockbuster"
   }
 }
