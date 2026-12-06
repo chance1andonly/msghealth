@@ -776,7 +776,7 @@
   "130-gym-quit.mp4": {
     "approved": true,
     "sha1": "eff7a2345bcc517f3fecb6fd901bbc6ac258d8ae",
-    "checked_at": "2026-12-05T19:31:31.682Z",
-    "note": "release gate: (1) qa.py + whisper on the muxed file hear every word incl Message Health; (2) flicker.py no flicker frames, contact sheets read, nothing cropped; (3) predicted: money hook 2.4 s, female voice. moral: people stop showing up long before they cancel; pivot: shows who is overdue so you text first; grip: quit then paid 2 more months; hook_type: absurd-action; experiment: none. Facts: DellaVigna and Malmendier, AER 2006 and NBER w10819 (same authors): 7,752 members, 3 New England clubs, $70+, about 4 visits, $17+ vs $10, 2.3 months; audio +3.4 dB"
+    "checked_at": "2026-12-06T00:16:13.375Z",
+    "note": "validated 2026-12-05 19:16 ET (stats 00:15 UTC 12-06): pronunciation OK (qa no flags, whisper-small on clips and muxed file hears every line incl Message Health and KEEP); frames OK (one per line, nothing cropped, count-ups land on 2.3 and 4 visits); analytics: money-loss hook in 2.4 s, black/white story, about 31 s, female voice, topic differs from 128 and 129. Prediction is weak evidence: top reels not beaten on any measured proof."
   }
 }
