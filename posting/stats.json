@@ -2,6 +2,13 @@
   "by_tag": {
     "hook_type": [
       {
+        "value": "accusation",
+        "reels": 1,
+        "median_views": 156,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
+      {
         "value": "absurd-action",
         "reels": 2,
         "median_views": 126,
@@ -24,6 +31,13 @@
       }
     ],
     "family": [
+      {
+        "value": "loyalty-math",
+        "reels": 1,
+        "median_views": 156,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
       {
         "value": "loyalty-thank-you",
         "reels": 1,
@@ -70,8 +84,8 @@
     "voice": [
       {
         "value": "male",
-        "reels": 8,
-        "median_views": 114,
+        "reels": 9,
+        "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0
       },
@@ -93,7 +107,7 @@
       },
       {
         "value": "story",
-        "reels": 7,
+        "reels": 8,
         "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0
@@ -139,7 +153,7 @@
       },
       {
         "value": "none",
-        "reels": 8,
+        "reels": 9,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0
@@ -162,6 +176,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "124-carwash-stamps",
+        "share_rate": 0,
+        "views": 156
       },
       {
         "file": "127-lifetime-pass",
@@ -192,11 +211,6 @@
         "file": "120-hotmail-bill",
         "share_rate": 0,
         "views": 3
-      },
-      {
-        "file": "118-rudolph-giveaway",
-        "share_rate": 0,
-        "views": 114
       }
     ],
     "by_retention": [
@@ -293,10 +307,10 @@
     "reach": 13249,
     "profile_views": 31
   },
-  "updated": "2026-12-07T15:15:08.627Z",
+  "updated": "2026-12-07T16:15:33.891Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 154,
+  "reels_analyzed": 155,
   "by_hour": [
     {
       "hour": 23,
@@ -315,7 +329,7 @@
     },
     {
       "hour": 10,
-      "reels": 9,
+      "reels": 10,
       "median_score": 135
     },
     {
@@ -410,7 +424,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 13,
+      "reels": 14,
       "median_score": 116
     }
   },
