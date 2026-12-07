@@ -1,0 +1,67 @@
+{
+ "voice": "am_adam",
+ "speed": 1.14,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Sprint fired a thousand customers for calling too much.",
+   "caps": [
+    "*Sprint fired*",
+    "a *thousand*",
+    "customers for",
+    "calling *too much.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "July twenty oh seven. They called forty times more than average.",
+   "caps": [
+    "*July 2007.*",
+    "They called *40x*",
+    "more than",
+    "the *average.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Fifty three million customers. The quiet ones never call at all.",
+   "caps": [
+    "*53 million*",
+    "customers.",
+    "The *quiet ones*",
+    "never *call at all.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Sprint fired the loud ones. Who is the quiet one?",
+   "caps": [
+    "Sprint fired",
+    "the *loud ones.*",
+    "Who is the",
+    "*quiet one?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health scores every client against their own rhythm, then texts the quiet ones.",
+   "caps": [
+    "*Message Health*",
+    "scores every *client*",
+    "against *their own*",
+    "*rhythm,* then",
+    "texts the *quiet ones.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

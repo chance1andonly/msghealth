@@ -814,5 +814,23 @@
     "sha1": "3a3f5ae53102976b3d9de97bed439e32e297eb19",
     "checked_at": "2026-12-06T22:13:40.090Z",
     "note": "validated 2026-12-06 17:20 ET: pronunciation OK (lines read, ASR unavailable; Qwikster, years as pairs), frames OK (8 shots, subject centered, nothing in caption zone), analytics: ultra-short silent-churn number hook differs from last 3 story reels (131,133,134,126 all stories/retail), median views at par, topic not repeated"
+  },
+  "137-borders-amazon.mp4": {
+    "approved": true,
+    "sha1": "65ac11443501055be20f0dc70dae6dab2cd980c9",
+    "checked_at": "2026-12-07T08:13:17.712Z",
+    "note": "release gate: (1) qa.py ASR hears message health, years/numbers right, no flags; (2) flicker none, contact sheet checked, nothing cropped; (3) hook <=10 words, strangest true line, compared with recent reels (stats: no tag clears 1.5x yet). moral: whoever talks to your customers owns the relationship; pivot: Message Health shows which regulars went quiet so you text first; grip: Borders hired Amazon 2001, bankrupt 2011; hook_type: absurd-action; experiment: none (exploit, male voice)"
+  },
+  "138-sprint-fired.mp4": {
+    "approved": true,
+    "sha1": "1fc10219e2d6c38ef8adac82c6efb68c9d700d81",
+    "checked_at": "2026-12-07T08:13:17.754Z",
+    "note": "release gate: (1) qa.py ASR hears message health, years/numbers right, no flags; (2) flicker none, contact sheet checked, nothing cropped; (3) hook <=10 words, strangest true line, compared with recent reels (stats: no tag clears 1.5x yet). moral: the loud customers still talk to you, the quiet ones leave unseen; pivot: Message Health scores every client against their own rhythm and texts the quiet ones; grip: Sprint fired about 1,000 customers July 2007, 53M base; hook_type: impossible-number; experiment: none (wild: 20s ultra-short)"
+  },
+  "139-knoydart-pub.mp4": {
+    "approved": true,
+    "sha1": "55d45da9ec347c0455f8f40f8897342f37202784",
+    "checked_at": "2026-12-07T08:13:17.794Z",
+    "note": "release gate: (1) qa.py ASR hears message health, years/numbers right, no flags; (2) flicker none, contact sheet checked, nothing cropped; (3) hook <=10 words, strangest true line, compared with recent reels (stats: no tag clears 1.5x yet). moral: loyal regulars are the business; pivot: Message Health shows which regulars are drifting and texts first; grip: 100 people raised 320,000 pounds for a pub nobody can drive to; hook_type: impossible-number; experiment: none (explore: new family, female voice)"
   }
 }

@@ -1,0 +1,15 @@
+// MsgHealth · Sprint drops about 1,000 customers, July 2007 (NPR 2007-07-11, NBC, InformationWeek, Consumerist: about 1,000, calls 40 to 50x average per NBC and InformationWeek, 53 million customers per NPR and NBC).
+(() => {
+  const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
+  const env = (x, y, s, rot, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-120, -80, 240, 160, 12, col); ctx.beginPath(); ctx.moveTo(-120, -80); ctx.lineTo(0, 15); ctx.lineTo(120, -80); ctx.strokeStyle = '#000'; ctx.lineWidth = 6; ctx.stroke(); ctx.restore(); };
+  const phone = (x, y, s, rot = 0, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-70, -130, 140, 260, 22, col); fillRR(-55, -105, 110, 190, 8, '#000'); circle(0, 106, 10, '#000'); ctx.restore(); };
+  const crowd = (t, n, gone, y = 700) => { for (let i = 0; i < n; i++) { const x = 110 + (i % 7) * 140, yy = y + Math.floor(i / 7) * 190, off = gone > 0 && hash(i + 4) < gone; ctx.save(); ctx.globalAlpha *= off ? 0.12 : 1; dMan(x, yy, 150, D_W); ctx.restore(); } };
+  const S = [
+    { type: 'art', sfx: [[0, 'dglitch', 0.18]], draw(t, a, c, L) { dHead('JULY 2007'); for (let i = 0; i < 15; i++) env(110 + (i % 5) * 215, 560 + Math.floor(i / 5) * 190 + Math.sin(t * 2 + i) * 6, 0.55, Math.sin(t + i) * 0.15); const k = ease.out(seg(t, a, ch(L, 3))); dNum(Math.round(1000 * k).toLocaleString('en-US'), 1200, 190); stamp(t, a, [['FIRED'], ['FOR CALLING', ch(L, 2)]]); } },
+    { type: 'art', sfx: [[1, 'dding', 0.12]], draw(t, a, c, L) { dHead('THE CALLS'); fillRR(140, 1000, 160, 60, 8, D_G); text('AVERAGE', 220, 1110, 36, 800, D_L, 'center', 0.1); const k = ease.out(seg(t, ch(L, 1), ch(L, 2) + 0.4)); fillRR(700, 1060 - 520 * k, 160, 520 * k + 1, 8, D_W); text('FIRED', 780, 1110, 36, 800, D_W, 'center', 0.1); phone(220, 940, 0.5, 0, D_G); phone(780, 560 + (1 - k) * 440, 0.9, Math.sin(t * 22) * 0.06 * k); stamp(t, a, [['SPRINT SAID'], ['40X THE AVERAGE', ch(L, 1)]]); } },
+    { type: 'art', sfx: [[2, 'dthud', 0.1]], draw(t, a, c, L) { dHead('53 MILLION CUSTOMERS'); crowd(t, 21, ease.out(seg(t, ch(L, 2), ch(L, 3) + 0.5)) * 0.9, 580); phone(CX, 520, 0.6, Math.sin(t * 24) * 0.08); stamp(t, a, [['53 MILLION'], ['THE QUIET ONES', ch(L, 2)]]); } },
+    { type: 'art', sfx: [[2, 'dding', 0.12]], draw(t, a, c, L) { dHead('THE QUESTION'); dMan(CX - 260, 1230, 400, D_W, { arms: 'up', run: t * 10 }); dMan(CX + 260, 1230, 400, D_D); withFade(dIn(t, ch(L, 2)), () => text('?', CX + 260, 780, 300, 900, D_W, 'center', 0)); stamp(t, a, [['FIRED THE LOUD ONES'], ['WHO IS QUIET?', ch(L, 2)]]); } },
+    { type: 'art', noWhoosh: true, sfx: [[2, 'dmsg', 0.2]], rows: [['Dee', 93], ['Andre', 86], ['Marcus', 41], ['Nia', 28]], msg: ['Miss you in the chair.', 'Friday at 3?'], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+  ];
+  window.REEL = { name: 'sprintfired', who: 'Marcus', scenes: S };
+})();

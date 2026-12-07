@@ -1,0 +1,91 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "A hundred people bought a pub nobody can drive to.",
+   "caps": [
+    "A *hundred people*",
+    "bought a *pub*",
+    "nobody can *drive to.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Noy dart, Scotland. Eighteen miles on foot, or a boat.",
+   "caps": [
+    "*Knoydart,*",
+    "*Scotland.*",
+    "*18 miles* on foot,",
+    "or a *boat.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "The owner wanted over four hundred twenty five thousand pounds.",
+   "caps": [
+    "The *owner* wanted",
+    "over *\u00a3425,000.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "And the locals didn't want to lose it.",
+   "caps": [
+    "And the *locals*",
+    "didn't want",
+    "to *lose it.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "So the village raised more than three hundred twenty thousand pounds.",
+   "caps": [
+    "So the *village*",
+    "raised more than",
+    "*\u00a3320,000.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Easter twenty twenty two, the Old Forge reopened, owned by its regulars.",
+   "caps": [
+    "*Easter 2022.*",
+    "The *Old Forge*",
+    "reopened, owned",
+    "by its *regulars.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "A hundred regulars bought a pub. Would yours show up?",
+   "caps": [
+    "A *hundred regulars*",
+    "bought a *pub.*",
+    "Would *yours*",
+    "*show up?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows which regulars are drifting, and texts them first.",
+   "caps": [
+    "*Message Health*",
+    "shows which *regulars*",
+    "are *drifting,*",
+    "and *texts first.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

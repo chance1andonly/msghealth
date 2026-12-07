@@ -164,3 +164,16 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: judging on views alone; leaving queue below 5.
 START: a 20 s ultra-short on a non-churn family (136) for retention data.
 SCALE: nothing yet (no tag clears 1.5x).
+
+## Daily review 2026-12-07, night batch (stats 07:53 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel listed is 0.
+- Top 3 retention: 08b-razor 1.389 (122 views), 106-mona-lisa-theft 0.812 (21), 61-formosus 0.535 (3). With real reach: 59-heater-sign 0.522 (170).
+- Bottom 3: no full per-reel list in stats.json; lowest visible: 120-hotmail-bill 3 views, 57-onoda 1, 60-tylenol 3.
+- Tags (n<=6, no rule fires): hook_type absurd-action 125 (2), secret-reveal 114 (2), impossible-number 102 (4). family loyalty-thank-you 155 / ret 0.328 (1), win-back 153 (1), silent-churn 125 (2), reason-to-come-back 102 (2), missed-signal 3 (2, fresh). voice male 108 (6) vs female 114 (2). format story 108 (6), pov 153 (1), ultra-short 114 (1). Length: 45-60 s 127 / 0.247 (21), 30-45 s 124 / 0.309 (49), under30 118 / 0.286 (30). Retention and share_rate medians are 0 on every tag row, so nothing clears 1.5x.
+- Account 28d: reach 13,245, profile views 29. Follows data missing.
+- Sequel rule: nothing over 2x median in 48 h.
+- Live: E-hook-01 (A 117 = 125 views; B 119 not scored yet), E-voice-01 (125 vs 126), E-len-01 (131 vs 132, 132 posts from 12-07) all await 48 h data. No new experiment started; the three new reels are untagged-experiment "none" so they do not confound the live ones.
+- Built (3): 137 Borders hires Amazon (exploit, male, story), 138 Sprint fires 1,000 customers (wild: 20 s ultra-short, male), 139 Knoydart community pub (explore: new family loyal-regulars, female). Three different families and two formats.
+STOP: calling a winner on views alone; queueing silent-churn back to back (131/132/136 already used it).
+START: loyal-regulars family (139) and the missed-signal ultra-short (138) for retention data.
+SCALE: nothing yet (no tag clears 1.5x).

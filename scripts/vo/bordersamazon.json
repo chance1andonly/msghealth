@@ -1,0 +1,93 @@
+{
+ "voice": "am_adam",
+ "speed": 1.14,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Borders hired Amazon to run its website.",
+   "caps": [
+    "*Borders hired*",
+    "*Amazon* to run",
+    "its *website.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Twenty oh one. Amazon took over its inventory, shipping, and customer service.",
+   "caps": [
+    "*2001.* Amazon took",
+    "over its *inventory,*",
+    "*shipping,* and",
+    "customer *service.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Borders kept its stores. Amazon handled every online order.",
+   "caps": [
+    "Borders kept",
+    "its *stores.*",
+    "*Amazon* handled",
+    "every *online order.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "The CEO said it wanted to keep its relationship with online customers.",
+   "caps": [
+    "The *CEO* said it",
+    "wanted to *keep*",
+    "its *relationship*",
+    "with online customers."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Ten years later, Borders went bankrupt.",
+   "caps": [
+    "*Ten years later,*",
+    "Borders went",
+    "*bankrupt.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "And plenty went wrong. But someone else talked to its customers.",
+   "caps": [
+    "And *plenty* went wrong.",
+    "But *someone else*",
+    "talked to its",
+    "*customers.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Borders hired Amazon. Who is talking to your regulars?",
+   "caps": [
+    "*Borders hired*",
+    "*Amazon.*",
+    "Who is *talking*",
+    "to your *regulars?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows which regulars went quiet, so you text first.",
+   "caps": [
+    "*Message Health*",
+    "shows who *went quiet,*",
+    "so you *text first.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}
