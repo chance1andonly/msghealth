@@ -24,7 +24,7 @@
       },
       {
         "value": "impossible-number",
-        "reels": 7,
+        "reels": 8,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0
@@ -75,7 +75,7 @@
       },
       {
         "value": "loyal-regular",
-        "reels": 1,
+        "reels": 2,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0
@@ -98,8 +98,8 @@
     "voice": [
       {
         "value": "male",
-        "reels": 11,
-        "median_views": 135,
+        "reels": 12,
+        "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0
       },
@@ -128,8 +128,8 @@
       },
       {
         "value": "story",
-        "reels": 9,
-        "median_views": 135,
+        "reels": 10,
+        "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0
       },
@@ -181,8 +181,8 @@
       },
       {
         "value": "none",
-        "reels": 10,
-        "median_views": 114,
+        "reels": 11,
+        "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0
       }
@@ -204,6 +204,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "129-hachiko",
+        "share_rate": 0,
+        "views": 124
       },
       {
         "file": "128-quiet-weeks",
@@ -234,11 +239,6 @@
         "file": "123-lost-satellite",
         "share_rate": 0,
         "views": 153
-      },
-      {
-        "file": "122-penny-cds",
-        "share_rate": 0,
-        "views": 174
       }
     ],
     "by_retention": [
@@ -332,13 +332,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13274,
+    "reach": 13314,
     "profile_views": 31
   },
-  "updated": "2026-12-07T21:17:55.586Z",
+  "updated": "2026-12-07T23:06:13.628Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 157,
+  "reels_analyzed": 158,
   "by_hour": [
     {
       "hour": 23,
@@ -382,8 +382,8 @@
     },
     {
       "hour": 17,
-      "reels": 12,
-      "median_score": 122
+      "reels": 13,
+      "median_score": 124
     },
     {
       "hour": 18,
@@ -452,7 +452,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 16,
+      "reels": 17,
       "median_score": 124
     }
   },
