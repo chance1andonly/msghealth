@@ -1,0 +1,98 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Up to one in five accepted students never show up.",
+   "caps": [
+    "*Up to one in five*",
+    "accepted students",
+    "never *show up.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Over one summer, they go quiet.",
+   "caps": [
+    "Over *one summer,*",
+    "they go *quiet.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "The phone never rings. Nobody checks.",
+   "caps": [
+    "The phone *never rings.*",
+    "*Nobody* checks."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "So a government study sent eight personalized texts.",
+   "caps": [
+    "So a *government*",
+    "*study* sent",
+    "*eight* personalized",
+    "*texts.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Low-income students who got them enrolled at seventy two percent.",
+   "caps": [
+    "*Low-income* students",
+    "who got them",
+    "enrolled at *72%.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Students who got none: sixty six.",
+   "caps": [
+    "Students who",
+    "got *none:*",
+    "*66%.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Same students. Someone just reached out first.",
+   "caps": [
+    "*Same* students.",
+    "Someone just",
+    "reached out *first.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Up to one in five slip away. One text can catch them.",
+   "caps": [
+    "Up to *one in five*",
+    "*slip away.*",
+    "One *text* can",
+    "*catch them.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Message Health shows which clients are drifting, and texts them first.",
+   "caps": [
+    "*Message Health*",
+    "shows which *clients*",
+    "are *drifting,*",
+    "and *texts first.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.26
+  }
+ ]
+}

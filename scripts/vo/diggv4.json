@@ -1,0 +1,80 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "A two hundred million dollar website sold for five hundred thousand.",
+   "caps": [
+    "A *$200 million*",
+    "website sold",
+    "for *$500,000.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Google was reportedly in talks to buy Dig in twenty oh eight.",
+   "caps": [
+    "*Google* was",
+    "reportedly in talks",
+    "to buy *Digg.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Then twenty ten. Dig launched a new design.",
+   "caps": [
+    "Then *2010.*",
+    "*Digg* launched",
+    "a *new design.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Users quit in protest, and went to Reddit.",
+   "caps": [
+    "Users *quit in protest,*",
+    "and went to *Reddit.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Twenty twelve: Beta works bought it, reportedly for five hundred thousand.",
+   "caps": [
+    "*2012:* Betaworks",
+    "bought it, reportedly",
+    "for *$500,000.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Two hundred million, then five hundred thousand. Everyone watched it leave.",
+   "caps": [
+    "*$200 million,*",
+    "then *$500,000.*",
+    "Everyone watched",
+    "it *leave.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Message Health shows which clients are drifting, before they are gone.",
+   "caps": [
+    "*Message Health*",
+    "shows which *clients*",
+    "are *drifting,*",
+    "before they're *gone.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.26
+  }
+ ]
+}

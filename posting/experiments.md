@@ -177,3 +177,15 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: calling a winner on views alone; queueing silent-churn back to back (131/132/136 already used it).
 START: loyal-regulars family (139) and the missed-signal ultra-short (138) for retention data.
 SCALE: nothing yet (no tag clears 1.5x).
+
+## Daily review 2026-12-07, evening batch (stats 19:14 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. All named autoposted reels 0.
+- Top 3 retention: 08b-razor 1.389 (122), 106-mona-lisa-theft 0.812 (21), 61-formosus 0.535 (3). Real reach: 59-heater-sign 0.522 (170).
+- Bottom 3: no full list in stats.json; lowest visible 120-hotmail-bill 3, 57-onoda 1, 60-tylenol 3 views.
+- Tag tables: family winners by views reach-out-first 164 (1), loyalty-math 156 (1); losers missed-signal 3 (2, fresh). voice male 126 (10) vs female 114 (2). Retention/share medians are 0 everywhere, so no 1.5x winner and no kill (n<3 or median 0).
+- Account 28d: reach 13,274, profile views 31, follows missing.
+- Live experiments: E-hook-01, E-voice-01, E-len-01 all waiting for 48 h data; none started or changed.
+- Built 140 (Sears Santa, Christmas), 141 (summer melt, female), 142 (Digg, ultra-short).
+STOP: judging on views alone; reusing KFC, pudding and other stories already in posted/ (check names in posting/posted before researching).
+START: answer-the-message family (140) as the explore slot and the government-study number hook (141).
+SCALE: nothing yet (no tag clears 1.5x).

@@ -411,3 +411,17 @@ Read posting/GROWTH.md before building or choosing any reel: win metrics (share_
 - Facts: BBBY (CBS/CNN 2023, Fortune 2020, Fox Business 2022): 20% blue mailers, "nearly a billion coupons a year" per the NYT as cited by CBS (single source for the figure, said "reportedly"), cut 2020, Tritton Jan 2022 "too severe", coupons stopped for good April 2023. Kmart layaway Dec 2011 (AP via Spokesman, NPR, Consumerist): Omaha nurse Dona Bremser $70 balance on nearly $200 of toys for her 4-year-old; Indianapolis count conflicts (several vs 50), so unnumbered. Netflix 2011 (Wikipedia + widely reported): July 2011 plan split, about 800,000 of 12 million cancelled, Qwikster dropped October 2011.
 - Story bank add (never repeat): BBBY coupons, Kmart layaway angels, Netflix Qwikster.
 - Process: Kokoro model files fetched from the kokoro-onnx GitHub release this time.
+
+## Daily review 2026-12-07, evening batch (stats 19:14 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel listed is 0.
+- Top 3 retention: 08b-razor 1.389 (122 views), 106-mona-lisa-theft 0.812 (21), 61-formosus 0.535 (3). With real reach: 59-heater-sign 0.522 (170).
+- Bottom 3: stats.json has no full per-reel list; lowest visible: 120-hotmail-bill 3 views, 57-onoda 1, 60-tylenol 3.
+- Tags (n<=9, no rule fires): family reach-out-first 164 (1), loyalty-math 156 (1), loyalty-thank-you 155 / ret 0.328 (1), win-back 153 (1), silent-churn 135 (3), loyal-regular 114 (1), reason-to-come-back 102 (2), missed-signal 3 (2, fresh). Voice male 126 (10) vs female 114 (2). Share_rate and retention medians are 0 on every tag row, so nothing clears 1.5x and nothing is killed.
+- Account 28d: reach 13,274, profile views 31. Follows data missing.
+- Sequel rule: nothing over 2x median in 48 h.
+- Live: E-hook-01 (117 vs 119), E-voice-01 (125 vs 126), E-len-01 (131 vs 132) still await 48 h data; new reels tagged experiment none.
+- Queue was down to one approved reel (135, not before 12-14). Built (3): 140 Sears 1955 misprinted Santa number (Christmas, male, answer-the-message, posts 12-23 to 12-25, no cussing), 141 college summer melt texts (female, reach-out-first, 72% vs 66%), 142 Digg sold for $500,000 (ultra-short, missed-signal). Order: 141, 142, 135, 140.
+- Facts: Sears (Military Times 2020, Snopes 2012): 1955 Colorado Springs, Col. Harry Shoup, NORAD took over 1958; sources differ on number of airmen (one, low number) and on misprint vs misdial, so "printed wrong" only. Summer melt (OES/GSA; HGSE): eight personalized texts, low-income 66.4% to 72.1%, up to 20% never attend; Castleman & Page used 10 texts and 4 districts, so the figures are attributed to "a government study". Digg (CNN, VentureBeat 2012): $500,000 reported via WSJ, Google talks reported 2008 about $200M, 2010 redesign, users left for Reddit; no traffic % on the pages, so none claimed.
+- Rejected after checking: KFC FCK apology (already posted as 74), Healthy Choice pudding miles (posted as 81), Kami-Shirataki station (the story's details are disputed), Yakult Ladies (rescue claims unsourced).
+- Story bank add (never repeat): Sears/NORAD Santa 1955, summer melt texts, Digg 2012 sale.
+- Process: Kokoro model and whisper ASR fetched from the GitHub releases; models and playwright symlink recreated. WORKERS=2 renders take 1 min.

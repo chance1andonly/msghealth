@@ -1,0 +1,92 @@
+{
+ "voice": "am_adam",
+ "speed": 1.14,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Santa's phone number rang on a military crisis line.",
+   "caps": [
+    "*Santa's* phone number",
+    "rang on a *military*",
+    "*crisis line.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Colorado Springs, nineteen fifty five. A store ad printed the number wrong.",
+   "caps": [
+    "*Colorado Springs,*",
+    "*1955.* A store *ad*",
+    "printed the",
+    "number *wrong.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Children dialed it. Colonel Harry Shoup answered.",
+   "caps": [
+    "*Children* dialed it.",
+    "Colonel *Harry Shoup*",
+    "*answered.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "A little voice asked: is this Santa Claus?",
+   "caps": [
+    "A *little voice* asked:",
+    "is this",
+    "*Santa Claus?*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Hanging up was easy. He played along.",
+   "caps": [
+    "*Hanging up*",
+    "was *easy.*",
+    "He *played along.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "An airman gave Santa updates. Three years later, NORAD took over.",
+   "caps": [
+    "An *airman* gave",
+    "*Santa* updates.",
+    "Three years later,",
+    "*NORAD* took over."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "A wrong number got a kind answer. That became seventy years of Christmases.",
+   "caps": [
+    "A *wrong number*",
+    "got a *kind answer.*",
+    "That became *70 years*",
+    "of *Christmases.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Message Health puts every client text in one inbox, so none go unanswered.",
+   "caps": [
+    "*Message Health*",
+    "puts every *client text*",
+    "in *one inbox,*",
+    "so none go *unanswered.*"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.26
+  }
+ ]
+}
