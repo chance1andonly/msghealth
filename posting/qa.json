@@ -847,8 +847,8 @@
   },
   "142-digg-sold.mp4": {
     "approved": true,
-    "sha1": "80a3516cb019e60bb10c0d74c37dddc1b833b1b3",
-    "checked_at": "2026-12-07T19:50:59.690Z",
-    "note": "reviewed 2026-12-07: qa heard all words (Digg/Betaworks respelled, say fine), flicker none, sheet readable; hook 4.0 s. moral: the warning that users were leaving was public and nobody acted; pivot: Message Health shows which clients are drifting before they are gone; grip: $200M to $500,000; hook_type: impossible-number; experiment: none. Facts: CNN + VentureBeat 2012 (reportedly, WSJ), Google talks reported 2008, Abandon Digg Day 2010 to Reddit. ultra-short 28 s wild slot."
+    "sha1": "9dc6a6e275e5712dfd6fdb7b4a862deddd6abc6b",
+    "checked_at": "2026-12-07T21:22:59.828Z",
+    "note": "validated 2026-12-07 16:30 ET: pronunciation OK (whisper ASR, only BetaWorks joined as one word), frames OK after re-render (fixed NEW DESIGN and SOLD cards clipped at top-left and browser bars spilling out; cover re-cut), analytics: money-collapse number hook in 3.7s, 29s, only evergreen reel postable today; caption trimmed to 3 hashtags. Prediction is weak: recent reels all sit near 100-175 views, no clear winner to match"
   }
 }
