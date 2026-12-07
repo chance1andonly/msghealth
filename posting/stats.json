@@ -3,7 +3,7 @@
     "hook_type": [
       {
         "value": "absurd-action",
-        "reels": 1,
+        "reels": 2,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0
@@ -32,6 +32,13 @@
         "median_retention": 0.328
       },
       {
+        "value": "win-back",
+        "reels": 1,
+        "median_views": 153,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
+      {
         "value": "silent-churn",
         "reels": 2,
         "median_views": 125,
@@ -56,7 +63,7 @@
     "voice": [
       {
         "value": "female",
-        "reels": 1,
+        "reels": 2,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0
@@ -70,6 +77,13 @@
       }
     ],
     "format": [
+      {
+        "value": "pov",
+        "reels": 1,
+        "median_views": 153,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
       {
         "value": "ultra-short",
         "reels": 1,
@@ -118,8 +132,8 @@
       },
       {
         "value": "none",
-        "reels": 6,
-        "median_views": 108,
+        "reels": 7,
+        "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0
       }
@@ -141,6 +155,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "123-lost-satellite",
+        "share_rate": 0,
+        "views": 153
       },
       {
         "file": "122-penny-cds",
@@ -171,11 +190,6 @@
         "file": "73-hanukkah-gelt",
         "share_rate": 0,
         "views": 155
-      },
-      {
-        "file": "114-filet-o-fish",
-        "share_rate": 0,
-        "views": 124
       }
     ],
     "by_retention": [
@@ -270,12 +284,12 @@
   },
   "account_28d": {
     "reach": 13245,
-    "profile_views": 26
+    "profile_views": 29
   },
-  "updated": "2026-12-07T00:12:17.803Z",
+  "updated": "2026-12-07T07:53:44.224Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 151,
+  "reels_analyzed": 152,
   "by_hour": [
     {
       "hour": 23,
@@ -338,6 +352,11 @@
       "median_score": 111
     },
     {
+      "hour": 19,
+      "reels": 5,
+      "median_score": 63
+    },
+    {
       "hour": 16,
       "reels": 7,
       "median_score": 43
@@ -346,11 +365,6 @@
       "hour": 6,
       "reels": 2,
       "median_score": 32
-    },
-    {
-      "hour": 19,
-      "reels": 4,
-      "median_score": 23
     }
   ],
   "per_day_scores": {
@@ -379,7 +393,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 10,
+      "reels": 11,
       "median_score": 116
     }
   },
