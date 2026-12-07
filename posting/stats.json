@@ -9,6 +9,13 @@
         "median_retention": 0
       },
       {
+        "value": "direct-warning",
+        "reels": 1,
+        "median_views": 149,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
+      {
         "value": "absurd-action",
         "reels": 2,
         "median_views": 126,
@@ -74,16 +81,16 @@
         "median_retention": 0
       },
       {
-        "value": "reason-to-come-back",
-        "reels": 2,
-        "median_views": 102,
+        "value": "missed-signal",
+        "reels": 3,
+        "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0
       },
       {
-        "value": "missed-signal",
+        "value": "reason-to-come-back",
         "reels": 2,
-        "median_views": 3,
+        "median_views": 102,
         "median_share_rate": 0,
         "median_retention": 0
       }
@@ -91,8 +98,8 @@
     "voice": [
       {
         "value": "male",
-        "reels": 10,
-        "median_views": 126,
+        "reels": 11,
+        "median_views": 135,
         "median_share_rate": 0,
         "median_retention": 0
       },
@@ -109,6 +116,13 @@
         "value": "pov",
         "reels": 1,
         "median_views": 153,
+        "median_share_rate": 0,
+        "median_retention": 0
+      },
+      {
+        "value": "countdown",
+        "reels": 1,
+        "median_views": 149,
         "median_share_rate": 0,
         "median_retention": 0
       },
@@ -167,7 +181,7 @@
       },
       {
         "value": "none",
-        "reels": 9,
+        "reels": 10,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0
@@ -190,6 +204,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "128-quiet-weeks",
+        "share_rate": 0,
+        "views": 149
       },
       {
         "file": "125-card-strangers",
@@ -220,11 +239,6 @@
         "file": "122-penny-cds",
         "share_rate": 0,
         "views": 174
-      },
-      {
-        "file": "121-frosty-tag",
-        "share_rate": 0,
-        "views": 102
       }
     ],
     "by_retention": [
@@ -321,10 +335,10 @@
     "reach": 13274,
     "profile_views": 31
   },
-  "updated": "2026-12-07T19:14:09.540Z",
+  "updated": "2026-12-07T21:17:55.586Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 156,
+  "reels_analyzed": 157,
   "by_hour": [
     {
       "hour": 23,
@@ -345,6 +359,11 @@
       "hour": 10,
       "reels": 10,
       "median_score": 135
+    },
+    {
+      "hour": 15,
+      "reels": 11,
+      "median_score": 127
     },
     {
       "hour": 20,
@@ -385,11 +404,6 @@
       "hour": 9,
       "reels": 2,
       "median_score": 114
-    },
-    {
-      "hour": 15,
-      "reels": 10,
-      "median_score": 112
     },
     {
       "hour": 14,
@@ -438,7 +452,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 15,
+      "reels": 16,
       "median_score": 124
     }
   },
