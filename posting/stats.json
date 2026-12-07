@@ -17,7 +17,7 @@
       },
       {
         "value": "impossible-number",
-        "reels": 3,
+        "reels": 4,
         "median_views": 102,
         "median_share_rate": 0,
         "median_retention": 0
@@ -33,7 +33,7 @@
       },
       {
         "value": "silent-churn",
-        "reels": 1,
+        "reels": 2,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0
@@ -63,7 +63,7 @@
       },
       {
         "value": "male",
-        "reels": 5,
+        "reels": 6,
         "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0
@@ -79,7 +79,7 @@
       },
       {
         "value": "story",
-        "reels": 5,
+        "reels": 6,
         "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0
@@ -118,7 +118,7 @@
       },
       {
         "value": "none",
-        "reels": 5,
+        "reels": 6,
         "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0
@@ -141,6 +141,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "122-penny-cds",
+        "share_rate": 0,
+        "views": 174
       },
       {
         "file": "121-frosty-tag",
@@ -171,11 +176,6 @@
         "file": "114-filet-o-fish",
         "share_rate": 0,
         "views": 124
-      },
-      {
-        "file": "116-packers-shares",
-        "share_rate": 0,
-        "views": 116
       }
     ],
     "by_retention": [
@@ -272,10 +272,10 @@
     "reach": 13245,
     "profile_views": 26
   },
-  "updated": "2026-12-06T22:11:35.989Z",
+  "updated": "2026-12-07T00:12:17.803Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 150,
+  "reels_analyzed": 151,
   "by_hour": [
     {
       "hour": 23,
@@ -309,7 +309,7 @@
     },
     {
       "hour": 17,
-      "reels": 11,
+      "reels": 12,
       "median_score": 122
     },
     {
@@ -379,7 +379,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 9,
+      "reels": 10,
       "median_score": 116
     }
   },
@@ -628,6 +628,34 @@
       "score": 175
     },
     {
+      "id": "17906333277607641",
+      "file": "122-penny-cds",
+      "tags": {
+        "hook_type": "impossible-number",
+        "family": "silent-churn",
+        "voice": "male",
+        "format": "story",
+        "experiment": "none"
+      },
+      "dur": null,
+      "avg_watch_s": 11.755,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 1,
+      "permalink": "https://www.instagram.com/reel/Dgiw0GuKEFK/",
+      "hour": 17,
+      "posted": "2026-12-04T22:20:29+0000",
+      "views": 174,
+      "reach": 153,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "caption": "A company sold eight CDs for one penny 💿\n\nColumbia House went from $1.4 billion",
+      "score": 174
+    },
+    {
       "id": "18224183008357334",
       "file": "04-gaps",
       "tags": {},
@@ -692,28 +720,6 @@
       "comments": 0,
       "caption": "40 regulars quit in one winter. The heater was already fixed 🥶\n\n(Made-up story,",
       "score": 170
-    },
-    {
-      "id": "18380705221245966",
-      "file": "93-oldest-man",
-      "tags": {},
-      "dur": 44,
-      "avg_watch_s": 15.189,
-      "retention": 0.345,
-      "share_rate": 0,
-      "save_rate": 0,
-      "interactions": 1,
-      "permalink": "https://www.instagram.com/reel/DgXtoYjAbXp/",
-      "hour": 10,
-      "posted": "2026-11-30T15:21:05+0000",
-      "views": 164,
-      "reach": 140,
-      "saved": 0,
-      "shares": 0,
-      "likes": 1,
-      "comments": 0,
-      "caption": "Tokyo's oldest man, 111, had been dead for about 30 years 🎂\n\nHe still counted o",
-      "score": 164
     }
   ]
 }
