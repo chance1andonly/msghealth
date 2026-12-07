@@ -830,7 +830,7 @@
   "139-knoydart-pub.mp4": {
     "approved": true,
     "sha1": "55d45da9ec347c0455f8f40f8897342f37202784",
-    "checked_at": "2026-12-07T08:13:17.794Z",
-    "note": "release gate: (1) qa.py ASR hears message health, years/numbers right, no flags; (2) flicker none, contact sheet checked, nothing cropped; (3) hook <=10 words, strangest true line, compared with recent reels (stats: no tag clears 1.5x yet). moral: loyal regulars are the business; pivot: Message Health shows which regulars are drifting and texts first; grip: 100 people raised 320,000 pounds for a pub nobody can drive to; hook_type: impossible-number; experiment: none (explore: new family, female voice)"
+    "checked_at": "2026-12-07T14:18:19.453Z",
+    "note": "validated 2026-12-07 14:25 UTC: pronunciation OK (ASR clean, Knoydart as Noy dart), frames OK (7 shots contact sheet, nothing in caption zone), analytics: true-story graphics with impossible-number hook matches top reels (Pentagon pizza 1710, ship 1292), 33s, topic new vs last post Borders, caption hook+question+KEEP+3 tags"
   }
 }
