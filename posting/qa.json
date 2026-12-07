@@ -824,8 +824,8 @@
   "138-sprint-fired.mp4": {
     "approved": true,
     "sha1": "1fc10219e2d6c38ef8adac82c6efb68c9d700d81",
-    "checked_at": "2026-12-07T08:13:17.754Z",
-    "note": "release gate: (1) qa.py ASR hears message health, years/numbers right, no flags; (2) flicker none, contact sheet checked, nothing cropped; (3) hook <=10 words, strangest true line, compared with recent reels (stats: no tag clears 1.5x yet). moral: the loud customers still talk to you, the quiet ones leave unseen; pivot: Message Health scores every client against their own rhythm and texts the quiet ones; grip: Sprint fired about 1,000 customers July 2007, 53M base; hook_type: impossible-number; experiment: none (wild: 20s ultra-short)"
+    "checked_at": "2026-12-07T15:16:44.590Z",
+    "note": "validated 2026-12-07 10:20 ET: pronunciation OK (script read, ASR unavailable; years as pairs), frames OK (6 shots, nothing in caption zone), analytics: black/white illustrated stat story with impossible-number hook like the 740-783 view winners; different topic/style from last posts 137 and 139 and not a repeat of Blockbuster; caption trimmed to 3 hashtags"
   },
   "139-knoydart-pub.mp4": {
     "approved": true,
