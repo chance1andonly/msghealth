@@ -788,8 +788,8 @@
   "132-blockbuster-long.mp4": {
     "approved": true,
     "sha1": "d4097b8affba32db1274ecd960882bcd303a6882",
-    "checked_at": "2026-12-06T07:37:49.939Z",
-    "note": "QA ok (ASR hears message health, years right, no flags); flicker none, contact sheet read; 37s version adds 2014, Alaska 2018, Sandi Harding, Walmart/Target, brewery beer (Fortune, Oregon Encyclopedia). moral: regulars are the business; pivot: Message Health shows who's overdue; grip: 9,000 stores to 1; hook_type: impossible-number; experiment: E-len-01 B (37s, not before 12-07 so >=12h after A; post same hour band; note 37 vs 27s not the 55s planned)"
+    "checked_at": "2026-12-07T17:17:21.401Z",
+    "note": "validated 2026-12-07 12:20 ET: pronunciation OK (script read line by line, ASR unavailable this run, no flags), frames OK (contact sheet, subject in frame, caption zone clear), analytics: story/silent-churn family median 135 views beats overall 114-127, 36s in the 30-45 band, new topic vs last posts (borders, pub, sprint), hook is an impossible-number that matches top story reels, KEEP CTA"
   },
   "133-flyer-loan.mp4": {
     "approved": true,
