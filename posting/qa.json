@@ -896,8 +896,8 @@
   "150-deleted-text.mp4": {
     "approved": true,
     "sha1": "838f378c036d309d138780ef9224548012dbc52d",
-    "checked_at": "2026-12-08T19:37:32.849Z",
-    "note": "Checks: qa.py no flags, ASR on final mix hears Message Health; flicker none, contact sheet readable; hook one breath, under 4.5s. Prediction: sibling of 125 (0.874 retention, reach-out-first, male). Facts: APA release and ScienceDaily 2022 (5,900+ people, senders underestimated in every experiment, more when surprising). moral: one message you hold back is wanted more than you think; pivot: that client since summer, go text him, Message Health flags who went quiet; grip: deleted text, 5,900 people; hook_type: accusation; experiment: none"
+    "checked_at": "2026-12-08T23:18:00.308Z",
+    "note": "validated 2026-12-08 18:20 ET: pronunciation OK (ASR matches script), frames OK (10 lines checked), analytics: reach-out-first male sibling of 125 (164 views, 0.874 retention vs account median ~0.29), new family after 148 thank-you and 149 loyal-regular, 31s; caption trimmed to 3 hashtags. hook_type: accusation; experiment: none"
   },
   "151-bagel-guy.mp4": {
     "approved": true,
