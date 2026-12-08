@@ -1,0 +1,122 @@
+{
+ "voice": "af_heart",
+ "speed": 1.17,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "Burger King sent its customers to McDonald's.",
+   "caps": [
+    "*Burger King* sent",
+    "its customers",
+    "to *McDonald's.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "In December 2018, they put a Whopper on sale for one cent.",
+   "caps": [
+    "In December *2018,*",
+    "they put a Whopper",
+    "on sale for",
+    "*one cent.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "The catch? You had to be within six hundred feet of a McDonald's.",
+   "caps": [
+    "The *catch?*",
+    "You had to be within",
+    "*600 feet*",
+    "of a McDonald's."
+   ],
+   "gap": 0.4,
+   "speed": 1.1
+  },
+  {
+   "say": "So people actually went there, opened the Burger King app, and ordered.",
+   "caps": [
+    "So people actually",
+    "*went there,*",
+    "opened the",
+    "Burger King app,",
+    "and *ordered.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Then the app turned them around and sent them to Burger King to pick it up.",
+   "caps": [
+    "Then the app",
+    "turned them *around*",
+    "and sent them",
+    "to *Burger King*",
+    "to pick it up."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "The company says it added one and a half million app downloads.",
+   "caps": [
+    "The company says",
+    "it added",
+    "*1.5 million*",
+    "app downloads."
+   ],
+   "gap": 0.4,
+   "speed": 1.08
+  },
+  {
+   "say": "Look, that's a whole lot of phones it can send the next deal to.",
+   "caps": [
+    "Look, that's",
+    "a whole lot",
+    "of phones",
+    "it can send",
+    "the *next deal* to."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Your regulars' numbers are already in your phone. When did you last use them?",
+   "caps": [
+    "Your regulars' numbers",
+    "are already",
+    "in your phone.",
+    "When did you last",
+    "*use them?*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Message Health shows who's gone quiet, and sends them a text.",
+   "caps": [
+    "*Message Health*",
+    "shows who's",
+    "gone *quiet,*",
+    "and *sends a text.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Do it before another shop sends your customers on a detour.",
+   "caps": [
+    "Do it before",
+    "another shop",
+    "sends your customers",
+    "on a *detour.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

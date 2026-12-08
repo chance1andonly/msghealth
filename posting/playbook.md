@@ -450,3 +450,9 @@ SCALE: nothing yet (no tag clears 1.5x).
 - Facts, 146: HuffPost UK (two pages), The Next Web, Irish Examiner (Lily Robinson, 3 1/2, wrote May 2011; Chris King, 27 & 1/3, replied June 2011 with a £3 gift card; mum's blog; renamed 31 Jan 2012). Story bank add (never repeat): Sainsbury's giraffe bread.
 - Process: Kokoro from the kokoro-onnx GitHub release; speech check used sherpa-onnx whisper base.en from the k2-fsa GitHub release.
 - Supply: SHORT. After 146 only 135 and 140 (both date-gated) are queued.
+
+### 2026-12-08 (13:08 ET posting run, stats 18:25 UTC)
+- No strategy change. Queue held only date-gated 135 and 140 with the 13:00 slot due, so built 147 Whopper Detour (absurd-action, female, reason-to-come-back, no cussing).
+- Facts, 147: Marketing Dive, CBS Chicago, AJC (1 cent Whopper, 4 to 12 Dec 2018, app order within 600 ft of a McDonald's, pick up at Burger King); 1.5M added downloads is the company CEO's figure (Marketing Dive, Skift), so voiced "the company says". Story bank add (never repeat): Whopper Detour.
+- Process: voice and speech-check files from npm (checksums matched the published ones; third-party repackages).
+- Supply: SHORT. After 147 only 135 and 140 (both date-gated) are queued.

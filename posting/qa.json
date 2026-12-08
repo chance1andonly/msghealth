@@ -874,5 +874,11 @@
     "sha1": "883278b4f7f51f7afdfd0cc2bd0a32e8b9429b45",
     "checked_at": "2026-12-08T17:17:58.611Z",
     "note": "validated 2026-12-08 12:20 ET: pronunciation OK (ASR matches; homophones grocer/write only), frames OK (one per line), analytics: absurd-action hook + female story (best current view medians: 153 each), new answer-the-message family, not a repeat of the last two posts, hook under 3s; prediction, not proven"
+  },
+  "147-whopper-detour.mp4": {
+    "approved": true,
+    "sha1": "961ff86421fb84097a12cd83d5c04ce59a221a3d",
+    "checked_at": "2026-12-08T18:27:00.163Z",
+    "note": "validated 2026-12-08 13:30 ET after stats refresh: pronunciation OK (whisper small on clips and final mix; only misses are text-form of regulars' and Message Health), frames OK (two stills per line, flicker none), analytics: absurd-action hook (153 median views vs 118 for impossible-number), female voice (134 vs 126), 38 s in the 30-45 band, family differs from the last two posts"
   }
 }
