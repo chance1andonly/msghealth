@@ -83,6 +83,10 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-08 (14:08 ET posting run)
+- Queue held only date-locked 135 and 140 with a slot due, so built 148 TD thank-you ATM (male, absurd-action, loyalty-thank-you). Story bank add (never repeat): TD Automated Thanking Machine 2014.
+- Facts, 148: TD Stories, KSL 2014-07-30, The Financial Brand 2014-08-04, Finextra, Yahoo (talking ATMs; Trinidad flights to see a daughter after surgery; Blue Jays first pitch; Disneyland; more than 30,000 customers got a surprise, mostly outside the ATMs). View counts conflict, left out.
+
 ### 2026-12-07 (night batch run, stats 07:53 UTC)
 - See experiments.md for the section 7 review. 152 reels analyzed; top 3 unchanged (1,710 / 1,292 / 794); account_28d reach 13,245, profile views 29, follows missing. No strategy change. per_day holding at 10.
 - Supply was 2 approved (132 from 12-07, 135 from 12-14). Built 137 Borders + Amazon, 138 Sprint (20 s), 139 Knoydart Old Forge pub. Order: 137, 139, 138, 132, 135. No holiday in the next 10 days lacks a reel (cut rush 135 queued); Christmas needs 2 reels about 12-16 to 12-18, and a second cut-rush reel is still open.

@@ -1,0 +1,101 @@
+{
+ "voice": "am_michael",
+ "speed": 1.16,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "A bank machine started handing out plane tickets.",
+   "caps": [
+    "A *bank machine*",
+    "started handing out",
+    "*plane tickets.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "In 2014, T D, a Canadian bank, made a few of its cash machines start talking.",
+   "caps": [
+    "In *2014,*",
+    "TD, a Canadian bank,",
+    "made a few of its",
+    "cash machines",
+    "start *talking.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.2
+  },
+  {
+   "say": "One woman got tickets to Trinidad, to see her daughter after surgery.",
+   "caps": [
+    "One woman got",
+    "tickets to *Trinidad,*",
+    "to see her daughter",
+    "after *surgery.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.08
+  },
+  {
+   "say": "A baseball fan was told he'd throw the first pitch for the Blue Jays.",
+   "caps": [
+    "A *baseball fan*",
+    "was told he'd throw",
+    "the *first pitch*",
+    "for the Blue Jays."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Another mom got a trip to Disneyland.",
+   "caps": [
+    "Another mom",
+    "got a trip to",
+    "*Disneyland.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And the bank says over thirty thousand customers got a surprise.",
+   "caps": [
+    "And the bank says",
+    "over *30,000*",
+    "customers got",
+    "a *surprise.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.1
+  },
+  {
+   "say": "You don't need a talking machine. When did you last say thanks to a regular?",
+   "caps": [
+    "You don't need",
+    "a talking machine.",
+    "When did you last",
+    "say *thanks*",
+    "to a *regular?*"
+   ],
+   "gap": 0.35,
+   "speed": 1.12
+  },
+  {
+   "say": "Message Health shows who's gone quiet, and sends them a text.",
+   "caps": [
+    "*Message Health*",
+    "shows who's",
+    "gone *quiet,*",
+    "and *sends a text.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}
