@@ -24,10 +24,10 @@
       },
       {
         "value": "impossible-number",
-        "reels": 8,
-        "median_views": 114,
+        "reels": 9,
+        "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.322
       },
       {
         "value": "secret-reveal",
@@ -68,10 +68,10 @@
       },
       {
         "value": "silent-churn",
-        "reels": 4,
+        "reels": 5,
         "median_views": 135,
         "median_share_rate": 0,
-        "median_retention": 0.274
+        "median_retention": 0.279
       },
       {
         "value": "loyal-regular",
@@ -105,10 +105,10 @@
       },
       {
         "value": "male",
-        "reels": 12,
+        "reels": 13,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.321
+        "median_retention": 0.322
       }
     ],
     "format": [
@@ -128,8 +128,8 @@
       },
       {
         "value": "story",
-        "reels": 11,
-        "median_views": 135,
+        "reels": 12,
+        "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.322
       },
@@ -158,10 +158,10 @@
       },
       {
         "value": "under30",
-        "reels": 38,
+        "reels": 39,
         "median_views": 119,
         "median_share_rate": 0,
-        "median_retention": 0.306
+        "median_retention": 0.307
       }
     ],
     "experiment": [
@@ -185,6 +185,13 @@
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.322
+      },
+      {
+        "value": "E-len-01",
+        "reels": 1,
+        "median_views": 118,
+        "median_share_rate": 0,
+        "median_retention": 0.343
       }
     ]
   },
@@ -204,6 +211,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "131-blockbuster-short",
+        "share_rate": 0,
+        "views": 118
       },
       {
         "file": "130-gym-quit",
@@ -234,11 +246,6 @@
         "file": "127-lifetime-pass",
         "share_rate": 0,
         "views": 114
-      },
-      {
-        "file": "119-hojo-biggest",
-        "share_rate": 0,
-        "views": 135
       }
     ],
     "by_retention": [
@@ -333,12 +340,12 @@
   },
   "account_28d": {
     "reach": 13444,
-    "profile_views": 31
+    "profile_views": 32
   },
-  "updated": "2026-12-08T12:13:46.278Z",
+  "updated": "2026-12-08T14:13:21.793Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 159,
+  "reels_analyzed": 160,
   "by_hour": [
     {
       "hour": 23,
@@ -352,7 +359,7 @@
     },
     {
       "hour": 7,
-      "reels": 2,
+      "reels": 3,
       "median_score": 135
     },
     {
@@ -452,12 +459,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 18,
+      "reels": 19,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "131-blockbuster-short",
+      "posted": "2026-12-06T12:13:16+0000",
+      "dur": 25.2,
+      "views": 118,
+      "retention": 0.343,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "130-gym-quit",
       "posted": "2026-12-06T00:18:16+0000",
