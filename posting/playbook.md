@@ -444,3 +444,9 @@ SCALE: nothing yet (no tag clears 1.5x).
 - Rejected: Yakult Ladies again (no documented case), Domino's missing regular (already posted as 85).
 - Holidays: checked through 12-18. Hanukkah and the cut rush are covered; the second Christmas reel is still to build 12-16 to 12-18.
 - Process: Kokoro and whisper came from npm repackages (sha matched the published ones); IG research not run here (no IG_TOKEN). af_heart mixes about 3 dB quieter than am_adam: encode female reels with volume=3.4dB,alimiter=limit=0.84:level=false. Render about 0.8 min per reel.
+
+### 2026-12-08 (12:08 ET posting run, stats 16:16 UTC)
+- No strategy change. Queue held only 135 (from 12-14) and 140 (from 12-23) with slots due, so built 146 giraffe bread (absurd-action, female, answer-the-message, no cussing).
+- Facts, 146: HuffPost UK (two pages), The Next Web, Irish Examiner (Lily Robinson, 3 1/2, wrote May 2011; Chris King, 27 & 1/3, replied June 2011 with a £3 gift card; mum's blog; renamed 31 Jan 2012). Story bank add (never repeat): Sainsbury's giraffe bread.
+- Process: Kokoro from the kokoro-onnx GitHub release; speech check used sherpa-onnx whisper base.en from the k2-fsa GitHub release.
+- Supply: SHORT. After 146 only 135 and 140 (both date-gated) are queued.

@@ -1,0 +1,19 @@
+{
+ "voice": "af_heart",
+ "speed": 1.19,
+ "start": 0.15,
+ "lines": [
+  {"say": "A toddler told a supermarket its bread was wrong.", "caps": ["A *toddler* told", "a supermarket", "its bread was *wrong.*"], "gap": 0.3, "speed": 1.1},
+  {"say": "In 2011, Lily Robinson, three and a half, wrote to the British grocer Sainsbury's.", "caps": ["In *2011,*", "*Lily Robinson,*", "3 and a half,", "wrote to the grocer", "*Sainsbury's.*"], "gap": 0.24},
+  {"say": "Why is it called tiger bread? It should be called giraffe bread.", "caps": ["Why is it called", "*tiger* bread?", "It should be called", "*giraffe* bread."], "gap": 0.45, "speed": 1.05},
+  {"say": "And honestly, look at it. Those aren't stripes.", "caps": ["And honestly,", "look at it.", "Those aren't *stripes.*"], "gap": 0.3},
+  {"say": "A guy in customer service, Chris King, actually wrote back.", "caps": ["A guy in", "customer service,", "*Chris King,*", "actually *wrote back.*"], "gap": 0.3},
+  {"say": "He called it brilliant, sent a three pound gift card, and signed with his age. Twenty seven and a third.", "caps": ["He called it", "*brilliant,*", "sent a *£3* gift card,", "and signed", "with his age:", "*27 and a third.*"], "gap": 0.35},
+  {"say": "Her mom posted the letters, and months later the internet lost it.", "caps": ["Her mom posted", "the letters,", "and months later", "the internet", "*lost it.*"], "gap": 0.3},
+  {"say": "In January 2012, the store renamed it. Giraffe bread.", "caps": ["In January *2012,*", "the store", "*renamed it.*", "*Giraffe* bread."], "gap": 0.5, "speed": 1.08},
+  {"say": "It started with one guy answering a little kid like she mattered.", "caps": ["It started with", "one guy answering", "a little kid", "like she *mattered.*"], "gap": 0.35},
+  {"say": "Your regulars tell you things too. Message Health shows who's gone quiet, and texts them.", "caps": ["Your regulars", "tell you things too.", "*Message Health*", "shows who's *quiet*", "and *texts them.*"], "gap": 0.28},
+  {"say": "So if somebody's waiting on an answer, write back.", "caps": ["So if somebody's", "waiting on an answer,", "*write back.*"], "gap": 0.24},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get", "a full", "*retention audit.*"], "gap": 0.24}
+ ]
+}
