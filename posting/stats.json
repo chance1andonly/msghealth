@@ -6,35 +6,35 @@
         "reels": 1,
         "median_views": 156,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.381
       },
       {
         "value": "absurd-action",
         "reels": 3,
         "median_views": 153,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.274
       },
       {
         "value": "direct-warning",
         "reels": 1,
         "median_views": 149,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.321
       },
       {
         "value": "impossible-number",
         "reels": 8,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.282
       },
       {
         "value": "secret-reveal",
         "reels": 2,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.328
       }
     ],
     "family": [
@@ -43,14 +43,14 @@
         "reels": 1,
         "median_views": 164,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.874
       },
       {
         "value": "loyalty-math",
         "reels": 1,
         "median_views": 156,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.381
       },
       {
         "value": "loyalty-thank-you",
@@ -64,35 +64,35 @@
         "reels": 1,
         "median_views": 153,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.4
       },
       {
         "value": "silent-churn",
         "reels": 4,
         "median_views": 135,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.274
       },
       {
         "value": "loyal-regular",
         "reels": 2,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.242
       },
       {
         "value": "missed-signal",
         "reels": 3,
         "median_views": 108,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.321
       },
       {
         "value": "reason-to-come-back",
         "reels": 2,
         "median_views": 102,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.338
       }
     ],
     "voice": [
@@ -101,14 +101,14 @@
         "reels": 3,
         "median_views": 153,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.338
       },
       {
         "value": "male",
         "reels": 12,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.321
       }
     ],
     "format": [
@@ -117,28 +117,28 @@
         "reels": 1,
         "median_views": 153,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.4
       },
       {
         "value": "countdown",
         "reels": 1,
         "median_views": 149,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.321
       },
       {
         "value": "story",
         "reels": 11,
         "median_views": 135,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.322
       },
       {
         "value": "ultra-short",
         "reels": 2,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.242
       }
     ],
     "length": [
@@ -151,17 +151,17 @@
       },
       {
         "value": "30-45",
-        "reels": 49,
-        "median_views": 124,
+        "reels": 54,
+        "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.309
       },
       {
         "value": "under30",
-        "reels": 30,
-        "median_views": 118,
+        "reels": 38,
+        "median_views": 119,
         "median_share_rate": 0,
-        "median_retention": 0.286
+        "median_retention": 0.306
       }
     ],
     "experiment": [
@@ -170,21 +170,21 @@
         "reels": 1,
         "median_views": 164,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.874
       },
       {
         "value": "E-hook-01",
         "reels": 2,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.264
       },
       {
         "value": "none",
         "reels": 12,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.322
       }
     ]
   },
@@ -249,6 +249,12 @@
         "views": 122
       },
       {
+        "file": "125-card-strangers",
+        "retention": 0.874,
+        "avg_watch_s": 26.134,
+        "views": 164
+      },
+      {
         "file": "106-mona-lisa-theft",
         "retention": 0.812,
         "avg_watch_s": 34.41,
@@ -265,6 +271,12 @@
         "retention": 0.522,
         "avg_watch_s": 23.192,
         "views": 170
+      },
+      {
+        "file": "120-hotmail-bill",
+        "retention": 0.499,
+        "avg_watch_s": 16.85,
+        "views": 3
       },
       {
         "file": "60-tylenol-31-million",
@@ -289,18 +301,6 @@
         "retention": 0.404,
         "avg_watch_s": 8.481,
         "views": 122
-      },
-      {
-        "file": "65-headless-mike",
-        "retention": 0.396,
-        "avg_watch_s": 15.377,
-        "views": 9
-      },
-      {
-        "file": "88-chewy-flowers",
-        "retention": 0.384,
-        "avg_watch_s": 13.807,
-        "views": 143
       }
     ],
     "by_saves": [
@@ -332,10 +332,10 @@
     ]
   },
   "account_28d": {
-    "reach": 13426,
+    "reach": 13433,
     "profile_views": 31
   },
-  "updated": "2026-12-08T07:22:04.397Z",
+  "updated": "2026-12-08T07:25:50.017Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 159,
@@ -622,9 +622,9 @@
         "format": "story",
         "experiment": "none"
       },
-      "dur": null,
+      "dur": 28.7,
       "avg_watch_s": 7.878,
-      "retention": null,
+      "retention": 0.274,
       "share_rate": 0,
       "save_rate": 0,
       "interactions": 0,
@@ -738,9 +738,9 @@
         "format": "story",
         "experiment": "none"
       },
-      "dur": null,
+      "dur": 36.5,
       "avg_watch_s": 11.755,
-      "retention": null,
+      "retention": 0.322,
       "share_rate": 0,
       "save_rate": 0,
       "interactions": 1,
