@@ -886,5 +886,23 @@
     "sha1": "e29c65f4ee8e15c2e09be195ad6a11714cf26749",
     "checked_at": "2026-12-08T19:24:44.772Z",
     "note": "validated 2026-12-08 14:30 ET (re-checked against 19:23 UTC stats, unchanged): pronunciation OK, frames OK, analytics: absurd-action hook and loyalty-thank-you family lead tag medians; male 34s story; topic differs from last two posts"
+  },
+  "149-watered-whiskey.mp4": {
+    "approved": true,
+    "sha1": "279421c1cb28f69d7686b6f93db1e6ec1db9d807",
+    "checked_at": "2026-12-08T19:37:32.765Z",
+    "note": "Checks: qa.py no flags, ASR on final mix hears Message Health; flicker none, contact sheet readable; hook one breath, under 4.5s. Prediction: absurd visual at 0.0s, est. at or above 0.29 median retention (unproven). Facts: CBS/AP, UPI, Consumerist, Food Dive (2013, 90 to 84 proof, reversed in about a week). moral: loyal regulars are the business and most shops will not get a warning as loud as this one; pivot: your regulars will not flood your page, they just stop booking, Message Health flags who went quiet; grip: whiskey watered on purpose, 2013; hook_type: absurd-action; experiment: none"
+  },
+  "150-deleted-text.mp4": {
+    "approved": true,
+    "sha1": "838f378c036d309d138780ef9224548012dbc52d",
+    "checked_at": "2026-12-08T19:37:32.849Z",
+    "note": "Checks: qa.py no flags, ASR on final mix hears Message Health; flicker none, contact sheet readable; hook one breath, under 4.5s. Prediction: sibling of 125 (0.874 retention, reach-out-first, male). Facts: APA release and ScienceDaily 2022 (5,900+ people, senders underestimated in every experiment, more when surprising). moral: one message you hold back is wanted more than you think; pivot: that client since summer, go text him, Message Health flags who went quiet; grip: deleted text, 5,900 people; hook_type: accusation; experiment: none"
+  },
+  "151-bagel-guy.mp4": {
+    "approved": true,
+    "sha1": "706f29cca90dbcf06ffe0ae45608dc3d60cdd0b4",
+    "checked_at": "2026-12-08T19:37:32.944Z",
+    "note": "Checks: qa.py no flags, ASR on final mix hears Message Health; flicker none, contact sheet readable; hook one breath, under 4.5s. Wild format: first two-voice split-screen argument, labelled made-up on screen. moral: a regular drifts away while everyone assumes someone else reached out; pivot: your bagel guy sits in your chair, Message Health flags who went quiet; grip: 9 days gone after 6 years daily; hook_type: absurd-action; experiment: none"
   }
 }

@@ -1,6 +1,7 @@
 # Builds the voiceover for one ad from scripts/vo/<name>.json with Kokoro TTS, then aligns the caption chunks.
 #   python3 scripts/ads-vo.py NAME MODEL.onnx VOICES.bin
 # Spec: { "voice": "am_michael", "speed": 1.08, "start": 0.3, "lines": [ { "say": "spoken text", "caps": ["chunk", ...], "gap": 0.25, "speed": 1.0 } ] }  (per-line "speed" and "gap" shape emphasis; see posting/VOICE.md)
+# Per-line "voice" and "gain" allow a two-voice reel (af_heart needs gain 1.45 to match am_adam).
 # "say" is what is read ("Message Health" for MsgHealth); "caps" are the on-screen caption chunks (*word* = accent).
 # Writes assets/audio/NAME/vo-NN.wav (silence trimmed) and src/NAME-vo.js (VO_CLIPS, VO_AT, VO_TEXT).
 import sys, json, re, os, numpy as np, soundfile as sf
@@ -45,10 +46,10 @@ def syl(s):
     return n
 clips, at, t = [], [], spec.get('start', 0.3)
 for i, ln in enumerate(spec['lines']):
-    x, sr = k.create(spoken_years(ln['say']), voice=spec['voice'], speed=ln.get('speed', spec['speed']), lang='en-us')
+    x, sr = k.create(spoken_years(ln['say']), voice=ln.get('voice', spec['voice']), speed=ln.get('speed', spec['speed']), lang='en-us')
     hop = int(sr * 0.005); e = np.array([np.sqrt((x[j:j + hop] ** 2).mean()) for j in range(0, len(x) - hop, hop)])
     v = np.where(e > e.max() * 0.04)[0]; a = max(0, (v[0] - 4) * hop); b = min(len(x), (v[-1] + 14) * hop)
-    x = x[a:b]; sf.write(f'assets/audio/{name}/vo-{i:02d}.wav', x, sr)
+    x = np.clip(x[a:b] * ln.get('gain', 1.0), -0.98, 0.98); sf.write(f'assets/audio/{name}/vo-{i:02d}.wav', x, sr)
     hop = int(sr * 0.01); e = np.array([np.sqrt((x[j:j + hop] ** 2).mean()) for j in range(0, len(x) - hop, hop)])
     v = np.where(e > e.max() * 0.06)[0]; s0, s1 = v[0], v[-1]
     sm = np.convolve(e, np.ones(5) / 5, 'same'); syls = [syl(c) for c in ln['caps']]; tot = sum(syls); acc = 0; starts = [0.0]

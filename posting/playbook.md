@@ -460,3 +460,10 @@ SCALE: nothing yet (no tag clears 1.5x).
 - Facts, 147: Marketing Dive, CBS Chicago, AJC (1 cent Whopper, 4 to 12 Dec 2018, app order within 600 ft of a McDonald's, pick up at Burger King); 1.5M added downloads is the company CEO's figure (Marketing Dive, Skift), so voiced "the company says". Story bank add (never repeat): Whopper Detour.
 - Process: voice and speech-check files from npm (checksums matched the published ones; third-party repackages).
 - Supply: SHORT. After 147 only 135 and 140 (both date-gated) are queued.
+
+## Daily review 2026-12-08, afternoon batch (stats 19:23 UTC)
+- Found: 162 reels analyzed. Account 28d reach 13,663, profile views 32; follows missing. Account median about 124 views, 0.286 retention. Shares and saves are 0 on every reel from 115 on. No kill, scale or sequel rule fires. 125 card strangers (0.874 retention) is the one recent "hit", so 150 is its sibling.
+- Queue: only 148 plus the date-gated 135 and 140. Built 3: 149 Maker's Mark water cut (exploit, loyal-regular), 150 the deleted text study (exploit, sibling of 125), 151 bagel guy (wild: first two-voice split-screen argument, labelled fiction). Holidays checked through 12-18: nothing missing (second Christmas reel still due 12-16 to 12-18).
+- Facts, 149: CBS/AP, UPI, Consumerist, Food Dive, Marketplace (2013, 90 to 84 proof, supply shortage, reversed 17 Feb after about a week, "sincerely sorry we let you down"). 150: APA release and ScienceDaily (same release text) for Liu et al., JPSP 2022 (5,900+ participants, senders underestimated appreciation in every experiment, more when surprising); journal abstract not opened. The bars on screen are marked as illustration.
+- Story bank add (never repeat): Maker's Mark proof cut, "surprise of reaching out" study, the bagel guy.
+- Process: ads-vo.py now takes per-line "voice" and "gain" (af_heart gain 1.45 next to am_adam). lib.mjs was missing thankatm in its vertical list (added; the posted 148 file is already 1080x1920). Kokoro and whisper came from the GitHub releases. IG research not run here (no IG_TOKEN).

@@ -1,0 +1,102 @@
+{
+ "voice": "am_adam",
+ "speed": 1.16,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "You deleted that text. Science says send it.",
+   "caps": [
+    "You *deleted*",
+    "that text.",
+    "Science says",
+    "*send it.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Researchers studied more than 5,900 people on one tiny move.",
+   "caps": [
+    "Researchers studied",
+    "*5,900+ people*",
+    "on one tiny move."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Reaching out to somebody you haven't talked to in a while.",
+   "caps": [
+    "Reaching out to",
+    "somebody you haven't",
+    "talked to *in a while.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "A call, a text, maybe a short note. Nothing fancy.",
+   "caps": [
+    "A call, a text,",
+    "maybe a short note.",
+    "*Nothing fancy.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "The senders kept guessing how much it would be appreciated.",
+   "caps": [
+    "The senders kept",
+    "guessing how much",
+    "it'd be *appreciated.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "They guessed low. In every single experiment.",
+   "caps": [
+    "They guessed *low.*",
+    "In *every single*",
+    "experiment."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "And when it came out of nowhere, they missed by even more.",
+   "caps": [
+    "And when it came",
+    "*out of nowhere,*",
+    "they missed by",
+    "even more."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So that client you haven't seen since summer? Go text him.",
+   "caps": [
+    "That client you",
+    "haven't seen",
+    "since *summer?*",
+    "*Go text him.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Message Health flags who's gone quiet, so that text doesn't get deleted.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *gone quiet,*",
+    "so that text doesn't",
+    "get *deleted.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.22,
+   "speed": 1.08
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "The bagel guy is missing, and you're eating?",
+   "caps": [
+    "The bagel guy",
+    "is *missing,*",
+    "and you're *eating?*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Relax, he's probably on vacation.",
+   "caps": [
+    "Relax. He's probably",
+    "on *vacation.*"
+   ],
+   "gap": 0.2,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "For nine whole days, after coming every morning for six years?",
+   "caps": [
+    "For *nine whole days,*",
+    "after coming every",
+    "morning for *six years?*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "So he found another bagel.",
+   "caps": [
+    "So he found",
+    "*another bagel.*"
+   ],
+   "gap": 0.2,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "He proposed to his wife at table two!",
+   "caps": [
+    "He *proposed*",
+    "to his wife",
+    "at *table two!*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Okay. Then why didn't anybody text him?",
+   "caps": [
+    "Okay. Then why didn't",
+    "anybody *text him?*"
+   ],
+   "gap": 0.45,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "I thought you texted him.",
+   "caps": [
+    "I thought",
+    "*you* texted him."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "I figured our window sign counted.",
+   "caps": [
+    "I figured our",
+    "window sign",
+    "*counted.*"
+   ],
+   "gap": 0.3,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "He quit walking past the damn window, genius!",
+   "caps": [
+    "He quit walking past",
+    "the *damn window,*",
+    "*genius!*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Your bagel guy sits in your chair, and he's weeks late.",
+   "caps": [
+    "*Your* bagel guy",
+    "sits in your chair,",
+    "and he's *weeks late.*"
+   ],
+   "gap": 0.25,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health flags who's gone quiet, so you can text him.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *gone quiet,*",
+    "so you can *text him.*"
+   ],
+   "gap": 0.3,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "So who's texting the bagel guy?",
+   "caps": [
+    "So who's texting",
+    "*the bagel guy?*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.22
+  }
+ ]
+}

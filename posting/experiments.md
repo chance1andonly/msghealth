@@ -204,3 +204,15 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: impossible-number hooks and the missed-signal family (3+ reels, median views under the account median).
 START: quiz format (145) and the remember-details family (144).
 SCALE: nothing yet (no tag clears 1.5x).
+
+## Daily review 2026-12-08, afternoon batch (stats 19:23 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every logged reel from 115 on is 0% shares.
+- Top 3 retention: 08b-razor 1.389 (122 views), 125-card-strangers 0.874 (164), 106-mona-lisa-theft 0.812 (21).
+- Bottom 3 by retention (50+ views): 76-big-mac-regular 0.119 (112), 54-toy-monster-chase 0.129 (132), 48-toy-funeral-client 0.144 (127).
+- Tags (views / retention): hook_type accusation 156 / 0.381 (1), absurd-action 153 / 0.274 (3), impossible-number 118 / 0.294 (11). family win-back 153 / 0.4 (1), silent-churn 135 / 0.279 (5), loyalty-math 9 / 0.113 (2). voice female 134 / 0.294 (5), male 126 / 0.322 (13). format story 126 / 0.294 (14), ultra-short 114 / 0.242 (2). Nothing clears 1.5x.
+- Account 28d: reach 13,663, profile views 32. Follows data missing.
+- E-voice-01 CLOSED (both past 48 h): male 125 164 views / 0.874 vs female 126 134 / 0.294, shares 0 on both. Male won this pair, but it is one pair and the female/male tag medians are close, so no rule adopted.
+- E-len-01 LIVE: 131 (25 s) 118 views / 0.343; 132 posted 12-07 17:19 UTC, reaches 48 h on 12-09 17:19 UTC. No new experiment until it closes.
+STOP: impossible-number hooks (11 reels, median views under the account median).
+START: two-voice split-screen argument (151).
+SCALE: nothing yet (no tag clears 1.5x).

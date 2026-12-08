@@ -1,0 +1,101 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "A whiskey maker watered down its own whiskey. On purpose.",
+   "caps": [
+    "A whiskey maker",
+    "*watered down*",
+    "its own whiskey.",
+    "*On purpose.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "In 2013, Maker's Mark was running short on bourbon.",
+   "caps": [
+    "In *2013,*",
+    "Maker's Mark was",
+    "running *short.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "So they announced a cut, from ninety proof to eighty four.",
+   "caps": [
+    "So they announced",
+    "a cut, from",
+    "*90 proof* to *84.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Then they told people. And the regulars absolutely lost their shit.",
+   "caps": [
+    "Then they told people.",
+    "And the regulars",
+    "*lost their shit.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Thousands said they'd rather find an empty shelf than a weaker bottle.",
+   "caps": [
+    "*Thousands* said they'd",
+    "rather find an",
+    "*empty shelf* than",
+    "a weaker bottle."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "About a week later, the company folded.",
+   "caps": [
+    "About a *week* later,",
+    "the company *folded.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "And they wrote their drinkers: we're sincerely sorry we let you down.",
+   "caps": [
+    "And they wrote",
+    "their drinkers:",
+    "*\"We're sincerely sorry",
+    "we let you down.\"*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Your regulars won't flood your page. They just quietly stop booking.",
+   "caps": [
+    "Your regulars won't",
+    "flood your page.",
+    "They just *quietly*",
+    "*stop booking.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health flags who's gone quiet, so your book never gets watered down.",
+   "caps": [
+    "*Message Health*",
+    "flags who's *gone quiet,*",
+    "so your book never",
+    "gets *watered down.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.22
+  }
+ ]
+}
