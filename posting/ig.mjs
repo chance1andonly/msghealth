@@ -131,6 +131,8 @@ async function approve(name, note) {
   const f = path.join(QUEUE, name.endsWith('.mp4') ? name : name + '.mp4'); if (!fs.existsSync(f)) throw new Error('no such reel in the queue: ' + name);
   const cov = path.join(DIR, 'covers', path.basename(f, '.mp4') + '.jpg');
   if (!fs.existsSync(cov)) { try { execFileSync('bash', [path.join(DIR, '..', 'scripts', 'make-covers.sh'), path.basename(f, '.mp4')], { stdio: 'inherit' }); } catch (e) { say('could not make a cover (posts will use a frame offset):', e.message); } }
+  // record the length here: the posting runner has no ffprobe, and without a length stats.json cannot compute retention
+  try { const dj = path.join(DIR, 'durations.json'), D = readJson(dj, {}); D[path.basename(f, '.mp4')] = +(+execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString().trim()).toFixed(1); writeJson(dj, D); } catch (e) { say('could not record the length:', e.message); }
   const qa = readJson(QA, {}); qa[path.basename(f)] = { approved: true, sha1: sha1(f), checked_at: new Date().toISOString(), note: note || '' }; writeJson(QA, qa); say('approved', path.basename(f));
 }
 async function post(force) {
