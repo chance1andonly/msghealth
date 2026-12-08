@@ -860,8 +860,8 @@
   "144-four-star-dog.mp4": {
     "approved": true,
     "sha1": "d6707bf2c608c478e205c314dde647935b14292c",
-    "checked_at": "2026-12-08T07:43:46.736Z",
-    "note": "qa: final-mix speech check hears message health and every word and year, no flags; flicker: none, contact sheet readable; loudness matched to male reels (-13 LUFS); hook 2.8s one breath, female voice; moral: noticing one small thing about a person is what keeps them; pivot: regulars drift when nobody notices; grip: $2 hot dog at a four-star room; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-08T14:14:46.276Z",
+    "note": "validated 2026-12-08 09:20 ET: pronunciation OK (whisper ASR; only 'his'->'a' and 'texts'->'text' near-homophones), frames OK (one per line), caption OK (3 hashtags, KEEP), analytics (stats 14:13Z): absurd-action hook (153 median vs 118 impossible-number), female voice (153 vs 126), 35s in the 30-45s band, restaurant topic differs from last two posts. Prediction is weak: recent reels sit near 100-200 views"
   },
   "145-fine-text.mp4": {
     "approved": true,
