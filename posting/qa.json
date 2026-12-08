@@ -866,7 +866,7 @@
   "145-fine-text.mp4": {
     "approved": true,
     "sha1": "e91cd364df3e5d5804bc22a0f9fd05331f98a5d0",
-    "checked_at": "2026-12-08T07:43:46.825Z",
-    "note": "qa: final-mix speech check hears message health and every word and year, no flags; flicker: none, contact sheet readable; hook 2.2s one breath, quiz format invites a guess (wild slot); moral: one personal timely text gets people to act; pivot: your quiet regulars have names; grip: bailiff, 2012, over 30% more; hook_type: secret-reveal; experiment: none"
+    "checked_at": "2026-12-08T14:18:52.538Z",
+    "note": "validated 2026-12-08 09:25 ET: pronunciation OK (whisper ASR; only 'Comment'/'texts' near-homophones), frames OK (one per line), caption OK (3 hashtags, KEEP), analytics (stats 14:13Z): only postable reel; quiz format and win-back text topic differ from last two posts; win-back family 153 median. secret-reveal hook is weaker (114), prediction is weak"
   }
 }
