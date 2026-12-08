@@ -425,3 +425,22 @@ Read posting/GROWTH.md before building or choosing any reel: win metrics (share_
 - Rejected after checking: KFC FCK apology (already posted as 74), Healthy Choice pudding miles (posted as 81), Kami-Shirataki station (the story's details are disputed), Yakult Ladies (rescue claims unsourced).
 - Story bank add (never repeat): Sears/NORAD Santa 1955, summer melt texts, Digg 2012 sale.
 - Process: Kokoro model and whisper ASR fetched from the GitHub releases; models and playwright symlink recreated. WORKERS=2 renders take 1 min.
+
+## Daily review 2026-12-08, night batch (stats 07:45 UTC, GROWTH section 7)
+- Data fix: the posting runner had no video lengths, so tagged reels showed retention 0. Backfilled posting/durations.json, approve now records the length, and stats.json now lists every logged reel under "reels".
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every logged reel from 115 on is 0% shares and 0% saves.
+- Top 3 retention: 08b-razor 1.389 (122 views), 125-card-strangers 0.874 (164, a GROWTH "hit"), 106-mona-lisa-theft 0.812 (21).
+- Bottom 3 by retention (50+ views): 76-big-mac-regular 0.119 (112), 54-toy-monster-chase 0.129 (132), 48-toy-funeral-client 0.144 (127). Account median: 124 views, 0.286 retention.
+- Tags (views / retention): hook_type absurd-action 153 / 0.274 (3), impossible-number 114 / 0.282 (8). voice female 153 / 0.338 (3), male 126 / 0.321 (12). format story 135 / 0.322 (11), ultra-short 114 / 0.242 (2). family silent-churn 135 / 0.274 (4), missed-signal 108 / 0.321 (3). Nothing clears 1.5x.
+- Account 28d: reach 13,434, profile views 31. Follows data missing.
+- Sequel rule: nothing over 2x median views or 0.5% shares.
+- E-hook-01 CLOSED, no winner: crazy hook (117) 126 views / 0.264, factual hook (119) 135 / 0.279, shares 0 on both. The gap is too small to adopt a rule.
+- E-voice-01 live: male (125) 164 views / 0.874; female (126) reaches 48 h at about 15:00 UTC today. E-len-01 live: 131/132 not in stats yet.
+- Built: 143 bookstore human chain (exploit, loyal-regular, male), 144 four-star $2 hot dog (explore: new family remember-details, female), 145 court-fine text quiz (wild: new format quiz, male).
+STOP: impossible-number hooks and the missed-signal family (3+ reels, median views under the account median).
+START: quiz format (145) and the remember-details family (144).
+SCALE: nothing yet (no tag clears 1.5x).
+- Facts, 143: CBS/AP, NBC, CBC (Serendipity Books, Chelsea MI, April 2025, about 300 people, 9,100 books, about a block, under two hours, mostly alphabetical, ages about 6 to 91). 144: NBC/CNBC 2022, Commoncog quoting Unreasonable Hospitality, TED page ($2 cart hot dog, table of four, chef plated it, new role); No. 1 World's 50 Best 2017 is Commoncog's link. 145: J-PAL and The Decision Lab (England 2012, bailiff cases, text with name did best, over 30% higher average payment). The 5% / 23% / 33% response rates come from one source only, so they are not used. On-screen "Sam" texts are illustrations, not the trial wording.
+- Rejected: Yakult Ladies again (no documented case), Domino's missing regular (already posted as 85).
+- Holidays: checked through 12-18. Hanukkah and the cut rush are covered; the second Christmas reel is still to build 12-16 to 12-18.
+- Process: Kokoro and whisper came from npm repackages (sha matched the published ones); IG research not run here (no IG_TOKEN). af_heart mixes about 3 dB quieter than am_adam: encode female reels with volume=3.4dB,alimiter=limit=0.84:level=false. Render about 0.8 min per reel.

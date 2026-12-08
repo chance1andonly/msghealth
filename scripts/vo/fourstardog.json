@@ -1,0 +1,111 @@
+{
+ "voice": "af_heart",
+ "speed": 1.16,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "A four star restaurant served a two dollar hot dog.",
+   "caps": [
+    "A *four-star* spot",
+    "served a",
+    "*$2 hot dog.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "New York. A table of four had eaten all over town.",
+   "caps": [
+    "*New York.*",
+    "A table of four",
+    "had eaten *all over.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "The one thing they missed? A hot dog from a street cart.",
+   "caps": [
+    "The one thing",
+    "they *missed?*",
+    "A *street cart* dog."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "And the guy running the dining room overheard them.",
+   "caps": [
+    "And the guy running",
+    "the dining room",
+    "*overheard* them."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "He ran outside, bought one, and made his chef plate it.",
+   "caps": [
+    "He *ran outside,*",
+    "bought one,",
+    "and made his chef",
+    "*plate it.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "According to him, nothing he served ever got a better reaction.",
+   "caps": [
+    "According to him,",
+    "nothing he served",
+    "ever got a",
+    "*better reaction.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So the place made it someone's job to catch details like that.",
+   "caps": [
+    "So they made it",
+    "someone's *job*",
+    "to catch *details*",
+    "like that."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "In 2017, it was ranked the best restaurant in the world.",
+   "caps": [
+    "In *2017,*",
+    "it was ranked",
+    "*best restaurant*",
+    "in the *world.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Your regulars drift when nobody notices. Message Health shows who's slipping, and texts them.",
+   "caps": [
+    "Regulars drift when",
+    "nobody *notices.*",
+    "*Message Health*",
+    "shows who's *slipping*",
+    "and *texts them.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Never underestimate a two dollar hot dog.",
+   "caps": [
+    "Never underestimate",
+    "a *$2 hot dog.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

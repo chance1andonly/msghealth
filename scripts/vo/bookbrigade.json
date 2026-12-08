@@ -1,0 +1,109 @@
+{
+ "voice": "am_adam",
+ "speed": 1.17,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "Three hundred people turned into a conveyor belt.",
+   "caps": [
+    "*300 people* turned",
+    "into a",
+    "*conveyor belt.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Michigan, 2025. A little bookstore is moving one block.",
+   "caps": [
+    "*Michigan, 2025.*",
+    "A little *bookstore*",
+    "is moving *one block.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "That's nine thousand, one hundred damn books.",
+   "caps": [
+    "That's",
+    "*9,100* damn",
+    "*books.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So the owner asked the town for hands.",
+   "caps": [
+    "So the owner",
+    "asked the town",
+    "for *hands.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "People showed up, from six year olds to a ninety-one year old.",
+   "caps": [
+    "People *showed up,*",
+    "from *6* year olds",
+    "to a *91* year old."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Book by book, down the sidewalk, around the corner.",
+   "caps": [
+    "*Book by book,*",
+    "down the sidewalk,",
+    "around the *corner.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Under two hours. Mostly still in alphabetical order.",
+   "caps": [
+    "Under *two hours.*",
+    "Mostly still in",
+    "*alphabetical order.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "To those people, that little shop feels like it belongs to them.",
+   "caps": [
+    "To those people,",
+    "that little shop",
+    "feels like it",
+    "*belongs to them.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Your business runs on people like that. Message Health shows who's drifting, and texts them.",
+   "caps": [
+    "Your business runs on",
+    "people like that.",
+    "*Message Health*",
+    "shows who's *drifting*",
+    "and *texts them.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Keep them, and they'll be your conveyor belt.",
+   "caps": [
+    "*Keep them,*",
+    "and they'll be your",
+    "*conveyor belt.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

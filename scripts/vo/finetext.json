@@ -1,0 +1,120 @@
+{
+ "voice": "am_adam",
+ "speed": 1.17,
+ "start": 0.2,
+ "lines": [
+  {
+   "say": "A bailiff was coming. Then the phone buzzed.",
+   "caps": [
+    "A *bailiff* was coming.",
+    "Then the phone",
+    "*buzzed.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Back in 2012, a lot of people in England were sitting on unpaid court fines.",
+   "caps": [
+    "Back in *2012,*",
+    "a lot of people",
+    "in England sat on",
+    "*unpaid court fines.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So researchers tested different reminder texts to see which one actually got money back.",
+   "caps": [
+    "So researchers",
+    "tested different",
+    "*reminder texts.*",
+    "Which got money back?"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Text one is a plain warning. Pay up, or else.",
+   "caps": [
+    "*Text 1* is a",
+    "plain warning.",
+    "Pay up, *or else.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Text two adds the exact amount of money that you owe.",
+   "caps": [
+    "*Text 2* adds",
+    "the exact *amount*",
+    "that you owe."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "And text three is the same warning with your name on it.",
+   "caps": [
+    "And *text 3* is",
+    "the same warning",
+    "with your *name* on it."
+   ],
+   "gap": 0.7
+  },
+  {
+   "say": "It was three. Just the damn name.",
+   "caps": [
+    "It was *3.*",
+    "Just the damn",
+    "*name.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Those people paid over thirty percent more than the plain warning got.",
+   "caps": [
+    "Those people paid",
+    "*over 30% more*",
+    "than the",
+    "*plain warning* got."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Not a scarier threat. Somebody just talked to them.",
+   "caps": [
+    "Not a scarier threat.",
+    "Somebody just",
+    "*talked to them.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Your quiet regulars have names. Message Health shows who's gone quiet, and texts them.",
+   "caps": [
+    "Your quiet regulars",
+    "have *names.*",
+    "*Message Health*",
+    "shows who's *quiet*",
+    "and *texts them.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Don't wait. Make their phone buzz.",
+   "caps": [
+    "*Don't wait.*",
+    "Make their phone",
+    "*buzz.*"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.24
+  }
+ ]
+}

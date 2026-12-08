@@ -189,3 +189,18 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: judging on views alone; reusing KFC, pudding and other stories already in posted/ (check names in posting/posted before researching).
 START: answer-the-message family (140) as the explore slot and the government-study number hook (141).
 SCALE: nothing yet (no tag clears 1.5x).
+
+## Daily review 2026-12-08, night batch (stats 07:45 UTC, GROWTH section 7)
+- Data fix: the posting runner had no video lengths, so tagged reels showed retention 0. Backfilled posting/durations.json, approve now records the length, and stats.json now lists every logged reel under "reels".
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every logged reel from 115 on is 0% shares and 0% saves.
+- Top 3 retention: 08b-razor 1.389 (122 views), 125-card-strangers 0.874 (164, a GROWTH "hit"), 106-mona-lisa-theft 0.812 (21).
+- Bottom 3 by retention (50+ views): 76-big-mac-regular 0.119 (112), 54-toy-monster-chase 0.129 (132), 48-toy-funeral-client 0.144 (127). Account median: 124 views, 0.286 retention.
+- Tags (views / retention): hook_type absurd-action 153 / 0.274 (3), impossible-number 114 / 0.282 (8). voice female 153 / 0.338 (3), male 126 / 0.321 (12). format story 135 / 0.322 (11), ultra-short 114 / 0.242 (2). family silent-churn 135 / 0.274 (4), missed-signal 108 / 0.321 (3). Nothing clears 1.5x.
+- Account 28d: reach 13,434, profile views 31. Follows data missing.
+- Sequel rule: nothing over 2x median views or 0.5% shares.
+- E-hook-01 CLOSED, no winner: crazy hook (117) 126 views / 0.264, factual hook (119) 135 / 0.279, shares 0 on both. The gap is too small to adopt a rule.
+- E-voice-01 live: male (125) 164 views / 0.874; female (126) reaches 48 h at about 15:00 UTC today. E-len-01 live: 131/132 not in stats yet.
+- Built: 143 bookstore human chain (exploit, loyal-regular, male), 144 four-star $2 hot dog (explore: new family remember-details, female), 145 court-fine text quiz (wild: new format quiz, male).
+STOP: impossible-number hooks and the missed-signal family (3+ reels, median views under the account median).
+START: quiz format (145) and the remember-details family (144).
+SCALE: nothing yet (no tag clears 1.5x).

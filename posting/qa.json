@@ -850,5 +850,23 @@
     "sha1": "9dc6a6e275e5712dfd6fdb7b4a862deddd6abc6b",
     "checked_at": "2026-12-07T21:22:59.828Z",
     "note": "validated 2026-12-07 16:30 ET: pronunciation OK (whisper ASR, only BetaWorks joined as one word), frames OK after re-render (fixed NEW DESIGN and SOLD cards clipped at top-left and browser bars spilling out; cover re-cut), analytics: money-collapse number hook in 3.7s, 29s, only evergreen reel postable today; caption trimmed to 3 hashtags. Prediction is weak: recent reels all sit near 100-175 views, no clear winner to match"
+  },
+  "143-book-chain.mp4": {
+    "approved": true,
+    "sha1": "8527bcaad01b6bf131dba4b1dfc39316fb3c6bd6",
+    "checked_at": "2026-12-08T07:47:28.652Z",
+    "note": "qa: final-mix speech check hears message health and every word and year, no flags; flicker: none, contact sheet readable; hook 2.3s one breath, 34s (30-45s band, retention 0.309); moral: loyal regulars are the business; pivot: your business runs on people like that, Message Health shows who is drifting; grip: 300 people, 9,100 books, April 2025; hook_type: absurd-action; experiment: none"
+  },
+  "144-four-star-dog.mp4": {
+    "approved": true,
+    "sha1": "d6707bf2c608c478e205c314dde647935b14292c",
+    "checked_at": "2026-12-08T07:43:46.736Z",
+    "note": "qa: final-mix speech check hears message health and every word and year, no flags; flicker: none, contact sheet readable; loudness matched to male reels (-13 LUFS); hook 2.8s one breath, female voice; moral: noticing one small thing about a person is what keeps them; pivot: regulars drift when nobody notices; grip: $2 hot dog at a four-star room; hook_type: absurd-action; experiment: none"
+  },
+  "145-fine-text.mp4": {
+    "approved": true,
+    "sha1": "e91cd364df3e5d5804bc22a0f9fd05331f98a5d0",
+    "checked_at": "2026-12-08T07:43:46.825Z",
+    "note": "qa: final-mix speech check hears message health and every word and year, no flags; flicker: none, contact sheet readable; hook 2.2s one breath, quiz format invites a guess (wild slot); moral: one personal timely text gets people to act; pivot: your quiet regulars have names; grip: bailiff, 2012, over 30% more; hook_type: secret-reveal; experiment: none"
   }
 }
