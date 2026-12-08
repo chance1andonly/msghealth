@@ -854,8 +854,8 @@
   "143-book-chain.mp4": {
     "approved": true,
     "sha1": "8527bcaad01b6bf131dba4b1dfc39316fb3c6bd6",
-    "checked_at": "2026-12-08T07:47:28.652Z",
-    "note": "qa: final-mix speech check hears message health and every word and year, no flags; flicker: none, contact sheet readable; hook 2.3s one breath, 34s (30-45s band, retention 0.309); moral: loyal regulars are the business; pivot: your business runs on people like that, Message Health shows who is drifting; grip: 300 people, 9,100 books, April 2025; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-08T12:14:54.506Z",
+    "note": "validated 2026-12-08 07:16 ET: pronunciation OK (whisper ASR; only 'Comment'/'texts' heard as near-homophones), frames OK (one per line), analytics (stats 12:13Z): absurd-action hook is a top hook type (153 median views vs 114 impossible-number), 32s in the 30-45s band, bookstore topic differs from last two posts; caption trimmed to 3 hashtags. No strong recent winner to match"
   },
   "144-four-star-dog.mp4": {
     "approved": true,
