@@ -24,10 +24,10 @@
       },
       {
         "value": "impossible-number",
-        "reels": 9,
+        "reels": 11,
         "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.322
+        "median_retention": 0.294
       },
       {
         "value": "secret-reveal",
@@ -38,20 +38,6 @@
       }
     ],
     "family": [
-      {
-        "value": "reach-out-first",
-        "reels": 1,
-        "median_views": 164,
-        "median_share_rate": 0,
-        "median_retention": 0.874
-      },
-      {
-        "value": "loyalty-math",
-        "reels": 1,
-        "median_views": 156,
-        "median_share_rate": 0,
-        "median_retention": 0.381
-      },
       {
         "value": "loyalty-thank-you",
         "reels": 1,
@@ -74,6 +60,13 @@
         "median_retention": 0.279
       },
       {
+        "value": "reach-out-first",
+        "reels": 2,
+        "median_views": 134,
+        "median_share_rate": 0,
+        "median_retention": 0.294
+      },
+      {
         "value": "loyal-regular",
         "reels": 2,
         "median_views": 114,
@@ -93,15 +86,22 @@
         "median_views": 102,
         "median_share_rate": 0,
         "median_retention": 0.338
+      },
+      {
+        "value": "loyalty-math",
+        "reels": 2,
+        "median_views": 9,
+        "median_share_rate": 0,
+        "median_retention": 0.113
       }
     ],
     "voice": [
       {
         "value": "female",
-        "reels": 3,
-        "median_views": 153,
+        "reels": 5,
+        "median_views": 134,
         "median_share_rate": 0,
-        "median_retention": 0.338
+        "median_retention": 0.294
       },
       {
         "value": "male",
@@ -128,10 +128,10 @@
       },
       {
         "value": "story",
-        "reels": 12,
+        "reels": 14,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.322
+        "median_retention": 0.294
       },
       {
         "value": "ultra-short",
@@ -151,10 +151,10 @@
       },
       {
         "value": "30-45",
-        "reels": 54,
+        "reels": 56,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.309
+        "median_retention": 0.306
       },
       {
         "value": "under30",
@@ -167,10 +167,10 @@
     "experiment": [
       {
         "value": "E-voice-01",
-        "reels": 1,
-        "median_views": 164,
+        "reels": 2,
+        "median_views": 134,
         "median_share_rate": 0,
-        "median_retention": 0.874
+        "median_retention": 0.294
       },
       {
         "value": "E-hook-01",
@@ -181,7 +181,7 @@
       },
       {
         "value": "none",
-        "reels": 12,
+        "reels": 13,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.322
@@ -213,6 +213,16 @@
         "views": 1710
       },
       {
+        "file": "126-card-strangers-her",
+        "share_rate": 0,
+        "views": 134
+      },
+      {
+        "file": "133-flyer-loan",
+        "share_rate": 0,
+        "views": 9
+      },
+      {
         "file": "131-blockbuster-short",
         "share_rate": 0,
         "views": 118
@@ -236,16 +246,6 @@
         "file": "125-card-strangers",
         "share_rate": 0,
         "views": 164
-      },
-      {
-        "file": "124-carwash-stamps",
-        "share_rate": 0,
-        "views": 156
-      },
-      {
-        "file": "127-lifetime-pass",
-        "share_rate": 0,
-        "views": 114
       }
     ],
     "by_retention": [
@@ -339,13 +339,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13444,
+    "reach": 13449,
     "profile_views": 32
   },
-  "updated": "2026-12-08T14:13:21.793Z",
+  "updated": "2026-12-08T16:16:52.493Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 160,
+  "reels_analyzed": 162,
   "by_hour": [
     {
       "hour": 23,
@@ -364,7 +364,7 @@
     },
     {
       "hour": 10,
-      "reels": 10,
+      "reels": 11,
       "median_score": 135
     },
     {
@@ -409,7 +409,7 @@
     },
     {
       "hour": 9,
-      "reels": 2,
+      "reels": 3,
       "median_score": 114
     },
     {
@@ -459,12 +459,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 19,
+      "reels": 21,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "126-card-strangers-her",
+      "posted": "2026-12-06T15:17:31+0000",
+      "dur": 30.2,
+      "views": 134,
+      "retention": 0.294,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "133-flyer-loan",
+      "posted": "2026-12-06T14:17:19+0000",
+      "dur": 32.8,
+      "views": 9,
+      "retention": 0.113,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "131-blockbuster-short",
       "posted": "2026-12-06T12:13:16+0000",
