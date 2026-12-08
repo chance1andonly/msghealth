@@ -24,7 +24,7 @@
       },
       {
         "value": "impossible-number",
-        "reels": 12,
+        "reels": 13,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.282
@@ -53,18 +53,18 @@
         "median_retention": 0.4
       },
       {
-        "value": "silent-churn",
-        "reels": 5,
-        "median_views": 135,
-        "median_share_rate": 0,
-        "median_retention": 0.279
-      },
-      {
         "value": "reach-out-first",
         "reels": 2,
         "median_views": 134,
         "median_share_rate": 0,
         "median_retention": 0.294
+      },
+      {
+        "value": "silent-churn",
+        "reels": 6,
+        "median_views": 126,
+        "median_share_rate": 0,
+        "median_retention": 0.274
       },
       {
         "value": "loyal-regular",
@@ -112,7 +112,7 @@
       },
       {
         "value": "male",
-        "reels": 14,
+        "reels": 15,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.321
@@ -142,10 +142,10 @@
       },
       {
         "value": "ultra-short",
-        "reels": 2,
+        "reels": 3,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.242
+        "median_retention": 0.258
       }
     ],
     "length": [
@@ -165,10 +165,10 @@
       },
       {
         "value": "under30",
-        "reels": 39,
-        "median_views": 119,
+        "reels": 40,
+        "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.307
+        "median_retention": 0.306
       }
     ],
     "experiment": [
@@ -195,7 +195,7 @@
       },
       {
         "value": "none",
-        "reels": 14,
+        "reels": 15,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.321
@@ -218,6 +218,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "136-netflix-exit",
+        "share_rate": 0,
+        "views": 2
       },
       {
         "file": "134-bbby-coupons",
@@ -248,11 +253,6 @@
         "file": "129-hachiko",
         "share_rate": 0,
         "views": 124
-      },
-      {
-        "file": "128-quiet-weeks",
-        "share_rate": 0,
-        "views": 149
       }
     ],
     "by_retention": [
@@ -346,13 +346,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13833,
+    "reach": 13849,
     "profile_views": 32
   },
-  "updated": "2026-12-08T21:18:18.301Z",
+  "updated": "2026-12-08T23:16:24.930Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 163,
+  "reels_analyzed": 164,
   "by_hour": [
     {
       "hour": 23,
@@ -391,8 +391,8 @@
     },
     {
       "hour": 17,
-      "reels": 13,
-      "median_score": 124
+      "reels": 14,
+      "median_score": 122
     },
     {
       "hour": 18,
@@ -466,12 +466,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 22,
+      "reels": 23,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "136-netflix-exit",
+      "posted": "2026-12-06T22:15:52+0000",
+      "dur": 25.8,
+      "views": 2,
+      "retention": 0.258,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "134-bbby-coupons",
       "posted": "2026-12-06T20:12:42+0000",
@@ -989,7 +998,7 @@
       "file": "79-schlitz-flakes",
       "posted": "2026-11-28T15:22:04+0000",
       "dur": 49.6,
-      "views": 740,
+      "views": 743,
       "retention": 0.375,
       "share_rate": 0,
       "save_rate": 0
@@ -1620,7 +1629,7 @@
       "file": "79-schlitz-flakes",
       "tags": {},
       "dur": 49.6,
-      "avg_watch_s": 18.597,
+      "avg_watch_s": 18.578,
       "retention": 0.375,
       "share_rate": 0,
       "save_rate": 0,
@@ -1628,14 +1637,14 @@
       "permalink": "https://www.instagram.com/reel/DgSkIP5ATbG/",
       "hour": 10,
       "posted": "2026-11-28T15:22:04+0000",
-      "views": 740,
-      "reach": 623,
+      "views": 743,
+      "reach": 624,
       "saved": 0,
       "shares": 0,
       "likes": 8,
       "comments": 0,
       "caption": "A beer company had to recall 10 million fucking beers 🍺\n\nThe ads came after dri",
-      "score": 740
+      "score": 743
     },
     {
       "id": "18066957329795339",
