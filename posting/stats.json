@@ -332,10 +332,10 @@
     ]
   },
   "account_28d": {
-    "reach": 13433,
+    "reach": 13434,
     "profile_views": 31
   },
-  "updated": "2026-12-08T07:25:50.017Z",
+  "updated": "2026-12-08T07:45:57.945Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 159,
@@ -457,6 +457,1025 @@
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
+  "reels": [
+    {
+      "file": "130-gym-quit",
+      "posted": "2026-12-06T00:18:16+0000",
+      "dur": 28.7,
+      "views": 197,
+      "retention": 0.274,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "129-hachiko",
+      "posted": "2026-12-05T22:13:06+0000",
+      "dur": 29,
+      "views": 124,
+      "retention": 0.282,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "128-quiet-weeks",
+      "posted": "2026-12-05T20:12:15+0000",
+      "dur": 23.5,
+      "views": 149,
+      "retention": 0.321,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "125-card-strangers",
+      "posted": "2026-12-05T16:23:08+0000",
+      "dur": 29.9,
+      "views": 164,
+      "retention": 0.874,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "124-carwash-stamps",
+      "posted": "2026-12-05T15:16:15+0000",
+      "dur": 25.3,
+      "views": 156,
+      "retention": 0.381,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "127-lifetime-pass",
+      "posted": "2026-12-05T14:12:07+0000",
+      "dur": 25.9,
+      "views": 114,
+      "retention": 0.242,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "119-hojo-biggest",
+      "posted": "2026-12-05T12:17:39+0000",
+      "dur": 33.8,
+      "views": 135,
+      "retention": 0.279,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "123-lost-satellite",
+      "posted": "2026-12-05T00:17:50+0000",
+      "dur": 32.3,
+      "views": 153,
+      "retention": 0.4,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "122-penny-cds",
+      "posted": "2026-12-04T22:20:29+0000",
+      "dur": 36.5,
+      "views": 174,
+      "retention": 0.322,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "121-frosty-tag",
+      "posted": "2026-12-04T20:14:03+0000",
+      "dur": 26.9,
+      "views": 102,
+      "retention": 0.384,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "120-hotmail-bill",
+      "posted": "2026-12-04T18:24:33+0000",
+      "dur": 33.8,
+      "views": 3,
+      "retention": 0.499,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "118-rudolph-giveaway",
+      "posted": "2026-12-04T14:18:09+0000",
+      "dur": 21.4,
+      "views": 114,
+      "retention": 0.338,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "117-hojo-vanished",
+      "posted": "2026-12-04T13:19:23+0000",
+      "dur": 33.4,
+      "views": 126,
+      "retention": 0.264,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "73-hanukkah-gelt",
+      "posted": "2026-12-04T12:12:20+0000",
+      "dur": 39.2,
+      "views": 155,
+      "retention": 0.328,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "114-filet-o-fish",
+      "posted": "2026-12-04T00:12:41+0000",
+      "dur": 41.9,
+      "views": 124,
+      "retention": 0.24,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "116-packers-shares",
+      "posted": "2026-12-03T22:12:39+0000",
+      "dur": 38.8,
+      "views": 116,
+      "retention": 0.268,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "115-klondike-inch",
+      "posted": "2026-12-03T20:17:38+0000",
+      "dur": 40.5,
+      "views": 108,
+      "retention": 0.229,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "113-chickfila-snow",
+      "posted": "2026-12-03T18:24:31+0000",
+      "dur": 33.7,
+      "views": 116,
+      "retention": 0.286,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "112-sriracha-farm",
+      "posted": "2026-12-03T16:22:12+0000",
+      "dur": 39.9,
+      "views": 137,
+      "retention": 0.379,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "111-snapple-lady",
+      "posted": "2026-12-03T15:16:40+0000",
+      "dur": 38.3,
+      "views": 122,
+      "retention": 0.189,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "110-stanley-fire",
+      "posted": "2026-12-03T13:16:39+0000",
+      "dur": 36.1,
+      "views": 113,
+      "retention": 0.32,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "109-harley-club",
+      "posted": "2026-12-03T01:19:51+0000",
+      "dur": 29.1,
+      "views": 119,
+      "retention": 0.328,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "108-twinkie-rush",
+      "posted": "2026-12-03T00:21:08+0000",
+      "dur": 30.8,
+      "views": 23,
+      "retention": 0.377,
+      "share_rate": 0,
+      "save_rate": 0.0417
+    },
+    {
+      "file": "107-domino-tattoo",
+      "posted": "2026-12-02T00:14:33+0000",
+      "dur": 37.9,
+      "views": 14,
+      "retention": 0.226,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "105-whopper-friends",
+      "posted": "2026-12-01T22:18:09+0000",
+      "dur": 36.4,
+      "views": 139,
+      "retention": 0.365,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "106-mona-lisa-theft",
+      "posted": "2026-12-01T21:21:12+0000",
+      "dur": 42.4,
+      "views": 21,
+      "retention": 0.812,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "104-szechuan-sauce",
+      "posted": "2026-12-01T19:29:20+0000",
+      "dur": 28.4,
+      "views": 127,
+      "retention": 0.283,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "103-lego-spill",
+      "posted": "2026-12-01T18:25:23+0000",
+      "dur": 38.6,
+      "views": 116,
+      "retention": 0.211,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "101-tropicana-carton",
+      "posted": "2026-12-01T16:15:14+0000",
+      "dur": 41,
+      "views": 130,
+      "retention": 0.306,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "102-jericho-peanuts",
+      "posted": "2026-12-01T15:21:32+0000",
+      "dur": 42.7,
+      "views": 158,
+      "retention": 0.409,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "100-barista-kidney",
+      "posted": "2026-12-01T13:19:51+0000",
+      "dur": 39.1,
+      "views": 77,
+      "retention": 0.26,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "99-book-it-pizza",
+      "posted": "2026-12-01T01:31:26+0000",
+      "dur": 34.7,
+      "views": 153,
+      "retention": 0.319,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "96-friendster-no",
+      "posted": "2026-11-30T23:16:46+0000",
+      "dur": 39,
+      "views": 145,
+      "retention": 0.35,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "98-airport-steak",
+      "posted": "2026-11-30T22:21:40+0000",
+      "dur": 43.3,
+      "views": 141,
+      "retention": 0.31,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "97-bean-boots-90",
+      "posted": "2026-11-30T20:17:50+0000",
+      "dur": 37.5,
+      "views": 175,
+      "retention": 0.352,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "95-saturn-party",
+      "posted": "2026-11-30T18:20:02+0000",
+      "dur": 45.1,
+      "views": 127,
+      "retention": 0.238,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "94-lincoln-whiskers",
+      "posted": "2026-11-30T16:19:08+0000",
+      "dur": 45.8,
+      "views": 151,
+      "retention": 0.296,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "93-oldest-man",
+      "posted": "2026-11-30T15:21:05+0000",
+      "dur": 44,
+      "views": 164,
+      "retention": 0.345,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "71-cyber-monday-pixels",
+      "posted": "2026-11-30T13:26:30+0000",
+      "dur": 45.7,
+      "views": 135,
+      "retention": 0.223,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "92-doughnut-hole",
+      "posted": "2026-11-30T01:25:48+0000",
+      "dur": 40.8,
+      "views": 154,
+      "retention": 0.349,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "91-voyager-shout",
+      "posted": "2026-11-29T23:16:10+0000",
+      "dur": 47.9,
+      "views": 8,
+      "retention": 0.17,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "90-aol-cancel",
+      "posted": "2026-11-29T22:19:46+0000",
+      "dur": 48.6,
+      "views": 127,
+      "retention": 0.226,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "89-waitress-fortune",
+      "posted": "2026-11-29T20:15:01+0000",
+      "dur": 51.6,
+      "views": 144,
+      "retention": 0.275,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "88-chewy-flowers",
+      "posted": "2026-11-29T18:29:04+0000",
+      "dur": 36,
+      "views": 143,
+      "retention": 0.384,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "87-fired-boss",
+      "posted": "2026-11-29T16:16:34+0000",
+      "dur": 46.3,
+      "views": 117,
+      "retention": 0.265,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "86-ten-minute-fire",
+      "posted": "2026-11-29T15:22:46+0000",
+      "dur": 50.9,
+      "views": 135,
+      "retention": 0.252,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "85-pizza-regular",
+      "posted": "2026-11-29T13:18:38+0000",
+      "dur": 42.7,
+      "views": 175,
+      "retention": 0.203,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "83-knocker-upper",
+      "posted": "2026-11-29T01:19:13+0000",
+      "dur": 37.9,
+      "views": 9,
+      "retention": 0.194,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "82-gorilla-stamps",
+      "posted": "2026-11-28T23:24:54+0000",
+      "dur": 38.3,
+      "views": 783,
+      "retention": 0.375,
+      "share_rate": 0,
+      "save_rate": 0.0014
+    },
+    {
+      "file": "84-crystal-pepsi",
+      "posted": "2026-11-28T22:16:37+0000",
+      "dur": 40,
+      "views": 142,
+      "retention": 0.291,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "77-jcpenney-coupons",
+      "posted": "2026-11-28T20:14:24+0000",
+      "dur": 42.8,
+      "views": 139,
+      "retention": 0.29,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "81-pudding-miles",
+      "posted": "2026-11-28T19:20:13+0000",
+      "dur": 47.9,
+      "views": 111,
+      "retention": 0.201,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "80-hoover-flights",
+      "posted": "2026-11-28T17:23:38+0000",
+      "dur": 51,
+      "views": 146,
+      "retention": 0.247,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "79-schlitz-flakes",
+      "posted": "2026-11-28T15:22:04+0000",
+      "dur": 49.6,
+      "views": 740,
+      "retention": 0.375,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "70-small-business-funeral",
+      "posted": "2026-11-28T13:21:10+0000",
+      "dur": 49.2,
+      "views": 144,
+      "retention": 0.258,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "78-library-100-years",
+      "posted": "2026-11-28T01:15:05+0000",
+      "dur": 41.9,
+      "views": 69,
+      "retention": 0.234,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "76-big-mac-regular",
+      "posted": "2026-11-27T21:21:16+0000",
+      "dur": 41.1,
+      "views": 112,
+      "retention": 0.119,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "59-heater-sign",
+      "posted": "2026-11-27T19:30:57+0000",
+      "dur": 44.4,
+      "views": 170,
+      "retention": 0.522,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "75-united-guitars",
+      "posted": "2026-11-27T18:14:50+0000",
+      "dur": 46.6,
+      "views": 135,
+      "retention": 0.304,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "74-kfc-no-chicken",
+      "posted": "2026-11-27T17:20:30+0000",
+      "dur": 45.2,
+      "views": 117,
+      "retention": 0.287,
+      "share_rate": 0,
+      "save_rate": 0.0095
+    },
+    {
+      "file": "72-half-your-customers",
+      "posted": "2026-11-27T15:20:17+0000",
+      "dur": 40.7,
+      "views": 36,
+      "retention": 0.224,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "69-black-friday-bullshit",
+      "posted": "2026-11-27T13:19:39+0000",
+      "dur": 47.2,
+      "views": 123,
+      "retention": 0.283,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "58-fortyone-miles",
+      "posted": "2026-11-27T01:14:21+0000",
+      "dur": 39.2,
+      "views": 123,
+      "retention": 0.363,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "63-thanksgiving-tv-dinner",
+      "posted": "2026-11-26T21:20:18+0000",
+      "dur": 45.9,
+      "views": 43,
+      "retention": 0.212,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "65-headless-mike",
+      "posted": "2026-11-26T18:12:41+0000",
+      "dur": 38.8,
+      "views": 9,
+      "retention": 0.396,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "68-meat-shower",
+      "posted": "2026-11-26T17:20:21+0000",
+      "dur": 43.5,
+      "views": 130,
+      "retention": 0.208,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "66-marathon-rat-poison",
+      "posted": "2026-11-26T15:21:00+0000",
+      "dur": 42.9,
+      "views": 132,
+      "retention": 0.328,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "67-pepsi-349",
+      "posted": "2026-11-26T13:20:03+0000",
+      "dur": 43.4,
+      "views": 147,
+      "retention": 0.338,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "63-erfurt-floor",
+      "posted": "2026-11-26T01:12:06+0000",
+      "dur": 39.6,
+      "views": 141,
+      "retention": 0.366,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "64-whale-dynamite",
+      "posted": "2026-11-25T23:12:18+0000",
+      "dur": 37.1,
+      "views": 112,
+      "retention": 0.267,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "61-formosus-dead-pope",
+      "posted": "2026-11-25T20:11:44+0000",
+      "dur": 35.3,
+      "views": 3,
+      "retention": 0.535,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "60-tylenol-31-million",
+      "posted": "2026-11-25T18:25:54+0000",
+      "dur": 48.7,
+      "views": 3,
+      "retention": 0.499,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "57-onoda-29-years",
+      "posted": "2026-11-25T16:25:42+0000",
+      "dur": 43.9,
+      "views": 1,
+      "retention": 0.475,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "56-molasses-brown",
+      "posted": "2026-11-25T13:21:33+0000",
+      "dur": 42.3,
+      "views": 7,
+      "retention": 0.154,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "54-toy-monster-chase",
+      "posted": "2026-11-25T01:13:09+0000",
+      "dur": 45.9,
+      "views": 132,
+      "retention": 0.129,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "55-toy-quiet-test",
+      "posted": "2026-11-24T23:11:27+0000",
+      "dur": 35,
+      "views": 122,
+      "retention": 0.188,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "53-toy-wedding-helicopter",
+      "posted": "2026-11-24T20:13:08+0000",
+      "dur": 48.7,
+      "views": 127,
+      "retention": 0.156,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "52-toy-detective",
+      "posted": "2026-11-24T15:17:12+0000",
+      "dur": 43.8,
+      "views": 136,
+      "retention": 0.201,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "51-toy-moved-shop",
+      "posted": "2026-11-24T13:16:19+0000",
+      "dur": 43.1,
+      "views": 134,
+      "retention": 0.174,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "48-toy-funeral-client",
+      "posted": "2026-11-24T01:19:00+0000",
+      "dur": 49,
+      "views": 127,
+      "retention": 0.144,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "50-toy-three-steps",
+      "posted": "2026-11-23T23:12:31+0000",
+      "dur": 35.8,
+      "views": 136,
+      "retention": 0.227,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "49-toy-barber-duel",
+      "posted": "2026-11-23T20:16:13+0000",
+      "dur": 48.9,
+      "views": 112,
+      "retention": 0.192,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "28-sewell-fee",
+      "posted": "2026-11-23T01:11:53+0000",
+      "dur": 24.2,
+      "views": 123,
+      "retention": 0.372,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "27-mexican-pizza",
+      "posted": "2026-11-22T22:11:24+0000",
+      "dur": 29.1,
+      "views": 144,
+      "retention": 0.286,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "26-wispa-bars",
+      "posted": "2026-11-22T20:13:28+0000",
+      "dur": 28.1,
+      "views": 134,
+      "retention": 0.274,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "25-new-coke",
+      "posted": "2026-11-22T16:14:51+0000",
+      "dur": 30.2,
+      "views": 117,
+      "retention": 0.309,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "24-airbnb-photos",
+      "posted": "2026-11-22T13:11:59+0000",
+      "dur": 27.4,
+      "views": 16,
+      "retention": 0.164,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "23-zappos-call",
+      "posted": "2026-11-22T01:11:53+0000",
+      "dur": 25.6,
+      "views": 142,
+      "retention": 0.253,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "22-tesco-data",
+      "posted": "2026-11-21T22:14:17+0000",
+      "dur": 32,
+      "views": 3,
+      "retention": 0.101,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "21-empty-chair",
+      "posted": "2026-11-21T19:11:12+0000",
+      "dur": 26.2,
+      "views": 12,
+      "retention": 0.193,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "20-stew-rock",
+      "posted": "2026-11-21T16:12:42+0000",
+      "dur": 27.7,
+      "views": 4,
+      "retention": 0.254,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "18-late-fees",
+      "posted": "2026-11-21T13:12:29+0000",
+      "dur": 29,
+      "views": 144,
+      "retention": 0.306,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "17-netflix",
+      "posted": "2026-11-21T01:13:06+0000",
+      "dur": 30.7,
+      "views": 5,
+      "retention": 0.356,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "16-espresso",
+      "posted": "2026-11-20T22:11:43+0000",
+      "dur": 25.2,
+      "views": 10,
+      "retention": 0.213,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "15-hotdog",
+      "posted": "2026-11-20T19:12:05+0000",
+      "dur": 23.7,
+      "views": 7,
+      "retention": 0.31,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "14-lexus",
+      "posted": "2026-11-20T16:18:11+0000",
+      "dur": 24.6,
+      "views": 2,
+      "retention": 0.222,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "12-interview",
+      "posted": "2026-11-20T13:12:18+0000",
+      "dur": 24.6,
+      "views": 97,
+      "retention": 0.231,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "11b-coupon",
+      "posted": "2026-11-20T01:11:41+0000",
+      "dur": 26.6,
+      "views": 6,
+      "retention": 0.241,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "11-five-times",
+      "posted": "2026-11-19T22:11:03+0000",
+      "dur": 24.9,
+      "views": 27,
+      "retention": 0.227,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "10b-peas",
+      "posted": "2026-11-19T19:12:37+0000",
+      "dur": 20.3,
+      "views": 118,
+      "retention": 0.263,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "10-see-you-next",
+      "posted": "2026-11-19T16:13:33+0000",
+      "dur": 25,
+      "views": 126,
+      "retention": 0.307,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "09b-giraffe",
+      "posted": "2026-11-19T13:11:34+0000",
+      "dur": 20.3,
+      "views": 28,
+      "retention": 0.319,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "09-thursdays",
+      "posted": "2026-11-19T01:10:46+0000",
+      "dur": 23.2,
+      "views": 112,
+      "retention": 0.271,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "08b-razor",
+      "posted": "2026-11-18T22:11:14+0000",
+      "dur": 22.1,
+      "views": 122,
+      "retention": 1.389,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "08-looks-great",
+      "posted": "2026-11-18T19:10:25+0000",
+      "dur": 20.8,
+      "views": 93,
+      "retention": 0.354,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "07b-girard",
+      "posted": "2026-11-18T16:10:03+0000",
+      "dur": 19.1,
+      "views": 105,
+      "retention": 0.359,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "07-cut-two",
+      "posted": "2026-11-18T13:10:19+0000",
+      "dur": 21,
+      "views": 122,
+      "retention": 0.404,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "06-track",
+      "posted": "2026-11-18T01:09:57+0000",
+      "dur": 29.7,
+      "views": 139,
+      "retention": 0.359,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "05-count",
+      "posted": "2026-11-17T17:10:11+0000",
+      "dur": 20.6,
+      "views": 80,
+      "retention": 0.208,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "04-gaps",
+      "posted": "2026-11-17T13:10:18+0000",
+      "dur": 24.5,
+      "views": 173,
+      "retention": 0.337,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "03-tuesday",
+      "posted": "2026-11-17T01:10:05+0000",
+      "dur": 24.3,
+      "views": 150,
+      "retention": 0.352,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "02-unsent",
+      "posted": "2026-11-16T15:57:58+0000",
+      "dur": 28.3,
+      "views": 129,
+      "retention": 0.363,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "01-tenforty",
+      "posted": "2026-11-16T09:40:21+0000",
+      "dur": 24.1,
+      "views": 122,
+      "retention": 0.36,
+      "share_rate": 0,
+      "save_rate": 0
+    }
+  ],
   "top_reels": [
     {
       "id": "17912640258490606",
