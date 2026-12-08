@@ -216,3 +216,6 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: impossible-number hooks (11 reels, median views under the account median).
 START: two-voice split-screen argument (151).
 SCALE: nothing yet (no tag clears 1.5x).
+
+## 2026-12-08 · E-loop-01 (4-step loop structure, from owner-sent reference many.talks.biz)
+152-ghost-barber and 153-booth-four built as stakes -> big question -> head fake -> re-hook with an on-screen step bar. Judge 48 h after posting on retention and share_rate against plain-story reels (see by_tag experiment). Reference notes: posting/REFERENCE-dopamine-loop.md.

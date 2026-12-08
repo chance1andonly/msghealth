@@ -1,0 +1,105 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "My wedding is in fourteen days, and my barber thinks I'm dead.",
+   "caps": [
+    "My wedding is in *14 days,*",
+    "and my barber",
+    "thinks *I'm dead.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "I haven't booked in six months. Nobody texted me. Nobody noticed.",
+   "caps": [
+    "*Six months,* no booking.",
+    "*Nobody texted.*",
+    "Nobody noticed."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "So I walked in at nine a.m., ready to get yelled at.",
+   "caps": [
+    "I walked in at *9 a.m.,*",
+    "ready to get",
+    "*yelled at.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "He didn't yell. He handed me a spreadsheet.",
+   "caps": [
+    "He didn't yell.",
+    "He handed me",
+    "*a spreadsheet.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "My name was at the top, with a number next to it. Eleven out of a hundred.",
+   "caps": [
+    "My name, with a number.",
+    "*Eleven out*",
+    "*of a hundred.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Next to that, a column called why. My visits had been spreading out for a year.",
+   "caps": [
+    "A column called *why.*",
+    "My visits were *spreading*",
+    "*out* for a year."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "He saw me drifting before I even noticed it myself.",
+   "caps": [
+    "He saw me *drifting*",
+    "before I even",
+    "*noticed myself.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Then he pointed to the last column, and I swear to God I almost cried.",
+   "caps": [
+    "Then the *last column.*",
+    "I swear to God,",
+    "I *almost cried.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "It said: text him first. Nobody had, for six months.",
+   "caps": [
+    "It said: *text him first.*",
+    "Nobody had,",
+    "for *six months.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "That's Message Health. It scores every client against their own rhythm, and shows why they're slipping.",
+   "caps": [
+    "That's *Message Health.*",
+    "Every client scored against",
+    "*their own rhythm.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

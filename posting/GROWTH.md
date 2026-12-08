@@ -33,3 +33,6 @@ First experiments queued: E-hook-01 (crazy vs factual hook on the same story), E
 
 ## 7. Nightly review must output (experiments.md)
 Top 3 by share_rate, top 3 by retention, bottom 3, each tag table winner/loser, the live experiment status, and exactly: STOP: ..., START: ..., SCALE: ... Use the `account_28d` numbers (profile views, follows) to tie growth to posting days. If follows/profile data is missing say so; do not invent.
+
+## 8. Story structure: the 4-step loop (owner 2026-12-08, see posting/REFERENCE-dopamine-loop.md)
+Every story reel follows STAKES (character + at risk + deadline, in the first 3 s) -> BIG QUESTION -> HEAD FAKE (viewer expects A, show B) -> RE-HOOK (open another question before the pivot/CTA). Experiment E-loop-01 compares loop-built reels with plain-story reels on retention and share_rate. Optional on-screen device: small chapter bar / step marks along the bottom.

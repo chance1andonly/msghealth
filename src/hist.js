@@ -177,7 +177,9 @@ const SCENES = {
     phoneChat(t, a - 0.1, until, () => c.msgs.forEach((m, j) => msg(m.out ? 40 : 60, m.y, 520, m.lines, m.out, seg(t, a + m.at, a + m.at + 0.2), m.out ? seg(t, a + m.at + 0.1, a + m.at + 1.5) : 1)));
   },
 };
-const SC = R.scenes.map((c, i) => [i ? VO_AT[i] : 0, VO_AT[i + 1], (t) => SCENES[c.type](t, VO_AT[i], c, i)]);
+const STEPS = ['STAKES', 'QUESTION', 'TWIST', 'RE-HOOK']; // optional chapter bar: scene field step 1-4 (the 4-step story loop)
+const stepBar = (n) => { ctx.save(); ctx.textBaseline = 'middle'; ctx.textAlign = 'center'; STEPS.forEach((nm, k) => { const x = 150 + k * 260, on = k + 1 === n, y = 240; ctx.fillStyle = on ? '#fff' : 'rgba(255,255,255,0.28)'; ctx.fillRect(x - 100, y - 26, 200, on ? 5 : 3); ctx.font = `${on ? 800 : 600} 24px ${FONT}`; ctx.fillText(`${k + 1} ${nm}`, x, y); }); ctx.restore(); };
+const SC = R.scenes.map((c, i) => [i ? VO_AT[i] : 0, VO_AT[i + 1], (t) => { SCENES[c.type](t, VO_AT[i], c, i); if (c.step) stepBar(c.step); }]);
 SC.push([END, 999, (t) => finale(t, END)]);
 if (!R.nosfx) R.scenes.forEach((c, i) => { if (c.type === 'chat') c.msgs.forEach((m) => cue(VO_AT[i] + m.at, 'notification', 0.22)); });
 if (!R.nosfx) R.scenes.forEach((c, i) => (c.sfx || []).forEach(([k, kind, gain, d = 0]) => cue(ch(i, k) + 0.05 + d, kind, gain)));

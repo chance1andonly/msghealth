@@ -904,5 +904,17 @@
     "sha1": "706f29cca90dbcf06ffe0ae45608dc3d60cdd0b4",
     "checked_at": "2026-12-08T19:37:32.944Z",
     "note": "Checks: qa.py no flags, ASR on final mix hears Message Health; flicker none, contact sheet readable; hook one breath, under 4.5s. Wild format: first two-voice split-screen argument, labelled made-up on screen. moral: a regular drifts away while everyone assumes someone else reached out; pivot: your bagel guy sits in your chair, Message Health flags who went quiet; grip: 9 days gone after 6 years daily; hook_type: absurd-action; experiment: none"
+  },
+  "152-ghost-barber.mp4": {
+    "approved": true,
+    "sha1": "9a65293d2b96c59efc39e98d2617aee73b064742",
+    "checked_at": "2026-12-08T20:39:51.438Z",
+    "note": "validated 2026-12-08: pronunciation OK (ASR), frames OK, flicker none; moral: drifting clients are visible in the data before they say a word; pivot: Message Health scores each client against their own rhythm; grip: wedding in 14 days; hook_type: impossible-number; experiment: E-loop-01 (4-step loop: stakes, question, head fake, re-hook)"
+  },
+  "153-booth-four.mp4": {
+    "approved": true,
+    "sha1": "78846ff06e66d60af49b163b51c6a8b20ca84544",
+    "checked_at": "2026-12-08T20:39:51.517Z",
+    "note": "validated 2026-12-08: pronunciation OK (ASR), frames OK, flicker none; moral: the regular who goes quiet is waiting to be asked; pivot: Message Health spots who went quiet and why; grip: nine days left; hook_type: countdown; experiment: E-loop-01; disclosed as invented"
   }
 }

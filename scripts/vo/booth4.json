@@ -1,0 +1,104 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "The diner had nine days left, and its best customer stopped coming.",
+   "caps": [
+    "The diner had *9 days left,*",
+    "and its *best customer*",
+    "stopped coming."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Every Tuesday for eleven years, booth four, same order.",
+   "caps": [
+    "Every Tuesday,",
+    "*eleven years,*",
+    "booth four, same order."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Then three Tuesdays in a row, booth four stayed empty.",
+   "caps": [
+    "Then *three Tuesdays,*",
+    "booth four",
+    "stayed *empty.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Nobody noticed. The owner was too busy chasing new customers.",
+   "caps": [
+    "*Nobody noticed.*",
+    "Too busy chasing",
+    "*new customers.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "On day seven, a waitress asked, where's the guy from booth four?",
+   "caps": [
+    "*Day seven.* A waitress:",
+    "where's the guy",
+    "from *booth four?*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "The owner assumed he'd moved, or died, or gotten pissed off.",
+   "caps": [
+    "He'd *moved?* Or *died?*",
+    "Or gotten *pissed off?*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "He hadn't. He broke his hip, and he'd been waiting three weeks for someone to ask.",
+   "caps": [
+    "He hadn't. *Broken hip.*",
+    "Waiting *three weeks*",
+    "for *someone to ask.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "They called that night. Booth four brought his whole church the next Tuesday.",
+   "caps": [
+    "They *called that night.*",
+    "Next Tuesday: booth four",
+    "and *his whole church.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "I made up the diner. I did not make up the part where nobody called.",
+   "caps": [
+    "I made up the diner.",
+    "*Not* the part where",
+    "*nobody called.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health spots the booth four in your client list, and shows you why they went quiet.",
+   "caps": [
+    "*Message Health* spots",
+    "the *booth four*",
+    "in your list."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
