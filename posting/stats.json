@@ -9,16 +9,16 @@
         "median_retention": 0
       },
       {
-        "value": "direct-warning",
-        "reels": 1,
-        "median_views": 149,
+        "value": "absurd-action",
+        "reels": 3,
+        "median_views": 153,
         "median_share_rate": 0,
         "median_retention": 0
       },
       {
-        "value": "absurd-action",
-        "reels": 2,
-        "median_views": 126,
+        "value": "direct-warning",
+        "reels": 1,
+        "median_views": 149,
         "median_share_rate": 0,
         "median_retention": 0
       },
@@ -68,7 +68,7 @@
       },
       {
         "value": "silent-churn",
-        "reels": 3,
+        "reels": 4,
         "median_views": 135,
         "median_share_rate": 0,
         "median_retention": 0
@@ -97,16 +97,16 @@
     ],
     "voice": [
       {
-        "value": "male",
-        "reels": 12,
-        "median_views": 126,
+        "value": "female",
+        "reels": 3,
+        "median_views": 153,
         "median_share_rate": 0,
         "median_retention": 0
       },
       {
-        "value": "female",
-        "reels": 2,
-        "median_views": 114,
+        "value": "male",
+        "reels": 12,
+        "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0
       }
@@ -128,8 +128,8 @@
       },
       {
         "value": "story",
-        "reels": 10,
-        "median_views": 126,
+        "reels": 11,
+        "median_views": 135,
         "median_share_rate": 0,
         "median_retention": 0
       },
@@ -181,7 +181,7 @@
       },
       {
         "value": "none",
-        "reels": 11,
+        "reels": 12,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0
@@ -204,6 +204,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "130-gym-quit",
+        "share_rate": 0,
+        "views": 197
       },
       {
         "file": "129-hachiko",
@@ -234,11 +239,6 @@
         "file": "119-hojo-biggest",
         "share_rate": 0,
         "views": 135
-      },
-      {
-        "file": "123-lost-satellite",
-        "share_rate": 0,
-        "views": 153
       }
     ],
     "by_retention": [
@@ -332,13 +332,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13314,
+    "reach": 13426,
     "profile_views": 31
   },
-  "updated": "2026-12-07T23:06:13.628Z",
+  "updated": "2026-12-08T07:22:04.397Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 158,
+  "reels_analyzed": 159,
   "by_hour": [
     {
       "hour": 23,
@@ -412,7 +412,7 @@
     },
     {
       "hour": 19,
-      "reels": 5,
+      "reels": 6,
       "median_score": 63
     },
     {
@@ -452,7 +452,7 @@
       "median_score": 119
     },
     "10": {
-      "reels": 17,
+      "reels": 18,
       "median_score": 124
     }
   },
@@ -613,6 +613,34 @@
       "score": 202
     },
     {
+      "id": "18093653807286868",
+      "file": "130-gym-quit",
+      "tags": {
+        "hook_type": "absurd-action",
+        "family": "silent-churn",
+        "voice": "female",
+        "format": "story",
+        "experiment": "none"
+      },
+      "dur": null,
+      "avg_watch_s": 7.878,
+      "retention": null,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 0,
+      "permalink": "https://www.instagram.com/reel/DgljFNeCQiP/",
+      "hour": 19,
+      "posted": "2026-12-06T00:18:16+0000",
+      "views": 197,
+      "reach": 175,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "caption": "People quit the gym and kept paying for months 🏋️\n\nWhat are you still paying fo",
+      "score": 197
+    },
+    {
       "id": "18117558605588351",
       "file": "",
       "tags": {},
@@ -771,28 +799,6 @@
       "comments": 0,
       "caption": "A visitor lands on your site at 9pm and wants to know if you have Saturday free.",
       "score": 171
-    },
-    {
-      "id": "18135472621787809",
-      "file": "59-heater-sign",
-      "tags": {},
-      "dur": 44.4,
-      "avg_watch_s": 23.192,
-      "retention": 0.522,
-      "share_rate": 0,
-      "save_rate": 0,
-      "interactions": 0,
-      "permalink": "https://www.instagram.com/reel/DgQb25Txgbk/",
-      "hour": 14,
-      "posted": "2026-11-27T19:30:57+0000",
-      "views": 170,
-      "reach": 154,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "caption": "40 regulars quit in one winter. The heater was already fixed 🥶\n\n(Made-up story,",
-      "score": 170
     }
   ]
 }
