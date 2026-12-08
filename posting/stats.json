@@ -24,10 +24,10 @@
       },
       {
         "value": "impossible-number",
-        "reels": 11,
-        "median_views": 118,
+        "reels": 12,
+        "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.294
+        "median_retention": 0.282
       },
       {
         "value": "secret-reveal",
@@ -88,6 +88,13 @@
         "median_retention": 0.338
       },
       {
+        "value": "habit-reminder",
+        "reels": 1,
+        "median_views": 17,
+        "median_share_rate": 0,
+        "median_retention": 0.281
+      },
+      {
         "value": "loyalty-math",
         "reels": 2,
         "median_views": 9,
@@ -105,10 +112,10 @@
       },
       {
         "value": "male",
-        "reels": 13,
-        "median_views": 126,
+        "reels": 14,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.322
+        "median_retention": 0.321
       }
     ],
     "format": [
@@ -128,7 +135,7 @@
       },
       {
         "value": "story",
-        "reels": 14,
+        "reels": 15,
         "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.294
@@ -151,7 +158,7 @@
       },
       {
         "value": "30-45",
-        "reels": 56,
+        "reels": 57,
         "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.306
@@ -180,18 +187,18 @@
         "median_retention": 0.264
       },
       {
-        "value": "none",
-        "reels": 13,
-        "median_views": 124,
-        "median_share_rate": 0,
-        "median_retention": 0.322
-      },
-      {
         "value": "E-len-01",
         "reels": 1,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.343
+      },
+      {
+        "value": "none",
+        "reels": 14,
+        "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0.321
       }
     ]
   },
@@ -211,6 +218,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "134-bbby-coupons",
+        "share_rate": 0,
+        "views": 17
       },
       {
         "file": "126-card-strangers-her",
@@ -241,11 +253,6 @@
         "file": "128-quiet-weeks",
         "share_rate": 0,
         "views": 149
-      },
-      {
-        "file": "125-card-strangers",
-        "share_rate": 0,
-        "views": 164
       }
     ],
     "by_retention": [
@@ -339,13 +346,13 @@
     ]
   },
   "account_28d": {
-    "reach": 13663,
+    "reach": 13833,
     "profile_views": 32
   },
-  "updated": "2026-12-08T19:23:10.125Z",
+  "updated": "2026-12-08T21:18:18.301Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 162,
+  "reels_analyzed": 163,
   "by_hour": [
     {
       "hour": 23,
@@ -366,11 +373,6 @@
       "hour": 10,
       "reels": 11,
       "median_score": 135
-    },
-    {
-      "hour": 15,
-      "reels": 11,
-      "median_score": 127
     },
     {
       "hour": 20,
@@ -411,6 +413,11 @@
       "hour": 9,
       "reels": 3,
       "median_score": 114
+    },
+    {
+      "hour": 15,
+      "reels": 12,
+      "median_score": 112
     },
     {
       "hour": 14,
@@ -459,12 +466,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 21,
+      "reels": 22,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "134-bbby-coupons",
+      "posted": "2026-12-06T20:12:42+0000",
+      "dur": 34.9,
+      "views": 17,
+      "retention": 0.281,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "126-card-strangers-her",
       "posted": "2026-12-06T15:17:31+0000",
