@@ -884,7 +884,7 @@
   "148-thank-you-atm.mp4": {
     "approved": true,
     "sha1": "e29c65f4ee8e15c2e09be195ad6a11714cf26749",
-    "checked_at": "2026-12-08T19:17:11.770Z",
-    "note": "validated 2026-12-08 14:19 ET: pronunciation OK (ASR matches, no flags), frames OK (castle/header overlap fixed and re-rendered, no flicker), analytics: absurd-action hook and loyalty-thank-you family lead tag medians; male story ~34s in the 30-45 band; topic differs from giraffe bread and Whopper detour"
+    "checked_at": "2026-12-08T19:24:44.772Z",
+    "note": "validated 2026-12-08 14:30 ET (re-checked against 19:23 UTC stats, unchanged): pronunciation OK, frames OK, analytics: absurd-action hook and loyalty-thank-you family lead tag medians; male 34s story; topic differs from last two posts"
   }
 }
