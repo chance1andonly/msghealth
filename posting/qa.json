@@ -920,8 +920,8 @@
   "154-shrimp-basket.mp4": {
     "approved": true,
     "sha1": "7083c4b6a3755269497bf276e483a0a96d36354a",
-    "checked_at": "2026-12-09T07:47:26.376Z",
-    "note": "gate: (1) qa.py no flags, ASR heard message health + every word, ten/78/two right (Stallworth respelled by ASR); (2) flicker none, contact sheet readable, captions fit; (3) loop-built win-back/missed-signal story, real and sourced, hook 3.2 s 13 words. moral: the regular who quietly skips a visit is a signal someone has to act on; pivot: Message Health flags the regular who skipped a visit so you reach out first; grip: 2 missed days, 78-year-old, 10 years twice a day (CBS, PNJ, Upworthy agree); hook_type: absurd-action; experiment: E-loop-01"
+    "checked_at": "2026-12-09T12:12:01.797Z",
+    "note": "validated 2026-12-09 07:25 ET: pronunciation OK (qa no flags, script read by hand, no ASR model in this env, names on screen), frames OK (10-frame sheet: subjects in frame, captions clear of callouts, text readable), analytics: absurd-action hook is the best-median hook type (153 vs impossible-number 114), true restaurant-regular story, 39.6s in the 30-45 band, missed-signal topic differs from last posts 150/151 hooks, caption has hook+1 emoji+question+KEEP CTA+4 tags; swapped ahead of 152 which has qa flags (2 reversals) and a thin frame at 4s and cannot be re-rendered here (no TTS models)"
   },
   "155-ghost-stylist.mp4": {
     "approved": true,
