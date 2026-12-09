@@ -467,3 +467,15 @@ SCALE: nothing yet (no tag clears 1.5x).
 - Facts, 149: CBS/AP, UPI, Consumerist, Food Dive, Marketplace (2013, 90 to 84 proof, supply shortage, reversed 17 Feb after about a week, "sincerely sorry we let you down"). 150: APA release and ScienceDaily (same release text) for Liu et al., JPSP 2022 (5,900+ participants, senders underestimated appreciation in every experiment, more when surprising); journal abstract not opened. The bars on screen are marked as illustration.
 - Story bank add (never repeat): Maker's Mark proof cut, "surprise of reaching out" study, the bagel guy.
 - Process: ads-vo.py now takes per-line "voice" and "gain" (af_heart gain 1.45 next to am_adam). lib.mjs was missing thankatm in its vertical list (added; the posted 148 file is already 1080x1920). Kokoro and whisper came from the GitHub releases. IG research not run here (no IG_TOKEN).
+
+## Daily review 2026-12-09, night batch (stats 07:23 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every logged reel from 115 on is 0% shares and 0% saves.
+- Top 3 retention: 08b-razor 1.389 (122 views), 125-card-strangers 0.874 (164), 59-heater-sign 0.522 (170).
+- Bottom 3 by retention (50+ views): 76-big-mac-regular 0.119 (112), 54-toy-monster-chase 0.129 (132), 48-toy-funeral-client 0.144 (127). Account median 123 views.
+- Tags (reels, median views / retention): hook_type accusation 156 / 0.381 (1), absurd-action 153 / 0.274 (3), impossible-number 114 / 0.282 (13, below median, rule: stop). family win-back 153 / 0.40 (1), silent-churn 126 / 0.274 (6), loyalty-math 9 / 0.113 (2). voice female 134 / 0.294 (5), male 124 / 0.321 (15). Nothing clears 1.5x; shares are 0 everywhere.
+- Account 28d: reach 14,712, profile views 33. Follows data missing.
+- Sequel rule: nothing over 2x median views or 0.5% shares.
+- Queue: only 152 and 153 were ready (135 and 140 are date-gated). Built 3: 154 Shrimp Basket regular (real, 2025), 155 ghosted stylist (fiction, POV, female), 156 followers vs regulars (fiction, ultra-short). Holidays: none inside the next 10 days is missing a reel (holiday-rush 135, Christmas 140 queued; second Christmas reel due 12-16 to 12-18).
+- Facts, 154: CBS News (Steve Hartman, 12 Dec 2025), Pensacola News Journal via AOL, Upworthy (8 Feb 2026) agree: Charlie Hicks, 78, ate there twice a day for about 10 years; cook Donell Stallworth went to his apartment; found on the floor, two broken ribs, dehydrated; staff found him an apartment next to the restaurant. Low numbers used (two missed days, two ribs). Sources disagree on chef/cook (used cook) and days missing (used two).
+- Story dropped: Yakult Ladies (no sourced headcount or program numbers found). Costco hot dog already posted (15-hotdog).
+- Process: this container had no models or deps: fetched Kokoro model files and the whisper base.en model from GitHub, installed soundfile/kokoro-onnx/sherpa-onnx via pip, linked global playwright into ../ext/msghealth/node_modules.

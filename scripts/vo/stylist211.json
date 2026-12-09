@@ -1,0 +1,96 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "I ghosted my hairstylist for two hundred eleven days. She texted once.",
+   "caps": [
+    "I ghosted my stylist",
+    "for *211 days.*",
+    "She *texted once.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Nothing she did. Life got busy, and rebooking felt awkward.",
+   "caps": [
+    "*Nothing she did.*",
+    "Life got busy,",
+    "and rebooking felt *awkward.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Every week it got harder. What do you even say after seven months?",
+   "caps": [
+    "Every week, *harder.*",
+    "What do you even say",
+    "after *seven months?*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "She could have been mad. Or deleted my number.",
+   "caps": [
+    "She could've been *mad.*",
+    "Or *deleted*",
+    "*my number.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Instead, one text: been a minute. Your chair's still here.",
+   "caps": [
+    "Instead, *one text:*",
+    "*been a minute.*",
+    "Your *chair's still here.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "I booked in four minutes. I'd just been waiting for someone to ask.",
+   "caps": [
+    "I booked in *four minutes.*",
+    "I'd been waiting for",
+    "*someone to ask.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "I made up the stylist. I did not make up the ghosting.",
+   "caps": [
+    "I made up the stylist.",
+    "*Not* the ghosting."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Two hundred eleven days gone. One text brought me back.",
+   "caps": [
+    "*211 days* gone.",
+    "*One text*",
+    "brought me back."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health sends that text for you, to every client who goes quiet.",
+   "caps": [
+    "*Message Health* sends",
+    "that text for you,",
+    "to every client",
+    "who goes *quiet.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

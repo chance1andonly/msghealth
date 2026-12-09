@@ -1,0 +1,79 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "A barber with nine thousand followers had an empty chair on Saturday.",
+   "caps": [
+    "A barber with *9,000*",
+    "*followers* had an",
+    "*empty chair* Saturday."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Nine thousand strangers liked his fade. Not one booked it.",
+   "caps": [
+    "*9,000 strangers*",
+    "liked his fade.",
+    "*Not one* booked it."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Down the street, a quiet barber had forty regulars.",
+   "caps": [
+    "Down the street,",
+    "a quiet barber had",
+    "*forty regulars.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Every four weeks, same chair. Thirteen cuts a year, each.",
+   "caps": [
+    "Every *four weeks,*",
+    "same chair.",
+    "*13 cuts* a year, each."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Forty times thirteen. Five hundred twenty chairs filled.",
+   "caps": [
+    "*Forty times thirteen.*",
+    "*520 chairs*",
+    "filled."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "I made up both barbers, not the math. Nine thousand likes. And one empty chair.",
+   "caps": [
+    "I made up both barbers.",
+    "*Not* the math.",
+    "*9,000 likes.*",
+    "And one *empty chair.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health keeps your forty regulars coming back.",
+   "caps": [
+    "*Message Health* keeps",
+    "your *forty regulars*",
+    "coming back."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

@@ -916,5 +916,23 @@
     "sha1": "78846ff06e66d60af49b163b51c6a8b20ca84544",
     "checked_at": "2026-12-08T20:39:51.517Z",
     "note": "validated 2026-12-08: pronunciation OK (ASR), frames OK, flicker none; moral: the regular who goes quiet is waiting to be asked; pivot: Message Health spots who went quiet and why; grip: nine days left; hook_type: countdown; experiment: E-loop-01; disclosed as invented"
+  },
+  "154-shrimp-basket.mp4": {
+    "approved": true,
+    "sha1": "7083c4b6a3755269497bf276e483a0a96d36354a",
+    "checked_at": "2026-12-09T07:47:26.376Z",
+    "note": "gate: (1) qa.py no flags, ASR heard message health + every word, ten/78/two right (Stallworth respelled by ASR); (2) flicker none, contact sheet readable, captions fit; (3) loop-built win-back/missed-signal story, real and sourced, hook 3.2 s 13 words. moral: the regular who quietly skips a visit is a signal someone has to act on; pivot: Message Health flags the regular who skipped a visit so you reach out first; grip: 2 missed days, 78-year-old, 10 years twice a day (CBS, PNJ, Upworthy agree); hook_type: absurd-action; experiment: E-loop-01"
+  },
+  "155-ghost-stylist.mp4": {
+    "approved": true,
+    "sha1": "bdbde808605744029b952c48e4c033f29cb15aa3",
+    "checked_at": "2026-12-09T07:47:26.490Z",
+    "note": "gate: (1) qa.py no flags, ASR heard message health and all words, 211 days right; (2) flicker none (counter at 0-1.4 s is an intentional number tick), sheet readable; (3) first-person win-back POV fiction, labelled 'I made up the stylist'. moral: one timely message wins back a client who drifted away silently; pivot: Message Health sends that text to every client who goes quiet; grip: 211 days, one text, booked in four minutes; hook_type: secret-reveal; experiment: E-loop-01"
+  },
+  "156-followers-vs-regulars.mp4": {
+    "approved": true,
+    "sha1": "03d639924593cc2f31077db89074b7e7ab84bf22",
+    "checked_at": "2026-12-09T07:47:26.596Z",
+    "note": "gate: (1) qa.py no flags, ASR heard message health and all words, 9,000/40/13/520 right (40x13=520); (2) flicker none, sheet readable; (3) 28 s ultra-short, wild-format control for E-loop-01, labelled fiction. moral: the loyal regulars, not the audience, are the business; pivot: Message Health keeps your forty regulars coming back; grip: 9,000 followers vs 40 regulars x 13 cuts = 520 chairs; hook_type: absurd-action; experiment: none"
   }
 }

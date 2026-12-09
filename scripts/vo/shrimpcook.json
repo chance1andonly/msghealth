@@ -1,0 +1,107 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.3,
+ "lines": [
+  {
+   "say": "A man missed two days of shrimp. A cook drove to his apartment.",
+   "caps": [
+    "A man *missed two days*",
+    "of shrimp. A *cook*",
+    "*drove to his apartment.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Charlie was seventy-eight, and for ten years he ate there twice a day.",
+   "caps": [
+    "*Charlie, 78.* For *ten years*",
+    "he ate there",
+    "*twice a day.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Then he stopped coming, without a call or a complaint.",
+   "caps": [
+    "Then he *stopped coming,*",
+    "without a call",
+    "or a *complaint.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "They phoned. He said he was sick, so they left gumbo at his door.",
+   "caps": [
+    "They phoned. He said",
+    "*he was sick,* so they",
+    "left *gumbo* at his door."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Still, something felt wrong. So cook Donell Stallworth drove over and knocked.",
+   "caps": [
+    "Still, something",
+    "*felt wrong.* Cook",
+    "*Donell Stallworth*",
+    "drove over and *knocked.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Nobody answered. Then a voice from inside said, \"Help.\"",
+   "caps": [
+    "*Nobody answered.*",
+    "Then a voice inside said,",
+    "*Help.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Charlie was on the floor, with two broken ribs, and badly dehydrated.",
+   "caps": [
+    "Charlie, *on the floor,*",
+    "*two broken ribs,*",
+    "badly *dehydrated.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "He lived. The staff found him an apartment next to the restaurant.",
+   "caps": [
+    "He *lived.* They found",
+    "him an apartment",
+    "*next to the restaurant.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Two missed days of shrimp, and someone noticed.",
+   "caps": [
+    "*Two missed days*",
+    "of shrimp, and",
+    "*someone noticed.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health flags the regular who skipped a visit, so you can reach out first.",
+   "caps": [
+    "*Message Health* flags",
+    "the regular who skipped",
+    "a visit, so you can",
+    "*reach out first.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

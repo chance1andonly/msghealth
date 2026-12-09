@@ -219,3 +219,15 @@ SCALE: nothing yet (no tag clears 1.5x).
 
 ## 2026-12-08 · E-loop-01 (4-step loop structure, from owner-sent reference many.talks.biz)
 152-ghost-barber and 153-booth-four built as stakes -> big question -> head fake -> re-hook with an on-screen step bar. Judge 48 h after posting on retention and share_rate against plain-story reels (see by_tag experiment). Reference notes: posting/REFERENCE-dopamine-loop.md.
+
+## Daily review 2026-12-09, night batch (stats 07:23 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. All reels from 115 on 0%.
+- Top 3 retention: 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144.
+- Tag tables: hook_type accusation 156 / 0.381 (n=1), absurd-action 153 / 0.274 (3), impossible-number 114 / 0.282 (13; below account median, stop). family win-back 153 / 0.40 (1), silent-churn 126 / 0.274 (6), loyalty-math 9 / 0.113 (2). voice female 134 / 0.294 (5) vs male 124 / 0.321 (15). No tag clears 1.5x on retention or shares.
+- Account 28d: reach 14,712, profile views 33; follows data missing.
+- Live experiments: E-len-01 (131 at 25 s: 118 views / 0.343; 132 at about 37 s posted 12-07 17:19 UTC, scores after 17:19 UTC today). E-loop-01 (152, 153 not posted yet; 154 and 155 added as loop-built, 156 is the plain ultra-short control). E-hook-01 and E-voice-01 closed with no winner.
+- Built: 154-shrimp-basket (exploit, real, male, missed-signal/reach-out-first), 155-ghost-stylist (explore: first-person POV win-back, female, fiction), 156-followers-vs-regulars (wild: 20-25 s ultra-short, new family followers-vs-regulars, fiction).
+STOP: impossible-number hooks (13 reels under the median) and any story without a sourced number (Yakult Ladies dropped).
+START: first-person POV win-back (155) and the followers-vs-regulars family (156).
+SCALE: nothing yet (no tag clears 1.5x).
