@@ -944,8 +944,8 @@
   "158-moved-to-ohio.mp4": {
     "approved": true,
     "sha1": "c5c62762ee4f6715fe87506a04e12eed0a2a4548",
-    "checked_at": "2026-12-09T19:33:59.738Z",
-    "note": "checks 2026-12-09: (1) qa + ASR on mix hear Message Health, words and year right (Joshie heard as Joshy, same sound); (2) flicker none, contact sheets readable; (3) hook passes one-breath test, tags aim at the better-retention values. moral: people drift away out of awkwardness and one friendly message brings them back; pivot: Message Health flags the regular who drifts so you can text first; grip: faked a move while living next door; hook_type: secret-reveal; experiment: E-loop-01. Clearly labelled fiction."
+    "checked_at": "2026-12-09T22:18:29.611Z",
+    "note": "validated 2026-12-09 17:25 ET after 22:15 UTC stats: pronunciation OK (ASR matches script), frames OK (every line checked, flicker none), analytics: pov and win-back have the best retention (0.40, 153 median views) and the first-person confession hook differs from the last post (hotel giraffe)"
   },
   "159-ghosted-pizza.mp4": {
     "approved": true,
