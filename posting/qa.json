@@ -902,8 +902,8 @@
   "151-bagel-guy.mp4": {
     "approved": true,
     "sha1": "706f29cca90dbcf06ffe0ae45608dc3d60cdd0b4",
-    "checked_at": "2026-12-08T19:37:32.944Z",
-    "note": "Checks: qa.py no flags, ASR on final mix hears Message Health; flicker none, contact sheet readable; hook one breath, under 4.5s. Wild format: first two-voice split-screen argument, labelled made-up on screen. moral: a regular drifts away while everyone assumes someone else reached out; pivot: your bagel guy sits in your chair, Message Health flags who went quiet; grip: 9 days gone after 6 years daily; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-09T01:17:39.200Z",
+    "note": "validated 2026-12-08 20:17 ET (stats 01:15Z): pronunciation OK, frames OK, analytics: absurd-action hook (153 median) beats impossible-number (114), 31s two-voice argument differs from the last two reels; not a sure beat of the true-story top reels"
   },
   "152-ghost-barber.mp4": {
     "approved": true,
