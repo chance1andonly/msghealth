@@ -231,3 +231,14 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: impossible-number hooks (13 reels under the median) and any story without a sourced number (Yakult Ladies dropped).
 START: first-person POV win-back (155) and the followers-vs-regulars family (156).
 SCALE: nothing yet (no tag clears 1.5x).
+
+## Daily review 2026-12-09, afternoon batch (stats 19:15 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%.
+- Top 3 retention: 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 106-mona-lisa-theft 0.812 (21).
+- Bottom 3 (50+ views): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144.
+- Tags (median views / retention): hook accusation 156/0.381 (n=1), absurd-action 126/0.264 (4), impossible-number 108/0.281 (16). family loyalty-thank-you 155/0.328 (1), win-back 153/0.40 (1), silent-churn 126/0.274 (7). voice male 114/0.281 (18), female 114/0.288 (6). format pov 153/0.40 (1), story 118/0.282 (18). Nothing clears 1.5x.
+- E-len-01 CLOSED, no verdict: 131 (25 s) 118 views / 0.343; 132 (37 s) 7 views / 0.107. 132 got almost no distribution (see warning in playbook), so the comparison is not valid. Rerun later on a new story.
+- E-loop-01 LIVE: 157 and 158 added.
+STOP: impossible-number hooks; big company names in hooks until the low-view reels are explained.
+START: reply-to-a-comment format (159).
+SCALE: nothing yet.

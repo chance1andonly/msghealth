@@ -1,0 +1,112 @@
+{
+ "voice": "am_adam",
+ "speed": 1.13,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "I faked moving to Ohio. I live next door.",
+   "caps": [
+    "I *faked* moving",
+    "to *Ohio.*",
+    "I live *next door.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "It started small. I skipped seeing him one time, back in March.",
+   "caps": [
+    "It started *small.*",
+    "I skipped seeing him",
+    "*one time,* in March."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Then it was two months, and walking back in felt weird.",
+   "caps": [
+    "Then it was",
+    "*two months,* and",
+    "walking back in",
+    "felt *weird.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "So when he spotted me, I panicked, and I said, Ohio.",
+   "caps": [
+    "So when he spotted me,",
+    "I *panicked,*",
+    "and I said, *Ohio.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Now I duck under his window. I bought a hat that says Ohio.",
+   "caps": [
+    "Now I *duck* under",
+    "his window.",
+    "I bought a hat",
+    "that says *Ohio.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Last week my phone buzzed. It was him, and I almost threw it.",
+   "caps": [
+    "Last week my",
+    "phone *buzzed.*",
+    "It was *him,* and",
+    "I almost threw it."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "He wrote, hope Ohio's treating you good. Friday's open if you visit.",
+   "caps": [
+    "He wrote, hope Ohio's",
+    "*treating you good.*",
+    "*Friday's open*",
+    "if you visit."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "So I visited. It took eleven steps, and I was back from Ohio.",
+   "caps": [
+    "So I *visited.*",
+    "It took *eleven steps,*",
+    "and I was",
+    "*back from Ohio.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "He's my barber. One friendly message ended the whole lie.",
+   "caps": [
+    "He's my *barber.*",
+    "One friendly message",
+    "ended the *whole lie.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Message Health flags the regular who drifts, so you can text him before he invents Ohio.",
+   "caps": [
+    "*Message Health* flags",
+    "the regular who drifts,",
+    "so you can *text him*",
+    "before he invents",
+    "*Ohio.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}

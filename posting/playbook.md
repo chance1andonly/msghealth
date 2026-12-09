@@ -479,3 +479,8 @@ SCALE: nothing yet (no tag clears 1.5x).
 - Facts, 154: CBS News (Steve Hartman, 12 Dec 2025), Pensacola News Journal via AOL, Upworthy (8 Feb 2026) agree: Charlie Hicks, 78, ate there twice a day for about 10 years; cook Donell Stallworth went to his apartment; found on the floor, two broken ribs, dehydrated; staff found him an apartment next to the restaurant. Low numbers used (two missed days, two ribs). Sources disagree on chef/cook (used cook) and days missing (used two).
 - Story dropped: Yakult Ladies (no sourced headcount or program numbers found). Costco hot dog already posted (15-hotdog).
 - Process: this container had no models or deps: fetched Kokoro model files and the whisper base.en model from GitHub, installed soundfile/kokoro-onnx/sherpa-onnx via pip, linked global playwright into ../ext/msghealth/node_modules.
+
+## Daily review 2026-12-09, afternoon batch (stats 19:15 UTC)
+- Account 28d: reach 15,720, profile views 34; follows data missing. Shares and saves still 0 on named reels.
+- WARNING, distribution: reels with under 25 views have piled up since 12-04: 120 (3), 133 (9), 134 (17), 136 (2), 137 (11), 138 (18), 132 (7), while neighbours get 100+. Cause unknown. Most name a big company (a guess, not tested). Check Account Status in the Instagram app. Until explained, keep brand names out of hooks and do not judge tags that rest on these reels (missed-signal, ultra-short, loyalty-math).
+- Queue had nothing postable (only date-gated 135, 140). Built 157 hotel giraffe (exploit, real, male), 158 faked move to Ohio (POV fiction, male), 159 reply-to-a-comment (wild, female, fiction-free prompt).

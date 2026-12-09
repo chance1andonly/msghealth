@@ -934,5 +934,23 @@
     "sha1": "03d639924593cc2f31077db89074b7e7ab84bf22",
     "checked_at": "2026-12-09T14:18:40.065Z",
     "note": "re-validated 2026-12-09 09:25 ET after caption cut to 3 hashtags: absurd-action hook 153 median views, frames OK, pronunciation OK"
+  },
+  "157-hotel-giraffe.mp4": {
+    "approved": true,
+    "sha1": "7ee0cca0f8f3e5f5eecde9cb10c559c21bf9e90f",
+    "checked_at": "2026-12-09T19:33:57.242Z",
+    "note": "checks 2026-12-09: (1) qa + ASR on mix hear Message Health, words and year right (Joshie heard as Joshy, same sound); (2) flicker none, contact sheets readable; (3) hook passes one-breath test, tags aim at the better-retention values. moral: one small personal follow-up makes a customer retell your story for years; pivot: Message Health helps a barber remember each regular and reach out when one goes quiet; grip: a stuffed giraffe at a spa, 2012; hook_type: absurd-action; experiment: E-loop-01. Facts: Gadling 2012-05-23 and Jack Morton blog 2012-07-06 (pool, spa, security badge, photo book, vacation fib)."
+  },
+  "158-moved-to-ohio.mp4": {
+    "approved": true,
+    "sha1": "c5c62762ee4f6715fe87506a04e12eed0a2a4548",
+    "checked_at": "2026-12-09T19:33:59.738Z",
+    "note": "checks 2026-12-09: (1) qa + ASR on mix hear Message Health, words and year right (Joshie heard as Joshy, same sound); (2) flicker none, contact sheets readable; (3) hook passes one-breath test, tags aim at the better-retention values. moral: people drift away out of awkwardness and one friendly message brings them back; pivot: Message Health flags the regular who drifts so you can text first; grip: faked a move while living next door; hook_type: secret-reveal; experiment: E-loop-01. Clearly labelled fiction."
+  },
+  "159-ghosted-pizza.mp4": {
+    "approved": true,
+    "sha1": "1726ea87ff99554eb30016418a6b5d5723e9f27f",
+    "checked_at": "2026-12-09T19:34:01.660Z",
+    "note": "checks 2026-12-09: (1) qa + ASR on mix hear Message Health, words and year right (Joshie heard as Joshy, same sound); (2) flicker none, contact sheets readable; (3) hook passes one-breath test, tags aim at the better-retention values. moral: people drift away silently; pivot: Message Health shows who is drifting so you can text first; grip: you already did it to a pizza place; hook_type: accusation; experiment: none (wild format: reply to a comment). No factual claims; the comment is a generic prompt, no real user."
   }
 }

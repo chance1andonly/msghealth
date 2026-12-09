@@ -1,0 +1,111 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "You ghosted a pizza place and never said goodbye.",
+   "caps": [
+    "You *ghosted* a",
+    "pizza place and never",
+    "said *goodbye.*"
+   ],
+   "gap": 0.28,
+   "gain": 1.45
+  },
+  {
+   "say": "This is for anyone who says, they'd tell me if they were leaving.",
+   "caps": [
+    "This is for anyone",
+    "who says, *they'd tell*",
+    "*me* if they were",
+    "leaving."
+   ],
+   "gap": 0.28,
+   "gain": 1.45
+  },
+  {
+   "say": "Really? Did you call your last dentist to explain? Your old car wash?",
+   "caps": [
+    "*Really?* Did you call",
+    "your last *dentist*",
+    "to explain? Your old",
+    "*car wash?*"
+   ],
+   "gap": 0.28,
+   "gain": 1.45
+  },
+  {
+   "say": "Did you sit your coffee spot down and say, it's not you, it's parking?",
+   "caps": [
+    "Did you sit your",
+    "*coffee spot* down",
+    "and say, it's not you,",
+    "it's *parking?*"
+   ],
+   "gap": 0.28,
+   "gain": 1.45
+  },
+  {
+   "say": "No. You went somewhere closer one time, and then you did it again.",
+   "caps": [
+    "*No.* You went",
+    "somewhere closer",
+    "one time, and then",
+    "you did it *again.*"
+   ],
+   "gap": 0.28,
+   "gain": 1.45
+  },
+  {
+   "say": "The wild part is, you might still like that pizza place.",
+   "caps": [
+    "The wild part is,",
+    "you might *still like*",
+    "that pizza place."
+   ],
+   "gap": 0.28,
+   "gain": 1.45
+  },
+  {
+   "say": "One friendly text, and you might've gone back on Friday.",
+   "caps": [
+    "*One friendly text,*",
+    "and you might've",
+    "gone back on *Friday.*"
+   ],
+   "gap": 0.28,
+   "gain": 1.45
+  },
+  {
+   "say": "Your regulars can leave your chair the exact same way.",
+   "caps": [
+    "Your *regulars* can",
+    "leave your *chair*",
+    "the exact same way."
+   ],
+   "gap": 0.28,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health shows who's drifting, so you can text them before they pizza place you.",
+   "caps": [
+    "*Message Health* shows",
+    "who's *drifting,* so you",
+    "can text them before",
+    "they *pizza place* you."
+   ],
+   "gap": 0.28,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.5,
+   "gain": 1.45
+  }
+ ]
+}

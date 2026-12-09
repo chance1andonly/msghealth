@@ -1,0 +1,103 @@
+{
+ "voice": "am_adam",
+ "speed": 1.13,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A hotel sent a stuffed giraffe to the spa.",
+   "caps": [
+    "A hotel sent a",
+    "*stuffed giraffe*",
+    "to the *spa.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "His name was Joshie, and a little boy had left him behind.",
+   "caps": [
+    "His name was *Joshie,*",
+    "and a little boy",
+    "had *left him behind.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Back home, his dad told a small lie. Joshie was just staying on vacation.",
+   "caps": [
+    "Back home, his dad",
+    "told a *small lie.*",
+    "Joshie was just",
+    "staying on *vacation.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Then the hotel called, and Dad asked a favor. One photo of him by the pool.",
+   "caps": [
+    "Then the hotel called.",
+    "Dad asked a *favor.*",
+    "One photo of him",
+    "*by the pool.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "You'd expect one quick snapshot. They sent back a whole book of them.",
+   "caps": [
+    "You'd expect one",
+    "quick *snapshot.*",
+    "They sent back",
+    "a *whole book.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Joshie by the pool. Joshie at the spa. Joshie on security duty, with his own I.D. badge.",
+   "caps": [
+    "Joshie by the *pool.*",
+    "Joshie at the *spa.*",
+    "Joshie on *security,*",
+    "with his own *ID badge.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "That was twenty twelve. So why are people still telling it?",
+   "caps": [
+    "That was *2012.*",
+    "So why are people",
+    "*still telling it?*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Because someone remembered there was a kid waiting for that giraffe at the spa.",
+   "caps": [
+    "Because someone",
+    "remembered a *kid*",
+    "was waiting for that",
+    "*giraffe at the spa.*"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Message Health helps a barber remember each regular, and reach out when one goes quiet.",
+   "caps": [
+    "*Message Health* helps",
+    "a barber remember",
+    "each regular, and",
+    "*reach out* when",
+    "one goes quiet."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.5
+  }
+ ]
+}
