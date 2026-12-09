@@ -908,8 +908,8 @@
   "152-ghost-barber.mp4": {
     "approved": true,
     "sha1": "9a65293d2b96c59efc39e98d2617aee73b064742",
-    "checked_at": "2026-12-08T20:39:51.438Z",
-    "note": "validated 2026-12-08: pronunciation OK (ASR), frames OK, flicker none; moral: drifting clients are visible in the data before they say a word; pivot: Message Health scores each client against their own rhythm; grip: wedding in 14 days; hook_type: impossible-number; experiment: E-loop-01 (4-step loop: stakes, question, head fake, re-hook)"
+    "checked_at": "2026-12-09T01:22:02.629Z",
+    "note": "validated 2026-12-08 20:25 ET (stats 01:15Z): pronunciation OK, frames OK, flicker none, on-screen step bar is the intended E-loop-01 device; analytics: deadline-plus-absurd hook, story format, tests loop structure; qa style flags (reversal, repeated opener) judged minor"
   },
   "153-booth-four.mp4": {
     "approved": true,
