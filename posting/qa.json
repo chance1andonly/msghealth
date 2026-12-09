@@ -908,8 +908,8 @@
   "152-ghost-barber.mp4": {
     "approved": true,
     "sha1": "9a65293d2b96c59efc39e98d2617aee73b064742",
-    "checked_at": "2026-12-09T01:22:02.629Z",
-    "note": "validated 2026-12-08 20:25 ET (stats 01:15Z): pronunciation OK, frames OK, flicker none, on-screen step bar is the intended E-loop-01 device; analytics: deadline-plus-absurd hook, story format, tests loop structure; qa style flags (reversal, repeated opener) judged minor"
+    "checked_at": "2026-12-09T17:18:09.151Z",
+    "note": "validated 2026-12-09 12:20 ET: pronunciation OK (script read by hand, no ASR model here; no hard names), frames OK (contact sheet 14 shots: subjects in frame, caption zone clear, 18s blank is an animated build), analytics: stats refreshed 17:14Z are flat (~110-150 views); this is a 40s missed-signal story with a wedding-in-14-days stakes hook, matches the 30-45s bucket (median 124) and 0.32-0.40 retention families; only reel eligible, ghost-stylist posted 3 posts ago but 153/156 since"
   },
   "153-booth-four.mp4": {
     "approved": true,
