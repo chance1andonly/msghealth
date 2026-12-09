@@ -23,18 +23,18 @@
         "median_retention": 0.264
       },
       {
-        "value": "impossible-number",
-        "reels": 13,
-        "median_views": 114,
-        "median_share_rate": 0,
-        "median_retention": 0.282
-      },
-      {
         "value": "secret-reveal",
         "reels": 2,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.328
+      },
+      {
+        "value": "impossible-number",
+        "reels": 15,
+        "median_views": 112,
+        "median_share_rate": 0,
+        "median_retention": 0.282
       }
     ],
     "family": [
@@ -74,11 +74,11 @@
         "median_retention": 0.242
       },
       {
-        "value": "missed-signal",
-        "reels": 3,
-        "median_views": 108,
+        "value": "loyal-regulars",
+        "reels": 1,
+        "median_views": 112,
         "median_share_rate": 0,
-        "median_retention": 0.321
+        "median_retention": 0.288
       },
       {
         "value": "reason-to-come-back",
@@ -86,6 +86,13 @@
         "median_views": 102,
         "median_share_rate": 0,
         "median_retention": 0.338
+      },
+      {
+        "value": "missed-signal",
+        "reels": 4,
+        "median_views": 18,
+        "median_share_rate": 0,
+        "median_retention": 0.229
       },
       {
         "value": "habit-reminder",
@@ -111,18 +118,18 @@
     ],
     "voice": [
       {
-        "value": "female",
-        "reels": 5,
-        "median_views": 134,
-        "median_share_rate": 0,
-        "median_retention": 0.294
-      },
-      {
         "value": "male",
-        "reels": 16,
+        "reels": 17,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.282
+      },
+      {
+        "value": "female",
+        "reels": 6,
+        "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0.288
       }
     ],
     "format": [
@@ -142,17 +149,17 @@
       },
       {
         "value": "story",
-        "reels": 16,
+        "reels": 17,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.288
       },
       {
         "value": "ultra-short",
-        "reels": 3,
-        "median_views": 114,
+        "reels": 4,
+        "median_views": 18,
         "median_share_rate": 0,
-        "median_retention": 0.258
+        "median_retention": 0.242
       }
     ],
     "length": [
@@ -172,10 +179,10 @@
       },
       {
         "value": "under30",
-        "reels": 40,
+        "reels": 42,
         "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.306
+        "median_retention": 0.288
       }
     ],
     "experiment": [
@@ -202,8 +209,8 @@
       },
       {
         "value": "none",
-        "reels": 16,
-        "median_views": 114,
+        "reels": 18,
+        "median_views": 112,
         "median_share_rate": 0,
         "median_retention": 0.282
       }
@@ -225,6 +232,16 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "138-sprint-fired",
+        "share_rate": 0,
+        "views": 18
+      },
+      {
+        "file": "139-knoydart-pub",
+        "share_rate": 0,
+        "views": 112
       },
       {
         "file": "137-borders-amazon",
@@ -250,16 +267,6 @@
         "file": "133-flyer-loan",
         "share_rate": 0,
         "views": 9
-      },
-      {
-        "file": "131-blockbuster-short",
-        "share_rate": 0,
-        "views": 118
-      },
-      {
-        "file": "130-gym-quit",
-        "share_rate": 0,
-        "views": 197
       }
     ],
     "by_retention": [
@@ -353,13 +360,13 @@
     ]
   },
   "account_28d": {
-    "reach": 15390,
+    "reach": 15485,
     "profile_views": 34
   },
-  "updated": "2026-12-09T14:16:41.286Z",
+  "updated": "2026-12-09T17:14:08.165Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 165,
+  "reels_analyzed": 167,
   "by_hour": [
     {
       "hour": 23,
@@ -373,8 +380,8 @@
     },
     {
       "hour": 10,
-      "reels": 11,
-      "median_score": 135
+      "reels": 12,
+      "median_score": 134
     },
     {
       "hour": 20,
@@ -418,8 +425,8 @@
     },
     {
       "hour": 9,
-      "reels": 3,
-      "median_score": 114
+      "reels": 4,
+      "median_score": 112
     },
     {
       "hour": 15,
@@ -473,12 +480,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 24,
-      "median_score": 118
+      "reels": 26,
+      "median_score": 116
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "138-sprint-fired",
+      "posted": "2026-12-07T15:18:56+0000",
+      "dur": 21.1,
+      "views": 18,
+      "retention": 0.214,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "139-knoydart-pub",
+      "posted": "2026-12-07T14:20:47+0000",
+      "dur": 29.3,
+      "views": 112,
+      "retention": 0.288,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "137-borders-amazon",
       "posted": "2026-12-07T12:16:03+0000",
