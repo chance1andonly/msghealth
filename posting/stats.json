@@ -31,10 +31,10 @@
       },
       {
         "value": "impossible-number",
-        "reels": 16,
-        "median_views": 108,
+        "reels": 18,
+        "median_views": 112,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.282
       }
     ],
     "family": [
@@ -54,10 +54,10 @@
       },
       {
         "value": "reach-out-first",
-        "reels": 2,
-        "median_views": 134,
+        "reels": 3,
+        "median_views": 151,
         "median_share_rate": 0,
-        "median_retention": 0.294
+        "median_retention": 0.367
       },
       {
         "value": "silent-churn",
@@ -81,18 +81,18 @@
         "median_retention": 0.288
       },
       {
+        "value": "missed-signal",
+        "reels": 5,
+        "median_views": 108,
+        "median_share_rate": 0,
+        "median_retention": 0.285
+      },
+      {
         "value": "reason-to-come-back",
         "reels": 2,
         "median_views": 102,
         "median_share_rate": 0,
         "median_retention": 0.338
-      },
-      {
-        "value": "missed-signal",
-        "reels": 4,
-        "median_views": 18,
-        "median_share_rate": 0,
-        "median_retention": 0.229
       },
       {
         "value": "habit-reminder",
@@ -118,18 +118,18 @@
     ],
     "voice": [
       {
-        "value": "male",
-        "reels": 18,
-        "median_views": 114,
+        "value": "female",
+        "reels": 7,
+        "median_views": 134,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.294
       },
       {
-        "value": "female",
-        "reels": 6,
-        "median_views": 114,
+        "value": "male",
+        "reels": 19,
+        "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.282
       }
     ],
     "format": [
@@ -149,17 +149,17 @@
       },
       {
         "value": "story",
-        "reels": 18,
-        "median_views": 118,
+        "reels": 19,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.288
       },
       {
         "value": "ultra-short",
-        "reels": 4,
-        "median_views": 18,
+        "reels": 5,
+        "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.242
+        "median_retention": 0.258
       }
     ],
     "length": [
@@ -179,7 +179,7 @@
       },
       {
         "value": "under30",
-        "reels": 42,
+        "reels": 44,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.288
@@ -202,10 +202,10 @@
       },
       {
         "value": "none",
-        "reels": 18,
-        "median_views": 112,
+        "reels": 20,
+        "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.285
       },
       {
         "value": "E-len-01",
@@ -234,6 +234,16 @@
         "views": 1710
       },
       {
+        "file": "142-digg-sold",
+        "share_rate": 0,
+        "views": 127
+      },
+      {
+        "file": "141-summer-melt",
+        "share_rate": 0,
+        "views": 151
+      },
+      {
         "file": "132-blockbuster-long",
         "share_rate": 0,
         "views": 7
@@ -257,16 +267,6 @@
         "file": "136-netflix-exit",
         "share_rate": 0,
         "views": 2
-      },
-      {
-        "file": "134-bbby-coupons",
-        "share_rate": 0,
-        "views": 17
-      },
-      {
-        "file": "126-card-strangers-her",
-        "share_rate": 0,
-        "views": 134
       }
     ],
     "by_retention": [
@@ -360,13 +360,13 @@
     ]
   },
   "account_28d": {
-    "reach": 15720,
+    "reach": 15810,
     "profile_views": 34
   },
-  "updated": "2026-12-09T19:22:19.192Z",
+  "updated": "2026-12-09T22:15:33.036Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 168,
+  "reels_analyzed": 170,
   "by_hour": [
     {
       "hour": 23,
@@ -382,6 +382,11 @@
       "hour": 10,
       "reels": 12,
       "median_score": 134
+    },
+    {
+      "hour": 15,
+      "reels": 13,
+      "median_score": 127
     },
     {
       "hour": 20,
@@ -400,8 +405,8 @@
     },
     {
       "hour": 17,
-      "reels": 14,
-      "median_score": 122
+      "reels": 15,
+      "median_score": 124
     },
     {
       "hour": 18,
@@ -426,11 +431,6 @@
     {
       "hour": 9,
       "reels": 4,
-      "median_score": 112
-    },
-    {
-      "hour": 15,
-      "reels": 12,
       "median_score": 112
     },
     {
@@ -480,12 +480,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 27,
-      "median_score": 116
+      "reels": 29,
+      "median_score": 118
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "142-digg-sold",
+      "posted": "2026-12-07T22:13:02+0000",
+      "dur": 29.3,
+      "views": 127,
+      "retention": 0.285,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "141-summer-melt",
+      "posted": "2026-12-07T20:13:37+0000",
+      "dur": 29.3,
+      "views": 151,
+      "retention": 0.367,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "132-blockbuster-long",
       "posted": "2026-12-07T17:19:36+0000",
