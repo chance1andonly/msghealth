@@ -950,7 +950,7 @@
   "159-ghosted-pizza.mp4": {
     "approved": true,
     "sha1": "1726ea87ff99554eb30016418a6b5d5723e9f27f",
-    "checked_at": "2026-12-09T19:34:01.660Z",
-    "note": "checks 2026-12-09: (1) qa + ASR on mix hear Message Health, words and year right (Joshie heard as Joshy, same sound); (2) flicker none, contact sheets readable; (3) hook passes one-breath test, tags aim at the better-retention values. moral: people drift away silently; pivot: Message Health shows who is drifting so you can text first; grip: you already did it to a pizza place; hook_type: accusation; experiment: none (wild format: reply to a comment). No factual claims; the comment is a generic prompt, no real user."
+    "checked_at": "2026-12-09T22:23:13.510Z",
+    "note": "validated 2026-12-09 17:27 ET after 22:15 UTC stats: pronunciation OK (they'd elides before tell, otherwise matches), frames OK, flicker none, analytics: accusation hook 156 median views / 0.38 retention and female voice 134 beat the 114-126 typical; differs in voice and topic from 158"
   }
 }
