@@ -31,10 +31,10 @@
       },
       {
         "value": "impossible-number",
-        "reels": 15,
-        "median_views": 112,
+        "reels": 16,
+        "median_views": 108,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.281
       }
     ],
     "family": [
@@ -61,7 +61,7 @@
       },
       {
         "value": "silent-churn",
-        "reels": 6,
+        "reels": 7,
         "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.274
@@ -119,10 +119,10 @@
     "voice": [
       {
         "value": "male",
-        "reels": 17,
-        "median_views": 118,
+        "reels": 18,
+        "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.281
       },
       {
         "value": "female",
@@ -149,10 +149,10 @@
       },
       {
         "value": "story",
-        "reels": 17,
-        "median_views": 124,
+        "reels": 18,
+        "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.282
       },
       {
         "value": "ultra-short",
@@ -172,7 +172,7 @@
       },
       {
         "value": "30-45",
-        "reels": 58,
+        "reels": 59,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.294
@@ -201,18 +201,18 @@
         "median_retention": 0.264
       },
       {
-        "value": "E-len-01",
-        "reels": 1,
-        "median_views": 118,
-        "median_share_rate": 0,
-        "median_retention": 0.343
-      },
-      {
         "value": "none",
         "reels": 18,
         "median_views": 112,
         "median_share_rate": 0,
         "median_retention": 0.282
+      },
+      {
+        "value": "E-len-01",
+        "reels": 2,
+        "median_views": 7,
+        "median_share_rate": 0,
+        "median_retention": 0.107
       }
     ]
   },
@@ -232,6 +232,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "132-blockbuster-long",
+        "share_rate": 0,
+        "views": 7
       },
       {
         "file": "138-sprint-fired",
@@ -262,11 +267,6 @@
         "file": "126-card-strangers-her",
         "share_rate": 0,
         "views": 134
-      },
-      {
-        "file": "133-flyer-loan",
-        "share_rate": 0,
-        "views": 9
       }
     ],
     "by_retention": [
@@ -360,13 +360,13 @@
     ]
   },
   "account_28d": {
-    "reach": 15485,
+    "reach": 15720,
     "profile_views": 34
   },
-  "updated": "2026-12-09T17:14:08.165Z",
+  "updated": "2026-12-09T19:15:47.525Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 167,
+  "reels_analyzed": 168,
   "by_hour": [
     {
       "hour": 23,
@@ -420,7 +420,7 @@
     },
     {
       "hour": 12,
-      "reels": 4,
+      "reels": 5,
       "median_score": 117
     },
     {
@@ -480,12 +480,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 26,
+      "reels": 27,
       "median_score": 116
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "132-blockbuster-long",
+      "posted": "2026-12-07T17:19:36+0000",
+      "dur": 37.1,
+      "views": 7,
+      "retention": 0.107,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "138-sprint-fired",
       "posted": "2026-12-07T15:18:56+0000",
