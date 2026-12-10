@@ -1,0 +1,116 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "My client's dog showed up for his haircut alone.",
+   "caps": [
+    "My client's *dog*",
+    "showed up for his",
+    "haircut *alone.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Every other Friday, Dan gets a fade, and the dog gets a biscuit.",
+   "caps": [
+    "Every other *Friday,*",
+    "Dan gets a *fade,*",
+    "and the dog",
+    "gets a biscuit."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Then Dan stopped coming. Six weeks. I figured he moved.",
+   "caps": [
+    "Then Dan",
+    "*stopped coming.*",
+    "Six weeks.",
+    "I figured he *moved.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Today the dog walks in, climbs in my chair, and just waits.",
+   "caps": [
+    "Today the dog",
+    "walks in, climbs",
+    "in my *chair,*",
+    "and just *waits.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "So I walk him home, scared something happened to Dan.",
+   "caps": [
+    "So I walk him home,",
+    "*scared* something",
+    "happened to Dan."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Dan opens the door. He's totally fine, just wearing a winter hat, indoors.",
+   "caps": [
+    "Dan opens the door.",
+    "He's totally *fine,*",
+    "just wearing",
+    "a *winter hat,*",
+    "indoors."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "He takes it off. He's been cutting his own hair.",
+   "caps": [
+    "He takes it *off.*",
+    "He's been cutting",
+    "his *own hair.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "I said, why didn't you just book? He said, you never asked.",
+   "caps": [
+    "I said, why didn't",
+    "you just *book?*",
+    "He said,",
+    "you *never asked.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Then his phone buzzes. It's the dog's groomer. She texts him every four weeks.",
+   "caps": [
+    "Then his phone",
+    "*buzzes.*",
+    "It's the dog's",
+    "*groomer.*",
+    "She texts him",
+    "every *four weeks.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Message Health flags your late regulars, so you can text them before their dog shows up alone.",
+   "caps": [
+    "*Message Health* flags",
+    "your late regulars,",
+    "so you can *text them*",
+    "before their dog",
+    "shows up *alone.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

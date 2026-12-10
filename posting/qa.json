@@ -952,5 +952,11 @@
     "sha1": "1726ea87ff99554eb30016418a6b5d5723e9f27f",
     "checked_at": "2026-12-10T00:13:41.098Z",
     "note": "validated 2026-12-09 19:15 ET after 00:12 UTC stats refresh: pronunciation OK (same bytes, ASR check from 17:27 ET), frames OK (re-reviewed), analytics: accusation hook 156 median views and female voice 134 beat the 112-126 typical; differs in voice and topic from 158"
+  },
+  "160-dog-alone.mp4": {
+    "approved": true,
+    "sha1": "caaab30f01a9883684a5d62692216667030d09cf",
+    "checked_at": "2026-12-10T12:19:29.326Z",
+    "note": "validated 2026-12-10 07:25 ET: pronunciation OK (ASR matches every line), frames OK (contact sheets, flicker none), analytics: absurd-action hook (dog arrives alone, 9 words, odd frame at 0.0s) plus POV fiction, loop-built; female voice after two male story reels; no big company name or impossible number (both stopped). moral: a quiet regular was never asked back; pivot: Message Health flags late regulars so you text them first; grip: dog arrives for a haircut alone; hook_type: absurd-action; experiment: E-loop-01"
   }
 }
