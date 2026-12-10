@@ -982,5 +982,11 @@
     "sha1": "91d70ad081ac3fd31309249d5cfebcac0dcb4c87",
     "checked_at": "2026-12-10T17:16:06.830Z",
     "note": "validated 2026-12-10 12:18 ET: pronunciation OK (whisper on clips and final mix), frames OK, analytics: absurd-action + reach-out-first + female voice are at or near the top medians in stats (126/151/134), 31s story, avoids the last two topics (remember-details, silent churn)"
+  },
+  "165-wish-belt.mp4": {
+    "approved": true,
+    "sha1": "b1213c48ed753bfc98f5ca81f79ff943494ea91a",
+    "checked_at": "2026-12-10T18:24:41.957Z",
+    "note": "validated 2026-12-10 13:24 ET: pronunciation OK (whisper base.en on clips and final mix matches script); frames OK (one per line checked, captions clear of art); analytics: female voice (137 vs 114 median), remember-details (137), 30-45s length band is best (124), timely Christmas true story verified (CBC, ABC, Review Journal), different style from last two fiction reels. Not predicted to beat the old top 3."
   }
 }

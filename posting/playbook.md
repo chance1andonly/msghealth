@@ -506,3 +506,9 @@ SCALE: nothing yet (no tag clears 1.5x).
 - Queue held only date-locked 135 and 140 with the 12:00 slot due, so built 164 missing poster (original fiction, female POV, absurd-action, reach-out-first). Story bank add (never repeat): late client tapes up her own missing poster, stylist answers with a "found: one open chair" poster.
 - Stats not refreshed: last post (163) was under an hour old. schedule.json runs 10 slots; the posting task text still says 5.
 - Supply: EMPTY after 164 (only 135 from 12-14 and 140 from 12-23). A build batch is needed.
+
+### 2026-12-10 (13:08 ET posting run, stats 18:23 UTC)
+- Queue held only date-locked 135 and 140 with the 13:00 slot due, so built 165 wish belt (true Christmas story, female voice, secret-reveal, remember-details, loop-built, expires 12-26, no swears). Story bank add (never repeat): WestJet Christmas Miracle 2013.
+- Facts, 165: CBC (kiosk at boarding in Toronto and Hamilton, 175 volunteers shopped during the flights to Calgary, gifts on the baggage carousel), ABC (virtual Santa; socks and underwear, tablet, big TV requested), Review Journal ("the dude got his socks and underwear").
+- Supply: EMPTY after 165 (only 135 from 12-14 and 140 from 12-23). A build batch is needed. schedule.json runs 10 slots; the posting task text still says 5.
+
