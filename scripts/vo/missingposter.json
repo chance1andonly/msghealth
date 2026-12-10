@@ -1,0 +1,17 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {"say": "My client taped her own missing poster to my salon door.", "caps": ["My client taped", "her own *missing poster*", "to my salon door."], "gap": 0.3, "gain": 1.45},
+  {"say": "It had her photo, and under it, last seen in your chair.", "caps": ["It had her photo,", "and under it,", "*last seen*", "*in your chair.*"], "gap": 0.4, "gain": 1.45},
+  {"say": "I laughed, until I checked my book.", "caps": ["I laughed,", "until I *checked my book.*"], "gap": 0.35, "gain": 1.45},
+  {"say": "She used to come every five weeks. It had been fourteen.", "caps": ["She used to come", "every *five weeks.*", "It had been *fourteen.*"], "gap": 0.45, "gain": 1.45},
+  {"say": "I had noticed the gap, and I kept waiting for her to book.", "caps": ["I had noticed the gap,", "and I *kept waiting*", "for her to book."], "gap": 0.35, "gain": 1.45},
+  {"say": "So I printed one of my own. Found, one open chair, Friday at three.", "caps": ["So I printed one of my own.", "*Found:* one open chair,", "*Friday at three.*"], "gap": 0.45, "gain": 1.45},
+  {"say": "I sent her a picture of it and held my breath.", "caps": ["I sent her", "a picture of it", "and *held my breath.*"], "gap": 0.45, "gain": 1.45},
+  {"say": "She wrote back, took you long enough.", "caps": ["She wrote back,", "*took you*", "*long enough.*"], "gap": 0.45, "gain": 1.45},
+  {"say": "Message Health flags your late regulars, so you can text them before the posters go up.", "caps": ["*Message Health* flags", "your late regulars,", "so you can *text them*", "before the posters", "go up."], "gap": 0.35, "gain": 1.45},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2, "gain": 1.45}
+ ]
+}

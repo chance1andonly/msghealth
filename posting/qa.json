@@ -976,5 +976,11 @@
     "sha1": "309111f1c1697b6d83041aece78cb953856045fa",
     "checked_at": "2026-12-10T16:24:52.699Z",
     "note": "validated 2026-12-10 11:24 ET: pronunciation OK, frames OK, analytics (16:23 UTC): accusation hook (156, n=1) and silent churn (126, n=7) vs account median ~124; male voice after a female POV; new comedic angle"
+  },
+  "164-missing-poster.mp4": {
+    "approved": true,
+    "sha1": "91d70ad081ac3fd31309249d5cfebcac0dcb4c87",
+    "checked_at": "2026-12-10T17:16:06.830Z",
+    "note": "validated 2026-12-10 12:18 ET: pronunciation OK (whisper on clips and final mix), frames OK, analytics: absurd-action + reach-out-first + female voice are at or near the top medians in stats (126/151/134), 31s story, avoids the last two topics (remember-details, silent churn)"
   }
 }
