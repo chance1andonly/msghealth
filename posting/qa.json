@@ -988,5 +988,23 @@
     "sha1": "b1213c48ed753bfc98f5ca81f79ff943494ea91a",
     "checked_at": "2026-12-10T18:24:41.957Z",
     "note": "validated 2026-12-10 13:24 ET: pronunciation OK (whisper base.en on clips and final mix matches script); frames OK (one per line checked, captions clear of art); analytics: female voice (137 vs 114 median), remember-details (137), 30-45s length band is best (124), timely Christmas true story verified (CBC, ABC, Review Journal), different style from last two fiction reels. Not predicted to beat the old top 3."
+  },
+  "166-ninja-letter.mp4": {
+    "approved": true,
+    "sha1": "4075d5d8cfbfd3c9a5a3cd5b92dfa1ed5ca2badd",
+    "checked_at": "2026-12-10T19:32:40.668Z",
+    "note": "qa.py clean (Message Health, words and numbers heard right); flicker none, contact sheets read, nothing cropped; sequel to 146 (292 views, over 2x median). moral: how you answer one small message gets retold; pivot: you need no ninja's permission to answer a client; grip: a grown man asked a plastic ninja; hook_type: absurd-action; experiment: E-loop-01"
+  },
+  "167-soda-billboard.mp4": {
+    "approved": true,
+    "sha1": "039c2a6a1ce07e8a117dd849626bb347bb0224ea",
+    "checked_at": "2026-12-10T19:32:40.780Z",
+    "note": "qa.py clean (Message Health, words and numbers heard right); flicker none, contact sheets read, nothing cropped; facts GeekWire, ABC7, MSUM, low numbers. moral: people who miss you rarely get heard unless you look; pivot: your quiet clients will not buy a billboard; grip: strangers paid nearly 4000 dollars for a sign about a soda; hook_type: absurd-action; experiment: E-loop-01"
+  },
+  "168-endless-receipt.mp4": {
+    "approved": true,
+    "sha1": "b19c79a831cbfcd0661e615d3eb6dc88145763f5",
+    "checked_at": "2026-12-10T19:32:40.907Z",
+    "note": "qa.py clean (Message Health, words and numbers heard right); flicker none, contact sheets read, nothing cropped; labelled made-up example, math checked. moral: one regular is worth thousands and leaves silently; pivot: your register will not say who stopped; grip: 35 dollars every three weeks to about 9000; hook_type: absurd-action; experiment: none"
   }
 }

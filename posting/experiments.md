@@ -242,3 +242,16 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: impossible-number hooks; big company names in hooks until the low-view reels are explained.
 START: reply-to-a-comment format (159).
 SCALE: nothing yet.
+
+## Daily review 2026-12-10, afternoon batch (stats 18:23 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel is 0%.
+- Top 3 retention (50+ views): 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 59-heater-sign 0.522 (170).
+- Bottom 3 by retention (50+ views, past 48 h): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144. Account median 123 views, 0.286 retention.
+- Tags (reels, median views / retention). hook_type: accusation 156/0.381 (1), direct-warning 149/0.321 (1), absurd-action 137/0.31 (7), secret-reveal 114/0.328 (3), impossible-number 112/0.282 (18, loser). family: answer-the-message 292/0.319 (1, winner), reach-out-first 151/0.367 (3), silent-churn 126/0.274 (7), loyal-regular 114/0.282 (3, under median), missed-signal 108/0.285 (5, under median). voice: female 137/0.319 (9), male 114/0.282 (21). format: pov 153/0.40 (1), countdown 149/0.321 (1), story 124/0.294 (22), ultra-short 114/0.258 (5, under median), quiz 99/0.196 (1). Nothing clears 1.5x with 3+ reels.
+- Account 28d: reach 15,992, profile views 34. Follows data missing, so posting days cannot be tied to follows.
+- Sequel rule: 146-giraffe-bread 292 views (over 2x median) after 48 h, so 166 is its sibling.
+- Live: E-loop-01. Reels 147 and up have no 48 h rows in stats.json yet, so no loop vs plain verdict.
+- Built: 166 ninja letter (exploit/sequel, female, loop), 167 soda billboard (explore: new family comeback-demand, male, loop), 168 endless receipt (wild: new receipt format, female, labelled made-up).
+STOP: impossible-number hooks, the missed-signal and loyal-regular families, and ultra-short (3+ reels each, median views under the account median).
+START: receipt format (168) and the comeback-demand family (167).
+SCALE: nothing yet (no tag with 3+ reels clears 1.5x).

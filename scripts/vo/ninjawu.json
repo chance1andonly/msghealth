@@ -1,0 +1,126 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A grown man asked a plastic ninja for permission.",
+   "caps": [
+    "A grown man",
+    "asked a",
+    "*plastic ninja*",
+    "for *permission.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "Luka Apps was seven, and he spent his Christmas money on one Ninjago set.",
+   "caps": [
+    "Luka Apps was *seven,*",
+    "and he spent his",
+    "*Christmas money*",
+    "on one Ninjago set."
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Then Jay, his favorite little guy, fell out of his coat at the shop.",
+   "caps": [
+    "Then *Jay,*",
+    "his favorite little guy,",
+    "*fell out* of his coat",
+    "at the shop."
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "So he wrote to LEGO and promised he would never take him shopping again.",
+   "caps": [
+    "So he *wrote to LEGO*",
+    "and promised",
+    "he would never take",
+    "him shopping again."
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "You can guess what a big company usually mails back.",
+   "caps": [
+    "You can guess",
+    "what a *big company*",
+    "usually mails back."
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "Instead, a man named Richard wrote that he had talked to Sensei Wu.",
+   "caps": [
+    "Instead,",
+    "a man named *Richard*",
+    "wrote that he had",
+    "talked to *Sensei Wu.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "Wu said it was okay to send a new Jay, and Richard added something extra.",
+   "caps": [
+    "Wu said it was okay",
+    "to send a *new Jay,*",
+    "and Richard added",
+    "*something extra.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "His dad said Luka was jumping up and down, and then strangers everywhere read it.",
+   "caps": [
+    "His dad said Luka was",
+    "*jumping up and down,*",
+    "and then *strangers*",
+    "everywhere read it."
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "You don't need a ninja's permission to answer a client like that.",
+   "caps": [
+    "You don't need",
+    "a *ninja's permission*",
+    "to answer a client",
+    "like that."
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health keeps their texts in one inbox, so yours never get buried.",
+   "caps": [
+    "*Message Health* keeps",
+    "their texts in",
+    "*one inbox,*",
+    "so yours never",
+    "get *buried.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.45
+  }
+ ]
+}

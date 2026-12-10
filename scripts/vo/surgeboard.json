@@ -1,0 +1,116 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Strangers bought a billboard to beg for a soda.",
+   "caps": [
+    "Strangers bought",
+    "a *billboard*",
+    "to *beg* for a soda."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Coke used to sell a loud citrus drink called Surge, and then it quietly vanished.",
+   "caps": [
+    "Coke used to sell",
+    "a loud citrus drink",
+    "called *Surge,*",
+    "and then it",
+    "*quietly vanished.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Years later, fans started a Facebook page and refused to let it go.",
+   "caps": [
+    "Years later,",
+    "fans started a",
+    "*Facebook page*",
+    "and refused",
+    "to let it go."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Then they raised nearly four thousand dollars from people who missed it.",
+   "caps": [
+    "Then they raised",
+    "nearly *four thousand*",
+    "*dollars* from people",
+    "who missed it."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And they rented a billboard near Coke headquarters in Atlanta.",
+   "caps": [
+    "And they rented",
+    "a billboard near",
+    "*Coke headquarters*",
+    "in Atlanta."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "It said, we couldn't buy Surge, so we bought this billboard instead.",
+   "caps": [
+    "It said,",
+    "we couldn't buy Surge,",
+    "so we bought this",
+    "*billboard instead.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "You would think a giant company just drives right past that.",
+   "caps": [
+    "You would think",
+    "a *giant company*",
+    "just drives",
+    "right past that."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "But in 2014, Surge came back, and it sold out in less than two hours.",
+   "caps": [
+    "But in *2014,*",
+    "Surge *came back,*",
+    "and it sold out in",
+    "less than *two hours.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Your quiet clients are never going to buy a billboard to get your attention.",
+   "caps": [
+    "Your *quiet clients*",
+    "are never going to",
+    "buy a billboard",
+    "to get *your attention.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health shows who has gone quiet, so you can text them first.",
+   "caps": [
+    "*Message Health* shows",
+    "who has *gone quiet,*",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

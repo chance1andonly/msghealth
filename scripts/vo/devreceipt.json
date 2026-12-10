@@ -1,0 +1,102 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This register refused to stop printing one man.",
+   "caps": [
+    "This register",
+    "*refused to stop*",
+    "printing *one man.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "Call him Dev. Thirty-five dollars, every three weeks.",
+   "caps": [
+    "Call him *Dev.*",
+    "*Thirty-five dollars,*",
+    "every *three weeks.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "That is seventeen haircuts a year, which is almost six hundred dollars.",
+   "caps": [
+    "That is *seventeen*",
+    "haircuts a year,",
+    "which is almost",
+    "*six hundred dollars.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Five years of Dev, and the paper says about three thousand.",
+   "caps": [
+    "*Five years* of Dev,",
+    "and the paper says",
+    "about *three thousand.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "Then it started printing his two sons, and the total hit about nine thousand.",
+   "caps": [
+    "Then it started",
+    "printing his *two sons,*",
+    "and the total hit",
+    "about *nine thousand.*"
+   ],
+   "gap": 0.5,
+   "gain": 1.45
+  },
+  {
+   "say": "And one week, right in the middle of a line, it stopped.",
+   "caps": [
+    "And one week,",
+    "right in the middle",
+    "of a line,",
+    "it *stopped.*"
+   ],
+   "gap": 0.55,
+   "gain": 1.45
+  },
+  {
+   "say": "No complaint, no goodbye. Your register will never tell you who stopped printing.",
+   "caps": [
+    "No complaint,",
+    "no goodbye.",
+    "Your register",
+    "will *never tell you*",
+    "who stopped printing."
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health shows who has gone quiet, so you can text them first.",
+   "caps": [
+    "*Message Health* shows",
+    "who has *gone quiet,*",
+    "so you can",
+    "*text them first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.45
+  }
+ ]
+}
