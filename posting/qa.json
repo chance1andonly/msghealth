@@ -998,8 +998,8 @@
   "167-soda-billboard.mp4": {
     "approved": true,
     "sha1": "039c2a6a1ce07e8a117dd849626bb347bb0224ea",
-    "checked_at": "2026-12-10T19:32:40.780Z",
-    "note": "qa.py clean (Message Health, words and numbers heard right); flicker none, contact sheets read, nothing cropped; facts GeekWire, ABC7, MSUM, low numbers. moral: people who miss you rarely get heard unless you look; pivot: your quiet clients will not buy a billboard; grip: strangers paid nearly 4000 dollars for a sign about a soda; hook_type: absurd-action; experiment: E-loop-01"
+    "checked_at": "2026-12-10T22:14:40.373Z",
+    "note": "validated 2026-12-10 17:18 ET (stats 22:11Z): pronunciation OK (qa.py ASR, no flags), frames OK (frame per line), analytics: absurd-action story hook is among the better hook types (median 137 views over 8 reels), strangers-paid angle, topic differs from 165 and 166; caption trimmed to 3 hashtags"
   },
   "168-endless-receipt.mp4": {
     "approved": true,
