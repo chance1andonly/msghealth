@@ -970,5 +970,11 @@
     "sha1": "02deb616ba544605a49e207e7c59a0db27f86f90",
     "checked_at": "2026-12-10T15:15:33.341Z",
     "note": "validated 2026-12-10 10:2x ET: pronunciation OK (ASR matches script on all 11 lines), frames OK (12-frame sheet, no flicker), analytics: curiosity hook with no brand name, female voice, 35s, remember-details family, differs from last two (dog arrives alone, breakup letter); expected to match or beat recent ~115-150 view reels"
+  },
+  "163-garage-guy.mp4": {
+    "approved": true,
+    "sha1": "309111f1c1697b6d83041aece78cb953856045fa",
+    "checked_at": "2026-12-10T16:24:52.699Z",
+    "note": "validated 2026-12-10 11:24 ET: pronunciation OK, frames OK, analytics (16:23 UTC): accusation hook (156, n=1) and silent churn (126, n=7) vs account median ~124; male voice after a female POV; new comedic angle"
   }
 }

@@ -1,0 +1,18 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {"say": "My best client left me for a guy in a garage.", "caps": ["My best client", "*left me*", "for a guy", "in a *garage.*"], "gap": 0.3},
+  {"say": "So I booked a haircut with him, under a fake name.", "caps": ["So I booked a haircut", "with him,", "under a *fake name.*"], "gap": 0.35},
+  {"say": "I sat on a paint bucket, ready to see the best haircut of my life.", "caps": ["I sat on a *paint bucket,*", "ready to see", "the *best haircut*", "of my life."], "gap": 0.35},
+  {"say": "He was terrible. One sideburn came out an inch higher.", "caps": ["He was *terrible.*", "One sideburn", "came out", "an *inch higher.*"], "gap": 0.4},
+  {"say": "So why does Marcus keep going back there?", "caps": ["So why does Marcus", "keep *going back?*"], "gap": 0.35},
+  {"say": "Then the guy picked up his phone and typed, you good for Friday?", "caps": ["Then the guy", "picked up his phone", "and typed,", "*you good for Friday?*"], "gap": 0.45},
+  {"say": "I had better clippers and a better chair, and I had never texted Marcus once.", "caps": ["I had better clippers", "and a better chair,", "and I had *never texted*", "Marcus *once.*"], "gap": 0.35},
+  {"say": "That night I typed, Marcus, you good for Friday?", "caps": ["That night I typed,", "*Marcus, you good*", "*for Friday?*"], "gap": 0.45},
+  {"say": "He wrote back, thought you forgot about me.", "caps": ["He wrote back,", "*thought you*", "*forgot about me.*"], "gap": 0.45},
+  {"say": "Message Health flags your late regulars, so you can text them before a guy in a garage does.", "caps": ["*Message Health* flags", "your late regulars,", "so you can *text them*", "before a guy", "in a garage does."], "gap": 0.35},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
+ ]
+}
