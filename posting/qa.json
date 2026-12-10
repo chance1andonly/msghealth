@@ -964,5 +964,11 @@
     "sha1": "f3e206eca74cf20e4cea3dc7a486c026d4579f3d",
     "checked_at": "2026-12-10T14:17:18.329Z",
     "note": "validated 2026-12-10 09:20 ET: pronunciation OK (ASR matches all 10 lines), frames OK (per-line contact sheet, no flicker), analytics: absurd-action first-person hook under 10 words with a male win-back story, 35s, different topic and voice from the last two posts"
+  },
+  "162-sticky-note.mp4": {
+    "approved": true,
+    "sha1": "02deb616ba544605a49e207e7c59a0db27f86f90",
+    "checked_at": "2026-12-10T15:15:33.341Z",
+    "note": "validated 2026-12-10 10:2x ET: pronunciation OK (ASR matches script on all 11 lines), frames OK (12-frame sheet, no flicker), analytics: curiosity hook with no brand name, female voice, 35s, remember-details family, differs from last two (dog arrives alone, breakup letter); expected to match or beat recent ~115-150 view reels"
   }
 }

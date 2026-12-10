@@ -1,0 +1,18 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {"say": "My client cried over five words on a sticky note.", "caps": ["My client cried", "over *five words*", "on a *sticky note.*"], "gap": 0.3},
+  {"say": "After every appointment, I write down one thing they told me.", "caps": ["After every appointment,", "I write down *one thing*", "they told me."], "gap": 0.2},
+  {"say": "Nina's note said, daughter, driving test, really scared.", "caps": ["Nina's note said,", "*daughter,*", "*driving test,*", "*really scared.*"], "gap": 0.35},
+  {"say": "Then Nina disappeared for eleven weeks.", "caps": ["Then Nina disappeared", "for *eleven weeks.*"], "gap": 0.35},
+  {"say": "I typed, we miss you, here's ten percent off. And I deleted it.", "caps": ["I typed,", "we miss you,", "here's *10% off.*", "And I *deleted it.*"], "gap": 0.25},
+  {"say": "Instead, I asked, did your daughter ever pass?", "caps": ["Instead, I asked,", "did your daughter", "ever *pass?*"], "gap": 0.45},
+  {"say": "She wrote back, she failed twice. She passed this morning.", "caps": ["She wrote back,", "she *failed twice.*", "She passed", "*this morning.*"], "gap": 0.4},
+  {"say": "On Saturday she's in my chair, asking how I remembered.", "caps": ["On Saturday", "she's in my chair,", "asking how", "I *remembered.*"], "gap": 0.2},
+  {"say": "I showed her the note, and that's when she cried.", "caps": ["I showed her the note,", "and *that's* when", "she *cried.*"], "gap": 0.45},
+  {"say": "Message Health flags your late regulars, so you can text them while you still know what to ask.", "caps": ["*Message Health* flags", "your late regulars,", "so you can *text them*", "while you still know", "what to *ask.*"], "gap": 0.4},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
+ ]
+}
