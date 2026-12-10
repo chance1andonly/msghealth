@@ -17,7 +17,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 7,
+        "reels": 8,
         "median_views": 137,
         "median_share_rate": 0,
         "median_retention": 0.31
@@ -74,6 +74,13 @@
         "median_retention": 0.274
       },
       {
+        "value": "reason-to-come-back",
+        "reels": 3,
+        "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0.353
+      },
+      {
         "value": "loyal-regular",
         "reels": 3,
         "median_views": 114,
@@ -93,13 +100,6 @@
         "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0.285
-      },
-      {
-        "value": "reason-to-come-back",
-        "reels": 2,
-        "median_views": 102,
-        "median_share_rate": 0,
-        "median_retention": 0.338
       },
       {
         "value": "win-back",
@@ -133,7 +133,7 @@
     "voice": [
       {
         "value": "female",
-        "reels": 9,
+        "reels": 10,
         "median_views": 137,
         "median_share_rate": 0,
         "median_retention": 0.319
@@ -163,10 +163,10 @@
       },
       {
         "value": "story",
-        "reels": 22,
-        "median_views": 124,
+        "reels": 23,
+        "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.294
+        "median_retention": 0.31
       },
       {
         "value": "ultra-short",
@@ -193,7 +193,7 @@
       },
       {
         "value": "30-45",
-        "reels": 63,
+        "reels": 64,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.306
@@ -223,10 +223,10 @@
       },
       {
         "value": "none",
-        "reels": 24,
+        "reels": 25,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.31
       },
       {
         "value": "E-len-01",
@@ -253,6 +253,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "147-whopper-detour",
+        "share_rate": 0,
+        "views": 138
       },
       {
         "file": "146-giraffe-bread",
@@ -283,11 +288,6 @@
         "file": "141-summer-melt",
         "share_rate": 0,
         "views": 151
-      },
-      {
-        "file": "132-blockbuster-long",
-        "share_rate": 0,
-        "views": 7
       }
     ],
     "by_retention": [
@@ -381,13 +381,13 @@
     ]
   },
   "account_28d": {
-    "reach": 15992,
-    "profile_views": 34
+    "reach": 16014,
+    "profile_views": 35
   },
-  "updated": "2026-12-10T18:23:33.364Z",
+  "updated": "2026-12-10T19:21:54.519Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 174,
+  "reels_analyzed": 175,
   "by_hour": [
     {
       "hour": 23,
@@ -421,7 +421,7 @@
     },
     {
       "hour": 13,
-      "reels": 23,
+      "reels": 24,
       "median_score": 126
     },
     {
@@ -501,12 +501,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 33,
+      "reels": 34,
       "median_score": 118
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "147-whopper-detour",
+      "posted": "2026-12-08T18:29:03+0000",
+      "dur": 38.3,
+      "views": 138,
+      "retention": 0.353,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "146-giraffe-bread",
       "posted": "2026-12-08T17:20:45+0000",
