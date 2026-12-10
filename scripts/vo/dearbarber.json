@@ -1,0 +1,103 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "My client mailed me a breakup letter.",
+   "caps": [
+    "My client mailed me",
+    "a *breakup letter.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Marcus came in every other Saturday for four years. Then nothing.",
+   "caps": [
+    "Marcus came in",
+    "every other *Saturday*",
+    "for *four years.*",
+    "Then *nothing.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "The letter says, it's not you, it's me. I found someone closer.",
+   "caps": [
+    "The letter says,",
+    "it's not you,",
+    "it's me.",
+    "I found someone *closer.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Page two says the new guy has free parking.",
+   "caps": [
+    "Page two says",
+    "the new guy has",
+    "*free parking.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Fine. I was ready to let it go. Then I saw page three.",
+   "caps": [
+    "Fine. I was ready",
+    "to *let it go.*",
+    "Then I saw",
+    "*page three.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "It's a photo of his head, and underneath he wrote, please help.",
+   "caps": [
+    "It's a photo",
+    "of *his head,*",
+    "and underneath",
+    "he wrote,",
+    "*please help.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "So I called him. Why'd you even leave?",
+   "caps": [
+    "So I called him.",
+    "Why'd you even *leave?*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "He said, I missed two Saturdays and you never texted. I thought we were done.",
+   "caps": [
+    "He said, I missed",
+    "two *Saturdays*",
+    "and you *never texted.*",
+    "I thought",
+    "we were *done.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Message Health flags your late regulars, so you can text them before they write you a letter.",
+   "caps": [
+    "*Message Health* flags",
+    "your late regulars,",
+    "so you can *text them*",
+    "before they write you",
+    "a *letter.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

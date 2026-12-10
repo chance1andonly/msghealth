@@ -488,3 +488,7 @@ SCALE: nothing yet (no tag clears 1.5x).
 - Account 28d: reach 15,720, profile views 34; follows data missing. Shares and saves still 0 on named reels.
 - WARNING, distribution: reels with under 25 views have piled up since 12-04: 120 (3), 133 (9), 134 (17), 136 (2), 137 (11), 138 (18), 132 (7), while neighbours get 100+. Cause unknown. Most name a big company (a guess, not tested). Check Account Status in the Instagram app. Until explained, keep brand names out of hooks and do not judge tags that rest on these reels (missed-signal, ultra-short, loyalty-math).
 - Queue had nothing postable (only date-gated 135, 140). Built 157 hotel giraffe (exploit, real, male), 158 faked move to Ohio (POV fiction, male), 159 reply-to-a-comment (wild, female, fiction-free prompt).
+
+### 2026-12-10 (09:08 ET posting run, stats 14:15 UTC)
+- Queue held only date-locked 135 and 140 with the 09:00 slot due, so built 161 dear barber (original fiction, male POV, absurd-action, win-back, loop-built). Story bank add (never repeat): client mails a breakup letter about his haircut.
+- Supply: EMPTY after 161 (only 135 from 12-14 and 140 from 12-23). A build batch is needed.

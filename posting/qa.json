@@ -958,5 +958,11 @@
     "sha1": "caaab30f01a9883684a5d62692216667030d09cf",
     "checked_at": "2026-12-10T12:19:29.326Z",
     "note": "validated 2026-12-10 07:25 ET: pronunciation OK (ASR matches every line), frames OK (contact sheets, flicker none), analytics: absurd-action hook (dog arrives alone, 9 words, odd frame at 0.0s) plus POV fiction, loop-built; female voice after two male story reels; no big company name or impossible number (both stopped). moral: a quiet regular was never asked back; pivot: Message Health flags late regulars so you text them first; grip: dog arrives for a haircut alone; hook_type: absurd-action; experiment: E-loop-01"
+  },
+  "161-dear-barber.mp4": {
+    "approved": true,
+    "sha1": "f3e206eca74cf20e4cea3dc7a486c026d4579f3d",
+    "checked_at": "2026-12-10T14:17:18.329Z",
+    "note": "validated 2026-12-10 09:20 ET: pronunciation OK (ASR matches all 10 lines), frames OK (per-line contact sheet, no flicker), analytics: absurd-action first-person hook under 10 words with a male win-back story, 35s, different topic and voice from the last two posts"
   }
 }
