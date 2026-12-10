@@ -17,14 +17,14 @@
       },
       {
         "value": "absurd-action",
-        "reels": 5,
+        "reels": 6,
         "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.274
       },
       {
         "value": "secret-reveal",
-        "reels": 2,
+        "reels": 3,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.328
@@ -46,18 +46,18 @@
         "median_retention": 0.328
       },
       {
-        "value": "win-back",
-        "reels": 1,
-        "median_views": 153,
-        "median_share_rate": 0,
-        "median_retention": 0.4
-      },
-      {
         "value": "reach-out-first",
         "reels": 3,
         "median_views": 151,
         "median_share_rate": 0,
         "median_retention": 0.367
+      },
+      {
+        "value": "remember-details",
+        "reels": 1,
+        "median_views": 137,
+        "median_share_rate": 0,
+        "median_retention": 0.397
       },
       {
         "value": "silent-churn",
@@ -95,6 +95,13 @@
         "median_retention": 0.338
       },
       {
+        "value": "win-back",
+        "reels": 2,
+        "median_views": 99,
+        "median_share_rate": 0,
+        "median_retention": 0.196
+      },
+      {
         "value": "habit-reminder",
         "reels": 1,
         "median_views": 17,
@@ -119,14 +126,14 @@
     "voice": [
       {
         "value": "female",
-        "reels": 7,
+        "reels": 8,
         "median_views": 134,
         "median_share_rate": 0,
         "median_retention": 0.294
       },
       {
         "value": "male",
-        "reels": 20,
+        "reels": 21,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.282
@@ -149,10 +156,10 @@
       },
       {
         "value": "story",
-        "reels": 20,
-        "median_views": 118,
+        "reels": 21,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.294
       },
       {
         "value": "ultra-short",
@@ -160,6 +167,13 @@
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.258
+      },
+      {
+        "value": "quiz",
+        "reels": 1,
+        "median_views": 99,
+        "median_share_rate": 0,
+        "median_retention": 0.196
       }
     ],
     "length": [
@@ -172,7 +186,7 @@
       },
       {
         "value": "30-45",
-        "reels": 60,
+        "reels": 62,
         "median_views": 123,
         "median_share_rate": 0,
         "median_retention": 0.294
@@ -202,7 +216,7 @@
       },
       {
         "value": "none",
-        "reels": 21,
+        "reels": 23,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.288
@@ -234,6 +248,16 @@
         "views": 1710
       },
       {
+        "file": "145-fine-text",
+        "share_rate": 0,
+        "views": 99
+      },
+      {
+        "file": "144-four-star-dog",
+        "share_rate": 0,
+        "views": 137
+      },
+      {
         "file": "143-book-chain",
         "share_rate": 0,
         "views": 114
@@ -257,16 +281,6 @@
         "file": "138-sprint-fired",
         "share_rate": 0,
         "views": 18
-      },
-      {
-        "file": "139-knoydart-pub",
-        "share_rate": 0,
-        "views": 112
-      },
-      {
-        "file": "137-borders-amazon",
-        "share_rate": 0,
-        "views": 11
       }
     ],
     "by_retention": [
@@ -360,13 +374,13 @@
     ]
   },
   "account_28d": {
-    "reach": 15970,
+    "reach": 15982,
     "profile_views": 34
   },
-  "updated": "2026-12-10T14:15:38.175Z",
+  "updated": "2026-12-10T16:23:09.244Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 171,
+  "reels_analyzed": 173,
   "by_hour": [
     {
       "hour": 23,
@@ -380,7 +394,7 @@
     },
     {
       "hour": 10,
-      "reels": 12,
+      "reels": 13,
       "median_score": 134
     },
     {
@@ -430,8 +444,8 @@
     },
     {
       "hour": 9,
-      "reels": 4,
-      "median_score": 112
+      "reels": 5,
+      "median_score": 114
     },
     {
       "hour": 14,
@@ -480,12 +494,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 30,
+      "reels": 32,
       "median_score": 116
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "145-fine-text",
+      "posted": "2026-12-08T15:11:49+0000",
+      "dur": 37.4,
+      "views": 99,
+      "retention": 0.196,
+      "share_rate": 0,
+      "save_rate": 0.011
+    },
+    {
+      "file": "144-four-star-dog",
+      "posted": "2026-12-08T14:17:14+0000",
+      "dur": 35.2,
+      "views": 137,
+      "retention": 0.397,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "143-book-chain",
       "posted": "2026-12-08T12:17:38+0000",
