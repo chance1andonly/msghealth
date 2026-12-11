@@ -1016,8 +1016,8 @@
   "170-medicine-box.mp4": {
     "approved": true,
     "sha1": "245fb6416bc99d9c26cd43c9469fb4852c1dee8f",
-    "checked_at": "2026-12-11T07:47:44.552Z",
-    "note": "validated 2026-12-11: (1) qa one allowed reversal flag only, ASR of final mix matches script, Message Health heard; (2) flicker none, frames checked; (3) explore, new family visit-rhythm, female (top voice tag by retention), loop structure, 34s; hook under 4.5s. moral: showing up on each client's rhythm keeps them for generations; pivot: Message Health tracks each client's rhythm and flags who is late; grip: no money paid, since the 1600s (Japan Times, Japan Up Close, Toyama Pharmaceutical Assoc); hook_type: absurd-action; experiment: E-loop-01"
+    "checked_at": "2026-12-11T14:15:37.453Z",
+    "note": "validated 2026-12-11 09:20 ET: pronunciation OK (whisper base.en matches all 10 lines), frames OK (12-frame sheet), analytics (stats 14:13 UTC): female voice 137 median vs male 118, absurd-action 135 vs impossible-number 112, 34s in the 30-45 band, true-story format; concrete odd-action hook, different topic and voice from last post (169 male, pizza)"
   },
   "171-tuesday-man.mp4": {
     "approved": true,
