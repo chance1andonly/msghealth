@@ -30,18 +30,18 @@
         "median_retention": 0.283
       },
       {
+        "value": "impossible-number",
+        "reels": 19,
+        "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0.285
+      },
+      {
         "value": "secret-reveal",
         "reels": 4,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.196
-      },
-      {
-        "value": "impossible-number",
-        "reels": 18,
-        "median_views": 112,
-        "median_share_rate": 0,
-        "median_retention": 0.282
       }
     ],
     "family": [
@@ -74,18 +74,18 @@
         "median_retention": 0.285
       },
       {
+        "value": "silent-churn",
+        "reels": 9,
+        "median_views": 126,
+        "median_share_rate": 0,
+        "median_retention": 0.279
+      },
+      {
         "value": "win-back",
         "reels": 3,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.196
-      },
-      {
-        "value": "silent-churn",
-        "reels": 8,
-        "median_views": 124,
-        "median_share_rate": 0,
-        "median_retention": 0.274
       },
       {
         "value": "followers-vs-regulars",
@@ -161,7 +161,7 @@
       },
       {
         "value": "male",
-        "reels": 27,
+        "reels": 28,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.285
@@ -177,10 +177,10 @@
       },
       {
         "value": "story",
-        "reels": 28,
-        "median_views": 126,
+        "reels": 29,
+        "median_views": 134,
         "median_share_rate": 0,
-        "median_retention": 0.31
+        "median_retention": 0.319
       },
       {
         "value": "pov",
@@ -221,7 +221,7 @@
       },
       {
         "value": "30-45",
-        "reels": 71,
+        "reels": 72,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.309
@@ -237,7 +237,7 @@
     "experiment": [
       {
         "value": "E-loop-01",
-        "reels": 3,
+        "reels": 4,
         "median_views": 135,
         "median_share_rate": 0,
         "median_retention": 0.28
@@ -285,6 +285,11 @@
         "views": 1710
       },
       {
+        "file": "152-ghost-barber",
+        "share_rate": 0,
+        "views": 140
+      },
+      {
         "file": "153-booth-four",
         "share_rate": 0,
         "views": 143
@@ -318,11 +323,6 @@
         "file": "149-watered-whiskey",
         "share_rate": 0,
         "views": 1319
-      },
-      {
-        "file": "148-thank-you-atm",
-        "share_rate": 0,
-        "views": 117
       }
     ],
     "by_retention": [
@@ -395,11 +395,6 @@
       },
       {
         "file": "",
-        "save_rate": 0.0238,
-        "views": 63
-      },
-      {
-        "file": "",
         "save_rate": 0.0171,
         "views": 134
       },
@@ -412,14 +407,19 @@
         "file": "",
         "save_rate": 0.0137,
         "views": 98
+      },
+      {
+        "file": "145-fine-text",
+        "save_rate": 0.011,
+        "views": 99
       }
     ]
   },
   "account_28d": {
-    "reach": 16541,
+    "reach": 16546,
     "profile_views": 35
   },
-  "updated": "2026-12-11T16:15:28.105Z",
+  "updated": "2026-12-11T17:26:25.016Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 182,
@@ -440,6 +440,11 @@
       "median_score": 132
     },
     {
+      "hour": 12,
+      "reels": 7,
+      "median_score": 130
+    },
+    {
       "hour": 8,
       "reels": 23,
       "median_score": 126
@@ -456,7 +461,7 @@
     },
     {
       "hour": 19,
-      "reels": 7,
+      "reels": 6,
       "median_score": 124
     },
     {
@@ -477,11 +482,6 @@
     {
       "hour": 11,
       "reels": 12,
-      "median_score": 117
-    },
-    {
-      "hour": 12,
-      "reels": 6,
       "median_score": 117
     },
     {
@@ -536,12 +536,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 42,
+      "reels": 43,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "152-ghost-barber",
+      "posted": "2026-12-09T17:21:41+0000",
+      "dur": 41.1,
+      "views": 140,
+      "retention": 0.344,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "153-booth-four",
       "posted": "2026-12-09T16:13:13+0000",
