@@ -280,11 +280,6 @@
         "views": 1292
       },
       {
-        "file": "",
-        "share_rate": 0.0007,
-        "views": 1710
-      },
-      {
         "file": "152-ghost-barber",
         "share_rate": 0,
         "views": 140
@@ -323,6 +318,11 @@
         "file": "149-watered-whiskey",
         "share_rate": 0,
         "views": 1319
+      },
+      {
+        "file": "148-thank-you-atm",
+        "share_rate": 0,
+        "views": 117
       }
     ],
     "by_retention": [
@@ -404,25 +404,25 @@
         "views": 159
       },
       {
-        "file": "",
-        "save_rate": 0.0137,
-        "views": 98
-      },
-      {
         "file": "145-fine-text",
         "save_rate": 0.011,
         "views": 99
+      },
+      {
+        "file": "74-kfc-no-chicken",
+        "save_rate": 0.0095,
+        "views": 117
       }
     ]
   },
   "account_28d": {
-    "reach": 16546,
+    "reach": 16688,
     "profile_views": 35
   },
-  "updated": "2026-12-11T17:26:25.016Z",
+  "updated": "2026-12-11T19:23:56.590Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 182,
+  "reels_analyzed": 180,
   "by_hour": [
     {
       "hour": 23,
@@ -445,6 +445,11 @@
       "median_score": 130
     },
     {
+      "hour": 17,
+      "reels": 15,
+      "median_score": 127
+    },
+    {
       "hour": 8,
       "reels": 23,
       "median_score": 126
@@ -453,11 +458,6 @@
       "hour": 13,
       "reels": 24,
       "median_score": 126
-    },
-    {
-      "hour": 17,
-      "reels": 16,
-      "median_score": 124
     },
     {
       "hour": 19,
@@ -1787,28 +1787,6 @@
   ],
   "top_reels": [
     {
-      "id": "17912640258490606",
-      "file": "",
-      "tags": {},
-      "dur": null,
-      "avg_watch_s": 16.955,
-      "retention": null,
-      "share_rate": 0.0007,
-      "save_rate": 0.0021,
-      "interactions": 30,
-      "permalink": "https://www.instagram.com/reel/De3UzsMRrlY/",
-      "hour": 0,
-      "posted": "2026-10-24T04:58:01+0000",
-      "views": 1710,
-      "reach": 1454,
-      "saved": 3,
-      "shares": 1,
-      "likes": 24,
-      "comments": 0,
-      "caption": "In 1990, the night before Iraq invaded Kuwait, pizza deliveries to the Pentagon ",
-      "score": 1710
-    },
-    {
       "id": "17999489928028367",
       "file": "149-watered-whiskey",
       "tags": {
@@ -2139,6 +2117,28 @@
       "comments": 0,
       "caption": "A company sold eight CDs for one penny 💿\n\nColumbia House went from $1.4 billion",
       "score": 174
+    },
+    {
+      "id": "18224183008357334",
+      "file": "04-gaps",
+      "tags": {},
+      "dur": 24.5,
+      "avg_watch_s": 8.254,
+      "retention": 0.337,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 2,
+      "permalink": "https://www.instagram.com/reel/Df2AWYBEgdd/",
+      "hour": 8,
+      "posted": "2026-11-17T13:10:18+0000",
+      "views": 173,
+      "reach": 152,
+      "saved": 0,
+      "shares": 0,
+      "likes": 2,
+      "comments": 0,
+      "caption": "14 days. 14. 15. 17. 21. 28. Then nothing.\n\nClients don't leave in a day. They l",
+      "score": 173
     }
   ]
 }
