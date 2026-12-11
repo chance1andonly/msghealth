@@ -9,8 +9,15 @@
         "median_retention": 0.321
       },
       {
+        "value": "countdown",
+        "reels": 1,
+        "median_views": 143,
+        "median_share_rate": 0,
+        "median_retention": 0.28
+      },
+      {
         "value": "absurd-action",
-        "reels": 12,
+        "reels": 13,
         "median_views": 135,
         "median_share_rate": 0,
         "median_retention": 0.319
@@ -24,10 +31,10 @@
       },
       {
         "value": "secret-reveal",
-        "reels": 3,
+        "reels": 4,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.328
+        "median_retention": 0.196
       },
       {
         "value": "impossible-number",
@@ -60,11 +67,32 @@
         "median_retention": 0.294
       },
       {
+        "value": "missed-signal",
+        "reels": 7,
+        "median_views": 127,
+        "median_share_rate": 0,
+        "median_retention": 0.285
+      },
+      {
+        "value": "win-back",
+        "reels": 3,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.196
+      },
+      {
         "value": "silent-churn",
         "reels": 8,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.274
+      },
+      {
+        "value": "followers-vs-regulars",
+        "reels": 1,
+        "median_views": 118,
+        "median_share_rate": 0,
+        "median_retention": 0.285
       },
       {
         "value": "loyalty-thank-you",
@@ -95,20 +123,6 @@
         "median_retention": 0.288
       },
       {
-        "value": "missed-signal",
-        "reels": 6,
-        "median_views": 108,
-        "median_share_rate": 0,
-        "median_retention": 0.285
-      },
-      {
-        "value": "win-back",
-        "reels": 2,
-        "median_views": 99,
-        "median_share_rate": 0,
-        "median_retention": 0.196
-      },
-      {
         "value": "habit-reminder",
         "reels": 1,
         "median_views": 17,
@@ -133,7 +147,7 @@
     "voice": [
       {
         "value": "female",
-        "reels": 10,
+        "reels": 11,
         "median_views": 137,
         "median_share_rate": 0,
         "median_retention": 0.319
@@ -147,20 +161,13 @@
       },
       {
         "value": "male",
-        "reels": 25,
+        "reels": 27,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.285
       }
     ],
     "format": [
-      {
-        "value": "pov",
-        "reels": 1,
-        "median_views": 153,
-        "median_share_rate": 0,
-        "median_retention": 0.4
-      },
       {
         "value": "countdown",
         "reels": 1,
@@ -170,10 +177,17 @@
       },
       {
         "value": "story",
-        "reels": 27,
+        "reels": 28,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.319
+        "median_retention": 0.31
+      },
+      {
+        "value": "pov",
+        "reels": 2,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.171
       },
       {
         "value": "split-argument",
@@ -184,7 +198,7 @@
       },
       {
         "value": "ultra-short",
-        "reels": 5,
+        "reels": 6,
         "median_views": 114,
         "median_share_rate": 0,
         "median_retention": 0.258
@@ -207,14 +221,14 @@
       },
       {
         "value": "30-45",
-        "reels": 69,
+        "reels": 71,
         "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.31
+        "median_retention": 0.309
       },
       {
         "value": "under30",
-        "reels": 44,
+        "reels": 45,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.288
@@ -223,10 +237,10 @@
     "experiment": [
       {
         "value": "E-loop-01",
-        "reels": 1,
+        "reels": 3,
         "median_views": 135,
         "median_share_rate": 0,
-        "median_retention": 0.336
+        "median_retention": 0.28
       },
       {
         "value": "E-voice-01",
@@ -244,10 +258,10 @@
       },
       {
         "value": "none",
-        "reels": 29,
-        "median_views": 124,
+        "reels": 30,
+        "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.315
+        "median_retention": 0.31
       },
       {
         "value": "E-len-01",
@@ -262,11 +276,6 @@
     "by_shares": [
       {
         "file": "",
-        "share_rate": 0.0696,
-        "views": 158
-      },
-      {
-        "file": "",
         "share_rate": 0.0017,
         "views": 1292
       },
@@ -274,6 +283,21 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "153-booth-four",
+        "share_rate": 0,
+        "views": 143
+      },
+      {
+        "file": "156-followers-vs-regulars",
+        "share_rate": 0,
+        "views": 118
+      },
+      {
+        "file": "155-ghost-stylist",
+        "share_rate": 0,
+        "views": 124
       },
       {
         "file": "154-shrimp-basket",
@@ -299,16 +323,6 @@
         "file": "148-thank-you-atm",
         "share_rate": 0,
         "views": 117
-      },
-      {
-        "file": "147-whopper-detour",
-        "share_rate": 0,
-        "views": 138
-      },
-      {
-        "file": "146-giraffe-bread",
-        "share_rate": 0,
-        "views": 292
       }
     ],
     "by_retention": [
@@ -381,11 +395,6 @@
       },
       {
         "file": "",
-        "save_rate": 0.0261,
-        "views": 158
-      },
-      {
-        "file": "",
         "save_rate": 0.0238,
         "views": 63
       },
@@ -398,17 +407,22 @@
         "file": "",
         "save_rate": 0.0153,
         "views": 159
+      },
+      {
+        "file": "",
+        "save_rate": 0.0137,
+        "views": 98
       }
     ]
   },
   "account_28d": {
-    "reach": 16449,
+    "reach": 16541,
     "profile_views": 35
   },
-  "updated": "2026-12-11T14:13:58.792Z",
+  "updated": "2026-12-11T16:15:28.105Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 180,
+  "reels_analyzed": 182,
   "by_hour": [
     {
       "hour": 23,
@@ -422,8 +436,8 @@
     },
     {
       "hour": 10,
-      "reels": 13,
-      "median_score": 134
+      "reels": 14,
+      "median_score": 132
     },
     {
       "hour": 8,
@@ -462,7 +476,7 @@
     },
     {
       "hour": 11,
-      "reels": 11,
+      "reels": 12,
       "median_score": 117
     },
     {
@@ -477,7 +491,7 @@
     },
     {
       "hour": 9,
-      "reels": 5,
+      "reels": 6,
       "median_score": 114
     },
     {
@@ -486,14 +500,14 @@
       "median_score": 111
     },
     {
-      "hour": 16,
-      "reels": 7,
-      "median_score": 43
-    },
-    {
       "hour": 6,
       "reels": 2,
       "median_score": 32
+    },
+    {
+      "hour": 16,
+      "reels": 6,
+      "median_score": 27
     }
   ],
   "per_day_scores": {
@@ -522,12 +536,39 @@
       "median_score": 119
     },
     "10": {
-      "reels": 39,
+      "reels": 42,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "153-booth-four",
+      "posted": "2026-12-09T16:13:13+0000",
+      "dur": 41.6,
+      "views": 143,
+      "retention": 0.28,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "156-followers-vs-regulars",
+      "posted": "2026-12-09T15:13:26+0000",
+      "dur": 28.7,
+      "views": 118,
+      "retention": 0.285,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "155-ghost-stylist",
+      "posted": "2026-12-09T14:20:56+0000",
+      "dur": 36.1,
+      "views": 124,
+      "retention": 0.171,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "154-shrimp-basket",
       "posted": "2026-12-09T12:15:26+0000",
