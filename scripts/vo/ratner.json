@@ -1,0 +1,90 @@
+{
+ "voice": "af_heart",
+ "speed": 1.15,
+ "gain": 1.45,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A jeweler stood up and called his own products crap.",
+   "caps": [
+    "A *jeweler* stood up",
+    "and called his",
+    "*own products*",
+    "*crap.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "In April 1991, Gerald Ratner, boss of a jewelry chain, told jokes to businessmen.",
+   "caps": [
+    "In *April 1991,*",
+    "Gerald *Ratner,*",
+    "boss of a *jewelry chain,*",
+    "told jokes to",
+    "*businessmen.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "His sherry set cost four pounds ninety-five, he said, because it was total crap.",
+   "caps": [
+    "His *sherry set*",
+    "cost *\u00a34.95,*",
+    "he said,",
+    "because it was",
+    "*total crap.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Then he said his earrings cost less than a prawn sandwich, and the sandwich would probably last longer.",
+   "caps": [
+    "Then: *earrings*",
+    "cheaper than a",
+    "*prawn sandwich,*",
+    "and the sandwich",
+    "would *last longer.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "The group lost about five hundred million pounds in value, and customers stayed away.",
+   "caps": [
+    "The group lost",
+    "about *\u00a3500 million,*",
+    "and *customers*",
+    "*stayed away.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Your clients won't stand up and say it. They just stop coming.",
+   "caps": [
+    "Your clients won't",
+    "*stand up* and say it.",
+    "They just",
+    "*stop coming.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health flags who's gone quiet, so you can text them before they just stay gone.",
+   "caps": [
+    "*MsgHealth* flags",
+    "who's *gone quiet,*",
+    "so you can *text*",
+    "before they",
+    "*stay gone.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

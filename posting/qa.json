@@ -1042,5 +1042,23 @@
     "sha1": "d5fd81ab03640bd72e76256c0f6b3e0c36b28695",
     "checked_at": "2026-12-11T18:15:25.061Z",
     "note": "validated 2026-12-11 13:25 ET: pronunciation OK (ASR matches script), frames OK (7 shots checked, nothing in caption zone), analytics: absurd-action story hook with a number, 32s, new family loyalty-math/new topic vs last two (birthday club, jacket), same shape as 149 whiskey (top recent, 1319 views); moral: customers hold promises seriously and keep count; pivot: text who's gone quiet; grip: 7,000,000 points / $700,000 check"
+  },
+  "175-ratner-crap.mp4": {
+    "approved": true,
+    "sha1": "1c8155b53e904d93aa0637ef029a0cf973a1044c",
+    "checked_at": "2026-12-11T19:43:47.396Z",
+    "note": "QA clean (asr ok, no flags), flicker none, contact sheets ok, hook 10 words under 4.5 s. moral: customers don't announce leaving, they just stop coming; pivot: Message Health flags who's gone quiet so you text first; grip: Ratner 1991 Royal Albert Hall, 4.95 pound sherry set, 500 million pounds gone (Wikipedia, TIFO, Hustle agree); hook_type: absurd-action; family silent-churn (sibling of 149 breakout: company attacks own product); 1 swear 'crap' x2 quoted; experiment: E-loop-01. exploit slot, female voice"
+  },
+  "176-casino-teachers.mp4": {
+    "approved": true,
+    "sha1": "3a27806dffc8845c926f613cda201f8c2a6d6487",
+    "checked_at": "2026-12-11T19:43:47.471Z",
+    "note": "QA clean, flicker none, sheets ok, hook 9 words. moral: your best customers are the quiet regulars, and a nudge when they go quiet wins them back; pivot: Message Health flags who's gone quiet; grip: Harrah's 26% of gamblers = 82% of revenue, former teachers and machinists (HBR 2003 Loveman, CRM Magazine 2004), 0 chips beat room+steaks+$30 (HBR); hook_type: secret-reveal; family best-customers (new, explore); experiment: E-loop-01; no swears"
+  },
+  "177-nine-months.mp4": {
+    "approved": true,
+    "sha1": "d2956f2a9d37371a09e7037dae9cfa67aecddbcc",
+    "checked_at": "2026-12-11T19:43:47.546Z",
+    "note": "QA clean, flicker none, sheets ok, hook 10 words. moral: customers drift silently, a we-miss-you message can bring them back; pivot: Message Health flags drift from each client's own rhythm long before month nine; grip: Princess Auto nine months no purchase, nearly 12,000 people, over a quarter returned, 27M+ sales, all attributed by Canada Post case study (vendor-reported, labelled on screen, one source); hook_type: countdown; family win-back; format countdown (wild slot, new); experiment: E-loop-01; no swears"
   }
 }

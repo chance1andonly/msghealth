@@ -1,0 +1,90 @@
+{
+ "voice": "am_michael",
+ "speed": 1.15,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A casino's best customers were former teachers and machinists.",
+   "caps": [
+    "A casino's *best*",
+    "customers were",
+    "*former teachers*",
+    "and *machinists.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Twenty-six percent of Harrah's gamblers brought in eighty-two percent of revenue.",
+   "caps": [
+    "*26%* of Harrah's",
+    "gamblers brought in",
+    "*82%* of",
+    "*revenue.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "The money came from middle-aged slot players who stopped in after work.",
+   "caps": [
+    "The money came from",
+    "*middle-aged*",
+    "*slot players*",
+    "who stopped in",
+    "*after work.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "So when one of them went quiet, a letter or a phone call invited him back.",
+   "caps": [
+    "So when one",
+    "*went quiet,*",
+    "a *letter* or a",
+    "*phone call*",
+    "invited him back."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "And sometimes sixty dollars in chips beat a free room, two steak dinners, and thirty dollars in chips.",
+   "caps": [
+    "And sometimes",
+    "*$60 in chips*",
+    "beat a *free room,*",
+    "two steak dinners,",
+    "and *$30* in chips."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Your best clients are probably teachers and machinists too. They won't announce it when they go quiet.",
+   "caps": [
+    "Your best clients",
+    "are *teachers* and",
+    "*machinists* too.",
+    "They won't",
+    "*announce it.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health flags who's gone quiet, so you know which teacher or machinist to text.",
+   "caps": [
+    "*MsgHealth* flags",
+    "who's *gone quiet,*",
+    "so you know which",
+    "teacher or *machinist*",
+    "to *text.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

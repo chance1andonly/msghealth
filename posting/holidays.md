@@ -12,7 +12,7 @@ Tie the story back to retention where it fits (regulars, gone-quiet clients, hol
 | Sat 2026-11-28 | Small Business Saturday | DONE: 70-small-business-funeral |
 | Mon 2026-11-30 | Cyber Monday | DONE: 71-cyber-monday-pixels |
 | Fri 2026-12-04 to Sat 12-12 | Hanukkah | DONE: 73-hanukkah-gelt (no cussing) |
-| Dec 14-24 | Holiday cut rush | DONE 2026-12-06 (checked again 2026-12-07, Christmas reels still to build 12-16 to 12-18): 135-kmart-layaway (not_before 12-14, expires 12-25). booking-rush stories. 1 built: 118-rudolph-giveaway (queued 12-04, may post before the window; expires 12-25). Consider a second one that posts inside the window. 125/126 (Christmas card strangers, queued 12-05) are season stories but may post before the window |
+| Dec 14-24 | Holiday cut rush | DONE 2026-12-06 (checked again 2026-12-07 and 2026-12-11, Christmas reels still to build 12-16 to 12-18): 135-kmart-layaway (not_before 12-14, expires 12-25). booking-rush stories. 1 built: 118-rudolph-giveaway (queued 12-04, may post before the window; expires 12-25). Consider a second one that posts inside the window. 125/126 (Christmas card strangers, queued 12-05) are season stories but may post before the window |
 | Fri 2026-12-25 | Christmas (post Dec 23-25) | 2 reels: Dec 24 and Dec 25. 1 built 2026-12-07: 140-sears-santa (not_before 12-23, expires 12-26). Build a second one 12-16 to 12-18 |
 | Thu 2026-12-31 / Fri 2027-01-01 | New Year's Eve / Day | new year, new cut; fresh-start story |
 | Mon 2027-01-18 | MLK Day | respectful, no cussing |

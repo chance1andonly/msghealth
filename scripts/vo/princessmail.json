@@ -1,0 +1,86 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Nine months. That's when a tool store decides you're leaving.",
+   "caps": [
+    "*Nine months.*",
+    "That's when a",
+    "*tool store*",
+    "decides you're *leaving.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Princess Auto, a Canadian retailer, flagged every customer who hadn't bought anything in nine months.",
+   "caps": [
+    "*Princess Auto*",
+    "flagged every customer",
+    "with *no purchase*",
+    "in *nine months.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Then it mailed up to three letters, two weeks apart. The last one said, we miss you.",
+   "caps": [
+    "Then *up to three*",
+    "*mailers,* two weeks",
+    "apart. The last one",
+    "said *we miss you.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Nearly twelve thousand people got them in the first quarter, and over a quarter came back to buy.",
+   "caps": [
+    "Nearly *12,000*",
+    "people, first quarter.",
+    "Over a *quarter*",
+    "came *back to buy.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Canada Post says the campaign is tied to over twenty-seven million dollars in sales.",
+   "caps": [
+    "Canada Post says",
+    "it's tied to over",
+    "*$27 million*",
+    "in *sales.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "They drifted without a word, until somebody said, we miss you.",
+   "caps": [
+    "They *drifted*",
+    "without a word,",
+    "until somebody",
+    "said *we miss you.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health flags who's drifting from their own visit rhythm, long before month nine.",
+   "caps": [
+    "*MsgHealth* flags",
+    "who's *drifting,*",
+    "from their own rhythm,",
+    "long before",
+    "*month nine.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

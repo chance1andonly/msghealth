@@ -268,3 +268,16 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 STOP: impossible-number hooks and the missed-signal family (3+ reels, median views under the account median).
 START: nature-doc format (171) and the visit-rhythm family (170).
 SCALE: no tag clears 1.5x; follow the one breakout instead (a company does something absurd to its own product), starting with 169.
+
+## Daily review 2026-12-11, evening batch (stats 17:26 UTC, 182 reels, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel is 0%.
+- Top 3 retention: 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 106-mona-lisa-theft 0.812 (21 views, thin).
+- Bottom 3 (50+ views): 76-big-mac-regular 0.119 (112), 54-toy-monster-chase 0.129 (132), 48-toy-funeral-client 0.144 (127).
+- Breakout still 149-watered-whiskey 1,319 views; next best 146-giraffe-bread 292. Sequel family (company attacks its own product) already has 169 and 172; 175 Ratner is the next sibling.
+- Tags (reels, median views / retention). hook_type: absurd-action 13 / 135 / 0.319 (best), impossible-number 19 / 114 / 0.285 (loser), secret-reveal 4 / 114 / 0.196 (below median views with 4 reels: stop). family: silent-churn 9 / 126 / 0.279, win-back 3 / 124 / 0.196, missed-signal 7 / 127 / 0.285. voice: female 11 / 137 / 0.319, male 28 / 118 / 0.285. format: story 29 / 134 / 0.319, ultra-short 6 / 114 / 0.258, pov 2 / 124 / 0.171. Nothing clears 1.5x with 3+ reels.
+- Account 28d: reach 16,546, profile views 35. Follows data missing, so posting days cannot be tied to follows.
+- Live: E-loop-01 (loop-built vs plain story). Reels 152+ still have no 48 h rows, so no verdict. 175, 176, 177 join it.
+- Built: 175 Ratner 1991 (exploit, female, silent-churn, 2 quoted 'crap'), 176 Harrah's best customers (explore: new family best-customers, male; tagged absurd-action, not secret-reveal, because of the stop rule), 177 Princess Auto nine months (wild: new countdown format, male; Canada Post vendor figures labelled on screen).
+STOP: impossible-number hooks and secret-reveal hooks (3+ reels, median views under the account median).
+START: best-customers family (176) and the countdown format with a real sourced number (177).
+SCALE: nothing clears 1.5x; keep following 149 (a company attacks its own product) with 175.
