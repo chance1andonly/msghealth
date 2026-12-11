@@ -1058,7 +1058,7 @@
   "177-nine-months.mp4": {
     "approved": true,
     "sha1": "d2956f2a9d37371a09e7037dae9cfa67aecddbcc",
-    "checked_at": "2026-12-11T19:43:47.546Z",
-    "note": "QA clean, flicker none, sheets ok, hook 10 words. moral: customers drift silently, a we-miss-you message can bring them back; pivot: Message Health flags drift from each client's own rhythm long before month nine; grip: Princess Auto nine months no purchase, nearly 12,000 people, over a quarter returned, 27M+ sales, all attributed by Canada Post case study (vendor-reported, labelled on screen, one source); hook_type: countdown; family win-back; format countdown (wild slot, new); experiment: E-loop-01; no swears"
+    "checked_at": "2026-12-11T22:24:49.246Z",
+    "note": "validated 2026-12-11 17:50 ET after 17:10 stats refresh: pronunciation OK (script read; Princess Auto/Canada Post plain, ASR unavailable), frames OK (9 shots checked; only the small PEOPLE MAILED sublabel under 12,000 is partly under the caption pill, number and tag readable), analytics: 33s black/white true-story, number hook, same shape as gorillas 783 and Schlitz 740, topic new vs last posts; caption hook+emoji+question+KEEP+hashtags"
   }
 }
