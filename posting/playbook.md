@@ -83,6 +83,11 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-11 (12:08 ET posting run, stats 17:26 UTC)
+- Queue held only date-locked 135 and 140 with a slot due, so built 173 birthday-club draft reminder (male, absurd-action). Story bank add (never repeat): Farrell's birthday club / Selective Service 1983.
+- Facts, 173: Snopes "Draft Noticed" (167,000 names from a list broker, 1983; brothers' invented Johnny Klomberg; Farrell's outraged) and Wikipedia "Farrell's Ice Cream Parlour" (government said it would stop using the list). UPI page did not load. $5,687 price left out.
+- Supply: EMPTY after 173.
+
 ### 2026-12-11 (11:08 ET posting run, stats 16:15 UTC)
 - Queue held only date-locked 135 and 140 with the 11:00 slot due, so built 172 don't-buy-this-jacket (female, absurd-action, sibling of 149). Story bank add (never repeat): Patagonia 2011.
 - Facts, 172: patagonia.com story 18615 (ad in the New York Times, Black Friday 2011-11-25, repair pledge), David Gelles excerpt (full page, gray R2 fleece), IMD case IMD-7-1735 (sales up about 30% in the nine months after; timing only, no cause claimed).

@@ -1030,5 +1030,11 @@
     "sha1": "871539209ae2f906c87215979aa4b8fb38dd72d0",
     "checked_at": "2026-12-11T16:17:24.640Z",
     "note": "validated 2026-12-11 11:18 ET: pronunciation OK (whisper small matched every line), frames OK (contact sheet one per line, nothing cropped, no flicker), analytics: absurd company-vs-own-product hook like 149 (1319 views, 10x median) and 169 sibling, female voice (137 vs 118 median), story format; different topic from the last two posts"
+  },
+  "173-birthday-draft.mp4": {
+    "approved": true,
+    "sha1": "4efb11604e43d29604e4f247fd505a1cb718a37e",
+    "checked_at": "2026-12-11T17:27:47.359Z",
+    "note": "validated 2026-12-11 12:28 ET: pronunciation OK (ASR; Klomberg heard close), frames OK, analytics: absurd-action number-free hook like top recent 149 watered-whiskey (1,319), loyalty perk topic, male voice, 42s in the 30-45 band"
   }
 }

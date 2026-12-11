@@ -1,0 +1,105 @@
+{
+ "voice": "am_michael",
+ "speed": 1.18,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A free ice cream sundae got a fake kid a draft reminder.",
+   "caps": [
+    "A free *ice cream*",
+    "sundae got",
+    "a *fake kid*",
+    "a *draft reminder.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "At Farrell's ice cream parlors, you filled out a card and got a free one on your birthday.",
+   "caps": [
+    "At *Farrell's* ice",
+    "cream parlors,",
+    "you filled out",
+    "a *card* and got",
+    "a *free one*",
+    "on your birthday."
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "Two brothers wanted extra, so they made up a boy named Johnny Klomburg.",
+   "caps": [
+    "Two brothers",
+    "*wanted extra,*",
+    "so they *made up*",
+    "a boy named",
+    "*Johnny Klomberg.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Years later, a letter came for Johnny. Time to register for the draft.",
+   "caps": [
+    "*Years later,*",
+    "a letter came",
+    "for *Johnny.*",
+    "Time to",
+    "register",
+    "for *the draft.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "The government had paid a list broker for a hundred and sixty-seven thousand names from that birthday club.",
+   "caps": [
+    "The government had",
+    "paid a *list broker*",
+    "for *167,000 names*",
+    "from that",
+    "*birthday club.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Farrell's was furious, and the government agreed to stop using the list.",
+   "caps": [
+    "Farrell's was",
+    "*furious,*",
+    "and the government",
+    "agreed to *stop*",
+    "using the list."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "A client's birthday is yours to use. Text him, happy birthday, your chair's open Friday.",
+   "caps": [
+    "A client's birthday",
+    "is *yours to use.*",
+    "Text him,",
+    "*\"Happy birthday,*",
+    "your chair's",
+    "*open Friday.\"*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health shows you who's due and who's gone quiet, so you know who to text.",
+   "caps": [
+    "*MsgHealth* shows you",
+    "who's due and",
+    "who's *gone quiet,*",
+    "so you know",
+    "who to *text.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
