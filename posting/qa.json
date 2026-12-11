@@ -1004,7 +1004,7 @@
   "168-endless-receipt.mp4": {
     "approved": true,
     "sha1": "b19c79a831cbfcd0661e615d3eb6dc88145763f5",
-    "checked_at": "2026-12-10T19:32:40.907Z",
-    "note": "qa.py clean (Message Health, words and numbers heard right); flicker none, contact sheets read, nothing cropped; labelled made-up example, math checked. moral: one regular is worth thousands and leaves silently; pivot: your register will not say who stopped; grip: 35 dollars every three weeks to about 9000; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-11T00:15:46.370Z",
+    "note": "validated 2026-12-10 19:17 ET: pronunciation OK (ASR of final mix matches script), frames OK (labelled made-up example), analytics (stats 00:13 UTC): 32s absurd-action hook like top recent 149-whiskey (1319 views, 33s); female voice and receipt format differ from last two posts; expected at or above the ~120-view recent norm, not proven to match 149"
   }
 }
