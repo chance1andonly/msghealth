@@ -1046,8 +1046,8 @@
   "175-ratner-crap.mp4": {
     "approved": true,
     "sha1": "1c8155b53e904d93aa0637ef029a0cf973a1044c",
-    "checked_at": "2026-12-11T19:43:47.396Z",
-    "note": "QA clean (asr ok, no flags), flicker none, contact sheets ok, hook 10 words under 4.5 s. moral: customers don't announce leaving, they just stop coming; pivot: Message Health flags who's gone quiet so you text first; grip: Ratner 1991 Royal Albert Hall, 4.95 pound sherry set, 500 million pounds gone (Wikipedia, TIFO, Hustle agree); hook_type: absurd-action; family silent-churn (sibling of 149 breakout: company attacks own product); 1 swear 'crap' x2 quoted; experiment: E-loop-01. exploit slot, female voice"
+    "checked_at": "2026-12-11T22:16:29.880Z",
+    "note": "validated 2026-12-11 17:30 ET: pronunciation OK (script read, Ratner/prawn/sherry plain, years paired; ASR unavailable), frames OK (8 shots checked, subjects in frame, captions low), analytics: 34s black/white true-story with a number hook and a named person, same shape as gorillas 783 and Schlitz 740, topic new vs last posts (Pepsi jet, casino, birthday draft); caption hook+emoji+question+KEEP+hashtags"
   },
   "176-casino-teachers.mp4": {
     "approved": true,
