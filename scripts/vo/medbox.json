@@ -1,0 +1,113 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A stranger left a box of medicine and walked out.",
+   "caps": [
+    "A stranger left",
+    "a *box of medicine*",
+    "and *walked out.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "No money changed hands. In Japan, this started in the sixteen hundreds.",
+   "caps": [
+    "*No money*",
+    "changed hands.",
+    "In Japan, this started",
+    "in the *1600s.*"
+   ],
+   "gap": 0.25,
+   "gain": 1.45
+  },
+  {
+   "say": "Months later he came back, and charged only for what you'd used.",
+   "caps": [
+    "Months later",
+    "he came back,",
+    "and charged only for",
+    "what you'd *used.*"
+   ],
+   "gap": 0.25,
+   "gain": 1.45
+  },
+  {
+   "say": "Then he refilled the box, and left again.",
+   "caps": [
+    "Then he *refilled*",
+    "the box,",
+    "and *left again.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "So how do you not go broke doing that?",
+   "caps": [
+    "So how do you",
+    "*not go broke*",
+    "doing that?"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "The medicine wasn't his real secret. His notebook was.",
+   "caps": [
+    "The medicine wasn't",
+    "his real secret.",
+    "His *notebook* was."
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "Every house was in it. What they used, who was sick, what they owed.",
+   "caps": [
+    "*Every house* was in it.",
+    "What they used,",
+    "who was *sick,*",
+    "what they owed."
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "He knew who was due. Do you know which of your clients is overdue?",
+   "caps": [
+    "He knew who was due.",
+    "Do you know which",
+    "of *your clients*",
+    "is *overdue?*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health tracks each client's own rhythm, and flags who's late, before a stranger gets in the door.",
+   "caps": [
+    "*Message Health* tracks",
+    "each client's *rhythm,*",
+    "and flags *who's late,*",
+    "before a stranger",
+    "gets in the door."
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.45
+  }
+ ]
+}

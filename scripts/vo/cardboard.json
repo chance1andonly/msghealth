@@ -1,0 +1,94 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A pizza chain bought TV ads trashing its own pizza.",
+   "caps": [
+    "A pizza chain",
+    "bought *TV ads*",
+    "trashing",
+    "its *own pizza.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "In 2009, people kept telling Domino's the same thing.",
+   "caps": [
+    "In *2009,*",
+    "people kept telling",
+    "Domino's the",
+    "*same thing.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Your crust tastes like cardboard.",
+   "caps": [
+    "*\"Your crust tastes",
+    "like cardboard.\"*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Most companies would bury that shit. They put it on television.",
+   "caps": [
+    "Most companies would",
+    "*bury that shit.*",
+    "They put it",
+    "on *television.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "The CEO got on camera, and they rebuilt the recipe.",
+   "caps": [
+    "The *CEO* got",
+    "on camera,",
+    "and they *rebuilt*",
+    "the recipe."
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "In early 2010, sales at their U.S. stores jumped about fourteen percent.",
+   "caps": [
+    "In early *2010,*",
+    "sales at their",
+    "U.S. stores jumped",
+    "about *14 percent.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Your client won't say your cut tastes like cardboard. He just goes somewhere else.",
+   "caps": [
+    "Your client won't say",
+    "your cut is *cardboard.*",
+    "He just goes",
+    "*somewhere else.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health flags who's gone quiet, so you can ask him before he trashes you.",
+   "caps": [
+    "*Message Health* flags",
+    "who's *gone quiet,*",
+    "so you can ask him",
+    "before he *trashes you.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

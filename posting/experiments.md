@@ -255,3 +255,16 @@ SCALE: nothing yet.
 STOP: impossible-number hooks, the missed-signal and loyal-regular families, and ultra-short (3+ reels each, median views under the account median).
 START: receipt format (168) and the comeback-demand family (167).
 SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
+
+## Daily review 2026-12-11, night batch (stats 07:22 UTC, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel is 0%.
+- Top 3 retention (50+ views): 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 59-heater-sign 0.522 (170).
+- Bottom 3 by retention (50+ views, past 48 h): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144.
+- Breakout: 149-watered-whiskey 1,319 views (about 10x the 123 median), retention 0.439, shares 0, saves 0.09%. Sequel rule fires on views; 169 is its sibling (a company attacks its own product).
+- Tags (reels, median views / retention). hook_type: direct-warning 149/0.321 (1), absurd-action 137/0.319 (11), accusation 125/0.283 (2), secret-reveal 114/0.328 (3), impossible-number 112/0.282 (18, loser). family: answer-the-message 292/0.319 (1), reach-out-first 134/0.294 (4), silent-churn 124/0.274 (8), loyal-regular 114/0.282 (4, under median, but holds the breakout), missed-signal 108/0.285 (5, under median). voice: female 137/0.319 (10), male 117/0.283 (24). format: story 125/0.31 (26), ultra-short 114/0.258 (5, under median). Nothing clears 1.5x with 3+ reels.
+- Account 28d: reach 16,384, profile views 36. Follows data missing, so posting days cannot be tied to follows.
+- Live: E-loop-01. Reels 152 and up have no 48 h rows in stats.json yet, so no verdict. 170 joins it.
+- Built: 169 Domino's "cardboard" ads (exploit/sibling of 149, male), 170 Japan's medicine-box salesmen (explore: new family visit-rhythm, female, loop), 171 nature-documentary parody about a regular (wild: new nature-doc format, labelled made-up).
+STOP: impossible-number hooks and the missed-signal family (3+ reels, median views under the account median).
+START: nature-doc format (171) and the visit-rhythm family (170).
+SCALE: no tag clears 1.5x; follow the one breakout instead (a company does something absurd to its own product), starting with 169.

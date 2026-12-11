@@ -1,0 +1,104 @@
+{
+ "voice": "bm_george",
+ "speed": 1.08,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Quiet. This regular is about to go extinct.",
+   "caps": [
+    "*Quiet.*",
+    "This regular is about",
+    "to go *extinct.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.3
+  },
+  {
+   "say": "Observe the Tuesday Man. Same stool, same coffee, six years.",
+   "caps": [
+    "Observe the",
+    "*Tuesday Man.*",
+    "Same stool, same coffee,",
+    "*six years.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.3
+  },
+  {
+   "say": "Today, someone else is on his stool. He does not complain.",
+   "caps": [
+    "Today, someone else",
+    "is on *his stool.*",
+    "He does *not*",
+    "complain."
+   ],
+   "gap": 0.35,
+   "gain": 1.3
+  },
+  {
+   "say": "This is the most dangerous moment. He says it's fine.",
+   "caps": [
+    "This is the most",
+    "*dangerous* moment.",
+    "He says",
+    "*\"It's fine.\"*"
+   ],
+   "gap": 0.45,
+   "gain": 1.3
+  },
+  {
+   "say": "Week two. A rival bakery displays its plumage: a free muffin.",
+   "caps": [
+    "*Week two.*",
+    "A rival bakery displays",
+    "its plumage:",
+    "a *free muffin.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.3
+  },
+  {
+   "say": "Week three. He is gone. Nobody behind the counter looks up.",
+   "caps": [
+    "*Week three.*",
+    "He is *gone.*",
+    "Nobody behind the",
+    "counter looks up."
+   ],
+   "gap": 0.45,
+   "gain": 1.3
+  },
+  {
+   "say": "Your chair has a Tuesday Man too. Probably several.",
+   "caps": [
+    "*Your chair* has",
+    "a Tuesday Man too.",
+    "Probably *several.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.3
+  },
+  {
+   "say": "Message Health finds who's gone quiet and texts him, before your regular goes extinct.",
+   "caps": [
+    "*Message Health* finds",
+    "who's *gone quiet*",
+    "and texts him,",
+    "before your regular",
+    "goes *extinct.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get",
+    "a full",
+    "*retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.3
+  }
+ ]
+}

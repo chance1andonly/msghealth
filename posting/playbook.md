@@ -528,3 +528,10 @@ SCALE: nothing yet (no tag clears 1.5x).
 STOP: impossible-number hooks, the missed-signal and loyal-regular families, and ultra-short (3+ reels each, median views under the account median).
 START: receipt format (168) and the comeback-demand family (167).
 SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
+
+## Daily review 2026-12-11, night batch
+- Found: 179 reels analyzed. 149 (Maker's Mark water cut) reached 1,319 views vs a 123 median; shares still 0. Full tag table in experiments.md.
+- Supply: the queue held only the two date-gated reels. The optimizer is at 10 posts a day (goal is 5) and a run builds at most 3. Schedule left as is; owner told.
+- Built 3: 169 cardboard, 170 medicine box, 171 Tuesday Man. Holidays through 12-21: nothing missing (second Christmas reel due 12-16 to 12-18).
+- Facts, 169: TIME, Inc., NBC/AP, AOL (December 2009 campaign, "cardboard" and "worst excuse for pizza" complaints aired in their own ads, CEO on camera, new recipe, US same-store sales +14.3% reported May 2010). Ketchup line left out (NBC summary only). 170: Japan Times 2013, Japan Up Close 2015, Toyama Pharmaceutical Association (use first pay later, visits one to two times a year or more, kakeba-cho ledger, 17th century). The ledger entry on screen is marked as an example.
+- Process: node_modules link target was missing again (mkdir /home/claude/ext/msghealth/node_modules, link global playwright). Models from npm (kokoro-q8-shards, kokoro-js voices, @skillninja whisper parts; checksums matched; third-party repackages). bm_george works at gain 1.3 but "shop" and "spots" came out as "sharp" and "sparts". Render about 1 min per reel.

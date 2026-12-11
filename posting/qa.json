@@ -1006,5 +1006,23 @@
     "sha1": "b19c79a831cbfcd0661e615d3eb6dc88145763f5",
     "checked_at": "2026-12-11T00:15:46.370Z",
     "note": "validated 2026-12-10 19:17 ET: pronunciation OK (ASR of final mix matches script), frames OK (labelled made-up example), analytics (stats 00:13 UTC): 32s absurd-action hook like top recent 149-whiskey (1319 views, 33s); female voice and receipt format differ from last two posts; expected at or above the ~120-view recent norm, not proven to match 149"
+  },
+  "169-cardboard-pizza.mp4": {
+    "approved": true,
+    "sha1": "0b8078b462f6bf74c7c626fe7b737ac0c0083c84",
+    "checked_at": "2026-12-11T07:47:44.424Z",
+    "note": "validated 2026-12-11: (1) qa no flags, ASR of final mix matches script, Message Health heard; (2) flicker none, frames checked; (3) sibling of 149 (1,319 views vs 123 median), same hook shape (company attacks its own product), male, 32s; hook 3s. moral: complaints you never hear cost you the customer, asking wins them back; pivot: your client won't say your cut is cardboard, he goes elsewhere; grip: 2009, own ads, +14% (Inc, TIME, NBC, AOL); hook_type: absurd-action; experiment: none"
+  },
+  "170-medicine-box.mp4": {
+    "approved": true,
+    "sha1": "245fb6416bc99d9c26cd43c9469fb4852c1dee8f",
+    "checked_at": "2026-12-11T07:47:44.552Z",
+    "note": "validated 2026-12-11: (1) qa one allowed reversal flag only, ASR of final mix matches script, Message Health heard; (2) flicker none, frames checked; (3) explore, new family visit-rhythm, female (top voice tag by retention), loop structure, 34s; hook under 4.5s. moral: showing up on each client's rhythm keeps them for generations; pivot: Message Health tracks each client's rhythm and flags who is late; grip: no money paid, since the 1600s (Japan Times, Japan Up Close, Toyama Pharmaceutical Assoc); hook_type: absurd-action; experiment: E-loop-01"
+  },
+  "171-tuesday-man.mp4": {
+    "approved": true,
+    "sha1": "2bb6429d6ce019f473fdeb7d6e346b1c175a464b",
+    "checked_at": "2026-12-11T07:49:25.980Z",
+    "note": "validated 2026-12-11: (1) qa no flags, ASR of final mix matches script, Message Health heard; (2) flicker none, frames checked; (3) wild: new nature-doc format, labelled made-up, 37s; prediction untested format. moral: regulars drift away silently and nobody notices; pivot: Message Health finds who has gone quiet and texts him; grip: week three, gone; hook_type: direct-warning; experiment: none"
   }
 }
