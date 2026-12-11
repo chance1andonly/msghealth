@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael",
+ "speed": 1.18,
+ "start": 0.05,
+ "lines": [
+  {"say": "A student tried to buy a fighter jet with Pepsi points.", "caps": ["A *student* tried", "to buy a", "*fighter jet*", "with *Pepsi points.*"], "gap": 0.3},
+  {"say": "In 1996, a Pepsi ad said seven million points gets you a Harrier jet.", "caps": ["In *1996,* a", "Pepsi ad said", "*7 million points*", "gets you a", "*Harrier jet.*"], "gap": 0.25},
+  {"say": "But you could also buy points, for ten cents each.", "caps": ["But you could", "also *buy points,*", "for *ten cents*", "each."], "gap": 0.3},
+  {"say": "So he found five investors, and mailed Pepsi fifteen labels and a check for seven hundred thousand dollars.", "caps": ["So he found", "*five investors,*", "and mailed Pepsi", "*fifteen labels*", "and a check for", "*$700,000.*"], "gap": 0.35},
+  {"say": "Pepsi called the ad a joke, and a judge agreed in 1999.", "caps": ["Pepsi called", "the ad *a joke,*", "and a *judge*", "agreed in *1999.*"], "gap": 0.35},
+  {"say": "Look, your regulars take your offers seriously too, and they keep count.", "caps": ["Look, your", "*regulars* take", "your offers", "*seriously* too,", "and they", "*keep count.*"], "gap": 0.3},
+  {"say": "Message Health shows you who's due and who's gone quiet, so you know who to text.", "caps": ["*MsgHealth* shows you", "who's due and", "who's *gone quiet,*", "so you know", "who to *text.*"], "gap": 0.3},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
+ ]
+}

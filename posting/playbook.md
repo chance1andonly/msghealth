@@ -83,6 +83,12 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-11 (13:08 ET posting run, stats 17:26 UTC)
+- Queue held only date-locked 135 and 140 with the 13:00 slot due, so built 174 Pepsi Harrier jet (male, absurd-action, loyalty-math). Story bank add (never repeat): Pepsi Points Harrier jet 1996 / Leonard v. PepsiCo.
+- Facts, 174: Wikipedia Leonard v. Pepsico, Snopes pepsijet, CBS News (1996 Pepsi Stuff, 7,000,000 points, points sold at 10 cents, five investors, 15 labels plus check for $700,008.50, Pepsi called it a joke, SDNY ruled for Pepsi Aug 1999). Lend vs give for the investors conflicts, so only 'found five investors'. Jet value ($33.8M vs $37.4M) left out.
+- Supply: EMPTY after 174.
+- Process: models re-downloaded from GitHub releases; add_repo tool not present, repo was already cloned.
+
 ### 2026-12-11 (12:08 ET posting run, stats 17:26 UTC)
 - Queue held only date-locked 135 and 140 with a slot due, so built 173 birthday-club draft reminder (male, absurd-action). Story bank add (never repeat): Farrell's birthday club / Selective Service 1983.
 - Facts, 173: Snopes "Draft Noticed" (167,000 names from a list broker, 1983; brothers' invented Johnny Klomberg; Farrell's outraged) and Wikipedia "Farrell's Ice Cream Parlour" (government said it would stop using the list). UPI page did not load. $5,687 price left out.

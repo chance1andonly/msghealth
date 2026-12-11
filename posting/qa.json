@@ -1036,5 +1036,11 @@
     "sha1": "4efb11604e43d29604e4f247fd505a1cb718a37e",
     "checked_at": "2026-12-11T17:27:47.359Z",
     "note": "validated 2026-12-11 12:28 ET: pronunciation OK (ASR; Klomberg heard close), frames OK, analytics: absurd-action number-free hook like top recent 149 watered-whiskey (1,319), loyalty perk topic, male voice, 42s in the 30-45 band"
+  },
+  "174-harrier-points.mp4": {
+    "approved": true,
+    "sha1": "d5fd81ab03640bd72e76256c0f6b3e0c36b28695",
+    "checked_at": "2026-12-11T18:15:25.061Z",
+    "note": "validated 2026-12-11 13:25 ET: pronunciation OK (ASR matches script), frames OK (7 shots checked, nothing in caption zone), analytics: absurd-action story hook with a number, 32s, new family loyalty-math/new topic vs last two (birthday club, jacket), same shape as 149 whiskey (top recent, 1319 views); moral: customers hold promises seriously and keep count; pivot: text who's gone quiet; grip: 7,000,000 points / $700,000 check"
   }
 }
