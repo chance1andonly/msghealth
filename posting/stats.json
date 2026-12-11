@@ -10,7 +10,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 10,
+        "reels": 11,
         "median_views": 137,
         "median_share_rate": 0,
         "median_retention": 0.319
@@ -61,8 +61,8 @@
       },
       {
         "value": "silent-churn",
-        "reels": 7,
-        "median_views": 126,
+        "reels": 8,
+        "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.274
       },
@@ -139,6 +139,13 @@
         "median_retention": 0.319
       },
       {
+        "value": "mixed",
+        "reels": 1,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.315
+      },
+      {
         "value": "male",
         "reels": 24,
         "median_views": 117,
@@ -169,6 +176,13 @@
         "median_retention": 0.31
       },
       {
+        "value": "split-argument",
+        "reels": 1,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.315
+      },
+      {
         "value": "ultra-short",
         "reels": 5,
         "median_views": 114,
@@ -193,8 +207,8 @@
       },
       {
         "value": "30-45",
-        "reels": 67,
-        "median_views": 125,
+        "reels": 68,
+        "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.309
       },
@@ -223,10 +237,10 @@
       },
       {
         "value": "none",
-        "reels": 28,
-        "median_views": 117,
+        "reels": 29,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.31
+        "median_retention": 0.315
       },
       {
         "value": "E-len-01",
@@ -253,6 +267,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "151-bagel-guy",
+        "share_rate": 0,
+        "views": 124
       },
       {
         "file": "150-deleted-text",
@@ -283,11 +302,6 @@
         "file": "145-fine-text",
         "share_rate": 0,
         "views": 99
-      },
-      {
-        "file": "144-four-star-dog",
-        "share_rate": 0,
-        "views": 137
       }
     ],
     "by_retention": [
@@ -381,13 +395,13 @@
     ]
   },
   "account_28d": {
-    "reach": 16316,
+    "reach": 16384,
     "profile_views": 36
   },
-  "updated": "2026-12-11T01:21:15.169Z",
+  "updated": "2026-12-11T07:22:14.434Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 178,
+  "reels_analyzed": 179,
   "by_hour": [
     {
       "hour": 23,
@@ -403,11 +417,6 @@
       "hour": 10,
       "reels": 13,
       "median_score": 134
-    },
-    {
-      "hour": 20,
-      "reels": 17,
-      "median_score": 127
     },
     {
       "hour": 8,
@@ -427,6 +436,11 @@
     {
       "hour": 19,
       "reels": 7,
+      "median_score": 124
+    },
+    {
+      "hour": 20,
+      "reels": 18,
       "median_score": 124
     },
     {
@@ -501,12 +515,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 37,
+      "reels": 38,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "151-bagel-guy",
+      "posted": "2026-12-09T01:20:14+0000",
+      "dur": 31.4,
+      "views": 124,
+      "retention": 0.315,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "150-deleted-text",
       "posted": "2026-12-09T00:13:28+0000",
