@@ -1022,7 +1022,7 @@
   "171-tuesday-man.mp4": {
     "approved": true,
     "sha1": "2bb6429d6ce019f473fdeb7d6e346b1c175a464b",
-    "checked_at": "2026-12-11T07:49:25.980Z",
-    "note": "validated 2026-12-11: (1) qa no flags, ASR of final mix matches script, Message Health heard; (2) flicker none, frames checked; (3) wild: new nature-doc format, labelled made-up, 37s; prediction untested format. moral: regulars drift away silently and nobody notices; pivot: Message Health finds who has gone quiet and texts him; grip: week three, gone; hook_type: direct-warning; experiment: none"
+    "checked_at": "2026-12-11T14:19:50.107Z",
+    "note": "validated 2026-12-11 09:23 ET: pronunciation OK (whisper base.en matches all 9 lines), frames OK (11-frame sheet), analytics (stats 14:13 UTC): direct-warning hook 149 median vs account about 123, new nature-doc format, different topic and voice from last post (170 female, medicine box); concrete one-line hook"
   }
 }
