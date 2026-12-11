@@ -83,6 +83,11 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-11 (11:08 ET posting run, stats 16:15 UTC)
+- Queue held only date-locked 135 and 140 with the 11:00 slot due, so built 172 don't-buy-this-jacket (female, absurd-action, sibling of 149). Story bank add (never repeat): Patagonia 2011.
+- Facts, 172: patagonia.com story 18615 (ad in the New York Times, Black Friday 2011-11-25, repair pledge), David Gelles excerpt (full page, gray R2 fleece), IMD case IMD-7-1735 (sales up about 30% in the nine months after; timing only, no cause claimed).
+- Supply: EMPTY after 172.
+
 ### 2026-12-10 (07:08 ET posting run, stats 07:22 UTC)
 - Queue held only date-locked 135 and 140 with the 07:00 slot due, so built 160 dog-alone (original fiction, female POV, loop-built, E-loop-01) and posted it. Story bank add (never repeat): client's dog arrives for the haircut alone.
 - The 02:17 ET batch run had added no reels by 07:19 ET. Supply: EMPTY after 160 (only 135 from 12-14 and 140 from 12-23).

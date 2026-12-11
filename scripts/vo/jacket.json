@@ -1,0 +1,90 @@
+{
+ "voice": "af_heart",
+ "speed": 1.15,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A jacket company paid to tell you not to buy its jacket.",
+   "caps": [
+    "A jacket company",
+    "paid to tell you",
+    "*not to buy*",
+    "its jacket."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "On Black Friday 2011, Patagonia took a full page in the New York Times.",
+   "caps": [
+    "On *Black Friday* 2011,",
+    "Patagonia took",
+    "a *full page* in",
+    "the New York Times."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "It showed their own fleece, under the words, don't buy this jacket.",
+   "caps": [
+    "It showed their",
+    "*own fleece,*",
+    "under the words,",
+    "*don't buy this jacket.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "They asked people to skip what they didn't need, and offered to help fix what they already owned.",
+   "caps": [
+    "They asked people",
+    "to skip what they",
+    "*didn't need,*",
+    "and offered to",
+    "help *fix* what",
+    "they already owned."
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "And over the next nine months, their sales went up about thirty percent.",
+   "caps": [
+    "And over the next",
+    "*nine months,*",
+    "their sales went",
+    "*up about 30%.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Next time a client books too early, tell him, you've got another week in that. Want next Friday?",
+   "caps": [
+    "Next time a client",
+    "books *too early,*",
+    "tell him,",
+    "*\"You've got*",
+    "*another week* in that.",
+    "Want *next Friday?\"*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Message Health shows you who's due and who's gone quiet, so you know who to text.",
+   "caps": [
+    "*MsgHealth* shows you",
+    "who's due and",
+    "who's *gone quiet,*",
+    "so you know",
+    "who to *text.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

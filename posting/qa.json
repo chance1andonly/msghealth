@@ -1024,5 +1024,11 @@
     "sha1": "2bb6429d6ce019f473fdeb7d6e346b1c175a464b",
     "checked_at": "2026-12-11T14:19:50.107Z",
     "note": "validated 2026-12-11 09:23 ET: pronunciation OK (whisper base.en matches all 9 lines), frames OK (11-frame sheet), analytics (stats 14:13 UTC): direct-warning hook 149 median vs account about 123, new nature-doc format, different topic and voice from last post (170 female, medicine box); concrete one-line hook"
+  },
+  "172-dont-buy-jacket.mp4": {
+    "approved": true,
+    "sha1": "871539209ae2f906c87215979aa4b8fb38dd72d0",
+    "checked_at": "2026-12-11T16:17:24.640Z",
+    "note": "validated 2026-12-11 11:18 ET: pronunciation OK (whisper small matched every line), frames OK (contact sheet one per line, nothing cropped, no flicker), analytics: absurd company-vs-own-product hook like 149 (1319 views, 10x median) and 169 sibling, female voice (137 vs 118 median), story format; different topic from the last two posts"
   }
 }
