@@ -2,13 +2,6 @@
   "by_tag": {
     "hook_type": [
       {
-        "value": "accusation",
-        "reels": 1,
-        "median_views": 156,
-        "median_share_rate": 0,
-        "median_retention": 0.381
-      },
-      {
         "value": "direct-warning",
         "reels": 1,
         "median_views": 149,
@@ -21,6 +14,13 @@
         "median_views": 137,
         "median_share_rate": 0,
         "median_retention": 0.319
+      },
+      {
+        "value": "accusation",
+        "reels": 2,
+        "median_views": 125,
+        "median_share_rate": 0,
+        "median_retention": 0.283
       },
       {
         "value": "secret-reveal",
@@ -46,18 +46,18 @@
         "median_retention": 0.319
       },
       {
-        "value": "reach-out-first",
-        "reels": 3,
-        "median_views": 151,
-        "median_share_rate": 0,
-        "median_retention": 0.367
-      },
-      {
         "value": "remember-details",
         "reels": 1,
         "median_views": 137,
         "median_share_rate": 0,
         "median_retention": 0.397
+      },
+      {
+        "value": "reach-out-first",
+        "reels": 4,
+        "median_views": 134,
+        "median_share_rate": 0,
+        "median_retention": 0.294
       },
       {
         "value": "silent-churn",
@@ -140,10 +140,10 @@
       },
       {
         "value": "male",
-        "reels": 23,
+        "reels": 24,
         "median_views": 117,
         "median_share_rate": 0,
-        "median_retention": 0.285
+        "median_retention": 0.283
       }
     ],
     "format": [
@@ -163,10 +163,10 @@
       },
       {
         "value": "story",
-        "reels": 25,
-        "median_views": 126,
+        "reels": 26,
+        "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.319
+        "median_retention": 0.31
       },
       {
         "value": "ultra-short",
@@ -193,8 +193,8 @@
       },
       {
         "value": "30-45",
-        "reels": 66,
-        "median_views": 124,
+        "reels": 67,
+        "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.309
       },
@@ -223,10 +223,10 @@
       },
       {
         "value": "none",
-        "reels": 27,
+        "reels": 28,
         "median_views": 117,
         "median_share_rate": 0,
-        "median_retention": 0.319
+        "median_retention": 0.31
       },
       {
         "value": "E-len-01",
@@ -253,6 +253,11 @@
         "file": "",
         "share_rate": 0.0007,
         "views": 1710
+      },
+      {
+        "file": "150-deleted-text",
+        "share_rate": 0,
+        "views": 125
       },
       {
         "file": "149-watered-whiskey",
@@ -283,11 +288,6 @@
         "file": "144-four-star-dog",
         "share_rate": 0,
         "views": 137
-      },
-      {
-        "file": "143-book-chain",
-        "share_rate": 0,
-        "views": 114
       }
     ],
     "by_retention": [
@@ -381,13 +381,13 @@
     ]
   },
   "account_28d": {
-    "reach": 16296,
+    "reach": 16316,
     "profile_views": 36
   },
-  "updated": "2026-12-11T00:13:44.528Z",
+  "updated": "2026-12-11T01:21:15.169Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 177,
+  "reels_analyzed": 178,
   "by_hour": [
     {
       "hour": 23,
@@ -422,6 +422,11 @@
     {
       "hour": 17,
       "reels": 16,
+      "median_score": 124
+    },
+    {
+      "hour": 19,
+      "reels": 7,
       "median_score": 124
     },
     {
@@ -460,11 +465,6 @@
       "median_score": 111
     },
     {
-      "hour": 19,
-      "reels": 6,
-      "median_score": 63
-    },
-    {
       "hour": 16,
       "reels": 7,
       "median_score": 43
@@ -501,12 +501,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 36,
-      "median_score": 118
+      "reels": 37,
+      "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "150-deleted-text",
+      "posted": "2026-12-09T00:13:28+0000",
+      "dur": 31.1,
+      "views": 125,
+      "retention": 0.283,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "149-watered-whiskey",
       "posted": "2026-12-08T22:12:11+0000",
