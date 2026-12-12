@@ -281,3 +281,15 @@ SCALE: no tag clears 1.5x; follow the one breakout instead (a company does somet
 STOP: impossible-number hooks and secret-reveal hooks (3+ reels, median views under the account median).
 START: best-customers family (176) and the countdown format with a real sourced number (177).
 SCALE: nothing clears 1.5x; keep following 149 (a company attacks its own product) with 175.
+
+## Daily review 2026-12-12, night batch (stats 00:12 UTC, 180 reels, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel is 0%.
+- Top 3 retention: 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 106-mona-lisa-theft 0.812 (21 views, thin).
+- Bottom 3 (50+ views): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144.
+- Tags (reels, median views / retention): hook_type absurd-action 14 / 128 / 0.315, impossible-number 19 / 114 / 0.285, secret-reveal 5 / 114 / 0.213 (both under the 124 median). family: silent-churn 9 / 126 / 0.279, missed-signal 7 / 127 / 0.285, win-back 4 / 114 / 0.196, loyal-regular 4 / 114 / 0.282. voice: female 11 / 137 / 0.319, male 30 / 118 / 0.283. format: story 30 / 128 / 0.31, pov 3 / 124 / 0.213. Nothing clears 1.5x.
+- Account 28d: reach 16,964, profile views 36. Follows data missing, so posting days cannot be tied to follows.
+- E-loop-01 CLOSED: 6 loop-built reels (152, 153, 154, 155, 157, 158) median 128 views / 0.213 retention vs 30 untagged-experiment reels 118 / 0.31; shares 0 on both. No sign the loop structure lifts retention here (not a same-story test). Keep the story order from GROWTH section 8, leave the on-screen step bar off.
+- E-len-02 LIVE: 179 (24.5 s) vs 180 (56 s), same hook, story and male voice; 179 posts first, 180 not before 12-13. Judge 48 h after 180 on share_rate and retention. (E-len-01 ended with no verdict.)
+STOP: impossible-number and secret-reveal hooks; the win-back family label (4 reels, under median views and retention); the on-screen step bar.
+START: courtroom format (181) and the own-the-flaw family (179/180).
+SCALE: nothing clears 1.5x; keep following 149 (a company goes against its own product).

@@ -1066,5 +1066,23 @@
     "sha1": "830f62f2946ab0eb52663f87032aec76cba0d629",
     "checked_at": "2026-12-12T01:16:12.659Z",
     "note": "validated 2026-12-11 20:25: pronunciation OK (ASR matches), frames OK (checked 8 frames, caption zone clear), analytics: story reel, number-shock hook under 4.5s, male voice, win-back family differs from last 2 posts (casino/retention mailer); moral: loyal early buyers deserve the first make-good; pivot: Message Health texts loyal regulars first; grip: -$200 two months after launch"
+  },
+  "179-rude-beer.mp4": {
+    "approved": true,
+    "sha1": "baad16a552cd1d7de04faedd1695531d61fe37bc",
+    "checked_at": "2026-12-12T07:33:38.746Z",
+    "note": "2026-12-12 Gate: qa no flags, ASR heard 'message health' (re-checked per line), no A-B-A flicker, frames checked. ASR writes lager as logger and Carlsberg with a K (same sound). Facts: The Drum, Express&Star, Independent, Morning Advertiser April 2019. Predicted to beat recent: sibling of breakout 149 (company attacks own product), one-breath hook. moral: when customers drift, admit it and go get them; pivot: a barber's client won't post an insult, he just stops booking; grip: paid to advertise insults; hook_type: absurd-action; experiment: E-len-02 short 24.5s"
+  },
+  "180-rude-beer-long.mp4": {
+    "approved": true,
+    "sha1": "48eb1239bf354b7e7db6447e2e3288b4c96aed40",
+    "checked_at": "2026-12-12T07:33:38.852Z",
+    "note": "2026-12-12 Gate: qa no flags, ASR heard 'message health' (re-checked per line), no A-B-A flicker, frames checked. One swear (tweets calling it piss), not in hook. Same facts as 179 plus Liam Newton quote (attributed on screen and in VO). moral: same; pivot: same; grip: paid to advertise insults; hook_type: absurd-action; experiment: E-len-02 long 56s, not_before 12-13"
+  },
+  "181-chair-lawsuit.mp4": {
+    "approved": true,
+    "sha1": "1f64a9c104eb61d3429f38068a65be6fdd6f7f74",
+    "checked_at": "2026-12-12T07:33:38.950Z",
+    "note": "2026-12-12 Gate: qa no flags, ASR heard 'message health' (re-checked per line), no A-B-A flicker, frames checked. Original fiction, MADE UP on screen. Predicted: two-voice court format, 35s, strange first frame. moral: a regular drifts away silently and one text would have kept him; pivot: in a barbershop, MsgHealth spots the gap; grip: an empty chair sues its owner, nine Fridays; hook_type: accusation; experiment: none"
   }
 }

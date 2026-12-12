@@ -1,0 +1,83 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A beer company paid to advertise insults about its beer.",
+   "caps": [
+    "A beer company",
+    "*paid* to advertise",
+    "*insults*",
+    "about its beer."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "One tweet said it tastes like stale breadsticks.",
+   "caps": [
+    "One tweet said",
+    "it tastes like",
+    "*stale*",
+    "*breadsticks.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "The old slogan said, probably the best lager in the world.",
+   "caps": [
+    "The old slogan:",
+    "*Probably the best*",
+    "*lager in the world.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "So in twenty nineteen, Carlsberg ran a new ad.",
+   "caps": [
+    "So in *2019,*",
+    "*Carlsberg* ran",
+    "a new ad."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Probably not the best beer in the world. So we've changed it.",
+   "caps": [
+    "*Probably not*",
+    "the best beer",
+    "in the world.",
+    "So we've *changed it.*"
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "A barber's client won't post an insult. He'll just stop booking.",
+   "caps": [
+    "A barber's client",
+    "won't post an insult.",
+    "He'll just",
+    "*stop booking.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health spots him drifting and helps you text first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "him *drifting*",
+    "and helps you",
+    "*text first.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

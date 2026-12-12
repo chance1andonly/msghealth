@@ -1,0 +1,138 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "An empty chair just sued its owner.",
+   "caps": [
+    "An *empty chair*",
+    "just *sued*",
+    "its owner."
+   ],
+   "gap": 0.3,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "Your Honor, Devon sat in me every other Friday for six years.",
+   "caps": [
+    "Your Honor, Devon",
+    "sat in me every",
+    "*other Friday*",
+    "for *six years.*"
+   ],
+   "gap": 0.22,
+   "voice": "am_michael"
+  },
+  {
+   "say": "Then one Friday he didn't. And this man did nothing.",
+   "caps": [
+    "Then one Friday",
+    "he *didn't.*",
+    "And this man",
+    "did *nothing.*"
+   ],
+   "gap": 0.3,
+   "voice": "am_michael"
+  },
+  {
+   "say": "Nothing at all?",
+   "caps": [
+    "*Nothing* at all?"
+   ],
+   "gap": 0.2,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "He said, Devon's probably just busy. That was nine Fridays ago.",
+   "caps": [
+    "He said, Devon's",
+    "probably *just busy.*",
+    "That was",
+    "*nine Fridays* ago."
+   ],
+   "gap": 0.3,
+   "voice": "am_michael"
+  },
+  {
+   "say": "The owner says Devon never complained.",
+   "caps": [
+    "The owner says",
+    "Devon *never*",
+    "*complained.*"
+   ],
+   "gap": 0.3,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "Objection. Devon is here. He's sitting in the back row.",
+   "caps": [
+    "*Objection.*",
+    "Devon is here.",
+    "He's in the",
+    "*back row.*"
+   ],
+   "gap": 0.25,
+   "voice": "am_michael"
+  },
+  {
+   "say": "Devon, why did you leave?",
+   "caps": [
+    "Devon, why",
+    "did you *leave?*"
+   ],
+   "gap": 0.4,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "I didn't leave. I missed one, nobody texted, so I figured nobody cared.",
+   "caps": [
+    "I didn't leave.",
+    "I missed one,",
+    "*nobody texted,*",
+    "so I figured",
+    "*nobody cared.*"
+   ],
+   "gap": 0.45,
+   "voice": "am_adam"
+  },
+  {
+   "say": "In a barbershop, Message Health spots that gap, and helps you text him first.",
+   "caps": [
+    "In a barbershop,",
+    "*MsgHealth* spots",
+    "that *gap,*",
+    "and helps you",
+    "*text him first.*"
+   ],
+   "gap": 0.3,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "Text him, before your own chair sues you.",
+   "caps": [
+    "Text him,",
+    "before your *own*",
+    "*chair* sues you."
+   ],
+   "gap": 0.25,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "voice": "af_heart",
+   "gain": 1.45
+  }
+ ]
+}

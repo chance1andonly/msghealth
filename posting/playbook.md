@@ -83,6 +83,14 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-12 (night batch run, stats 00:12 UTC)
+- See experiments.md for the section 7 review. 180 reels analyzed; account median 124 views; account_28d reach 16,964, profile views 36, follows missing. No kill, scale or new sequel rule fires beyond 149.
+- Queue held only date-locked 135 and 140. Built 179 + 180 Carlsberg "probably not the best beer" (E-len-02: 24.5 s vs 56 s, same hook, 180 not before 12-13) and 181 chair lawsuit (wild: courtroom format, original fiction). Holidays through 12-22: nothing missing (second Christmas reel still due 12-16 to 12-18).
+- Facts, 179/180: The Drum 2019-04-15/17/23, Express & Star 2019-04-17, Morning Advertiser 2019-04-18, Independent via Yahoo (promoted negative tweets, "stale breadsticks", slogan about 40 years, "Probably not the best beer in the world. So we've changed it.", falling sales, staff read "piss beer" tweets, Liam Newton "one of the cheapest, not the best", rebrewed, stemmed glass, planned campaign). No later results found, none claimed.
+- Story bank add (never repeat): Carlsberg 2019 mean-tweets relaunch, the chair that sues its owner.
+- Checked and unused (good for a later run): JetBlue Valentine's 2007 (NPR, Time, NBC: more than 10 hours on parked planes, more than 1,000 flights cancelled, Neeleman "What we did was wrong" per Time, bill of rights vouchers from $25, cost $20-30M). Morton's airport steak is already used (98).
+- Process: models re-fetched (kokoro GitHub release, sherpa whisper base.en from the k2-fsa release), playwright linked into /home/claude/ext/msghealth/node_modules. Render 0.6 to 1.2 min.
+
 ### 2026-12-11 (20:08 ET posting run)
 - Queue held only date-locked 135 and 140 with the 20:00 slot due (9 of 10 posted), so built 178 iPhone price-cut letter (male, number-shock, win-back). Story bank add (never repeat): Apple iPhone price cut and Jobs $100 credit letter, Sept 2007.
 - Facts, 178: Apple letter copy (lists.apple.com fed-talk 2007-09-06), MacRumors 2007-09-06, CBS News 2007-09-06 (8GB $599 to $399, cut announced Wed Sept 5, letter Sept 6, $100 Apple store credit, hundreds of emails, "Our early customers trusted us"). 4GB, eligibility count and redemption details left out.

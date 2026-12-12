@@ -1,0 +1,166 @@
+{
+ "voice": "am_adam",
+ "speed": 1.17,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A beer company paid to advertise insults about its beer.",
+   "caps": [
+    "A beer company",
+    "*paid* to advertise",
+    "*insults*",
+    "about its beer."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "One said it tasted like stale breadsticks. That was one of the polite ones.",
+   "caps": [
+    "One said it tasted",
+    "like *stale*",
+    "*breadsticks.*",
+    "That was one of",
+    "the *polite* ones."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "For about forty years, this brand had been saying, probably the best lager in the world.",
+   "caps": [
+    "For about *40 years*",
+    "this brand said:",
+    "*Probably the best*",
+    "*lager in the world.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Then drinkers moved on. Sales were falling, and nasty tweets kept coming.",
+   "caps": [
+    "Then drinkers",
+    "*moved on.*",
+    "Sales were *falling,*",
+    "and nasty tweets",
+    "kept coming."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "So why would any company show those to more people?",
+   "caps": [
+    "So why would any",
+    "company *show those*",
+    "to *more people?*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "You'd think somebody in marketing lost their mind. Nope. It was the plan.",
+   "caps": [
+    "You'd think someone",
+    "in marketing",
+    "lost their mind.",
+    "Nope.",
+    "It was *the plan.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "In April twenty nineteen, the new ad finally came out.",
+   "caps": [
+    "In *April 2019,*",
+    "the new ad",
+    "finally came out."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Probably not the best beer in the world. So we've changed it.",
+   "caps": [
+    "*Probably not*",
+    "the best beer",
+    "in the world.",
+    "So we've *changed it.*"
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "Staff even sat down on camera and read the tweets calling it piss.",
+   "caps": [
+    "Staff even sat down",
+    "*on camera*",
+    "and read the tweets",
+    "calling it *piss.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Their marketing boss said they had become one of the cheapest, not the best.",
+   "caps": [
+    "Their marketing boss",
+    "said they'd become",
+    "one of the *cheapest,*",
+    "not the *best.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "So they brewed it all over again, and even changed the glass.",
+   "caps": [
+    "So they brewed it",
+    "*all over again,*",
+    "and even changed",
+    "the *glass.*"
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "Here's what they had going for them. Those drinkers said something.",
+   "caps": [
+    "Here's what they had",
+    "going for them.",
+    "Those drinkers",
+    "*said something.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "A barber's client won't post an insult. He'll just stop booking.",
+   "caps": [
+    "A barber's client",
+    "won't post an insult.",
+    "He'll just",
+    "*stop booking.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health compares each client with his own usual rhythm, and helps you text him when he drifts.",
+   "caps": [
+    "*MsgHealth* checks",
+    "each client against",
+    "his *own rhythm,*",
+    "and helps you text",
+    "him when he *drifts.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Don't wait for the insult. There won't be one.",
+   "caps": [
+    "Don't wait for",
+    "the insult.",
+    "There *won't be one.*"
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
