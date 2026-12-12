@@ -591,3 +591,7 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Dropped after research: Duolingo reminder notification (no page gives its wording), Domino's 11-day welfare check (UPI page would not load; Barberton Fa-Ray's is a single source).
 - Story bank add (never repeat): Ratner 1991, Harrah's Total Rewards data, Princess Auto win-back mail.
 - Process: models were missing again. Kokoro int8 and voices from the kokoro-onnx GitHub release (curl worked), pip install kokoro-onnx faster-whisper, whisper small CT2 from npm @skillninja model parts (sha matched), playwright linked into /home/claude/ext/msghealth/node_modules. Counting numbers in dBig flicker (A-B-A at the count), so use static numbers. Render about 0.8 min each.
+
+### 2026-12-12 (13:08 ET posting run, stats 18:17 UTC)
+- Nothing eligible with the 13:00 slot due, so built 186 Buckley's "tastes awful" ads (female, absurd-action, own-the-flaw, sibling of 149). Story bank add (never repeat): Buckley's bad taste campaign.
+- Facts, 186: buckleys.ca brief history of bad taste (sales sliding from the 1960s, 1986 transit ads with Frank Buckley, nightmare line, company-reported share gain), strategyonline.ca p=10995 (spokesperson, tagline 1987). The "over 10%" share figure is ambiguous, so no number is used.

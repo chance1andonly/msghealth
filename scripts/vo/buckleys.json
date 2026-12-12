@@ -1,0 +1,17 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {"say": "A cough syrup boss bragged that his medicine tastes awful.", "caps": ["A cough syrup boss", "bragged that", "his medicine", "*tastes awful.*"], "gap": 0.35},
+  {"say": "Buckley's sales had been sliding since the 1960s.", "caps": ["*Buckley's* sales", "had been *sliding*", "since the 1960s."], "gap": 0.3},
+  {"say": "So in 1986, Frank Buckley put himself on bus and subway ads.", "caps": ["So in 1986,", "*Frank Buckley*", "put himself on", "bus and subway ads."], "gap": 0.35},
+  {"say": "He said he had nightmares about getting a taste of his own medicine.", "caps": ["He said he had", "*nightmares* about", "getting a taste of", "*his own medicine.*"], "gap": 0.45},
+  {"say": "Then came the line. It tastes awful. And it works.", "caps": ["Then came the line:", "*It tastes awful.*", "*And it works.*"], "gap": 0.45},
+  {"say": "The company says its share of the market climbed.", "caps": ["The company says", "its share of the market", "*climbed.*"], "gap": 0.45},
+  {"say": "So what would your clients say tastes awful about your shop?", "caps": ["So what would", "your clients say", "*tastes awful*", "about your shop?"], "gap": 0.35},
+  {"say": "The ones who left probably never told you.", "caps": ["The ones who left", "probably *never*", "*told you.*"], "gap": 0.35},
+  {"say": "Message Health spots who's gone quiet, and helps you text them first.", "show": "MsgHealth spots who's gone quiet, and helps you text them first.", "caps": ["*MsgHealth* spots", "who's *gone quiet,*", "and helps you", "*text them first.*"], "gap": 0.3},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
+ ]
+}

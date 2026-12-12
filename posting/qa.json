@@ -1108,5 +1108,11 @@
     "sha1": "463a23042bf5db587205b175330e5db7d304e9e3",
     "checked_at": "2026-12-12T17:26:49.355Z",
     "note": "validated 2026-12-12 12:27 ET: pronunciation OK (ASR matches; 'Artie T' heard as RDT, i.e. the letters-like sound), frames OK (contact sheet, flicker none), analytics: stats 17:25 UTC, absurd-action leads the large hook groups, loyal-regular story like top reel 149 (1,320 views), 35s in 30-45 bucket; male voice trails female slightly (118 vs 131); views are a prediction, not a guarantee"
+  },
+  "186-buckleys-awful.mp4": {
+    "approved": true,
+    "sha1": "4ff2faef57d9e96bd89efc2ee346d55fe0d49d2c",
+    "checked_at": "2026-12-12T18:19:24.586Z",
+    "note": "validated 2026-12-12 13:19 ET: pronunciation OK (ASR matches all 10 lines), frames OK (contact sheet, flicker none), analytics: stats 18:17 UTC, own-the-flaw true company story like top reel 149 (1,320 views), female voice leads (131 vs 118 median), 33s in the 30-45 bucket, differs from the last two posts; the view outcome is a prediction"
   }
 }
