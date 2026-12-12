@@ -1084,5 +1084,11 @@
     "sha1": "1f64a9c104eb61d3429f38068a65be6fdd6f7f74",
     "checked_at": "2026-12-12T13:18:47.511Z",
     "note": "validated 2026-12-12 08:20 ET: pronunciation OK (ASR check from the 02:33 ET build, same file sha); frames OK (contact sheet re-read); analytics (stats 13:17 UTC): test of a new two-voice court format with a strange first frame at 35s, near breakout 149 (33s, 1,320 views vs about 125 typical); differs in style and topic from last two posts; only eligible reel today. Unproven, not a predicted sure beat."
+  },
+  "182-dragon-phone.mp4": {
+    "approved": true,
+    "sha1": "01a2113d4ff4ceb1dd2a819630186c3d47116278",
+    "checked_at": "2026-12-12T14:27:30.199Z",
+    "note": "validated 2026-12-12 10:28 ET: pronunciation OK (ASR matches every line, no flags), frames OK (one per line, flicker none), analytics: female voice, absurd-action, answer-the-message (family of 146 giraffe bread, 292 vs median ~124), ~43s; differs from 179 and 181"
   }
 }

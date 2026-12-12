@@ -83,6 +83,11 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-12 (10:08 ET posting run, stats 14:26 UTC)
+- Nothing eligible in the queue (180 from 12-13, 135 from 12-14, 140 from 12-23) with the 9:00 and 10:00 slots due, so built 182 Samsung dragon doodle (female, absurd-action, answer-the-message). Story bank add (never repeat): Samsung Canada dragon drawing / kangaroo on a unicycle 2012.
+- Facts, 182: KSL 2012-08-30 (quoted reply, kangaroo on a unicycle, phone with his dragon), TechCrunch 2012-08-28 (May 2012 Facebook message wording), Engadget 2012-08-29, PR Daily 2012-05-30. Doodles are our own and labelled.
+- schedule.json runs 10 slots; the posting task text still says 5.
+
 ### 2026-12-12 (night batch run, stats 00:12 UTC)
 - See experiments.md for the section 7 review. 180 reels analyzed; account median 124 views; account_28d reach 16,964, profile views 36, follows missing. No kill, scale or new sequel rule fires beyond 149.
 - Queue held only date-locked 135 and 140. Built 179 + 180 Carlsberg "probably not the best beer" (E-len-02: 24.5 s vs 56 s, same hook, 180 not before 12-13) and 181 chair lawsuit (wild: courtroom format, original fiction). Holidays through 12-22: nothing missing (second Christmas reel still due 12-16 to 12-18).

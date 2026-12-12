@@ -1,0 +1,19 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {"say": "He tried to get a free phone with a drawing of a dragon.", "caps": ["He tried to get", "a *free phone*", "with a drawing", "of a *dragon.*"], "gap": 0.25},
+  {"say": "In 2012, Shane Bennett asked Samsung Canada for a free Galaxy phone.", "caps": ["In 2012,", "Shane Bennett", "asked *Samsung Canada*", "for a free *Galaxy* phone."], "gap": 0.2},
+  {"say": "To sweeten the deal, he attached a very bad dragon.", "caps": ["To sweeten the deal,", "he attached", "a very *bad dragon.*"], "gap": 0.3},
+  {"say": "Samsung said no, because free phones for everyone would sink the company.", "caps": ["Samsung said *no,*", "because free phones", "for everyone would", "*sink the company.*"], "gap": 0.25},
+  {"say": "Then they wrote, your drawing of the dragon is epic, so we're returning the favor.", "caps": ["Then they wrote,", "\"your drawing of the", "dragon is *epic,*", "so we're returning", "the *favor.*\""], "gap": 0.3},
+  {"say": "Attached was a kangaroo riding a unicycle.", "caps": ["Attached was", "a *kangaroo*", "riding a *unicycle.*"], "gap": 0.45},
+  {"say": "He posted the whole exchange online, and people loved it.", "caps": ["He posted the whole", "exchange online,", "and people *loved it.*"], "gap": 0.25},
+  {"say": "Later a box showed up with a new phone, and his dragon was on it.", "caps": ["Later a box showed up", "with a new phone,", "and *his dragon*", "was *on it.*"], "gap": 0.4},
+  {"say": "A form reply would have ended it right there.", "caps": ["A *form reply*", "would have ended it", "right there."], "gap": 0.25},
+  {"say": "So when a client sends you something weird at midnight, write back like a person.", "caps": ["So when a client", "sends you something", "*weird* at midnight,", "write back", "like a *person.*"], "gap": 0.3},
+  {"say": "Message Health spots who's gone quiet, and helps you text them first.", "caps": ["*MsgHealth* spots", "who's *gone quiet,*", "and helps you", "*text them first.*"], "gap": 0.3},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
+ ]
+}
