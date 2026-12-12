@@ -1058,7 +1058,7 @@
   "177-nine-months.mp4": {
     "approved": true,
     "sha1": "d2956f2a9d37371a09e7037dae9cfa67aecddbcc",
-    "checked_at": "2026-12-11T22:24:49.246Z",
-    "note": "validated 2026-12-11 17:50 ET after 17:10 stats refresh: pronunciation OK (script read; Princess Auto/Canada Post plain, ASR unavailable), frames OK (9 shots checked; only the small PEOPLE MAILED sublabel under 12,000 is partly under the caption pill, number and tag readable), analytics: 33s black/white true-story, number hook, same shape as gorillas 783 and Schlitz 740, topic new vs last posts; caption hook+emoji+question+KEEP+hashtags"
+    "checked_at": "2026-12-12T00:15:57.542Z",
+    "note": "validated 2026-12-11 19:20 ET after 19:12 stats refresh: pronunciation OK (script read earlier, plain words; ASR source files absent), frames OK (12-frame sheet: subject in frame, nothing in caption zone beyond tiny sublabel, text readable), analytics: 33s black/white true-story with number hook like gorillas 783 and Schlitz 740 and top 149 at 33s; topic and win-back family new vs last posts (pizza, medicine, jacket, draft, jet, casino, Ratner); caption fixed to 3 hashtags and standard KEEP CTA"
   }
 }
