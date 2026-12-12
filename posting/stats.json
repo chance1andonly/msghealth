@@ -17,10 +17,10 @@
       },
       {
         "value": "absurd-action",
-        "reels": 15,
-        "median_views": 128,
+        "reels": 16,
+        "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.319
+        "median_retention": 0.315
       },
       {
         "value": "accusation",
@@ -81,18 +81,18 @@
         "median_retention": 0.274
       },
       {
+        "value": "win-back",
+        "reels": 5,
+        "median_views": 118,
+        "median_share_rate": 0,
+        "median_retention": 0.213
+      },
+      {
         "value": "followers-vs-regulars",
         "reels": 1,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.285
-      },
-      {
-        "value": "win-back",
-        "reels": 4,
-        "median_views": 114,
-        "median_share_rate": 0,
-        "median_retention": 0.196
       },
       {
         "value": "loyal-regular",
@@ -161,7 +161,7 @@
       },
       {
         "value": "male",
-        "reels": 30,
+        "reels": 31,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.283
@@ -177,7 +177,7 @@
       },
       {
         "value": "story",
-        "reels": 30,
+        "reels": 31,
         "median_views": 128,
         "median_share_rate": 0,
         "median_retention": 0.31
@@ -228,7 +228,7 @@
       },
       {
         "value": "30-45",
-        "reels": 76,
+        "reels": 77,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.306
@@ -250,18 +250,18 @@
         "median_retention": 0.294
       },
       {
-        "value": "E-loop-01",
-        "reels": 7,
-        "median_views": 128,
-        "median_share_rate": 0,
-        "median_retention": 0.28
-      },
-      {
         "value": "E-hook-01",
         "reels": 2,
         "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.264
+      },
+      {
+        "value": "E-loop-01",
+        "reels": 8,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.266
       },
       {
         "value": "none",
@@ -285,6 +285,11 @@
         "file": "",
         "share_rate": 0.0017,
         "views": 1292
+      },
+      {
+        "file": "161-dear-barber",
+        "share_rate": 0,
+        "views": 118
       },
       {
         "file": "160-dog-alone",
@@ -325,11 +330,6 @@
         "file": "155-ghost-stylist",
         "share_rate": 0,
         "views": 124
-      },
-      {
-        "file": "154-shrimp-basket",
-        "share_rate": 0,
-        "views": 135
       }
     ],
     "by_retention": [
@@ -423,10 +423,10 @@
     ]
   },
   "account_28d": {
-    "reach": 16538,
+    "reach": 16717,
     "profile_views": 35
   },
-  "updated": "2026-12-12T13:17:20.920Z",
+  "updated": "2026-12-12T14:26:18.880Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 179,
@@ -498,18 +498,13 @@
     },
     {
       "hour": 9,
-      "reels": 6,
+      "reels": 7,
       "median_score": 114
     },
     {
       "hour": 14,
       "reels": 8,
       "median_score": 111
-    },
-    {
-      "hour": 6,
-      "reels": 2,
-      "median_score": 32
     },
     {
       "hour": 16,
@@ -543,12 +538,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 47,
+      "reels": 48,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "161-dear-barber",
+      "posted": "2026-12-10T14:20:19+0000",
+      "dur": 35,
+      "views": 118,
+      "retention": 0.266,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "160-dog-alone",
       "posted": "2026-12-10T12:22:09+0000",
