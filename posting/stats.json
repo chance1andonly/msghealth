@@ -423,13 +423,13 @@
     ]
   },
   "account_28d": {
-    "reach": 16804,
+    "reach": 16815,
     "profile_views": 35
   },
-  "updated": "2026-12-12T17:25:23.013Z",
+  "updated": "2026-12-12T18:17:39.112Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 181,
+  "reels_analyzed": 180,
   "by_hour": [
     {
       "hour": 23,
@@ -508,8 +508,8 @@
     },
     {
       "hour": 16,
-      "reels": 6,
-      "median_score": 27
+      "reels": 5,
+      "median_score": 43
     }
   ],
   "per_day_scores": {
