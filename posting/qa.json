@@ -1082,7 +1082,7 @@
   "181-chair-lawsuit.mp4": {
     "approved": true,
     "sha1": "1f64a9c104eb61d3429f38068a65be6fdd6f7f74",
-    "checked_at": "2026-12-12T07:33:38.950Z",
-    "note": "2026-12-12 Gate: qa no flags, ASR heard 'message health' (re-checked per line), no A-B-A flicker, frames checked. Original fiction, MADE UP on screen. Predicted: two-voice court format, 35s, strange first frame. moral: a regular drifts away silently and one text would have kept him; pivot: in a barbershop, MsgHealth spots the gap; grip: an empty chair sues its owner, nine Fridays; hook_type: accusation; experiment: none"
+    "checked_at": "2026-12-12T13:18:47.511Z",
+    "note": "validated 2026-12-12 08:20 ET: pronunciation OK (ASR check from the 02:33 ET build, same file sha); frames OK (contact sheet re-read); analytics (stats 13:17 UTC): test of a new two-voice court format with a strange first frame at 35s, near breakout 149 (33s, 1,320 views vs about 125 typical); differs in style and topic from last two posts; only eligible reel today. Unproven, not a predicted sure beat."
   }
 }
