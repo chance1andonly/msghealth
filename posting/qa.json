@@ -1096,5 +1096,11 @@
     "sha1": "5bd2f9ae9433f79a3647271c2ca8995adc4f38b6",
     "checked_at": "2026-12-12T15:21:40.841Z",
     "note": "validated 2026-12-12 10:22 ET (stats 14:26 UTC): pronunciation OK (ASR matches every line, no flags), frames OK (one per line, flicker none, captions clear), facts NPR 2007-02-20 + Daily Record/AP 2007-02-21; moral: own the miss and reach out first; pivot: late chair or crooked fade, text first; grip: 10+ hours on a parked plane; analytics: absurd-action + female story (best tags), reach-out-first family median 134 vs ~124, differs from 181 court and 182 dragon"
+  },
+  "184-gap-logo.mp4": {
+    "approved": true,
+    "sha1": "615f09e692a69364d73fcf690bebb62a7803c8ff",
+    "checked_at": "2026-12-12T16:17:30.336Z",
+    "note": "validated 2026-12-12 11:2x ET (stats 14:26 UTC): pronunciation OK (ASR matches every line), frames OK (one per line, flicker none, captions clear), facts Gap statement 2010-10-11 + CSMonitor/NPR; analytics: company-goes-against-own-product like 149 (1,320 views), female absurd-action story (best tags), answer-the-message family 292 median, differs from 182 dragon and 183 airline"
   }
 }

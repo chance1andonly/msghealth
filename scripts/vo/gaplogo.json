@@ -1,0 +1,95 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A clothing giant changed its logo, and gave up in one week.",
+   "caps": [
+    "A clothing giant",
+    "changed its *logo,*",
+    "and gave up",
+    "in *one week.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "It was 2010, and Gap traded its blue box for black letters and a tiny square.",
+   "caps": [
+    "It was 2010,",
+    "and *Gap* traded",
+    "its *blue box*",
+    "for black letters",
+    "and a tiny square."
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "More than a thousand negative comments hit its Facebook page.",
+   "caps": [
+    "More than a thousand",
+    "*negative comments*",
+    "hit its Facebook page."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "So the company backed down, and said all roads led back to the blue box.",
+   "caps": [
+    "So the company",
+    "*backed down,*",
+    "and said all roads",
+    "led back to",
+    "the *blue box.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "It even admitted it missed its chance to bring people in.",
+   "caps": [
+    "It even admitted",
+    "it *missed its chance*",
+    "to bring people in."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Your regulars have a blue box too, the thing they keep coming back for.",
+   "caps": [
+    "Your regulars have",
+    "a blue box too,",
+    "the thing they keep",
+    "*coming back for.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "So before you change your prices, or your hours, ask a few of them.",
+   "caps": [
+    "So before you change",
+    "your prices,",
+    "or your hours,",
+    "*ask a few of them.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
