@@ -1124,8 +1124,8 @@
   "188-mail-mom.mp4": {
     "approved": true,
     "sha1": "e2fc5dd3871458d51e5e1ca2e87d7aaa0216621a",
-    "checked_at": "2026-12-12T19:33:21.608Z",
-    "note": "Checks 2026-12-12: (1) ASR hears message health and all lines, no qa flags. (2) flicker none, contact sheet readable. (3) prediction: explore (new family noticed-absence), female voice leads (131 vs 118 median), 29s. moral: people drift quietly and someone has to notice; pivot: Message Health notices for your regulars; grip: 2,500 yen a month, a mailman visits your mom; hook_type: absurd-action; experiment: none. Hooks tried: 'In Japan, the post office will visit your mom' (used), 'Your mailman can check on your mother', 'You can rent a mailman to knock on your mom's door', 'For 2,500 yen a mailman reports on grandma', 'Japan's post office will tell you how mom looks'."
+    "checked_at": "2026-12-12T22:18:23.768Z",
+    "note": "validated 2026-12-12 17:2x ET after 22:15 UTC stats: pronunciation OK (ASR matches all 9 lines, no flags); frames OK (10-frame sheet, subjects framed, captions clear); analytics: absurd-action like 149 (1320) and 146 (292), female voice after male 187, 29s, new noticed-absence family, unlike last two topics; should beat the ~124 median. Caption trimmed to 3 hashtags."
   },
   "189-taco-guy.mp4": {
     "approved": true,
