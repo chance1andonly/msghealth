@@ -1114,5 +1114,23 @@
     "sha1": "4ff2faef57d9e96bd89efc2ee346d55fe0d49d2c",
     "checked_at": "2026-12-12T18:19:24.586Z",
     "note": "validated 2026-12-12 13:19 ET: pronunciation OK (ASR matches all 10 lines), frames OK (contact sheet, flicker none), analytics: stats 18:17 UTC, own-the-flaw true company story like top reel 149 (1,320 views), female voice leads (131 vs 118 median), 33s in the 30-45 bucket, differs from the last two posts; the view outcome is a prediction"
+  },
+  "187-free-beef.mp4": {
+    "approved": true,
+    "sha1": "9a1521634a089019b90585521109be4d56776427",
+    "checked_at": "2026-12-12T19:33:21.505Z",
+    "note": "Checks 2026-12-12: (1) ASR hears message health, all lines and 2011 right; qa only flag is a mild reversal. (2) flicker none, contact sheet readable. (3) prediction: true story, family reason-to-come-back has the best tag retention (0.353, 3 reels). moral: a reason to come back keeps a buyer yours; pivot: Message Health spots who's gone quiet and texts them; grip: every February for 40+ years, 100,000+ lb planned in 2011; hook_type: absurd-action; experiment: none. Hooks tried: 'A tire store sent people home with free meat' (used), 'You buy four tires, he hands you steaks', 'The tire guy is handing out beef again', 'Buy tires in February, drive home with dinner', 'This tire shop gave away a hundred thousand pounds of beef'."
+  },
+  "188-mail-mom.mp4": {
+    "approved": true,
+    "sha1": "e2fc5dd3871458d51e5e1ca2e87d7aaa0216621a",
+    "checked_at": "2026-12-12T19:33:21.608Z",
+    "note": "Checks 2026-12-12: (1) ASR hears message health and all lines, no qa flags. (2) flicker none, contact sheet readable. (3) prediction: explore (new family noticed-absence), female voice leads (131 vs 118 median), 29s. moral: people drift quietly and someone has to notice; pivot: Message Health notices for your regulars; grip: 2,500 yen a month, a mailman visits your mom; hook_type: absurd-action; experiment: none. Hooks tried: 'In Japan, the post office will visit your mom' (used), 'Your mailman can check on your mother', 'You can rent a mailman to knock on your mom's door', 'For 2,500 yen a mailman reports on grandma', 'Japan's post office will tell you how mom looks'."
+  },
+  "189-taco-guy.mp4": {
+    "approved": true,
+    "sha1": "310a866f61af8af22732495407bef13e5bdb1313",
+    "checked_at": "2026-12-12T19:33:21.713Z",
+    "note": "Checks 2026-12-12: (1) ASR hears message health and all lines. (2) flicker none, contact sheet readable. (3) prediction: wild (new sports commentary format), 32s; view outcome unproven. moral: a regular slips away unnoticed until one timely text; pivot: Message Health spots who's gone quiet; grip: every Tuesday for three years, then six missed; hook_type: absurd-action; experiment: none. Labelled made-up on screen. Hooks tried: 'He sees his taco guy, and he speeds up' (used), 'We are live and a man is cheating on a taco truck', 'Folks, this regular is about to disappear', 'Oh no, he crossed the street', 'He saw the taco truck and hid'."
   }
 }

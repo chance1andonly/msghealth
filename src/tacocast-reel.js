@@ -1,0 +1,23 @@
+// MsgHealth · tacocast · made-up sports commentary about a regular dodging his taco guy. Original fiction, labelled on screen; no real person or brand.
+(() => {
+  const INK = '#000';
+  const live = (t, s = 'MADE-UP SPORTS COVERAGE') => { dHead(s); fillRR(110, 390, 180, 66, 12, '#fff'); if (Math.floor(t * 2) % 2 === 0) circle(145, 423, 13, INK); text('LIVE', 225, 425, 40, 900, INK, 'center', 0.06); };
+  const truck = (x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-200, -270, 340, 230, 18, D_D); strokeRR(-200, -270, 340, 230, 18, D_W, 8); fillRR(140, -200, 120, 160, 16, D_D); strokeRR(140, -200, 120, 160, 16, D_W, 8); fillRR(-160, -225, 250, 100, 10, D_W); text('TACOS', -35, -172, 56, 900, INK, 'center', 0.06); [-110, 160].forEach((w) => { circle(w, -30, 46, D_W); circle(w, -30, 18, INK); }); ctx.restore(); };
+  const taco = (x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.arc(0, 0, 150, Math.PI, Math.PI * 2); ctx.closePath(); ctx.fillStyle = D_W; ctx.fill(); [-95, -45, 5, 55, 100].forEach((a, i) => circle(a, -130 + Math.abs(a) * 0.45, 26, i % 2 ? D_G : D_D)); ctx.restore(); };
+  const runner = (t, x, y, h) => { dMan(x, y, h, D_W, { run: t * 14, rot: 0.14 }); [0, 1, 2].forEach((i) => line(x - h * 0.5 - i * 14, y - h * (0.3 + i * 0.2), x - h * 0.28, y - h * (0.3 + i * 0.2), D_G, 8)); };
+  const phone = (x, y) => { fillRR(x - 22, y - 44, 44, 88, 10, D_W); fillRR(x - 16, y - 34, 32, 62, 4, D_D); };
+  const ground = () => line(0, 1090, W, 1090, D_W, 6);
+  const card = (y, h) => fillRR(110, y, 860, h, 30, '#fff');
+  const S = [
+    { type: 'art', sfx: [[2, 'dimpact', 0.2]], draw(t, a, c, L) { live(t); ground(); truck(270, 1090); runner(t, 560 + (t - a) * 140, 1090, 380); dStamp('HE SPEEDS UP!', CX, 1220, t, ch(L, 2), 86, -0.05, true); } },
+    { type: 'art', sfx: [[1, 'dthud', 0.18]], draw(t, a, c, L) { live(t, 'HIS STATS'); fillRR(110, 520, 860, 520, 30, D_K); strokeRR(110, 520, 860, 520, 30, D_W, 8); text('TUESDAYS', CX, 620, 76, 900, D_W, 'center', 0.08); for (let i = 0; i < 48; i++) { if (t > a + 0.15 + i * 0.025) taco(215 + (i % 8) * 93, 740 + Math.floor(i / 8) * 55, 0.24); } ctx.save(); ctx.restore(); dStamp('3 YEARS', CX, 1180, t, ch(L, 2), 100, 0.04, false); } },
+    { type: 'art', sfx: [[2, 'dimpact2', 0.2]], draw(t, a, c, L) { live(t); ground(); dMan(CX, 1090, 500, D_W, { run: t * 8 }); phone(CX + 88, 650 + Math.sin(t * 9) * 6); dStamp('FAKE CALL', CX, 1220, t, ch(L, 2), 100, -0.05, true); } },
+    { type: 'art', sfx: [[1, 'dthud', 0.18]], draw(t, a, c, L) { live(t, 'INSTANT REPLAY'); fillRR(360, 520, 360, 660, 50, D_D); strokeRR(360, 520, 360, 660, 50, D_W, 10); fillRR(392, 600, 296, 500, 10, D_K); text('NO CALL', CX, 790, 58, 900, D_W, 'center', 0.04); text('0:00', CX, 910, 80, 800, D_G, 'center', 0); dStamp('NOBODY THERE', CX, 1230, t, ch(L, 1), 80, 0.04, false); } },
+    { type: 'art', sfx: [[3, 'dimpact', 0.2]], draw(t, a, c, L) { live(t); ground(); truck(690, 1090, 1.1); dMan(280, 1090, 440); fillRR(225, 620, 110, 50, 20, D_W); const s = Math.sin(t * 12) * 12; line(400, 840, 480, 760 + s, D_W, 14); line(400, 860, 490, 800 - s, D_W, 14); dStamp("HE'S GOT NOTHING", CX, 1220, t, ch(L, 3), 68, -0.04, true); } },
+    { type: 'art', sfx: [[3, 'dthud', 0.18]], draw(t, a, c, L) { live(t, 'THE MISSED TUESDAYS'); card(500, 560); for (let i = 0; i < 6; i++) { const x = 190 + (i % 3) * 250, y = 570 + Math.floor(i / 3) * 240, on = t > a + 0.2 + i * 0.22; strokeRR(x, y, 200, 190, 18, INK, 6); text('TUE', x + 100, y + 50, 40, 800, INK, 'center', 0.1); if (on) { line(x + 55, y + 90, x + 145, y + 165, INK, 14); line(x + 145, y + 90, x + 55, y + 165, INK, 14); } } dStamp('6 IN A ROW', CX, 1190, t, ch(L, 3), 90, 0.04, false); } },
+    { type: 'art', sfx: [[0, 'dmsg', 0.2]], draw(t, a, c, L) { live(t, 'WHAT COULD HAVE BEEN'); card(540, 260); text('Missed you Tuesday.', CX, 630, 62, 800, INK, 'center', 0); text('The usual?', CX, 715, 62, 800, INK, 'center', 0); if (t > ch(L, 3)) taco(CX, 1140, 1.6); dStamp('ONE TEXT', CX, 1240, t, ch(L, 0), 70, -0.04, true); } },
+    { type: 'art', sfx: [[1, 'dimpact2', 0.2]], draw(t, a, c, L) { dHead('MEANWHILE'); ground(); fillRR(120, 600, 420, 490, 14, D_D); strokeRR(120, 600, 420, 490, 14, D_W, 8); fillRR(150, 640, 360, 100, 10, D_W); text('YOUR SHOP', 330, 692, 48, 900, INK, 'center', 0.04); fillRR(260, 850, 140, 240, 8, D_K); runner(t, 620 + (t - a) * 110, 1090, 360); } },
+    { type: 'art', noWhoosh: true, sfx: [[2, 'dmsg', 0.2]], rows: [['Dee', 94], ['Andre', 82], ['Mike', 41], ['Chris', 27]], msg: ['Been a while, Mike.', 'Friday at 3?'], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+  ];
+  window.REEL = { name: 'tacocast', who: 'Mike', scenes: S };
+})();

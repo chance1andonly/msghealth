@@ -293,3 +293,15 @@ SCALE: nothing clears 1.5x; keep following 149 (a company attacks its own produc
 STOP: impossible-number and secret-reveal hooks; the win-back family label (4 reels, under median views and retention); the on-screen step bar.
 START: courtroom format (181) and the own-the-flaw family (179/180).
 SCALE: nothing clears 1.5x; keep following 149 (a company goes against its own product).
+
+## Daily review 2026-12-12, afternoon batch (stats 19:22 UTC, 180 reels, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel is 0%.
+- Top 3 retention: 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144.
+- Tags (reels, median views / retention): hook_type absurd-action 18 / 126 / 0.31, impossible-number 19 / 114 / 0.285, secret-reveal 5 / 114 / 0.213, accusation 4 / 109 / 0.239. family: reach-out-first 5 / 134 / 0.299, loyalty-thank-you 3 / 128 / 0.328, silent-churn 11 / 124 / 0.274, reason-to-come-back 3 / 114 / 0.353, missed-signal 8 / 111 / 0.285. voice: female 15 / 131 / 0.299, male 32 / 118 / 0.282. format: story 34 / 126 / 0.294, ultra-short 6 / 114 / 0.258, pov 4 / 114 / 0.213. Nothing clears 1.5x.
+- Account 28d: reach 16,842, profile views 35. Follows data missing, so posting days cannot be tied to follows.
+- Live: E-len-02 (179 vs 180; 180 not before 12-13, judge 48 h after it posts).
+- Built: 187 free beef (exploit: reason-to-come-back, male), 188 mail-carrier visit (explore: new family noticed-absence, female), 189 taco guy play-by-play (wild: new commentary format, two male voices, labelled made-up).
+STOP: impossible-number, secret-reveal and accusation hooks (3+ reels, median views under the account median).
+START: commentary format (189) and the noticed-absence family (188).
+SCALE: nothing clears 1.5x.

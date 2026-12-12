@@ -595,3 +595,11 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 ### 2026-12-12 (13:08 ET posting run, stats 18:17 UTC)
 - Nothing eligible with the 13:00 slot due, so built 186 Buckley's "tastes awful" ads (female, absurd-action, own-the-flaw, sibling of 149). Story bank add (never repeat): Buckley's bad taste campaign.
 - Facts, 186: buckleys.ca brief history of bad taste (sales sliding from the 1960s, 1986 transit ads with Frank Buckley, nightmare line, company-reported share gain), strategyonline.ca p=10995 (spokesperson, tagline 1987). The "over 10%" share figure is ambiguous, so no number is used.
+
+## Daily review 2026-12-12, afternoon batch (stats 19:22 UTC)
+- Found: 180 reels analyzed, account median 124 views, shares 0 on every named reel, follows data missing. No kill, scale or sequel rule newly fires. Full tag table in experiments.md.
+- Supply: only 135 (12-14), 140 (12-23) and 180 (12-13) were queued. Built 3: 187, 188, 189. The optimizer is still at 10 posts a day (goal is 5). Holidays: none inside 10 days is missing a reel; second Christmas reel due 12-16 to 12-18.
+- Facts, 187: Perishable News Feb 2011 (every February for 48 years, two or four new passenger or light truck tires, summer sausage and jerky or frozen steaks and hamburgers, more than 100,000 lb expected), FenderBender (ranching customers), Wikipedia (1964 to 2011). Cause "slow February" is single-source, left out.
+- Facts, 188: post.japanpost.jp/life/mimamori (2,500 yen a month tax included, monthly visit about 30 minutes by post office staff, notes complexion, conversation, state of the home, photo report to family), japanpost.jp sustainability page (Mimamori service since October 2017).
+- Story bank add (never repeat): Les Schwab free beef, Japan Post watch-over visit, taco guy play-by-play. Note: the Morton's airport steak is already posted (98-airport-steak); check posted names before researching.
+- Process: Kokoro and whisper base.en from the GitHub releases, global playwright linked into /home/claude/ext/msghealth/node_modules. IG research not run (no IG_TOKEN here).

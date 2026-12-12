@@ -1,0 +1,110 @@
+{
+ "voice": "am_puck",
+ "speed": 1.18,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "He sees his taco guy, and he speeds up!",
+   "caps": [
+    "He sees",
+    "his *taco guy,*",
+    "and he *speeds up!*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Unbelievable. Every Tuesday for three years.",
+   "caps": [
+    "Unbelievable.",
+    "*Every Tuesday*",
+    "for *three years.*"
+   ],
+   "gap": 0.25,
+   "voice": "am_michael"
+  },
+  {
+   "say": "He's pulling out his phone. It is a fake phone call.",
+   "caps": [
+    "He's pulling out",
+    "his phone.",
+    "It is a",
+    "*fake phone call.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Classic. There is nobody on that phone.",
+   "caps": [
+    "Classic.",
+    "There is *nobody*",
+    "on that phone."
+   ],
+   "gap": 0.3,
+   "voice": "am_michael"
+  },
+  {
+   "say": "The taco guy looks up with his tongs, and he has no idea what to say.",
+   "caps": [
+    "The taco guy",
+    "looks up with",
+    "his *tongs,*",
+    "and he has *no idea*",
+    "what to say."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Because he missed it. This started six Tuesdays ago.",
+   "caps": [
+    "Because he",
+    "*missed it.*",
+    "This started",
+    "*six Tuesdays ago.*"
+   ],
+   "gap": 0.35,
+   "voice": "am_michael"
+  },
+  {
+   "say": "One text back then, and that man might be eating right now!",
+   "caps": [
+    "*One text* back then,",
+    "and that man",
+    "might be",
+    "*eating right now!*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And somebody is speeding past your shop the same way.",
+   "caps": [
+    "And somebody is",
+    "*speeding past*",
+    "your shop",
+    "the same way."
+   ],
+   "gap": 0.35,
+   "voice": "am_michael"
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first.",
+   "voice": "am_michael"
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "voice": "am_michael"
+  }
+ ]
+}

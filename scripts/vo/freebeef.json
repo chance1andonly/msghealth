@@ -1,0 +1,113 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A tire store sent people home with free meat.",
+   "caps": [
+    "A tire store",
+    "sent people home",
+    "with *free meat.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Not once. Every February, for over forty years.",
+   "caps": [
+    "Not once.",
+    "*Every February,*",
+    "for over",
+    "*forty years.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Les Schwab sold tires out West, and a lot of his buyers were ranchers.",
+   "caps": [
+    "*Les Schwab*",
+    "sold tires out West,",
+    "and a lot of his",
+    "buyers were *ranchers.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "And nobody gets excited about buying tires.",
+   "caps": [
+    "And nobody gets",
+    "*excited* about",
+    "buying tires."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "But buy two or four, and you drove home with beef.",
+   "caps": [
+    "But buy",
+    "two or four,",
+    "and you drove home",
+    "with *beef.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Steaks and burgers, or sausage and jerky. That was his thank you.",
+   "caps": [
+    "*Steaks* and burgers,",
+    "or *sausage* and jerky.",
+    "That was his",
+    "*thank you.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "In 2011, the plan was more than a hundred thousand pounds of it.",
+   "caps": [
+    "In 2011,",
+    "the plan was",
+    "more than",
+    "*100,000 pounds* of it."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "A tire lasts for years. You don't forget the counter that fed you.",
+   "caps": [
+    "A tire lasts",
+    "for years.",
+    "You don't forget",
+    "the counter",
+    "that *fed you.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "So what's your free meat?",
+   "caps": [
+    "So what's",
+    "your *free meat?*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "In Japan, the post office will visit your mom.",
+   "caps": [
+    "In Japan,",
+    "the post office",
+    "will visit",
+    "*your mom.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "It costs twenty five hundred yen a month.",
+   "caps": [
+    "It costs",
+    "*2,500 yen*",
+    "a month."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Once a month, a postal worker knocks, and stays about half an hour.",
+   "caps": [
+    "Once a month,",
+    "a postal worker *knocks,*",
+    "and stays about",
+    "*half an hour.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "They notice her face, how she's talking, and the state of the house.",
+   "caps": [
+    "They notice",
+    "her *face,*",
+    "how she's *talking,*",
+    "and the state",
+    "of the *house.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Then her family gets a report, with photos.",
+   "caps": [
+    "Then her family",
+    "gets a *report,*",
+    "with *photos.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Because people who go quiet almost never announce it.",
+   "caps": [
+    "Because people",
+    "who *go quiet*",
+    "almost never",
+    "*announce it.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "So who's checking on your regulars?",
+   "caps": [
+    "So who's",
+    "*checking on*",
+    "your *regulars?*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
