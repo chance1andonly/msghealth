@@ -1070,8 +1070,8 @@
   "179-rude-beer.mp4": {
     "approved": true,
     "sha1": "baad16a552cd1d7de04faedd1695531d61fe37bc",
-    "checked_at": "2026-12-12T07:33:38.746Z",
-    "note": "2026-12-12 Gate: qa no flags, ASR heard 'message health' (re-checked per line), no A-B-A flicker, frames checked. ASR writes lager as logger and Carlsberg with a K (same sound). Facts: The Drum, Express&Star, Independent, Morning Advertiser April 2019. Predicted to beat recent: sibling of breakout 149 (company attacks own product), one-breath hook. moral: when customers drift, admit it and go get them; pivot: a barber's client won't post an insult, he just stops booking; grip: paid to advertise insults; hook_type: absurd-action; experiment: E-len-02 short 24.5s"
+    "checked_at": "2026-12-12T12:09:50.940Z",
+    "note": "validated 2026-12-12 07:15 ET: pronunciation OK (ASR check from the 02:33 ET build, same file sha); frames re-checked (contact sheet) OK; caption trimmed to 3 hashtags; analytics: stats 02:22 ET, company-attacks-own-product sibling of breakout 149 (1,320 views vs 123 median), absurd-action hook, 24.5s"
   },
   "180-rude-beer-long.mp4": {
     "approved": true,
