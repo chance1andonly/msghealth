@@ -24,7 +24,7 @@
       },
       {
         "value": "accusation",
-        "reels": 2,
+        "reels": 3,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.283
@@ -82,10 +82,10 @@
       },
       {
         "value": "silent-churn",
-        "reels": 9,
-        "median_views": 126,
+        "reels": 10,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.279
+        "median_retention": 0.274
       },
       {
         "value": "followers-vs-regulars",
@@ -147,10 +147,10 @@
     "voice": [
       {
         "value": "female",
-        "reels": 11,
-        "median_views": 137,
+        "reels": 12,
+        "median_views": 134,
         "median_share_rate": 0,
-        "median_retention": 0.319
+        "median_retention": 0.294
       },
       {
         "value": "mixed",
@@ -209,6 +209,13 @@
         "median_views": 99,
         "median_share_rate": 0,
         "median_retention": 0.196
+      },
+      {
+        "value": "reply-comment",
+        "reels": 1,
+        "median_views": 4,
+        "median_share_rate": 0,
+        "median_retention": 0.15
       }
     ],
     "length": [
@@ -221,7 +228,7 @@
       },
       {
         "value": "30-45",
-        "reels": 74,
+        "reels": 75,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.306
@@ -258,7 +265,7 @@
       },
       {
         "value": "none",
-        "reels": 30,
+        "reels": 31,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.31
@@ -278,6 +285,11 @@
         "file": "",
         "share_rate": 0.0017,
         "views": 1292
+      },
+      {
+        "file": "159-ghosted-pizza",
+        "share_rate": 0,
+        "views": 4
       },
       {
         "file": "158-moved-to-ohio",
@@ -318,11 +330,6 @@
         "file": "151-bagel-guy",
         "share_rate": 0,
         "views": 124
-      },
-      {
-        "file": "150-deleted-text",
-        "share_rate": 0,
-        "views": 125
       }
     ],
     "by_retention": [
@@ -395,11 +402,6 @@
       },
       {
         "file": "",
-        "save_rate": 0.0171,
-        "views": 134
-      },
-      {
-        "file": "",
         "save_rate": 0.0153,
         "views": 159
       },
@@ -412,17 +414,22 @@
         "file": "74-kfc-no-chicken",
         "save_rate": 0.0095,
         "views": 117
+      },
+      {
+        "file": "",
+        "save_rate": 0.006,
+        "views": 191
       }
     ]
   },
   "account_28d": {
-    "reach": 16964,
+    "reach": 17236,
     "profile_views": 36
   },
-  "updated": "2026-12-12T00:12:42.403Z",
+  "updated": "2026-12-12T07:22:13.945Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 180,
+  "reels_analyzed": 179,
   "by_hour": [
     {
       "hour": 23,
@@ -466,7 +473,7 @@
     },
     {
       "hour": 19,
-      "reels": 6,
+      "reels": 7,
       "median_score": 124
     },
     {
@@ -536,12 +543,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 45,
+      "reels": 46,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "159-ghosted-pizza",
+      "posted": "2026-12-10T00:15:53+0000",
+      "dur": 34.1,
+      "views": 4,
+      "retention": 0.15,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "158-moved-to-ohio",
       "posted": "2026-12-09T22:21:21+0000",
