@@ -83,6 +83,12 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-11 (20:08 ET posting run)
+- Queue held only date-locked 135 and 140 with the 20:00 slot due (9 of 10 posted), so built 178 iPhone price-cut letter (male, number-shock, win-back). Story bank add (never repeat): Apple iPhone price cut and Jobs $100 credit letter, Sept 2007.
+- Facts, 178: Apple letter copy (lists.apple.com fed-talk 2007-09-06), MacRumors 2007-09-06, CBS News 2007-09-06 (8GB $599 to $399, cut announced Wed Sept 5, letter Sept 6, $100 Apple store credit, hundreds of emails, "Our early customers trusted us"). 4GB, eligibility count and redemption details left out.
+- Supply: EMPTY after 178 (only 135 from 12-14 and 140 from 12-23).
+- Process: models re-fetched (kokoro GitHub release, whisper small ct2 from npm skillninja parts, sha matched); render.mjs/lib.mjs whitelists need the new name.
+
 ### 2026-12-11 (13:08 ET posting run, stats 17:26 UTC)
 - Queue held only date-locked 135 and 140 with the 13:00 slot due, so built 174 Pepsi Harrier jet (male, absurd-action, loyalty-math). Story bank add (never repeat): Pepsi Points Harrier jet 1996 / Leonard v. PepsiCo.
 - Facts, 174: Wikipedia Leonard v. Pepsico, Snopes pepsijet, CBS News (1996 Pepsi Stuff, 7,000,000 points, points sold at 10 cents, five investors, 15 labels plus check for $700,008.50, Pepsi called it a joke, SDNY ruled for Pepsi Aug 1999). Lend vs give for the investors conflicts, so only 'found five investors'. Jet value ($33.8M vs $37.4M) left out.

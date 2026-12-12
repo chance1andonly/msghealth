@@ -1,0 +1,83 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Two months after launch, Apple cut the iPhone price by two hundred dollars.",
+   "caps": [
+    "Two months in,",
+    "Apple cut the",
+    "*iPhone price*",
+    "by *two hundred.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "The eight gigabyte model dropped from five ninety-nine to three ninety-nine.",
+   "caps": [
+    "The *8GB model*",
+    "went from *$599*",
+    "to *$399.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "The people who paid full price got nothing, and Steve Jobs got hundreds of emails.",
+   "caps": [
+    "Full-price buyers",
+    "got *nothing.*",
+    "Jobs got *hundreds*",
+    "of *emails.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "So the next day, he wrote them a letter.",
+   "caps": [
+    "So the *next day,*",
+    "he wrote them",
+    "*a letter.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "It said, our early customers trusted us. Then he offered a hundred dollars in store credit.",
+   "caps": [
+    "*Our early customers*",
+    "*trusted us.*",
+    "Then *$100*",
+    "in *store credit.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Not a lecture. An apology, and a reason to come back.",
+   "caps": [
+    "Not a lecture.",
+    "An *apology,*",
+    "and a reason",
+    "to *come back.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health does that for a barber's regulars, texting the loyal ones first, before they drift.",
+   "caps": [
+    "*MsgHealth* texts",
+    "your *loyal ones*",
+    "*first,*",
+    "before they *drift.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

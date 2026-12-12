@@ -1060,5 +1060,11 @@
     "sha1": "d2956f2a9d37371a09e7037dae9cfa67aecddbcc",
     "checked_at": "2026-12-12T00:15:57.542Z",
     "note": "validated 2026-12-11 19:20 ET after 19:12 stats refresh: pronunciation OK (script read earlier, plain words; ASR source files absent), frames OK (12-frame sheet: subject in frame, nothing in caption zone beyond tiny sublabel, text readable), analytics: 33s black/white true-story with number hook like gorillas 783 and Schlitz 740 and top 149 at 33s; topic and win-back family new vs last posts (pizza, medicine, jacket, draft, jet, casino, Ratner); caption fixed to 3 hashtags and standard KEEP CTA"
+  },
+  "178-iphone-credit.mp4": {
+    "approved": true,
+    "sha1": "830f62f2946ab0eb52663f87032aec76cba0d629",
+    "checked_at": "2026-12-12T01:16:12.659Z",
+    "note": "validated 2026-12-11 20:25: pronunciation OK (ASR matches), frames OK (checked 8 frames, caption zone clear), analytics: story reel, number-shock hook under 4.5s, male voice, win-back family differs from last 2 posts (casino/retention mailer); moral: loyal early buyers deserve the first make-good; pivot: Message Health texts loyal regulars first; grip: -$200 two months after launch"
   }
 }

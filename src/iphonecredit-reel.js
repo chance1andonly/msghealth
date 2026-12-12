@@ -1,0 +1,15 @@
+// MsgHealth · iphonecredit · Apple iPhone price cut, Sept 2007: iPhone launched June 29 2007; on Sept 5 the 8GB model went from $599 to $399 ($200 cut);
+// Steve Jobs open letter Sept 6 2007 ("Our early customers trusted us, and we must live up to that trust with our actions in moments like these"), $100 store credit at Apple Retail/Online Store
+// for iPhone customers who bought from Apple or AT&T and got no other rebate. Sources: Apple letter copy (lists.apple.com fed-talk), MacRumors 2007-09-06, CBS News 2007-09-06. Illustrations only, no logos.
+(() => {
+  const S = [
+    { type: 'art', sfx: [[2, 'dthud', 0.2]], draw(t, a, c, L) { dHead('SEPTEMBER 2007'); dBig('-$200', 760, t, 0.01, 420); text('IPHONE PRICE CUT', CX, 1010, 70, 900, '#fff', 'center', 0.14); dStamp('2 MONTHS AFTER LAUNCH', CX, 1230, t, ch(L, 2), 54, -0.04, true); } },
+    { type: 'art', sfx: [[1, 'dimpact', 0.2]], draw(t, a, c, L) { dHead('THE 8GB MODEL'); const k = dIn(t, ch(L, 1), 0.4); dBig('$599', 640, t, 0.01, 300); if (k > 0) { withFade(k, () => { poly([[CX - 260, 790], [CX + 260, 790]], '#fff'); }); dBig('$399', 1000, t, ch(L, 2) - 0.1, 300); } dStamp('PRICE DROP', CX, 1330, t, ch(L, 2), 76, 0.04, true); } },
+    { type: 'art', sfx: [[2, 'dthud', 0.2]], draw(t, a, c, L) { dHead('FULL-PRICE BUYERS'); for (let i = 0; i < 12; i++) { const x = 170 + (i % 4) * 250, y = 470 + Math.floor(i / 4) * 200; dMan(x, y + 40, 90, 'rgba(255,255,255,0.85)', { arms: 'down' }); } dStamp('GOT NOTHING', CX, 1060, t, ch(L, 1), 84, -0.05, true); dNum('HUNDREDS', 1230, 110); text('OF EMAILS TO JOBS', CX, 1300, 38, 800, '#8c8c8c', 'center', 0.14); } },
+    { type: 'art', sfx: [[2, 'dmsg', 0.2]], draw(t, a, c, L) { dHead('THE NEXT DAY'); const k = ease.out(seg(t, ch(L, 1), ch(L, 1) + 0.6)); withFade(Math.max(k, 0.001), () => { fillRR(CX - 330, 520 + (1 - k) * 160, 660, 760, 20, '#fff'); for (let i = 0; i < 9; i++) fillRR(CX - 260, 620 + (1 - k) * 160 + i * 70, i % 3 === 2 ? 320 : 520, 22, 11, '#cfcfcf'); }); dStamp('OPEN LETTER', CX, 1400, t, ch(L, 2), 70, -0.04, true); } },
+    { type: 'art', sfx: [[2, 'dimpact', 0.22]], draw(t, a, c, L) { dHead('FROM THE LETTER'); text('"OUR EARLY', CX, 640, 96, 900, '#fff', 'center', 0.04); text('CUSTOMERS', CX, 760, 96, 900, '#fff', 'center', 0.04); text('TRUSTED US."', CX, 880, 96, 900, '#fff', 'center', 0.04); dBig('$100', 1160, t, ch(L, 2) - 0.1, 260); text('STORE CREDIT', CX, 1360, 60, 900, '#fff', 'center', 0.14); } },
+    { type: 'art', sfx: [[2, 'dthud', 0.18]], draw(t, a, c, L) { dHead('WHAT HE SENT'); text('AN APOLOGY', CX, 760, 120, 900, '#fff', 'center', 0.04); const k = dIn(t, ch(L, 2), 0.5); if (k > 0) withFade(k, () => text('+ A REASON TO COME BACK', CX, 960, 56, 800, '#8c8c8c', 'center', 0.1)); dStamp('NOT A LECTURE', CX, 1230, t, ch(L, 0), 72, 0.03, true); } },
+    { type: 'art', noWhoosh: true, sfx: [[2, 'dmsg', 0.2]], rows: [['Dee', 94], ['Andre', 82], ['Marcus', 43], ['Chris', 27]], msg: ['Been a minute, Marcus.', 'Friday at 3?'], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+  ];
+  window.REEL = { name: 'iphonecredit', who: 'Marcus', scenes: S };
+})();
