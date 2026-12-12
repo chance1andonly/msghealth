@@ -1,0 +1,97 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Shoppers boycotted their own grocery store to get the boss back.",
+   "caps": [
+    "Shoppers *boycotted*",
+    "their own grocery store",
+    "to get the",
+    "*boss back.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "In 2014, a New England chain called Market Basket fired its chief, Arty Tee.",
+   "caps": [
+    "In 2014,",
+    "a New England chain",
+    "called *Market Basket*",
+    "fired its chief,",
+    "*Artie T.*"
+   ],
+   "gap": 0.25,
+   "show": "In 2014, a New England chain called Market Basket fired its chief, Artie T."
+  },
+  {
+   "say": "Workers revolted, and the shelves went bare.",
+   "caps": [
+    "Workers revolted,",
+    "and the shelves",
+    "went *bare.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Then customers shopped somewhere else, and came back to tape those receipts to the windows.",
+   "caps": [
+    "Then customers",
+    "shopped somewhere else,",
+    "and came back",
+    "to *tape those receipts*",
+    "to the windows."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "By the end of August, Artie had a deal to buy the whole company.",
+   "caps": [
+    "By the end of August,",
+    "Artie had a deal",
+    "to *buy the whole*",
+    "*company.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Would your regulars fight that hard to keep your chair?",
+   "caps": [
+    "Would your regulars",
+    "fight that hard",
+    "to keep *your chair?*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Most of them won't even tell you they're leaving, they just stop booking.",
+   "caps": [
+    "Most of them won't",
+    "even tell you",
+    "they're leaving,",
+    "they just",
+    "*stop booking.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

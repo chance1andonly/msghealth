@@ -1102,5 +1102,11 @@
     "sha1": "615f09e692a69364d73fcf690bebb62a7803c8ff",
     "checked_at": "2026-12-12T16:17:30.336Z",
     "note": "validated 2026-12-12 11:2x ET (stats 14:26 UTC): pronunciation OK (ASR matches every line), frames OK (one per line, flicker none, captions clear), facts Gap statement 2010-10-11 + CSMonitor/NPR; analytics: company-goes-against-own-product like 149 (1,320 views), female absurd-action story (best tags), answer-the-message family 292 median, differs from 182 dragon and 183 airline"
+  },
+  "185-marketbasket-boss.mp4": {
+    "approved": true,
+    "sha1": "463a23042bf5db587205b175330e5db7d304e9e3",
+    "checked_at": "2026-12-12T17:26:49.355Z",
+    "note": "validated 2026-12-12 12:27 ET: pronunciation OK (ASR matches; 'Artie T' heard as RDT, i.e. the letters-like sound), frames OK (contact sheet, flicker none), analytics: stats 17:25 UTC, absurd-action leads the large hook groups, loyal-regular story like top reel 149 (1,320 views), 35s in 30-45 bucket; male voice trails female slightly (118 vs 131); views are a prediction, not a guarantee"
   }
 }

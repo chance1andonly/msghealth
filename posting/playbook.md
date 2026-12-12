@@ -83,6 +83,10 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-12 (12:08 ET posting run, stats 17:25 UTC)
+- Nothing eligible with the 12:00 slot due, so built 185 Market Basket customer boycott 2014 (male, absurd-action, loyal-regular, sibling family of 149). Story bank add (never repeat): Market Basket 2014.
+- Facts, 185: CSMonitor and Consumerist 2014-08-28 (boycott, bare shelves, deal for Arthur T. to buy the company), NPR 2014-07-30; receipts on windows: Boston Globe 2014-12-21, Labor Notes 2014-09-22, Nashua Telegraph 2014-12-31. Duration and sales-drop figures conflict or are single-source, left out.
+
 ### 2026-12-12 (11:08 ET posting run, stats 14:26 UTC)
 - Nothing eligible with the 11:00 slot due, so built 184 Gap logo reversal 2010 (female, absurd-action, answer-the-message, sibling of 149). Story bank add (never repeat): Gap logo 2010. Facts: Gap Inc. statement 2010-10-11, CSMonitor and NPR 2010-10-12. No real logo drawn; comments labelled illustrated.
 - Owner to decide: schedule.json runs 10 slots, the posting task says 5 a day.
