@@ -1,0 +1,127 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "An airline trapped its own passengers on a parked plane.",
+   "caps": [
+    "An airline trapped",
+    "its own *passengers*",
+    "on a *parked plane.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "It was Valentine's Day, 2007, New York iced over, and JetBlue had no good plan.",
+   "caps": [
+    "It was Valentine's Day,",
+    "2007,",
+    "New York *iced over,*",
+    "and JetBlue had",
+    "no good *plan.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Some people sat out there for more than ten hours.",
+   "caps": [
+    "Some people",
+    "sat out there",
+    "for more than",
+    "*ten hours.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Then came hundreds of canceled flights.",
+   "caps": [
+    "Then came",
+    "hundreds of",
+    "*canceled flights.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Their boss made the media rounds and said it was absolutely painful to watch.",
+   "caps": [
+    "Their boss made",
+    "the media rounds",
+    "and said it was",
+    "\"absolutely *painful*",
+    "to watch.\""
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Within a week, the airline published a Customer Bill of Rights.",
+   "caps": [
+    "Within a week,",
+    "the airline published",
+    "a *Customer Bill*",
+    "*of Rights.*"
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "Wait too long now, and they owe you a voucher, up to your whole fare.",
+   "caps": [
+    "Wait too long now,",
+    "and they *owe you*",
+    "a voucher,",
+    "up to your",
+    "*whole fare.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "He put the bill for that one storm at about thirty million dollars.",
+   "caps": [
+    "He put the bill",
+    "for that one storm",
+    "at about",
+    "*$30 million.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Staying quiet and hoping people forgot would have been cheaper that week.",
+   "caps": [
+    "Staying quiet",
+    "and hoping",
+    "people forgot",
+    "would have been",
+    "cheaper *that week.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "So when you run late, or botch a fade, text first and make it right.",
+   "caps": [
+    "So when you run late,",
+    "or botch a fade,",
+    "*text first*",
+    "and *make it right.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
