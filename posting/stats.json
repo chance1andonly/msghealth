@@ -17,7 +17,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 20,
+        "reels": 21,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.299
@@ -130,6 +130,13 @@
         "median_retention": 0.285
       },
       {
+        "value": "regular-value",
+        "reels": 1,
+        "median_views": 91,
+        "median_share_rate": 0,
+        "median_retention": 0.216
+      },
+      {
         "value": "habit-reminder",
         "reels": 1,
         "median_views": 17,
@@ -154,10 +161,10 @@
     "voice": [
       {
         "value": "female",
-        "reels": 17,
-        "median_views": 131,
+        "reels": 18,
+        "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.299
+        "median_retention": 0.294
       },
       {
         "value": "mixed",
@@ -218,6 +225,13 @@
         "median_retention": 0.196
       },
       {
+        "value": "receipt",
+        "reels": 1,
+        "median_views": 91,
+        "median_share_rate": 0,
+        "median_retention": 0.216
+      },
+      {
         "value": "reply-comment",
         "reels": 1,
         "median_views": 4,
@@ -235,10 +249,10 @@
       },
       {
         "value": "30-45",
-        "reels": 83,
+        "reels": 84,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.295
+        "median_retention": 0.294
       },
       {
         "value": "under30",
@@ -272,10 +286,10 @@
       },
       {
         "value": "none",
-        "reels": 31,
-        "median_views": 118,
+        "reels": 32,
+        "median_views": 117,
         "median_share_rate": 0,
-        "median_retention": 0.31
+        "median_retention": 0.288
       },
       {
         "value": "E-len-01",
@@ -292,6 +306,11 @@
         "file": "",
         "share_rate": 0.0017,
         "views": 1293
+      },
+      {
+        "file": "168-endless-receipt",
+        "share_rate": 0,
+        "views": 91
       },
       {
         "file": "167-soda-billboard",
@@ -332,11 +351,6 @@
         "file": "160-dog-alone",
         "share_rate": 0,
         "views": 111
-      },
-      {
-        "file": "159-ghosted-pizza",
-        "share_rate": 0,
-        "views": 4
       }
     ],
     "by_retention": [
@@ -433,7 +447,7 @@
     "reach": 17191,
     "profile_views": 37
   },
-  "updated": "2026-12-13T00:13:24.193Z",
+  "updated": "2026-12-13T02:14:33.633Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 180,
@@ -450,7 +464,7 @@
     },
     {
       "hour": 13,
-      "reels": 22,
+      "reels": 21,
       "median_score": 133
     },
     {
@@ -471,11 +485,6 @@
     {
       "hour": 17,
       "reels": 17,
-      "median_score": 124
-    },
-    {
-      "hour": 19,
-      "reels": 7,
       "median_score": 124
     },
     {
@@ -514,6 +523,11 @@
       "median_score": 111
     },
     {
+      "hour": 19,
+      "reels": 8,
+      "median_score": 91
+    },
+    {
       "hour": 16,
       "reels": 5,
       "median_score": 43
@@ -545,12 +559,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 54,
+      "reels": 55,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "168-endless-receipt",
+      "posted": "2026-12-11T00:17:52+0000",
+      "dur": 32.4,
+      "views": 91,
+      "retention": 0.216,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "167-soda-billboard",
       "posted": "2026-12-10T22:17:07+0000",
