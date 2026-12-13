@@ -1136,8 +1136,8 @@
   "190-flavor-graveyard.mp4": {
     "approved": true,
     "sha1": "f73d629814422960969ceaee04bc73c99c726214",
-    "checked_at": "2026-12-13T07:38:46.348Z",
-    "note": "Checks 2026-12-13: (1) qa no flags; ASR hears message health, all lines, 1997. (2) flicker none, contact sheet readable (fixed empty shot and clipped cone, re-rendered). (3) prediction, not proven: true absurd scene at 0.0 s, absurd-action is the strongest hook tag with 3+ reels (125 views/0.299). Facts: Waterbury VT, opened 1997 with 4 graves, 31-35+ stones, Dastardly Mash among first four, company says flavors can come back (NPR, Mental Floss, Atlas Obscura, benjerry.com). moral: the ones that drift off get forgotten unless someone keeps track; pivot: your quiet regulars never even get a headstone, Message Health spots who's drifting; grip: a real flavor graveyard since 1997 with 30+ headstones; hook_type: absurd-action; experiment: none. Hooks tried: 'This ice cream company buries its dead flavors' (used), 'There is a graveyard behind an ice cream factory', 'Somebody dug a grave for a flavor', 'In Vermont, ice cream gets a headstone', 'Ice cream has a cemetery and people visit it'."
+    "checked_at": "2026-12-13T12:09:27.499Z",
+    "note": "validated 2026-12-13 07:12 ET: pronunciation OK (ASR check at 02:38 ET on this identical file, sha unchanged, not re-run), frames OK (contact sheet re-viewed), analytics: true absurd scene from 0.0s, absurd-action is the strongest hook tag with 3+ reels (prediction, not proven)"
   },
   "191-japan-bucket.mp4": {
     "approved": true,
