@@ -10,10 +10,10 @@
       },
       {
         "value": "absurd-action",
-        "reels": 23,
+        "reels": 24,
         "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.307
+        "median_retention": 0.299
       },
       {
         "value": "direct-warning",
@@ -68,10 +68,10 @@
       },
       {
         "value": "loyal-regular",
-        "reels": 5,
+        "reels": 6,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.31
+        "median_retention": 0.298
       },
       {
         "value": "silent-churn",
@@ -168,10 +168,10 @@
     "voice": [
       {
         "value": "female",
-        "reels": 19,
+        "reels": 20,
         "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.299
+        "median_retention": 0.298
       },
       {
         "value": "mixed",
@@ -198,10 +198,10 @@
       },
       {
         "value": "story",
-        "reels": 39,
+        "reels": 40,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.299
+        "median_retention": 0.298
       },
       {
         "value": "split-argument",
@@ -263,7 +263,7 @@
       },
       {
         "value": "30-45",
-        "reels": 87,
+        "reels": 88,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.295
@@ -300,10 +300,10 @@
       },
       {
         "value": "none",
-        "reels": 34,
-        "median_views": 118,
+        "reels": 35,
+        "median_views": 121,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.298
       },
       {
         "value": "E-len-01",
@@ -320,6 +320,11 @@
         "file": "",
         "share_rate": 0.0017,
         "views": 1293
+      },
+      {
+        "file": "172-dont-buy-jacket",
+        "share_rate": 0,
+        "views": 128
       },
       {
         "file": "171-tuesday-man",
@@ -360,11 +365,6 @@
         "file": "164-missing-poster",
         "share_rate": 0,
         "views": 131
-      },
-      {
-        "file": "163-garage-guy",
-        "share_rate": 0,
-        "views": 109
       }
     ],
     "by_retention": [
@@ -458,10 +458,10 @@
     ]
   },
   "account_28d": {
-    "reach": 15958,
+    "reach": 15979,
     "profile_views": 34
   },
-  "updated": "2026-12-13T15:17:51.789Z",
+  "updated": "2026-12-13T16:26:05.244Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 180,
@@ -477,6 +477,11 @@
       "median_score": 156
     },
     {
+      "hour": 13,
+      "reels": 17,
+      "median_score": 133
+    },
+    {
       "hour": 12,
       "reels": 8,
       "median_score": 130
@@ -485,11 +490,6 @@
       "hour": 10,
       "reels": 16,
       "median_score": 129
-    },
-    {
-      "hour": 13,
-      "reels": 18,
-      "median_score": 127
     },
     {
       "hour": 8,
@@ -518,7 +518,7 @@
     },
     {
       "hour": 11,
-      "reels": 13,
+      "reels": 14,
       "median_score": 117
     },
     {
@@ -573,12 +573,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 58,
-      "median_score": 121
+      "reels": 59,
+      "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "172-dont-buy-jacket",
+      "posted": "2026-12-11T16:20:59+0000",
+      "dur": 32.5,
+      "views": 128,
+      "retention": 0.298,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "171-tuesday-man",
       "posted": "2026-12-11T15:13:55+0000",
