@@ -1130,7 +1130,7 @@
   "189-taco-guy.mp4": {
     "approved": true,
     "sha1": "310a866f61af8af22732495407bef13e5bdb1313",
-    "checked_at": "2026-12-12T19:33:21.713Z",
-    "note": "Checks 2026-12-12: (1) ASR hears message health and all lines. (2) flicker none, contact sheet readable. (3) prediction: wild (new sports commentary format), 32s; view outcome unproven. moral: a regular slips away unnoticed until one timely text; pivot: Message Health spots who's gone quiet; grip: every Tuesday for three years, then six missed; hook_type: absurd-action; experiment: none. Labelled made-up on screen. Hooks tried: 'He sees his taco guy, and he speeds up' (used), 'We are live and a man is cheating on a taco truck', 'Folks, this regular is about to disappear', 'Oh no, he crossed the street', 'He saw the taco truck and hid'."
+    "checked_at": "2026-12-13T00:15:50.787Z",
+    "note": "validated 2026-12-12 19:2x ET: pronunciation OK (ASR of the queued file hears all lines incl. Message Health), frames OK (contact sheet reviewed, unchanged file), analytics: absurd-action hook like top reel 149, 30s; stats 00:13Z still show no views for today's posts, so the win over recent reels is a prediction, not proven"
   }
 }
