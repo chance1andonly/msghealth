@@ -1,0 +1,17 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {"say": "A drugstore threw away two billion dollars a year, on purpose.", "caps": ["A drugstore", "threw away", "*2 billion dollars*", "a year, *on purpose.*"], "gap": 0.35, "speed": 1.1},
+  {"say": "In 2014, C V S announced it was done selling cigarettes.", "caps": ["In 2014,", "*CVS* announced", "it was done", "selling *cigarettes.*"], "gap": 0.3, "show": "In 2014, CVS announced it was done selling cigarettes."},
+  {"say": "Every one of them, in about seven thousand six hundred stores.", "caps": ["Every one of them,", "in about", "*7,600 stores.*"], "gap": 0.3},
+  {"say": "By the company's own count, that was two billion dollars in sales, gone.", "caps": ["By the company's", "own count, that was", "*2 billion dollars*", "in sales, *gone.*"], "gap": 0.4},
+  {"say": "Their boss said selling tobacco just didn't fit what they were there to do.", "caps": ["Their boss said", "selling tobacco", "just *didn't fit*", "what they were", "*there to do.*"], "gap": 0.35},
+  {"say": "And they pulled it early, weeks before their own deadline.", "caps": ["And they", "*pulled it early,*", "weeks before", "their own deadline."], "gap": 0.5},
+  {"say": "So what money would you turn down, for a client's own good?", "caps": ["So what money", "would you *turn down,*", "for a client's", "*own good?*"], "gap": 0.35},
+  {"say": "Maybe it's another round of bleach their hair can't take.", "caps": ["Maybe it's", "another round", "of *bleach*", "their hair *can't take.*"], "gap": 0.45},
+  {"say": "Message Health spots who's gone quiet, and helps you text them first.", "caps": ["*MsgHealth* spots", "who's *gone quiet,*", "and helps you", "*text them first.*"], "gap": 0.3, "show": "MsgHealth spots who's gone quiet, and helps you text them first."},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
+ ]
+}

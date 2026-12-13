@@ -1162,5 +1162,11 @@
     "sha1": "6ee35bcad4c08991187ab6c4db24871f7d93cfed",
     "checked_at": "2026-12-13T17:16:12.566Z",
     "note": "validated 2026-12-13 12:20 ET: pronunciation OK (whisper ASR matches all 10 lines), frames OK (one per line, hook and cover checked, no flicker), analytics: absurd-action hook like top reel 149 (1320 views), loyal-regular family, male voice to vary after 193, 36s in the 30-45 bucket"
+  },
+  "195-drugstore-quit.mp4": {
+    "approved": true,
+    "sha1": "7445878e73b017acdaf57900cda778f35e28a980",
+    "checked_at": "2026-12-13T18:17:19.332Z",
+    "note": "validated 2026-12-13 13:20 ET: pronunciation OK (whisper ASR matches all 10 lines; CVS heard as CVS), frames OK (one per line, overlap fixed, no flicker), analytics: absurd-action hook with a company going against its own product like top reel 149 (1320 views), female voice (125 median vs 118 male) after male 194, 35s in the 30-45 bucket"
   }
 }
