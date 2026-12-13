@@ -146,9 +146,9 @@
       {
         "value": "owned-relationship",
         "reels": 1,
-        "median_views": 11,
+        "median_views": 14,
         "median_share_rate": 0,
-        "median_retention": 0.057
+        "median_retention": 0.072
       },
       {
         "value": "loyalty-math",
@@ -444,10 +444,10 @@
     ]
   },
   "account_28d": {
-    "reach": 17191,
+    "reach": 17262,
     "profile_views": 37
   },
-  "updated": "2026-12-13T02:14:33.633Z",
+  "updated": "2026-12-13T07:23:39.983Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 180,
@@ -848,8 +848,8 @@
       "file": "137-borders-amazon",
       "posted": "2026-12-07T12:16:03+0000",
       "dur": 30.3,
-      "views": 11,
-      "retention": 0.057,
+      "views": 14,
+      "retention": 0.072,
       "share_rate": 0,
       "save_rate": 0
     },
