@@ -1076,8 +1076,8 @@
   "180-rude-beer-long.mp4": {
     "approved": true,
     "sha1": "d911bbf879a1d9ef12e1eea9056e0380756cbbd5",
-    "checked_at": "2026-12-13T14:15:25.529Z",
-    "note": "validated 2026-12-13 09:20 ET: pronunciation OK (file byte-identical to the 12-12 21:20 ASR-checked one; ASR not installed this run), frames OK (16 sampled), analytics: beer-brand confession like top reels 149 whiskey and 79 Schlitz, absurd-action hook, different topic and format from 191 and 192; modest edge only"
+    "checked_at": "2026-12-13T15:19:23.453Z",
+    "note": "validated 2026-12-13 10:25 ET: pronunciation OK (bytes identical to the ASR-checked file from 12-12 21:20), frames OK (contact sheet, qa no flags), analytics after 10:17 refresh: brand-confession story like top reels 149 whiskey (1320) and 79 Schlitz (743), absurd-action hook, differs from last posts 191/192; modest edge only"
   },
   "181-chair-lawsuit.mp4": {
     "approved": true,
