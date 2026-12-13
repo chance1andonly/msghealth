@@ -1156,5 +1156,11 @@
     "sha1": "a03971d4be2ea7ec407a5fd847ad15fbe3e5ad09",
     "checked_at": "2026-12-13T16:27:14.884Z",
     "note": "validated 2026-12-13 11:27 ET: pronunciation OK (ASR matches all lines), frames OK (frame per line, overlaps fixed, no flicker), analytics: absurd-action hook (most-used winner band, 125 median), female voice, 31s; answer-the-message like 146 (292). moral: answering even a joke wins people over; pivot: your quiet clients are waiting on a message; grip: 4.5 million droppings; hook_type: absurd-action; experiment: none"
+  },
+  "194-tire-return.mp4": {
+    "approved": true,
+    "sha1": "6ee35bcad4c08991187ab6c4db24871f7d93cfed",
+    "checked_at": "2026-12-13T17:16:12.566Z",
+    "note": "validated 2026-12-13 12:20 ET: pronunciation OK (whisper ASR matches all 10 lines), frames OK (one per line, hook and cover checked, no flicker), analytics: absurd-action hook like top reel 149 (1320 views), loyal-regular family, male voice to vary after 193, 36s in the 30-45 bucket"
   }
 }

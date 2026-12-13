@@ -1,0 +1,108 @@
+{
+ "voice": "am_adam",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A man returned his tires to a store that sells clothes.",
+   "caps": [
+    "A man returned",
+    "*his tires*",
+    "to a store that",
+    "sells *clothes.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "This was Nordstrom, in Fairbanks, Alaska, back in the seventies.",
+   "caps": [
+    "This was *Nordstrom,*",
+    "in Fairbanks, Alaska,",
+    "back in the seventies."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "He swore he'd bought them right there, years earlier.",
+   "caps": [
+    "He swore he'd",
+    "bought them",
+    "*right there,*",
+    "years earlier."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Nordstrom says the shop before them did sell tires. They never have.",
+   "caps": [
+    "Nordstrom says",
+    "the shop before them",
+    "*did sell tires.*",
+    "They",
+    "*never have.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "So a sixteen year old clerk called a tire dealer and asked what they were worth.",
+   "caps": [
+    "So a *16-year-old*",
+    "clerk called",
+    "a tire dealer",
+    "and asked what",
+    "they were worth."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Then he paid the man twenty-five bucks, straight out of the till.",
+   "caps": [
+    "Then he paid the man",
+    "*25 bucks,*",
+    "straight out",
+    "of the till."
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "The company says it really happened, and people still tell it.",
+   "caps": [
+    "The company says",
+    "it *really happened,*",
+    "and people",
+    "*still tell it.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "So what would a client still tell people about your chair?",
+   "caps": [
+    "So what would",
+    "a client *still tell*",
+    "people about",
+    "*your chair?*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

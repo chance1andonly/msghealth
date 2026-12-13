@@ -83,6 +83,11 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-13 (12:08 ET posting run, stats 16:26 UTC)
+- Queue held only date-locked 135 and 140 with the 12:00 slot due, so built 194 Nordstrom tire return (male, absurd-action, loyal-regular, sibling family of 149). Story bank add (never repeat): Nordstrom tire return, Fairbanks.
+- Facts, 194: Alaska Airlines Magazine 2015-10-05 (clerk Craig Trounce, 16, called a tire dealer, $25 from the till), Nordstrom press release for The Nordy Pod (says it happened, Northern Commercial sold tires, Nordstrom never did). Snopes doubts it, so the reel and caption attribute it to Nordstrom. No exact year, so "the seventies".
+- Owner to decide (still): schedule.json runs 10 slots, the posting task says 5 a day.
+
 ### 2026-12-13 (night batch, stats 07:23 UTC)
 - Found: 180 reels analyzed, account median 123 views / 0.286 retention, account 28d reach 17,262, profile views 37; follows data missing. Shares 0 on every named reel. No kill, scale or sequel rule newly fires. Full tag table in experiments.md. research.json read as is (IG_TOKEN is not set in this session).
 - Supply: only 135 (12-14), 140 (12-23) and 180 were queued. Built 3: 190 flavor graveyard, 191 Japan Christmas bucket (holiday cut rush), 192 made-up ghosting forecast. The optimizer is still at 10 posts a day (goal is 5), so a 3-reel run cannot keep 5 ahead.
