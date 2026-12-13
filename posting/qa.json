@@ -1142,8 +1142,8 @@
   "191-japan-bucket.mp4": {
     "approved": true,
     "sha1": "65d0ad6bc4e89a25e3e35eed4a573b22e0a65cc7",
-    "checked_at": "2026-12-13T07:38:46.460Z",
-    "note": "Checks 2026-12-13: (1) qa no flags; ASR hears message health, all lines, 1974. (2) flicker none, contact sheet readable, generic bucket (no logo, stripes or mascot). (3) prediction, not proven: odd true scene, seasonal, female voice (125 vs 118 median views). Facts: 1974 'Kentucky for Christmas' (Smithsonian, AP/Fortune), turkey origin attributed to KFC, about 3.6M families BBC via SCMP and 3.5M elsewhere (low number used), order ahead (Smithsonian, AP, SCMP). moral: a habit booked ahead keeps people from drifting; pivot: your December works the same way, text regulars early; grip: Christmas dinner in a bucket since 1974, millions of families; hook_type: absurd-action; experiment: none. Hooks tried: 'In Japan, Christmas dinner comes in a bucket' (used), 'Japan has to book its fried chicken', 'People reserve chicken weeks before Christmas', 'One ad campaign took over Christmas dinner', 'In Japan, you line up for Christmas chicken'."
+    "checked_at": "2026-12-13T13:16:10.467Z",
+    "note": "validated 2026-12-13 08:20 ET: pronunciation OK (ASR matches, no qa flags), frames OK (one per line, readable, caption zone clear), analytics (prediction): absurd-action story hook with female voice (top large groups, 125 median views), seasonal and time-limited, 35s near the 33s breakout; caption trimmed to 3 hashtags"
   },
   "192-ghost-forecast.mp4": {
     "approved": true,
