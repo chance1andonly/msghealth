@@ -17,10 +17,10 @@
       },
       {
         "value": "absurd-action",
-        "reels": 19,
-        "median_views": 126,
+        "reels": 20,
+        "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.31
+        "median_retention": 0.299
       },
       {
         "value": "secret-reveal",
@@ -72,6 +72,13 @@
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.278
+      },
+      {
+        "value": "comeback-demand",
+        "reels": 1,
+        "median_views": 120,
+        "median_share_rate": 0,
+        "median_retention": 0.295
       },
       {
         "value": "win-back",
@@ -161,10 +168,10 @@
       },
       {
         "value": "male",
-        "reels": 32,
+        "reels": 33,
         "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.283
       }
     ],
     "format": [
@@ -177,10 +184,10 @@
       },
       {
         "value": "story",
-        "reels": 36,
+        "reels": 37,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.294
+        "median_retention": 0.295
       },
       {
         "value": "split-argument",
@@ -228,10 +235,10 @@
       },
       {
         "value": "30-45",
-        "reels": 82,
+        "reels": 83,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.294
+        "median_retention": 0.295
       },
       {
         "value": "under30",
@@ -258,8 +265,8 @@
       },
       {
         "value": "E-loop-01",
-        "reels": 13,
-        "median_views": 125,
+        "reels": 14,
+        "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.266
       },
@@ -284,7 +291,12 @@
       {
         "file": "",
         "share_rate": 0.0017,
-        "views": 1292
+        "views": 1293
+      },
+      {
+        "file": "167-soda-billboard",
+        "share_rate": 0,
+        "views": 120
       },
       {
         "file": "166-ninja-letter",
@@ -325,11 +337,6 @@
         "file": "159-ghosted-pizza",
         "share_rate": 0,
         "views": 4
-      },
-      {
-        "file": "158-moved-to-ohio",
-        "share_rate": 0,
-        "views": 114
       }
     ],
     "by_retention": [
@@ -406,6 +413,11 @@
         "views": 99
       },
       {
+        "file": "167-soda-billboard",
+        "save_rate": 0.0095,
+        "views": 120
+      },
+      {
         "file": "74-kfc-no-chicken",
         "save_rate": 0.0095,
         "views": 117
@@ -414,19 +426,14 @@
         "file": "",
         "save_rate": 0.006,
         "views": 191
-      },
-      {
-        "file": "146-giraffe-bread",
-        "save_rate": 0.0039,
-        "views": 292
       }
     ]
   },
   "account_28d": {
-    "reach": 17082,
-    "profile_views": 36
+    "reach": 17191,
+    "profile_views": 37
   },
-  "updated": "2026-12-12T22:15:21.377Z",
+  "updated": "2026-12-13T00:13:24.193Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 180,
@@ -443,7 +450,7 @@
     },
     {
       "hour": 13,
-      "reels": 23,
+      "reels": 22,
       "median_score": 133
     },
     {
@@ -463,7 +470,7 @@
     },
     {
       "hour": 17,
-      "reels": 16,
+      "reels": 17,
       "median_score": 124
     },
     {
@@ -538,12 +545,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 53,
+      "reels": 54,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "167-soda-billboard",
+      "posted": "2026-12-10T22:17:07+0000",
+      "dur": 40.8,
+      "views": 120,
+      "retention": 0.295,
+      "share_rate": 0,
+      "save_rate": 0.0095
+    },
     {
       "file": "166-ninja-letter",
       "posted": "2026-12-10T20:13:06+0000",
@@ -1911,7 +1927,7 @@
       "file": "",
       "tags": {},
       "dur": null,
-      "avg_watch_s": 11.212,
+      "avg_watch_s": 11.203,
       "retention": null,
       "share_rate": 0.0017,
       "save_rate": 0.0025,
@@ -1919,14 +1935,14 @@
       "permalink": "https://www.instagram.com/reel/DfyeOZgRy2Z/",
       "hour": 23,
       "posted": "2026-11-16T04:17:13+0000",
-      "views": 1292,
-      "reach": 1183,
+      "views": 1293,
+      "reach": 1184,
       "saved": 3,
       "shares": 2,
       "likes": 15,
       "comments": 2,
       "caption": "Don’t let your ship sink if you can do something about it🚢\n\nUse MsgHealth to pr",
-      "score": 1292
+      "score": 1293
     },
     {
       "id": "18081932513384598",
