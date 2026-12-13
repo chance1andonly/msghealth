@@ -1148,7 +1148,7 @@
   "192-ghost-forecast.mp4": {
     "approved": true,
     "sha1": "68c671b9b64458191a8c5cdb4be950ba3365068c",
-    "checked_at": "2026-12-13T07:38:46.564Z",
-    "note": "Checks 2026-12-13: (1) qa no flags; ASR hears message health, all lines. (2) flicker none, contact sheet readable. (3) prediction, not proven: new forecast format (wild), direct-warning tag has one reel at 149 views vs 123 median, 28 s. Original fiction, labelled made-up on screen; product claim is the health score comparing each client with their own rhythm (PRODUCT.md). moral: people drift away quietly, one skipped week at a time; pivot: Message Health learns each client's rhythm so barbers text the late ones; grip: a severe ghosting warning for a whole town; hook_type: direct-warning; experiment: none. Hooks tried: 'Severe ghosting warning for this entire town' (used), 'Tonight: heavy ghosting moving in from the east', 'Take cover, a wave of empty chairs is coming', 'Your Tuesday regulars are about to disappear', 'Ninety percent chance Mike never returns'."
+    "checked_at": "2026-12-13T13:20:13.919Z",
+    "note": "validated 2026-12-13 08:25 ET: pronunciation OK (ASR matches, no qa flags), frames OK (made-up labels, readable, caption zone clear), analytics (prediction, not proven): different topic and style from the last two food stories; direct-warning hook has one reel at 149 views vs 123 median; 28s"
   }
 }
