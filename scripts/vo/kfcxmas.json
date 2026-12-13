@@ -1,0 +1,98 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "In Japan, Christmas dinner comes in a bucket.",
+   "caps": [
+    "In *Japan,*",
+    "Christmas dinner",
+    "comes in a *bucket.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "It started in nineteen seventy-four, with a campaign called Kentucky for Christmas.",
+   "caps": [
+    "It started in *1974,*",
+    "with a campaign",
+    "called *Kentucky*",
+    "*for Christmas.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "KFC says it began when a customer could not find a turkey.",
+   "caps": [
+    "*KFC says* it began",
+    "when a customer",
+    "could not",
+    "find a *turkey.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Today about three and a half million families eat it for the holiday.",
+   "caps": [
+    "Today about",
+    "*three and a half*",
+    "*million families*",
+    "eat it for",
+    "the holiday."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Many order weeks ahead. Skip that, and you can end up in a very long line.",
+   "caps": [
+    "Many order",
+    "*weeks ahead.*",
+    "Skip that,",
+    "and you can end up",
+    "in a *very long line.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "The smart part is the date. Their spot is taken early.",
+   "caps": [
+    "The smart part",
+    "is the *date.*",
+    "Their spot is",
+    "*taken early.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Barbers, December works the same way. A booked regular stops shopping around.",
+   "caps": [
+    "Barbers, *December*",
+    "works the same way.",
+    "A *booked* regular",
+    "stops shopping around."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health helps you text your regulars early, so they book you before they book their chicken.",
+   "caps": [
+    "*MsgHealth* helps you",
+    "text your *regulars*",
+    "early, so they",
+    "*book you* before",
+    "they book",
+    "their chicken."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

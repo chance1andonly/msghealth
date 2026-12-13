@@ -83,6 +83,12 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-13 (night batch, stats 07:23 UTC)
+- Found: 180 reels analyzed, account median 123 views / 0.286 retention, account 28d reach 17,262, profile views 37; follows data missing. Shares 0 on every named reel. No kill, scale or sequel rule newly fires. Full tag table in experiments.md. research.json read as is (IG_TOKEN is not set in this session).
+- Supply: only 135 (12-14), 140 (12-23) and 180 were queued. Built 3: 190 flavor graveyard, 191 Japan Christmas bucket (holiday cut rush), 192 made-up ghosting forecast. The optimizer is still at 10 posts a day (goal is 5), so a 3-reel run cannot keep 5 ahead.
+- Second Christmas reel (for Dec 24/25) still due 12-16 to 12-18; 191 is a rush-window reel, not that one.
+- Process: the checkout starts detached and behind; `git checkout` the branch and pull first. Models from the GitHub releases downloaded fine. Render about 1 min per reel. Covers at the default 2.6 s can land on a scene change: check them and set posting/covers/times.json.
+
 ### 2026-12-12 (12:08 ET posting run, stats 17:25 UTC)
 - Nothing eligible with the 12:00 slot due, so built 185 Market Basket customer boycott 2014 (male, absurd-action, loyal-regular, sibling family of 149). Story bank add (never repeat): Market Basket 2014.
 - Facts, 185: CSMonitor and Consumerist 2014-08-28 (boycott, bare shelves, deal for Arthur T. to buy the company), NPR 2014-07-30; receipts on windows: Boston Globe 2014-12-21, Labor Notes 2014-09-22, Nashua Telegraph 2014-12-31. Duration and sales-drop figures conflict or are single-source, left out.

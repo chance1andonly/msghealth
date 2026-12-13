@@ -305,3 +305,15 @@ SCALE: nothing clears 1.5x; keep following 149 (a company goes against its own p
 STOP: impossible-number, secret-reveal and accusation hooks (3+ reels, median views under the account median).
 START: commentary format (189) and the noticed-absence family (188).
 SCALE: nothing clears 1.5x.
+
+## Daily review 2026-12-13, night batch (stats 07:23 UTC, 180 reels, GROWTH section 7)
+- Top 3 share_rate: unnamed old post 6.96% (158 views); coffin ship (1,292) 0.17%; Pentagon pizza (1,710) 0.07%. Every named autoposted reel is 0%.
+- Top 3 retention: 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 106-mona-lisa-theft 0.812 (21 views, thin).
+- Bottom 3 (50+ views): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144.
+- Tags (reels, median views / retention): hook_type absurd-action 21 / 125 / 0.299, secret-reveal 6 / 114 / 0.213, impossible-number 19 / 114 / 0.285, accusation 4 / 109 / 0.239. family: remember-details 3 / 137 / 0.312, reach-out-first 5 / 134 / 0.299, loyalty-thank-you 3 / 128 / 0.328, silent-churn 11 / 124 / 0.278, win-back 5 / 118 / 0.213, loyal-regular 4 / 114 / 0.282, reason-to-come-back 3 / 114 / 0.353, missed-signal 8 / 111 / 0.285. voice: female 18 / 125 / 0.294, male 33 / 118 / 0.283. format: story 37 / 126 / 0.295, pov 4 / 114 / 0.213, ultra-short 6 / 114 / 0.258. Nothing clears 1.5x.
+- Account 28d: reach 17,262, profile views 37. Follows data missing, so posting days cannot be tied to follows.
+- Live: E-len-02 (179 24.5 s vs 180 56 s). 180 has not posted yet; judge 48 h after it does.
+- Built: 190 flavor graveyard (exploit: absurd-action, silent-churn, male), 191 Japan's Christmas bucket (explore: new family holiday-ritual, female), 192 ghosting forecast (wild: new forecast format, male, labelled made-up).
+STOP: impossible-number, secret-reveal and accusation hooks (3+ reels, median views under the account median).
+START: forecast format (192) and the holiday-ritual family (191).
+SCALE: nothing clears 1.5x.

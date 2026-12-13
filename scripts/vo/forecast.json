@@ -1,0 +1,95 @@
+{
+ "voice": "am_puck",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Severe ghosting warning for this entire town.",
+   "caps": [
+    "*Severe ghosting*",
+    "*warning* for",
+    "this entire town."
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "At the diner, Frank has not ordered his eggs in five weeks.",
+   "caps": [
+    "At the diner,",
+    "*Frank* has not",
+    "ordered his eggs",
+    "in *five weeks.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Over at the gym, visibility on Dana has dropped to zero.",
+   "caps": [
+    "Over at the gym,",
+    "visibility on *Dana*",
+    "has dropped",
+    "to *zero.*"
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "The dentist is reporting a six month dry spell.",
+   "caps": [
+    "The dentist is",
+    "reporting a",
+    "*six month*",
+    "*dry spell.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Experts say none of them are angry. They just drifted, one skipped week at a time.",
+   "caps": [
+    "Experts say",
+    "*none of them*",
+    "are angry.",
+    "They just *drifted,*",
+    "one skipped week",
+    "at a time."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "And the storm is turning toward one more address.",
+   "caps": [
+    "And the storm",
+    "is turning toward",
+    "*one more address.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Barbers, Message Health learns each client's usual rhythm, so you can text the late ones.",
+   "caps": [
+    "Barbers, *MsgHealth*",
+    "learns each client's",
+    "*usual rhythm,*",
+    "so you can",
+    "text the *late ones.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Do it before your chair makes the warning.",
+   "caps": [
+    "Do it before",
+    "your chair",
+    "makes the *warning.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

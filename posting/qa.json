@@ -1132,5 +1132,23 @@
     "sha1": "310a866f61af8af22732495407bef13e5bdb1313",
     "checked_at": "2026-12-13T00:15:50.787Z",
     "note": "validated 2026-12-12 19:2x ET: pronunciation OK (ASR of the queued file hears all lines incl. Message Health), frames OK (contact sheet reviewed, unchanged file), analytics: absurd-action hook like top reel 149, 30s; stats 00:13Z still show no views for today's posts, so the win over recent reels is a prediction, not proven"
+  },
+  "190-flavor-graveyard.mp4": {
+    "approved": true,
+    "sha1": "f73d629814422960969ceaee04bc73c99c726214",
+    "checked_at": "2026-12-13T07:38:46.348Z",
+    "note": "Checks 2026-12-13: (1) qa no flags; ASR hears message health, all lines, 1997. (2) flicker none, contact sheet readable (fixed empty shot and clipped cone, re-rendered). (3) prediction, not proven: true absurd scene at 0.0 s, absurd-action is the strongest hook tag with 3+ reels (125 views/0.299). Facts: Waterbury VT, opened 1997 with 4 graves, 31-35+ stones, Dastardly Mash among first four, company says flavors can come back (NPR, Mental Floss, Atlas Obscura, benjerry.com). moral: the ones that drift off get forgotten unless someone keeps track; pivot: your quiet regulars never even get a headstone, Message Health spots who's drifting; grip: a real flavor graveyard since 1997 with 30+ headstones; hook_type: absurd-action; experiment: none. Hooks tried: 'This ice cream company buries its dead flavors' (used), 'There is a graveyard behind an ice cream factory', 'Somebody dug a grave for a flavor', 'In Vermont, ice cream gets a headstone', 'Ice cream has a cemetery and people visit it'."
+  },
+  "191-japan-bucket.mp4": {
+    "approved": true,
+    "sha1": "65d0ad6bc4e89a25e3e35eed4a573b22e0a65cc7",
+    "checked_at": "2026-12-13T07:38:46.460Z",
+    "note": "Checks 2026-12-13: (1) qa no flags; ASR hears message health, all lines, 1974. (2) flicker none, contact sheet readable, generic bucket (no logo, stripes or mascot). (3) prediction, not proven: odd true scene, seasonal, female voice (125 vs 118 median views). Facts: 1974 'Kentucky for Christmas' (Smithsonian, AP/Fortune), turkey origin attributed to KFC, about 3.6M families BBC via SCMP and 3.5M elsewhere (low number used), order ahead (Smithsonian, AP, SCMP). moral: a habit booked ahead keeps people from drifting; pivot: your December works the same way, text regulars early; grip: Christmas dinner in a bucket since 1974, millions of families; hook_type: absurd-action; experiment: none. Hooks tried: 'In Japan, Christmas dinner comes in a bucket' (used), 'Japan has to book its fried chicken', 'People reserve chicken weeks before Christmas', 'One ad campaign took over Christmas dinner', 'In Japan, you line up for Christmas chicken'."
+  },
+  "192-ghost-forecast.mp4": {
+    "approved": true,
+    "sha1": "68c671b9b64458191a8c5cdb4be950ba3365068c",
+    "checked_at": "2026-12-13T07:38:46.564Z",
+    "note": "Checks 2026-12-13: (1) qa no flags; ASR hears message health, all lines. (2) flicker none, contact sheet readable. (3) prediction, not proven: new forecast format (wild), direct-warning tag has one reel at 149 views vs 123 median, 28 s. Original fiction, labelled made-up on screen; product claim is the health score comparing each client with their own rhythm (PRODUCT.md). moral: people drift away quietly, one skipped week at a time; pivot: Message Health learns each client's rhythm so barbers text the late ones; grip: a severe ghosting warning for a whole town; hook_type: direct-warning; experiment: none. Hooks tried: 'Severe ghosting warning for this entire town' (used), 'Tonight: heavy ghosting moving in from the east', 'Take cover, a wave of empty chairs is coming', 'Your Tuesday regulars are about to disappear', 'Ninety percent chance Mike never returns'."
   }
 }

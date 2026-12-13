@@ -1,0 +1,98 @@
+{
+ "voice": "am_adam",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This ice cream company buries its dead flavors.",
+   "caps": [
+    "This *ice cream*",
+    "company *buries*",
+    "its *dead flavors.*"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Real headstones, on a hill behind the Ben and Jerry's factory in Vermont.",
+   "caps": [
+    "*Real headstones,*",
+    "on a hill behind the",
+    "*Ben and Jerry's*",
+    "factory in Vermont."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Each one gets the years it lived, and a little poem.",
+   "caps": [
+    "Each one gets",
+    "the *years it lived,*",
+    "and a *little poem.*"
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "The graveyard opened in nineteen ninety-seven with four graves. Now there are more than thirty.",
+   "caps": [
+    "The graveyard opened",
+    "in *1997*",
+    "with *four graves.*",
+    "Now there are",
+    "*more than thirty.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Dastardly Mash was one of the first four. It sold for ten years, and then it vanished.",
+   "caps": [
+    "*Dastardly Mash* was",
+    "one of the first four.",
+    "It sold for",
+    "*ten years,*",
+    "and then",
+    "it *vanished.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Then it gets strange. The company says some flavors come back from the grave.",
+   "caps": [
+    "Then it gets strange.",
+    "The company says",
+    "some flavors",
+    "*come back*",
+    "from the grave."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "If you cut hair, your quiet regulars never even get a headstone.",
+   "caps": [
+    "If you cut hair,",
+    "your *quiet regulars*",
+    "never even get",
+    "a *headstone.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health spots who's drifting, and helps you text them before you bury one.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *drifting,*",
+    "and helps you",
+    "text them",
+    "before you *bury one.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
