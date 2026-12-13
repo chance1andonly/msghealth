@@ -1791,5 +1791,15 @@
     "trial": null,
     "per_day": 10,
     "posted_at": "2026-12-13T17:19:28.995Z"
+  },
+  {
+    "date": "2026-12-13",
+    "slot": 13,
+    "hour": 13,
+    "file": "195-drugstore-quit.mp4",
+    "media_id": "18041071688891313",
+    "trial": null,
+    "per_day": 10,
+    "posted_at": "2026-12-13T18:20:21.832Z"
   }
 ]
