@@ -86,7 +86,7 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 ### 2026-12-13 (13:08 ET posting run, stats 18:16 UTC)
 - Nothing eligible with the 13:00 slot due, so built 195 CVS drops tobacco 2014 (female, absurd-action, own-the-flaw, sibling of 149). Story bank add (never repeat): CVS stops selling cigarettes.
 - Facts, 195: PBS NewsHour 2014-02-05 and 2014-09-03, MPR/NPR 2014-02-05 (about 7,600 stores, about $2 billion in annual revenue per the company, Merlo "inconsistent with our purpose", Oct 1 deadline, stopped by Sept 3).
-- Owner to decide (still): schedule.json runs 10 slots, the posting task says 5 a day.
+- Owner to decide (still): schedule.json runs 10 slots, the posting task says 5 a day. Push notification sent to the owner about this 2026-12-13 13:25 ET; do not send it again unless something changes.
 
 ### 2026-12-13 (12:08 ET posting run, stats 16:26 UTC)
 - Queue held only date-locked 135 and 140 with the 12:00 slot due, so built 194 Nordstrom tire return (male, absurd-action, loyal-regular, sibling family of 149). Story bank add (never repeat): Nordstrom tire return, Fairbanks.
