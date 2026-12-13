@@ -1150,5 +1150,11 @@
     "sha1": "68c671b9b64458191a8c5cdb4be950ba3365068c",
     "checked_at": "2026-12-13T13:20:13.919Z",
     "note": "validated 2026-12-13 08:25 ET: pronunciation OK (ASR matches, no qa flags), frames OK (made-up labels, readable, caption zone clear), analytics (prediction, not proven): different topic and style from the last two food stories; direct-warning hook has one reel at 149 views vs 123 median; 28s"
+  },
+  "193-bird-math.mp4": {
+    "approved": true,
+    "sha1": "a03971d4be2ea7ec407a5fd847ad15fbe3e5ad09",
+    "checked_at": "2026-12-13T16:27:14.884Z",
+    "note": "validated 2026-12-13 11:27 ET: pronunciation OK (ASR matches all lines), frames OK (frame per line, overlaps fixed, no flicker), analytics: absurd-action hook (most-used winner band, 125 median), female voice, 31s; answer-the-message like 146 (292). moral: answering even a joke wins people over; pivot: your quiet clients are waiting on a message; grip: 4.5 million droppings; hook_type: absurd-action; experiment: none"
   }
 }

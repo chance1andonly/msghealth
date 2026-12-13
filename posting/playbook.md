@@ -609,3 +609,7 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Facts, 188: post.japanpost.jp/life/mimamori (2,500 yen a month tax included, monthly visit about 30 minutes by post office staff, notes complexion, conversation, state of the home, photo report to family), japanpost.jp sustainability page (Mimamori service since October 2017).
 - Story bank add (never repeat): Les Schwab free beef, Japan Post watch-over visit, taco guy play-by-play. Note: the Morton's airport steak is already posted (98-airport-steak); check posted names before researching.
 - Process: Kokoro and whisper base.en from the GitHub releases, global playwright linked into /home/claude/ext/msghealth/node_modules. IG research not run (no IG_TOKEN here).
+
+### 2026-12-13 (11:08 ET posting run, stats 16:26 UTC)
+- Nothing eligible with the 11:00 slot due, so built 193 Smart USA bird-poop reply 2012 (female, absurd-action, answer-the-message). Story bank add (never repeat): Smart car bird joke.
+- Facts, 193: WebProNews (tweet and reply wording, 17 and 19 June 2012, "Outsmarted"), Jalopnik 5920226, Autoblog 2012-06-21. Turkey and emu figures are Autoblog only, left out.

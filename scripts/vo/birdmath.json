@@ -1,0 +1,102 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A man said bird poop had totaled a Smart car.",
+   "caps": [
+    "A man said",
+    "*bird poop*",
+    "had totaled",
+    "a Smart car."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "It was a joke he posted online in 2012.",
+   "caps": [
+    "It was a joke",
+    "he posted online",
+    "in *2012.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "He probably never expected to hear back.",
+   "caps": [
+    "He probably",
+    "never expected",
+    "to *hear back.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Two days later, the car company answered him.",
+   "caps": [
+    "*Two days* later,",
+    "the car company",
+    "*answered him.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Couldn't have been one bird. Sounds more like four and a half million.",
+   "caps": [
+    "Couldn't have been",
+    "*one bird.*",
+    "Sounds more like",
+    "*4.5 million.*"
+   ],
+   "gap": 0.5,
+   "speed": 1.08
+  },
+  {
+   "say": "Seriously, they wrote, we did the math.",
+   "caps": [
+    "Seriously,",
+    "they wrote,",
+    "*we did the math.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And the man admitted he'd been outsmarted.",
+   "caps": [
+    "And the man",
+    "admitted he'd been",
+    "*outsmarted.*"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "So who said something about your shop and never heard back?",
+   "caps": [
+    "So who said",
+    "something about",
+    "your shop and",
+    "*never heard back?*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
