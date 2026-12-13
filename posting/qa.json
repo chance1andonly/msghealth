@@ -1178,13 +1178,13 @@
   "197-library-fines.mp4": {
     "approved": true,
     "sha1": "d266adbdbe82d565738b426474ff0bb860835c8d",
-    "checked_at": "2026-12-13T19:43:34.408Z",
-    "note": "validated 2026-12-13 14:45 ET: (1) qa.py no flags, ASR matches all 10 lines, Message Health heard, year right; (2) flicker none, frames and cover checked; (3) real reversal with a quoted patron, relatable enough to send, male voice, 38s, hook 10 words. moral: people stay away when coming back feels awkward, make the first move easy; pivot: who's hiding from you; grip: 240% returns, Oct 2019; hook_type: before-after; experiment: none"
+    "checked_at": "2026-12-13T21:18:09.816Z",
+    "note": "validated 2026-12-13 16:20 ET (after 16:16 stats refresh): pronunciation OK (ASR rerun matches), frames OK (one per line), caption OK, analytics: real Chicago reversal with a number, 38s male-voice story, the format and length holding up best (watered-whiskey 1320 views vs ~120 median); differs in topic from marmite-rescue"
   },
   "198-soup-split.mp4": {
     "approved": true,
     "sha1": "2364a9f158dd2b35d67d51a6b46b43da288ea1bb",
-    "checked_at": "2026-12-13T19:43:34.515Z",
-    "note": "validated 2026-12-13 14:45 ET: (1) qa.py no flags, ASR matches lines, Message Health heard; (2) flicker none, frames and cover checked, labelled made-up; (3) new split-screen two-voice format on the two-strangers shape of 125 (retention 0.874), shareable, 36s. moral: both sides think they were dropped and nobody reaches out; pivot: somebody on your list thinks you dumped them; grip: 9 weeks; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-13T21:18:09.921Z",
+    "note": "validated 2026-12-13 16:20 ET (after 16:16 stats refresh): pronunciation OK (ASR rerun matches), frames OK (one per line), caption OK, analytics: made-up two-voice split story, 36s, absurd-action hook (126 median, top bucket with more than one reel); fresh format"
   }
 }
