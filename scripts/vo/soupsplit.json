@@ -1,0 +1,122 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Two people got dumped by the same bowl of soup.",
+   "caps": [
+    "Two people",
+    "got *dumped*",
+    "by the same",
+    "*bowl of soup.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.1
+  },
+  {
+   "say": "Every Thursday, Walt ordered it, and Rosa made it.",
+   "caps": [
+    "*Every Thursday,*",
+    "Walt ordered it,",
+    "and Rosa",
+    "made it."
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "Then one Thursday she ran out, and he walked out.",
+   "caps": [
+    "Then one Thursday",
+    "she *ran out,*",
+    "and he",
+    "*walked out.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "She didn't save me a bowl. I guess I'm nobody in there.",
+   "caps": [
+    "\"She didn't",
+    "save me a bowl.",
+    "I guess I'm",
+    "*nobody* in there.\""
+   ],
+   "gap": 0.3,
+   "voice": "am_fenrir"
+  },
+  {
+   "say": "Walked out without a word. I guess he found better soup.",
+   "caps": [
+    "\"Walked out",
+    "without a word.",
+    "I guess he found",
+    "*better soup.*\""
+   ],
+   "gap": 0.3,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "I'm not going where I'm not wanted.",
+   "caps": [
+    "\"I'm not going",
+    "where I'm",
+    "*not wanted.*\""
+   ],
+   "gap": 0.25,
+   "voice": "am_fenrir"
+  },
+  {
+   "say": "And I'm not chasing a grown man over noodles.",
+   "caps": [
+    "\"And I'm not",
+    "chasing a grown man",
+    "over *noodles.*\""
+   ],
+   "gap": 0.45,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "Nine weeks later, he's eating soup from a can. She's still saving him a bowl.",
+   "caps": [
+    "*Nine weeks* later,",
+    "he's eating soup",
+    "*from a can.*",
+    "She's still",
+    "*saving him a bowl.*"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Somebody on your list thinks you dumped them, too.",
+   "caps": [
+    "Somebody on",
+    "your list thinks",
+    "you *dumped them,*",
+    "too."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

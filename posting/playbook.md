@@ -623,3 +623,9 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 ### 2026-12-13 (11:08 ET posting run, stats 16:26 UTC)
 - Nothing eligible with the 11:00 slot due, so built 193 Smart USA bird-poop reply 2012 (female, absurd-action, answer-the-message). Story bank add (never repeat): Smart car bird joke.
 - Facts, 193: WebProNews (tweet and reply wording, 17 and 19 June 2012, "Outsmarted"), Jalopnik 5920226, Autoblog 2012-06-21. Turkey and emu figures are Autoblog only, left out.
+
+### 2026-12-13 (afternoon batch, stats 19:24 UTC)
+- Review in experiments.md. Queue held only date-locked 135 and 140, so built 196, 197, 198. Story bank add (never repeat): Marmite "End Marmite Neglect" 2013, Chicago library fines 2019, the soup split screen (made up).
+- Facts, 196: Marketing Week and HuffPost UK (504 ASA complaints, no investigation), Adweek ("more than 400", jars rehomed). Low number used. 197: NBC Chicago 2019-11-03 (fines ended Oct 1, returns up 240%, Commissioner Andrea Telli quoting a patron); Fox News/AP same week carries the 240%.
+- Second Christmas reel still due 12-16 to 12-18.
+- Process: Kokoro, voices and sherpa-onnx whisper base.en all download from GitHub releases; qa.py's speech check works with sherpa-onnx installed. One run of 3 reels takes about 25 minutes.

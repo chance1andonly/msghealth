@@ -1,0 +1,109 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A rescue squad is saving abandoned jars from cupboards.",
+   "caps": [
+    "A *rescue squad*",
+    "is saving",
+    "*abandoned jars*",
+    "from cupboards."
+   ],
+   "gap": 0.3,
+   "speed": 1.1
+  },
+  {
+   "say": "It was a real TV ad, for Marmite, in 2013.",
+   "caps": [
+    "It was a",
+    "*real TV ad,*",
+    "for *Marmite,*",
+    "in 2013."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "The squad goes door to door, digging jars out from the back.",
+   "caps": [
+    "The squad goes",
+    "*door to door,*",
+    "digging jars out",
+    "*from the back.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Then each jar gets a new home, with someone who will actually use it.",
+   "caps": [
+    "Then each jar",
+    "gets a *new home,*",
+    "with someone",
+    "who will",
+    "*actually use it.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "It looked so much like animal rescue, that over 400 people complained.",
+   "caps": [
+    "It looked so much",
+    "like *animal rescue,*",
+    "that over",
+    "*400 people*",
+    "complained."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "The ad watchdog refused to even investigate.",
+   "caps": [
+    "The ad watchdog",
+    "refused to even",
+    "*investigate.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "The joke is, people never threw those jars out, they just forgot them.",
+   "caps": [
+    "The joke is,",
+    "people never",
+    "*threw those jars out,*",
+    "they just",
+    "*forgot them.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Somebody on your client list needs a rescue squad.",
+   "caps": [
+    "Somebody on",
+    "your client list",
+    "needs a",
+    "*rescue squad.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

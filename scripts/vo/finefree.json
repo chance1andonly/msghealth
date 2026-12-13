@@ -1,0 +1,107 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Chicago forgave every library fine, and the books came home.",
+   "caps": [
+    "*Chicago* forgave",
+    "every library fine,",
+    "and the books",
+    "*came home.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.1
+  },
+  {
+   "say": "In October 2019, the city wiped them all out, old debts too.",
+   "caps": [
+    "In *October 2019,*",
+    "the city",
+    "wiped them all out,",
+    "*old debts too.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "You'd figure people would just keep the books forever.",
+   "caps": [
+    "You'd figure",
+    "people would",
+    "just keep the books",
+    "*forever.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Instead, within weeks, returns jumped 240 percent.",
+   "caps": [
+    "Instead,",
+    "within weeks,",
+    "returns jumped",
+    "*240 percent.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "The library commissioner told the city what one patron said.",
+   "caps": [
+    "The library",
+    "commissioner",
+    "told the city what",
+    "*one patron said.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "I've been hesitant to come back, because I owe these fines.",
+   "caps": [
+    "\"I've been hesitant",
+    "to *come back,*",
+    "because I owe",
+    "these fines.\""
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "They never quit the library. Going back inside just felt awkward.",
+   "caps": [
+    "They never",
+    "quit the library.",
+    "Going back inside",
+    "just felt *awkward.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "So who's hiding from you, because coming back feels weird?",
+   "caps": [
+    "So who's",
+    "*hiding from you,*",
+    "because coming back",
+    "*feels weird?*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

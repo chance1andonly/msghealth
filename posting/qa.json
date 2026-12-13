@@ -1168,5 +1168,23 @@
     "sha1": "7445878e73b017acdaf57900cda778f35e28a980",
     "checked_at": "2026-12-13T18:17:19.332Z",
     "note": "validated 2026-12-13 13:20 ET: pronunciation OK (whisper ASR matches all 10 lines; CVS heard as CVS), frames OK (one per line, overlap fixed, no flicker), analytics: absurd-action hook with a company going against its own product like top reel 149 (1320 views), female voice (125 median vs 118 male) after male 194, 35s in the 30-45 bucket"
+  },
+  "196-marmite-rescue.mp4": {
+    "approved": true,
+    "sha1": "b1ead02e650d3ab54788dcb74700932c142dd8ec",
+    "checked_at": "2026-12-13T19:43:34.297Z",
+    "note": "validated 2026-12-13 14:45 ET: (1) qa.py no flags, ASR matches all 10 lines, Message Health heard, year right; (2) flicker none, one frame per line checked, cover checked; (3) absurd-action company stunt like 149 (1320 views, 0.439 ret), female voice, 37s, hook 9 words. moral: nobody threw you out, they forgot you; pivot: somebody on your client list needs a rescue squad; grip: 400+ complaints, 2013; hook_type: absurd-action; experiment: none"
+  },
+  "197-library-fines.mp4": {
+    "approved": true,
+    "sha1": "d266adbdbe82d565738b426474ff0bb860835c8d",
+    "checked_at": "2026-12-13T19:43:34.408Z",
+    "note": "validated 2026-12-13 14:45 ET: (1) qa.py no flags, ASR matches all 10 lines, Message Health heard, year right; (2) flicker none, frames and cover checked; (3) real reversal with a quoted patron, relatable enough to send, male voice, 38s, hook 10 words. moral: people stay away when coming back feels awkward, make the first move easy; pivot: who's hiding from you; grip: 240% returns, Oct 2019; hook_type: before-after; experiment: none"
+  },
+  "198-soup-split.mp4": {
+    "approved": true,
+    "sha1": "2364a9f158dd2b35d67d51a6b46b43da288ea1bb",
+    "checked_at": "2026-12-13T19:43:34.515Z",
+    "note": "validated 2026-12-13 14:45 ET: (1) qa.py no flags, ASR matches lines, Message Health heard; (2) flicker none, frames and cover checked, labelled made-up; (3) new split-screen two-voice format on the two-strangers shape of 125 (retention 0.874), shareable, 36s. moral: both sides think they were dropped and nobody reaches out; pivot: somebody on your list thinks you dumped them; grip: 9 weeks; hook_type: absurd-action; experiment: none"
   }
 }

@@ -317,3 +317,15 @@ SCALE: nothing clears 1.5x.
 STOP: impossible-number, secret-reveal and accusation hooks (3+ reels, median views under the account median).
 START: forecast format (192) and the holiday-ritual family (191).
 SCALE: nothing clears 1.5x.
+
+## Daily review 2026-12-13, afternoon batch (stats 19:24 UTC, 179 reels, GROWTH section 7)
+- Top 3 share_rate: coffin ship (unnamed file, 1,294 views) 0.17% is the only non-zero in the current leaders list; every named reel is 0%.
+- Top 3 retention (50+ views): 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144.
+- Tags (reels, median views / retention): hook_type absurd-action 26 / 125 / 0.298, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213, accusation 4 / 109 / 0.239. family: remember-details 3 / 137 / 0.312, reach-out-first 6 / 131 / 0.294, loyalty-thank-you 3 / 128 / 0.328, silent-churn 12 / 121 / 0.264, win-back 5 / 118 / 0.213, reason-to-come-back 3 / 114 / 0.353, missed-signal 8 / 111 / 0.285. voice: female 20 / 125 / 0.298, male 37 / 120 / 0.282. format: story 42 / 126 / 0.295, pov 4 / 114 / 0.213, ultra-short 6 / 114 / 0.258. Account median 123 views, 0.286 retention. Nothing clears 1.5x.
+- Account 28d: reach 16,673, profile views 35. Follows data missing, so posting days cannot be tied to follows.
+- Live: E-len-02 (179 24.5 s vs 180 56 s). Neither has a row in stats.json yet; judge 48 h after 180 posted.
+- Built: 196 Marmite neglect ad (exploit: company stunt like 149, female), 197 Chicago library fines (explore: before-after hook and new family guilt-free-return, male), 198 two-sides soup split screen (wild: new split-screen format, made-up, labelled).
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats (3+ reels, median views under the account median).
+START: split-screen format (198) and the before-after hook (197).
+SCALE: nothing clears 1.5x.
