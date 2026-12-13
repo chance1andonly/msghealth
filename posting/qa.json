@@ -1075,9 +1075,9 @@
   },
   "180-rude-beer-long.mp4": {
     "approved": true,
-    "sha1": "48eb1239bf354b7e7db6447e2e3288b4c96aed40",
-    "checked_at": "2026-12-12T07:33:38.852Z",
-    "note": "2026-12-12 Gate: qa no flags, ASR heard 'message health' (re-checked per line), no A-B-A flicker, frames checked. One swear (tweets calling it piss), not in hook. Same facts as 179 plus Liam Newton quote (attributed on screen and in VO). moral: same; pivot: same; grip: paid to advertise insults; hook_type: absurd-action; experiment: E-len-02 long 56s, not_before 12-13"
+    "sha1": "d911bbf879a1d9ef12e1eea9056e0380756cbbd5",
+    "checked_at": "2026-12-13T02:16:48.672Z",
+    "note": "validated 2026-12-12 21:20 ET: pronunciation OK (ASR, no flags), frames OK after re-render (fixed ~2s near-empty shot under the marketing boss line; approved audio muxed back unchanged), no A-B-A flicker. analytics: beer-brand confession story like top reels 149 whiskey (1320) and 79 Schlitz (743), absurd-action hook; 45-60s median views 127 vs 124 for 30-45s (small edge, not a sure win). E-len-02 long cut."
   },
   "181-chair-lawsuit.mp4": {
     "approved": true,
