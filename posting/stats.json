@@ -17,8 +17,8 @@
       },
       {
         "value": "absurd-action",
-        "reels": 29,
-        "median_views": 126,
+        "reels": 31,
+        "median_views": 128,
         "median_share_rate": 0,
         "median_retention": 0.299
       },
@@ -60,6 +60,13 @@
         "median_retention": 0.457
       },
       {
+        "value": "answer-the-message",
+        "reels": 3,
+        "median_views": 142,
+        "median_share_rate": 0,
+        "median_retention": 0.319
+      },
+      {
         "value": "remember-details",
         "reels": 3,
         "median_views": 137,
@@ -75,7 +82,7 @@
       },
       {
         "value": "reach-out-first",
-        "reels": 6,
+        "reels": 7,
         "median_views": 131,
         "median_share_rate": 0,
         "median_retention": 0.294
@@ -137,13 +144,6 @@
         "median_retention": 0.285
       },
       {
-        "value": "answer-the-message",
-        "reels": 2,
-        "median_views": 116,
-        "median_share_rate": 0,
-        "median_retention": 0.214
-      },
-      {
         "value": "reason-to-come-back",
         "reels": 3,
         "median_views": 114,
@@ -189,8 +189,8 @@
     "voice": [
       {
         "value": "female",
-        "reels": 21,
-        "median_views": 128,
+        "reels": 23,
+        "median_views": 130,
         "median_share_rate": 0,
         "median_retention": 0.298
       },
@@ -219,7 +219,7 @@
       },
       {
         "value": "story",
-        "reels": 46,
+        "reels": 48,
         "median_views": 128,
         "median_share_rate": 0,
         "median_retention": 0.295
@@ -291,7 +291,7 @@
       },
       {
         "value": "30-45",
-        "reels": 95,
+        "reels": 97,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.294
@@ -335,8 +335,8 @@
       },
       {
         "value": "none",
-        "reels": 39,
-        "median_views": 121,
+        "reels": 41,
+        "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.285
       },
@@ -355,6 +355,16 @@
         "file": "",
         "share_rate": 0.0017,
         "views": 1294
+      },
+      {
+        "file": "183-jetblue-voucher",
+        "share_rate": 0,
+        "views": 130
+      },
+      {
+        "file": "182-dragon-phone",
+        "share_rate": 0,
+        "views": 142
       },
       {
         "file": "181-chair-lawsuit",
@@ -390,16 +400,6 @@
         "file": "174-harrier-points",
         "share_rate": 0,
         "views": 126
-      },
-      {
-        "file": "173-birthday-draft",
-        "share_rate": 0,
-        "views": 86
-      },
-      {
-        "file": "172-dont-buy-jacket",
-        "share_rate": 0,
-        "views": 128
       }
     ],
     "by_retention": [
@@ -493,13 +493,13 @@
     ]
   },
   "account_28d": {
-    "reach": 17929,
+    "reach": 18376,
     "profile_views": 35
   },
-  "updated": "2026-12-14T14:15:15.072Z",
+  "updated": "2026-12-14T16:16:01.099Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 180,
+  "reels_analyzed": 181,
   "by_hour": [
     {
       "hour": 23,
@@ -517,19 +517,24 @@
       "median_score": 133
     },
     {
+      "hour": 10,
+      "reels": 17,
+      "median_score": 130
+    },
+    {
       "hour": 12,
       "reels": 9,
       "median_score": 130
     },
     {
-      "hour": 10,
-      "reels": 16,
-      "median_score": 129
-    },
-    {
       "hour": 15,
       "reels": 17,
       "median_score": 127
+    },
+    {
+      "hour": 8,
+      "reels": 21,
+      "median_score": 126
     },
     {
       "hour": 17,
@@ -547,24 +552,19 @@
       "median_score": 124
     },
     {
-      "hour": 8,
-      "reels": 22,
-      "median_score": 123
-    },
-    {
       "hour": 18,
       "reels": 6,
       "median_score": 122
     },
     {
+      "hour": 9,
+      "reels": 9,
+      "median_score": 118
+    },
+    {
       "hour": 11,
       "reels": 14,
       "median_score": 117
-    },
-    {
-      "hour": 9,
-      "reels": 8,
-      "median_score": 114
     },
     {
       "hour": 14,
@@ -603,12 +603,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 67,
+      "reels": 69,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "183-jetblue-voucher",
+      "posted": "2026-12-12T15:25:13+0000",
+      "dur": 43.2,
+      "views": 130,
+      "retention": 0.221,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "182-dragon-phone",
+      "posted": "2026-12-12T14:29:49+0000",
+      "dur": 41.8,
+      "views": 142,
+      "retention": 0.339,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "181-chair-lawsuit",
       "posted": "2026-12-12T13:21:51+0000",
