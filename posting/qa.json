@@ -1190,8 +1190,8 @@
   "199-nice-tie.mp4": {
     "approved": true,
     "sha1": "cef6836fc400062f90cba90284097e5a3934ea0c",
-    "checked_at": "2026-12-14T07:34:01.175Z",
-    "note": "Gate: qa.py ASR reads message health and all words/years right (style flags only); flicker none, contact sheets readable; predicted to match or beat recent median retention (judgment, unproven). moral: regulars who feel noticed are the business; pivot: Message Health spots who has gone quiet so you can say hi first; grip: staff picked who got free coffee, the guy in that tie (CEO quote 2015), 28% by his count; hook_type: absurd-action; experiment: none."
+    "checked_at": "2026-12-14T12:16:22.723Z",
+    "note": "validated 2026-12-14 07:18 ET after 12:14 UTC stats refresh: pronunciation OK (ASR of the built voice clips; years/words right), frames OK (12-frame contact sheet, nothing cropped or in caption zone), analytics: absurd-action hook and loyalty-thank-you family sit at or above account median views/retention (judgment, unproven); differs in topic from the last two posts"
   },
   "200-deleted-name.mp4": {
     "approved": true,
