@@ -806,8 +806,8 @@
   "135-kmart-layaway.mp4": {
     "approved": true,
     "sha1": "c6b27d1e8cc04a50526a2a1fa19bce0fe61fc6ab",
-    "checked_at": "2026-12-14T02:19:02.254Z",
-    "note": "validated 2026-12-13 21:20 ET: pronunciation OK (ASR matches, no flags), frames OK (contact sheet read, no flicker), analytics: absurd-action 3.4 s hook, reach-out-first family median 131 vs absurd-action 126, female voice 128 vs male 120, holiday story; caption trimmed to 3 hashtags"
+    "checked_at": "2026-12-14T16:17:19.094Z",
+    "note": "validated 2026-12-14 11:18 ET after 11:16 stats refresh: pronunciation OK (file unchanged since last ASR pass, qa.py wording no flags, ASR not available this run), frames OK (one frame per line read, nothing cropped), analytics: reach-out-first family median 131 and absurd-action hook, both at or above account median, female voice, 38.6s in the 30-45 band, in its holiday window, different family from the last two posts"
   },
   "136-netflix-exit.mp4": {
     "approved": true,
