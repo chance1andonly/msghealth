@@ -10,10 +10,10 @@
       },
       {
         "value": "absurd-action",
-        "reels": 27,
+        "reels": 28,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.299
+        "median_retention": 0.298
       },
       {
         "value": "direct-warning",
@@ -81,18 +81,18 @@
         "median_retention": 0.213
       },
       {
+        "value": "silent-churn",
+        "reels": 13,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.264
+      },
+      {
         "value": "loyal-regular",
         "reels": 6,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.298
-      },
-      {
-        "value": "silent-churn",
-        "reels": 12,
-        "median_views": 121,
-        "median_share_rate": 0,
-        "median_retention": 0.264
       },
       {
         "value": "visit-rhythm",
@@ -175,8 +175,8 @@
     "voice": [
       {
         "value": "female",
-        "reels": 20,
-        "median_views": 125,
+        "reels": 21,
+        "median_views": 128,
         "median_share_rate": 0,
         "median_retention": 0.298
       },
@@ -205,10 +205,10 @@
       },
       {
         "value": "story",
-        "reels": 43,
+        "reels": 44,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.298
+        "median_retention": 0.295
       },
       {
         "value": "split-argument",
@@ -270,10 +270,10 @@
       },
       {
         "value": "30-45",
-        "reels": 91,
+        "reels": 92,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.295
+        "median_retention": 0.294
       },
       {
         "value": "under30",
@@ -300,8 +300,8 @@
       },
       {
         "value": "E-loop-01",
-        "reels": 16,
-        "median_views": 124,
+        "reels": 17,
+        "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.28
       },
@@ -327,6 +327,11 @@
         "file": "",
         "share_rate": 0.0017,
         "views": 1294
+      },
+      {
+        "file": "175-ratner-crap",
+        "share_rate": 0,
+        "views": 142
       },
       {
         "file": "176-casino-teachers",
@@ -367,11 +372,6 @@
         "file": "168-endless-receipt",
         "share_rate": 0,
         "views": 91
-      },
-      {
-        "file": "167-soda-billboard",
-        "share_rate": 0,
-        "views": 120
       }
     ],
     "by_retention": [
@@ -465,10 +465,10 @@
     ]
   },
   "account_28d": {
-    "reach": 16822,
+    "reach": 17080,
     "profile_views": 35
   },
-  "updated": "2026-12-13T21:16:37.590Z",
+  "updated": "2026-12-14T00:15:39.034Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 179,
@@ -477,11 +477,6 @@
       "hour": 23,
       "reels": 3,
       "median_score": 191
-    },
-    {
-      "hour": 22,
-      "reels": 2,
-      "median_score": 136
     },
     {
       "hour": 13,
@@ -510,7 +505,7 @@
     },
     {
       "hour": 17,
-      "reels": 17,
+      "reels": 18,
       "median_score": 124
     },
     {
@@ -580,12 +575,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 62,
+      "reels": 63,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "175-ratner-crap",
+      "posted": "2026-12-11T22:21:31+0000",
+      "dur": 34.6,
+      "views": 142,
+      "retention": 0.255,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "176-casino-teachers",
       "posted": "2026-12-11T20:11:53+0000",
