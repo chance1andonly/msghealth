@@ -329,3 +329,15 @@ SCALE: nothing clears 1.5x.
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats (3+ reels, median views under the account median).
 START: split-screen format (198) and the before-after hook (197).
 SCALE: nothing clears 1.5x.
+
+## Daily review 2026-12-14, night batch (stats 07:23 UTC, 180 reels, GROWTH section 7)
+- Top 3 share_rate: coffin ship (unnamed file, about 1,290 views) 0.17% is the only non-zero in the leaders list; every named reel is 0%.
+- Top 3 retention (50+ views): 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144.
+- Tags (reels, median views / retention): hook_type absurd-action 28 / 126 / 0.298, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213, accusation 4 / 109 / 0.239. family: remember-details 3 / 137 / 0.312, reach-out-first 6 / 131 / 0.294, loyalty-thank-you 3 / 128 / 0.328, silent-churn 13 / 124 / 0.264, win-back 7 / 124 / 0.266, missed-signal 8 / 111 / 0.285. voice: female 21 / 128 / 0.298, male 40 / 121 / 0.282. format: story 45 / 128 / 0.295, pov 4 / 114 / 0.213, ultra-short 6 / 114 / 0.258. Account median 124 views, 0.286 retention. Nothing clears 1.5x.
+- Account 28d: reach 17,680, profile views 36. Follows data missing, so posting days cannot be tied to follows.
+- Live: E-len-02 (179 posted 12-12, 180 posted 12-13 15:23 UTC). Neither has a row in stats.json yet; verdict due from 12-15 afternoon.
+- Built: 199 free coffee for a nice tie (exploit: absurd-action, loyalty-thank-you, female), 200 soda deleted its name (explore: new family say-their-name, male), 201 safety briefing (wild: new safety-briefing format, made-up, female).
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats.
+START: say-their-name family (200) and the safety-briefing format (201).
+SCALE: nothing clears 1.5x.

@@ -629,3 +629,9 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Facts, 196: Marketing Week and HuffPost UK (504 ASA complaints, no investigation), Adweek ("more than 400", jars rehomed). Low number used. 197: NBC Chicago 2019-11-03 (fines ended Oct 1, returns up 240%, Commissioner Andrea Telli quoting a patron); Fox News/AP same week carries the 240%.
 - Second Christmas reel still due 12-16 to 12-18.
 - Process: Kokoro, voices and sherpa-onnx whisper base.en all download from GitHub releases; qa.py's speech check works with sherpa-onnx installed. One run of 3 reels takes about 25 minutes.
+
+## Daily review 2026-12-14, night batch (stats 07:23 UTC)
+- Review in experiments.md. Queue held only 135 and date-locked 140, so built 199, 200, 201. Story bank add (never repeat): Pret staff free coffee 2015, Share a Coke 2011, regular-missing safety briefing (made up).
+- Facts, 199: Time 3829722, The Week 63442, The Drum (21 April 2015), HuffPost UK (CEO Clive Schlee to the Evening Standard: weekly allowance of free items, "I like the guy in that tie ... I fancy that girl", no loyalty cards because of the analysis cost, 28% have had something free, his own claim). 200: coca-colacompany.com, Packaging News, Wikipedia (Australia 2011, names replaced the logo on one side, 150 names, young adult consumption +7%). The "half had not tasted a Coke" figure is left out (not confirmed).
+- Holidays: second Christmas reel still due 12-16 to 12-18.
+- Process: Kokoro, voices and sherpa-onnx whisper base.en from GitHub releases; pip install kokoro-onnx soundfile sherpa-onnx; global playwright linked into /home/claude/ext/msghealth/node_modules; run qa.py with ASR_DIR set. IG research not run (no IG_TOKEN here). The optimizer is still at 10 posts a day against a goal of 5.
