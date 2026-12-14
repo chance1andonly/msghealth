@@ -1,0 +1,122 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "They cancelled one cracker. Maine lost it.",
+   "caps": [
+    "They cancelled",
+    "one *cracker.*",
+    "Maine",
+    "*lost it.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.35,
+   "speed": 1.05
+  },
+  {
+   "say": "In nineteen ninety six, Nabisco dropped the Crown Pilot.",
+   "caps": [
+    "In 1996,",
+    "Nabisco dropped",
+    "the *Crown Pilot.*"
+   ],
+   "gap": 0.28,
+   "gain": 1.35
+  },
+  {
+   "say": "People crumbled it into chowder, on a recipe from seventeen ninety two.",
+   "caps": [
+    "People crumbled",
+    "it into *chowder,*",
+    "on a recipe",
+    "from *1792.*"
+   ],
+   "gap": 0.28,
+   "gain": 1.35
+  },
+  {
+   "say": "It was a small seller, mostly in one corner of the country.",
+   "caps": [
+    "It was a",
+    "*small seller,*",
+    "mostly in one",
+    "corner of",
+    "the country."
+   ],
+   "gap": 0.28,
+   "gain": 1.35
+  },
+  {
+   "say": "Then came thousands of calls and letters: bring them back.",
+   "caps": [
+    "Then came",
+    "*thousands*",
+    "of calls",
+    "and letters:",
+    "\"*bring them back.*\""
+   ],
+   "gap": 0.45,
+   "gain": 1.35
+  },
+  {
+   "say": "Their guy admitted it. We thought we were just delisting a cracker.",
+   "caps": [
+    "Their guy",
+    "admitted it:",
+    "\"We thought",
+    "we were just",
+    "*delisting*",
+    "a cracker.\""
+   ],
+   "gap": 0.4,
+   "gain": 1.35
+  },
+  {
+   "say": "The next February, they announced it was coming back.",
+   "caps": [
+    "The next",
+    "February,",
+    "they announced it",
+    "was *coming back.*"
+   ],
+   "gap": 0.55,
+   "gain": 1.35
+  },
+  {
+   "say": "Your regulars won't send a single letter. They just stop coming.",
+   "caps": [
+    "Your regulars",
+    "won't send a",
+    "single letter.",
+    "They just",
+    "*stop coming.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35,
+   "speed": 1.05
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.28,
+   "gain": 1.35,
+   "show": "MsgHealth spots who's gone quiet, so you can text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.35
+  }
+ ]
+}

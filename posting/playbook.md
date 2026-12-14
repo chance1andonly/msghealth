@@ -83,6 +83,10 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-14 (12:08 ET posting run, stats 17:26 UTC)
+- Queue held only date-locked 140 with the 12:00 slot due, so built 202 Nabisco Crown Pilot cracker (male, absurd-action, loyal-regular, sibling of 149). Story bank add (never repeat): Nabisco Crown Pilot 1996-97.
+- Facts, 202: CSMonitor 1996-09-12 (dropped 1996) and 1997-02-20 (thousands of calls and letters, mostly New England; Mark Hosbein "We thought we were just delisting a cracker"; return announced Feb 1997); 1792 recipe per Wikipedia (CSMonitor says 204 years). Narrow market and low volume were Nabisco's reasons. Tim Sample/CBS is Wikipedia only and it ended again in 2008: both left unsaid.
+
 ### 2026-12-13 (13:08 ET posting run, stats 18:16 UTC)
 - Nothing eligible with the 13:00 slot due, so built 195 CVS drops tobacco 2014 (female, absurd-action, own-the-flaw, sibling of 149). Story bank add (never repeat): CVS stops selling cigarettes.
 - Facts, 195: PBS NewsHour 2014-02-05 and 2014-09-03, MPR/NPR 2014-02-05 (about 7,600 stores, about $2 billion in annual revenue per the company, Merlo "inconsistent with our purpose", Oct 1 deadline, stopped by Sept 3).
