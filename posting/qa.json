@@ -1216,5 +1216,23 @@
     "sha1": "a428a98d381a0a175009f9455a754dba8d4e5713",
     "checked_at": "2026-12-14T18:17:42.411Z",
     "note": "validated 2026-12-14 13:25 ET: pronunciation OK (sherpa whisper), frames OK, flicker none; analytics: female voice + absurd-action hook + loyalty-thank-you (top retention family 0.328), 34s, snow/holiday timing. moral: people remember who showed up when they did not have to; pivot: MsgHealth shows who went quiet so you text first; grip: 89, snowed in"
+  },
+  "204-one-card.mp4": {
+    "approved": true,
+    "sha1": "486e76a53d694b3a3ce6f29f5b8e5c2054d81eec",
+    "checked_at": "2026-12-14T19:36:49.841Z",
+    "note": "validated 2026-12-14: (1) QA/ASR no flags, years right, MsgHealth line heard; (2) flicker none, contact sheet readable, nothing cropped; (3) judged, unproven: absurd-action hook at/above account median, male voice, Christmas timing, no cussing. moral: one small thing sent back every year keeps people for 62 years; pivot: MsgHealth shows a barber who's overdue so he sends first; grip: one Christmas card since 1961; hook_type: absurd-action; experiment: none. Sources: CBC, Global News 2023-12-19"
+  },
+  "205-locked-doors.mp4": {
+    "approved": true,
+    "sha1": "6091163616f92d174b99472027254954b3ad36b9",
+    "checked_at": "2026-12-14T19:36:49.942Z",
+    "note": "validated 2026-12-14: (1) QA/ASR no flags, 2008/7,000/$6M right; (2) flicker none, contact sheet ok; (3) judged, unproven: sibling of the 149/179 company-vs-itself breakouts, brand kept out of hook. moral: act when people start drifting, fixing it later is expensive; pivot: MsgHealth flags drifting regulars so you text first; grip: coffee chain locked out its own customers, 7,000 stores; hook_type: absurd-action; experiment: none. Sources: NBC, ABC, NPR, Schultz 'Onward' excerpt (door note and $6M are his own account)"
+  },
+  "206-tiny-museum.mp4": {
+    "approved": true,
+    "sha1": "3b1f984ea83d7e944b909332ff4075f9685ae83c",
+    "checked_at": "2026-12-14T19:36:50.041Z",
+    "note": "validated 2026-12-14: (1) QA/ASR no flags; (2) flicker none, contact sheet ok, MADE UP label on screen; (3) judged, unproven: new museum-tour format, remember-details family above account median. moral: remembered details keep regulars, unasked absences lose them; pivot: MsgHealth knows each client's rhythm and flags who's overdue; grip: coffee order behind bulletproof glass; hook_type: absurd-action; experiment: none. Original fiction"
   }
 }

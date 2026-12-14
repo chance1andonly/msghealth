@@ -1,0 +1,123 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This museum keeps a coffee order behind bulletproof glass.",
+   "caps": [
+    "This museum keeps",
+    "a coffee order",
+    "behind",
+    "*bulletproof glass.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.05,
+   "gain": 1.35
+  },
+  {
+   "say": "Please start with the two sugars, poured before anybody asked.",
+   "caps": [
+    "Please start with",
+    "the *two sugars,*",
+    "poured before",
+    "anybody asked."
+   ],
+   "gap": 0.3,
+   "gain": 1.35
+  },
+  {
+   "say": "To your left, someone asking how your mom's surgery went. Visitors often tear up here.",
+   "caps": [
+    "To your left,",
+    "someone asking how",
+    "your mom's",
+    "*surgery* went.",
+    "Visitors often",
+    "tear up here."
+   ],
+   "gap": 0.3,
+   "gain": 1.35
+  },
+  {
+   "say": "Further on is a window seat, saved on a packed Saturday for some guy running late.",
+   "caps": [
+    "Further on is a",
+    "window seat,",
+    "saved on a",
+    "packed Saturday",
+    "for some guy",
+    "*running late.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.35
+  },
+  {
+   "say": "The last case is empty.",
+   "caps": [
+    "The last case",
+    "is *empty.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.0,
+   "gain": 1.35
+  },
+  {
+   "say": "The card says, a regular, last seen in March. Nobody asked where he went.",
+   "caps": [
+    "The card says,",
+    "a regular,",
+    "last seen",
+    "in *March.*",
+    "Nobody asked",
+    "where he went."
+   ],
+   "gap": 0.5,
+   "gain": 1.35
+  },
+  {
+   "say": "Somewhere, another case like that is filling up.",
+   "caps": [
+    "Somewhere,",
+    "another case",
+    "like that is",
+    "*filling up.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35
+  },
+  {
+   "say": "Message Health knows each client's usual rhythm and flags who's overdue.",
+   "caps": [
+    "*MsgHealth* knows",
+    "each client's",
+    "usual rhythm",
+    "and flags",
+    "who's *overdue.*"
+   ],
+   "gap": 0.35,
+   "show": "MsgHealth knows each client's usual rhythm and flags who's overdue.",
+   "gain": 1.35
+  },
+  {
+   "say": "Text him today, and keep his coffee order out of the museum.",
+   "caps": [
+    "Text him today,",
+    "and keep his",
+    "coffee order",
+    "*out of the museum.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.35
+  }
+ ]
+}

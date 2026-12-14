@@ -1,0 +1,127 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This coffee chain locked out its own customers.",
+   "caps": [
+    "This coffee chain",
+    "locked out",
+    "its own",
+    "*customers.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.06,
+   "gain": 1.35
+  },
+  {
+   "say": "February 2008, at five thirty, Starbucks shuts about seven thousand stores.",
+   "caps": [
+    "February 2008,",
+    "at 5:30,",
+    "Starbucks shuts",
+    "about",
+    "*7,000 stores.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.35
+  },
+  {
+   "say": "The note on the door says they're taking time to perfect the espresso.",
+   "caps": [
+    "The note on",
+    "the door says",
+    "they're taking time",
+    "to *perfect*",
+    "*the espresso.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.35
+  },
+  {
+   "say": "Sales were slipping, and that afternoon rivals were pushing 99 cent coffee drinks.",
+   "caps": [
+    "Sales were slipping,",
+    "and that afternoon",
+    "rivals were",
+    "pushing",
+    "*99 cent* coffee",
+    "drinks."
+   ],
+   "gap": 0.3,
+   "gain": 1.35
+  },
+  {
+   "say": "By the boss's own count, the closure cost about six million dollars.",
+   "caps": [
+    "By the boss's",
+    "own count,",
+    "the closure cost",
+    "about",
+    "*$6 million.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.35
+  },
+  {
+   "say": "He admitted three hours couldn't fix everything. Still, he says quality scores went up and stayed there.",
+   "caps": [
+    "He admitted",
+    "3 hours couldn't",
+    "fix everything.",
+    "Still, he says",
+    "quality scores",
+    "*went up*",
+    "and stayed there."
+   ],
+   "gap": 0.5,
+   "gain": 1.35
+  },
+  {
+   "say": "You can't shut down to win people back, but you can catch them drifting.",
+   "caps": [
+    "You can't",
+    "shut down to win",
+    "people back,",
+    "but you can catch",
+    "them *drifting.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35
+  },
+  {
+   "say": "Message Health flags which regulars are drifting from your chair, so you text first.",
+   "caps": [
+    "*MsgHealth* flags",
+    "which regulars",
+    "are drifting",
+    "from *your chair,*",
+    "so you",
+    "*text first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35,
+   "show": "MsgHealth flags which regulars are drifting from your chair, so you text first."
+  },
+  {
+   "say": "It beats locking out your own customers.",
+   "caps": [
+    "It beats",
+    "locking out your",
+    "own *customers.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.35
+  }
+ ]
+}

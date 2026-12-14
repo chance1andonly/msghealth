@@ -341,3 +341,16 @@ SCALE: nothing clears 1.5x.
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats.
 START: say-their-name family (200) and the safety-briefing format (201).
 SCALE: nothing clears 1.5x.
+
+## Daily review 2026-12-14, afternoon batch (stats 19:23 UTC, 181 reels, GROWTH section 7)
+- Top 3 share_rate: coffin ship (unnamed file) 0.17% is the only non-zero in the leaders list; every named reel is 0%. Top save_rate: 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 74-kfc 0.95% (117).
+- Top 3 retention (50+ views): 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 76-big-mac-regular 0.119, 54-toy-monster-chase 0.129, 48-toy-funeral-client 0.144.
+- Tags (reels, median views / retention): hook_type absurd-action 32 / 126 / 0.298, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213, accusation 5 / 109 / 0.239. family: own-the-flaw 1 / 340 / 0.457, remember-details 3 / 137 / 0.312, reach-out-first 7 / 131 / 0.294, loyalty-thank-you 3 / 128 / 0.328, silent-churn 14 / 121 / 0.258, missed-signal 8 / 111 / 0.285. voice: female 24 / 128 / 0.294, male 41 / 124 / 0.283. format: story 49 / 128 / 0.295, pov 4 / 114 / 0.213, ultra-short 6 / 114 / 0.258. Account median 124 views, 0.285 retention. Nothing clears 1.5x with 3+ reels.
+- Account 28d: reach 18,449, profile views 35. Follows data missing, so posting days cannot be tied to follows.
+- Sequel rule: 179-rude-beer 340 views (over 2x median), so 205 is a company-against-itself sibling.
+- Live: E-len-02 (179 24.5 s: 340 views, 0.457 retention; 180 56 s posted 12-13 15:23 UTC, no 48 h row yet). Verdict due 12-15 afternoon.
+- Built: 204 one Christmas card since 1961 (explore: new family small-habit, male), 205 coffee chain locks out its customers (exploit: absurd-action, own-the-flaw, female), 206 museum audio tour (wild: new museum-tour format, made-up, female).
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels (3+ reels, under the account median).
+START: small-habit family (204) and the museum-tour format (206).
+SCALE: nothing clears 1.5x; keep following the company-against-itself breakouts (149, 179) with 205.
