@@ -3,10 +3,17 @@
     "hook_type": [
       {
         "value": "countdown",
-        "reels": 1,
-        "median_views": 143,
+        "reels": 2,
+        "median_views": 137,
         "median_share_rate": 0,
         "median_retention": 0.28
+      },
+      {
+        "value": "number-shock",
+        "reels": 1,
+        "median_views": 136,
+        "median_share_rate": 0,
+        "median_retention": 0.278
       },
       {
         "value": "absurd-action",
@@ -81,6 +88,13 @@
         "median_retention": 0.213
       },
       {
+        "value": "win-back",
+        "reels": 7,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.266
+      },
+      {
         "value": "silent-churn",
         "reels": 13,
         "median_views": 124,
@@ -107,13 +121,6 @@
         "median_views": 120,
         "median_share_rate": 0,
         "median_retention": 0.295
-      },
-      {
-        "value": "win-back",
-        "reels": 5,
-        "median_views": 118,
-        "median_share_rate": 0,
-        "median_retention": 0.213
       },
       {
         "value": "followers-vs-regulars",
@@ -189,8 +196,8 @@
       },
       {
         "value": "male",
-        "reels": 38,
-        "median_views": 120,
+        "reels": 40,
+        "median_views": 121,
         "median_share_rate": 0,
         "median_retention": 0.282
       }
@@ -198,15 +205,15 @@
     "format": [
       {
         "value": "countdown",
-        "reels": 1,
-        "median_views": 149,
+        "reels": 2,
+        "median_views": 137,
         "median_share_rate": 0,
-        "median_retention": 0.321
+        "median_retention": 0.32
       },
       {
         "value": "story",
-        "reels": 44,
-        "median_views": 126,
+        "reels": 45,
+        "median_views": 128,
         "median_share_rate": 0,
         "median_retention": 0.295
       },
@@ -270,8 +277,8 @@
       },
       {
         "value": "30-45",
-        "reels": 92,
-        "median_views": 124,
+        "reels": 94,
+        "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.294
       },
@@ -300,17 +307,17 @@
       },
       {
         "value": "E-loop-01",
-        "reels": 17,
+        "reels": 18,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.28
       },
       {
         "value": "none",
-        "reels": 37,
+        "reels": 38,
         "median_views": 121,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.285
       },
       {
         "value": "E-len-01",
@@ -327,6 +334,16 @@
         "file": "",
         "share_rate": 0.0017,
         "views": 1294
+      },
+      {
+        "file": "178-iphone-credit",
+        "share_rate": 0,
+        "views": 136
+      },
+      {
+        "file": "177-nine-months",
+        "share_rate": 0,
+        "views": 137
       },
       {
         "file": "175-ratner-crap",
@@ -362,16 +379,6 @@
         "file": "170-medicine-box",
         "share_rate": 0,
         "views": 121
-      },
-      {
-        "file": "169-cardboard-pizza",
-        "share_rate": 0,
-        "views": 138
-      },
-      {
-        "file": "168-endless-receipt",
-        "share_rate": 0,
-        "views": 91
       }
     ],
     "by_retention": [
@@ -465,13 +472,13 @@
     ]
   },
   "account_28d": {
-    "reach": 17080,
+    "reach": 17310,
     "profile_views": 35
   },
-  "updated": "2026-12-14T00:15:39.034Z",
+  "updated": "2026-12-14T02:14:47.425Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 179,
+  "reels_analyzed": 180,
   "by_hour": [
     {
       "hour": 23,
@@ -509,8 +516,13 @@
       "median_score": 124
     },
     {
+      "hour": 19,
+      "reels": 9,
+      "median_score": 124
+    },
+    {
       "hour": 20,
-      "reels": 17,
+      "reels": 18,
       "median_score": 124
     },
     {
@@ -537,11 +549,6 @@
       "hour": 14,
       "reels": 8,
       "median_score": 111
-    },
-    {
-      "hour": 19,
-      "reels": 8,
-      "median_score": 91
     },
     {
       "hour": 16,
@@ -575,12 +582,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 63,
+      "reels": 65,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "178-iphone-credit",
+      "posted": "2026-12-12T01:18:30+0000",
+      "dur": 31.6,
+      "views": 136,
+      "retention": 0.278,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "177-nine-months",
+      "posted": "2026-12-12T00:18:22+0000",
+      "dur": 33.6,
+      "views": 137,
+      "retention": 0.32,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "175-ratner-crap",
       "posted": "2026-12-11T22:21:31+0000",
