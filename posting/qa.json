@@ -1184,7 +1184,7 @@
   "198-soup-split.mp4": {
     "approved": true,
     "sha1": "2364a9f158dd2b35d67d51a6b46b43da288ea1bb",
-    "checked_at": "2026-12-13T21:18:09.921Z",
-    "note": "validated 2026-12-13 16:20 ET (after 16:16 stats refresh): pronunciation OK (ASR rerun matches), frames OK (one per line), caption OK, analytics: made-up two-voice split story, 36s, absurd-action hook (126 median, top bucket with more than one reel); fresh format"
+    "checked_at": "2026-12-14T00:18:27.076Z",
+    "note": "validated 2026-12-13 19:25 ET (after 19:15 stats refresh): pronunciation OK (ASR clips + final mix), frames OK (contact sheet, one per line), caption OK; analytics: absurd-action hook (126 median, best bucket with more than a few reels), 36s two-voice split story, same shape as current winners, fresh format"
   }
 }
