@@ -83,6 +83,11 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-14 (13:08 ET posting run, stats 17:26 UTC)
+- Queue held only date-locked 140 with the 13:00 slot due, so built 203 Trader Joe's snow delivery (female, absurd-action, loyalty-thank-you). Story bank add (never repeat): Trader Joe's snowed-in delivery.
+- Facts, 203: cxredefined.substack.com (grandchild's Reddit post, December 2009) and brandworksva.wordpress.com 2015-12-20: 89, snowed in in Pennsylvania, daughter called stores, low-sodium suggestions, free, about half an hour. Both trace to a family account, so reel and caption attribute it to the family. "Merry Christmas" is one page only, left out.
+- Optimizer at 10 a day; followed schedule.json (experiments.md: owner said keep per_day automatic).
+
 ### 2026-12-14 (12:08 ET posting run, stats 17:26 UTC)
 - Queue held only date-locked 140 with the 12:00 slot due, so built 202 Nabisco Crown Pilot cracker (male, absurd-action, loyal-regular, sibling of 149). Story bank add (never repeat): Nabisco Crown Pilot 1996-97.
 - Facts, 202: CSMonitor 1996-09-12 (dropped 1996) and 1997-02-20 (thousands of calls and letters, mostly New England; Mark Hosbein "We thought we were just delisting a cracker"; return announced Feb 1997); 1792 recipe per Wikipedia (CSMonitor says 204 years). Narrow market and low volume were Nabisco's reasons. Tim Sample/CBS is Wikipedia only and it ended again in 2008: both left unsaid.

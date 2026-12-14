@@ -1,0 +1,120 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This store doesn't deliver. Then it knocked on his door.",
+   "caps": [
+    "This store",
+    "*doesn't deliver.*",
+    "Then it knocked",
+    "on *his* door."
+   ],
+   "gap": 0.3,
+   "gain": 1.45,
+   "speed": 1.05
+  },
+  {
+   "say": "His grandchild posted it online. Grandpa was eighty nine, snowed in, in Pennsylvania.",
+   "caps": [
+    "His grandchild",
+    "posted it online.",
+    "Grandpa was *89,*",
+    "*snowed in,*",
+    "in Pennsylvania."
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "He had little food at home, and he couldn't get out.",
+   "caps": [
+    "He had",
+    "*little food*",
+    "at home,",
+    "and he",
+    "*couldn't get out.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "So his daughter started calling stores, one after another.",
+   "caps": [
+    "So his daughter",
+    "started *calling*",
+    "*stores,*",
+    "one after another."
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "Trader Joe's said they don't normally deliver. But for him, they would.",
+   "caps": [
+    "Trader Joe's said",
+    "they don't",
+    "normally deliver.",
+    "But *for him,*",
+    "*they would.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "They even suggested food that fit his low salt diet.",
+   "caps": [
+    "They even",
+    "suggested food",
+    "that fit his",
+    "*low-salt diet.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "The price was nothing. It arrived in about half an hour.",
+   "caps": [
+    "The price?",
+    "*Nothing.*",
+    "It arrived in",
+    "about *half an hour.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "People remember who showed up when they didn't have to.",
+   "caps": [
+    "People *remember*",
+    "who showed up",
+    "when they",
+    "*didn't have to.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.28,
+   "gain": 1.45,
+   "show": "MsgHealth spots who's gone quiet, so you can text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.45
+  }
+ ]
+}

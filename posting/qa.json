@@ -1210,5 +1210,11 @@
     "sha1": "7e7701d3b399563a8fb6b55b284d18549d7033db",
     "checked_at": "2026-12-14T17:28:27.104Z",
     "note": "validated 2026-12-14 12:28 ET (after 17:26 UTC stats refresh): pronunciation OK (ASR matches all 10 lines; 'seller' heard as homophone 'cellar'), frames OK (one per line, flicker none), caption 3 hashtags; analytics: absurd-action company-reverses-itself story, the shape of top reel 149 (1,320 views, 0.439 retention), 37s, male after female; judgment, no view data yet for recent posts. moral: a small loyal crowd is the business; pivot: your regulars send no letter, they just stop coming; grip: 1996, a 1792 recipe, thousands of letters; hook_type absurd-action; experiment none"
+  },
+  "203-knock-door.mp4": {
+    "approved": true,
+    "sha1": "a428a98d381a0a175009f9455a754dba8d4e5713",
+    "checked_at": "2026-12-14T18:17:42.411Z",
+    "note": "validated 2026-12-14 13:25 ET: pronunciation OK (sherpa whisper), frames OK, flicker none; analytics: female voice + absurd-action hook + loyalty-thank-you (top retention family 0.328), 34s, snow/holiday timing. moral: people remember who showed up when they did not have to; pivot: MsgHealth shows who went quiet so you text first; grip: 89, snowed in"
   }
 }
