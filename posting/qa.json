@@ -1202,7 +1202,7 @@
   "201-safety-briefing.mp4": {
     "approved": true,
     "sha1": "a886fbc7466d76098b9f7a801c3516dc1f44d20e",
-    "checked_at": "2026-12-14T07:34:01.426Z",
-    "note": "Gate: qa.py ASR reads message health and all words/years right (style flags only); flicker none, contact sheets readable; predicted to match or beat recent median retention (judgment, unproven). moral: regulars drift away silently; pivot: Message Health spots who is overdue so you know who to text first; grip: your regular is missing, 3 weeks overdue (labelled made-up); hook_type: direct-warning; experiment: none."
+    "checked_at": "2026-12-14T14:17:20.364Z",
+    "note": "validated 2026-12-14 09:20 ET (after 14:15 UTC stats refresh): pronunciation OK (ASR rerun matches all 10 lines), frames OK (one per line, flicker none), caption trimmed to 3 hashtags; analytics: 33s female-voice story in a new safety-briefing format breaks the run of two absurd-action hooks; expected around account median or better (judgment, unproven: no view data yet for the recent posts)"
   }
 }
