@@ -1232,7 +1232,7 @@
   "206-tiny-museum.mp4": {
     "approved": true,
     "sha1": "3b1f984ea83d7e944b909332ff4075f9685ae83c",
-    "checked_at": "2026-12-14T19:36:50.041Z",
-    "note": "validated 2026-12-14: (1) QA/ASR no flags; (2) flicker none, contact sheet ok, MADE UP label on screen; (3) judged, unproven: new museum-tour format, remember-details family above account median. moral: remembered details keep regulars, unasked absences lose them; pivot: MsgHealth knows each client's rhythm and flags who's overdue; grip: coffee order behind bulletproof glass; hook_type: absurd-action; experiment: none. Original fiction"
+    "checked_at": "2026-12-14T22:17:59.426Z",
+    "note": "validated 2026-12-14 17:2x ET after 22:15 UTC stats: pronunciation OK (whisper base.en on clips and muxed mix hears every word incl Message Health; 'seen' heard as homophone 'scene'); frames OK (per-line sheet, flicker.py no A-B-A, caption zone clear); caption cut to 3 hashtags; analytics: judged prediction, unproven (new museum-tour format, female remember-details, short 36s, topic/style differs from 203 and 205; only other eligible reels are date-locked)"
   }
 }
