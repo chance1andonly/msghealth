@@ -1196,8 +1196,8 @@
   "200-deleted-name.mp4": {
     "approved": true,
     "sha1": "8281829aec34f1d1453a88da25c93a8249fb1dcf",
-    "checked_at": "2026-12-14T07:34:01.295Z",
-    "note": "Gate: qa.py ASR reads message health and all words/years right (style flags only); flicker none, contact sheets readable; predicted to match or beat recent median retention (judgment, unproven). moral: people drift when a brand stops talking to them and come back when called by name; pivot: text the quiet ones by name before they delete yours; grip: a soda removed its own logo, 150 names, +7% young adult consumption (2011); hook_type: absurd-action; experiment: none."
+    "checked_at": "2026-12-14T12:21:57.238Z",
+    "note": "validated 2026-12-14 07:23 ET after 12:14 UTC stats refresh: pronunciation OK (ASR), frames OK (contact sheet), analytics: absurd-action hook at account median views/retention, male voice, new say-their-name family; topic differs from 198 and 199 (judgment, unproven)"
   },
   "201-safety-briefing.mp4": {
     "approved": true,
