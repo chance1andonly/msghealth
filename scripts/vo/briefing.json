@@ -1,0 +1,120 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Your regular is missing. Please remain calm.",
+   "caps": [
+    "Your regular",
+    "is *missing.*",
+    "Please",
+    "remain *calm.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.35,
+   "speed": 1.0
+  },
+  {
+   "say": "He was due three weeks ago. No oxygen mask will drop.",
+   "caps": [
+    "He was due",
+    "*3 weeks ago.*",
+    "No oxygen mask",
+    "*will drop.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35
+  },
+  {
+   "say": "There is no alarm, and no flashing light. He just stops booking.",
+   "caps": [
+    "There is no alarm,",
+    "and no",
+    "flashing light.",
+    "He just",
+    "*stops booking.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.35
+  },
+  {
+   "say": "Please do not assume he's busy. He may be across the street.",
+   "caps": [
+    "Please do not",
+    "assume he's busy.",
+    "He may be",
+    "*across the street.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.35
+  },
+  {
+   "say": "Your nearest exit is behind you. He found it weeks ago.",
+   "caps": [
+    "Your nearest exit",
+    "is *behind you.*",
+    "He found it",
+    "*weeks ago.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.35
+  },
+  {
+   "say": "Under your seat, there is nothing. In your pocket, there is a phone.",
+   "caps": [
+    "Under your seat,",
+    "there is *nothing.*",
+    "In your pocket,",
+    "there is",
+    "*a phone.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.35
+  },
+  {
+   "say": "Send one short text. Hey, you're due. Want Thursday?",
+   "caps": [
+    "Send one",
+    "short text.",
+    "\"Hey, you're due.",
+    "*Want Thursday?*\""
+   ],
+   "gap": 0.45,
+   "gain": 1.35
+  },
+  {
+   "say": "Message Health spots who's overdue, so you know who to text first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *overdue,*",
+    "so you know",
+    "who to",
+    "*text first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35,
+   "show": "MsgHealth spots who's overdue, so you know who to text first."
+  },
+  {
+   "say": "Until then, your regular is still missing.",
+   "caps": [
+    "Until then,",
+    "your regular",
+    "is *still missing.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.35,
+   "speed": 1.0
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.35
+  }
+ ]
+}

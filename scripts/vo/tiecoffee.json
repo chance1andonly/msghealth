@@ -1,0 +1,122 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Nice tie. Your coffee's free.",
+   "caps": [
+    "\"Nice *tie.*",
+    "Your coffee's",
+    "*free.*\""
+   ],
+   "gap": 0.35,
+   "gain": 1.35,
+   "speed": 1.05
+  },
+  {
+   "say": "A London coffee chain let its staff do that.",
+   "caps": [
+    "A London",
+    "coffee chain",
+    "let its staff",
+    "*do that.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.35
+  },
+  {
+   "say": "No punch card. No app. Just whoever they liked.",
+   "caps": [
+    "No punch card.",
+    "No app.",
+    "Just whoever",
+    "*they liked.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35
+  },
+  {
+   "say": "The boss even said it: I like the guy in that tie, or I fancy that girl.",
+   "caps": [
+    "The boss",
+    "even said it:",
+    "\"I like the guy",
+    "in that *tie,*",
+    "or I *fancy*",
+    "*that girl.*\""
+   ],
+   "gap": 0.4,
+   "gain": 1.35
+  },
+  {
+   "say": "He skipped loyalty cards, because all that number crunching cost too much.",
+   "caps": [
+    "He skipped",
+    "*loyalty cards,*",
+    "because all that",
+    "number crunching",
+    "cost *too much.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35
+  },
+  {
+   "say": "And he said twenty-eight percent of people had gotten something free.",
+   "caps": [
+    "And he said",
+    "*28 percent*",
+    "of people had",
+    "gotten something",
+    "*free.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.35
+  },
+  {
+   "say": "So what brings someone back? A punch card, or being noticed?",
+   "caps": [
+    "So what brings",
+    "someone back?",
+    "A punch card,",
+    "or being *noticed?*"
+   ],
+   "gap": 0.45,
+   "gain": 1.35,
+   "speed": 1.05
+  },
+  {
+   "say": "Your regulars want to be noticed too.",
+   "caps": [
+    "Your regulars",
+    "want to be",
+    "*noticed* too."
+   ],
+   "gap": 0.25,
+   "gain": 1.35
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can say hi first. Tie or no tie.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "say *hi* first.",
+    "Tie or",
+    "*no tie.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.35,
+   "show": "MsgHealth spots who's gone quiet, so you can say hi first. Tie or no tie."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.35
+  }
+ ]
+}

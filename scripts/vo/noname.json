@@ -1,0 +1,111 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This soda deleted its own name. On purpose.",
+   "caps": [
+    "This soda",
+    "*deleted*",
+    "its own name.",
+    "*On purpose.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.05
+  },
+  {
+   "say": "Australia, 2011. A lot of young people felt Coke wasn't talking to them.",
+   "caps": [
+    "Australia, 2011.",
+    "A lot of",
+    "young people",
+    "felt Coke wasn't",
+    "*talking to them.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "So one side of the bottle lost the logo, and got a first name.",
+   "caps": [
+    "So one side",
+    "of the bottle",
+    "*lost the logo,*",
+    "and got a",
+    "*first name.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "A hundred and fifty of the most popular names in the country.",
+   "caps": [
+    "150 of the",
+    "most popular",
+    "names in",
+    "*the country.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Same drink. Same recipe. It just had your name on it.",
+   "caps": [
+    "Same drink.",
+    "Same recipe.",
+    "It just had",
+    "*your name* on it."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And young adults drank seven percent more.",
+   "caps": [
+    "And young adults",
+    "drank",
+    "*7 percent more.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Turns out it's hard to walk past your own name.",
+   "caps": [
+    "Turns out",
+    "it's hard to",
+    "walk past your",
+    "*own name.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.05
+  },
+  {
+   "say": "So when did you last say a regular's name?",
+   "caps": [
+    "So when did",
+    "you last say",
+    "a regular's",
+    "*name?*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet. Text them by name, before they delete yours.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet.*",
+    "Text them",
+    "*by name,*",
+    "before they",
+    "*delete yours.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet. Text them by name, before they delete yours."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

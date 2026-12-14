@@ -1,0 +1,22 @@
+// MsgHealth · tiecoffee · Pret staff could give away drinks to regulars they liked (CEO Clive Schlee, April 2015; Time, The Week, The Drum, HuffPost UK).
+(() => {
+  const INK = '#000';
+  const white = (y, h) => fillRR(110, y, 860, h, 30, '#fff');
+  const rowsT = (rows, y, size = 60, col = INK) => rows.forEach((r, i) => text(r, CX, y + i * size * 1.35, fit(r, size, 800), 800, col, 'center', 0));
+  const floor = () => line(120, 1262, 960, 1262, D_W, 6);
+  const head = () => dHead('LONDON · PRET A MANGER · 2015');
+  const cup = (x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); poly([[-110, -130], [110, -130], [80, 140], [-80, 140]], D_W); fillRR(-128, -168, 256, 42, 14, D_L); fillRR(-98, -30, 196, 80, 6, D_D); ctx.restore(); };
+  const tie = (x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); poly([[-42, -190], [42, -190], [22, -130], [-22, -130]], D_W); poly([[-22, -130], [22, -130], [70, 130], [0, 210], [-70, 130]], D_W); for (let i = 0; i < 4; i++) line(-34 - i * 8, -70 + i * 62, 34 + i * 8, -110 + i * 62, INK, 14); ctx.restore(); };
+  const S = [
+    { type: 'art', sfx: [[2, 'dding', 0.16]], draw(t, a, c, L) { const sw = Math.sin(t * 5) * 0.09; ctx.save(); ctx.translate(360, 520); ctx.rotate(sw); tie(0, 210, 1.6); ctx.restore(); cup(760, 960, 1.35); dStamp('NICE TIE', 760, 560, t, 0.05, 84, 0.07, false); dStamp('£0.00', 760, 1220, t, ch(L, 2), 90, -0.06, true); } },
+    { type: 'art', draw(t, a, c, L) { head(); floor(); fillRR(150, 700, 780, 90, 12, D_W); fillRR(190, 790, 700, 470, 10, D_D); dMan(350, 1262, 420, D_W, { arms: 'up', run: t * 3 }); cup(690, 610, 0.65); dStamp('ON THE HOUSE', CX, 430, t, ch(L, 3), 72, -0.04, false); } },
+    { type: 'art', sfx: [[1, 'dthud', 0.18]], draw(t, a, c, L) { head(); const card = (x, label, at) => { fillRR(x - 190, 560, 380, 520, 28, 'rgba(255,255,255,0.08)'); strokeRR(x - 190, 560, 380, 520, 28, D_G, 4); for (let i = 0; i < 6; i++) ring(x - 90 + (i % 3) * 90, 740 + Math.floor(i / 3) * 110, 32, D_G, 6); text(label, x, 505, 40, 900, D_W, 'center', 0.1); if (t > at) { line(x - 160, 590, x + 160, 1050, D_W, 18); line(x + 160, 590, x - 160, 1050, D_W, 18); } }; card(310, 'PUNCH CARD', ch(L, 0) + 0.15); card(770, 'APP', ch(L, 1) + 0.1); dStamp('STAFF PICK', CX, 1200, t, ch(L, 3), 76, -0.04, false); } },
+    { type: 'art', draw(t, a, c, L) { head(); white(460, 560); rowsT(['"I like the guy', 'in that tie,', 'or I fancy', 'that girl."'], 570, 74); text('CEO CLIVE SCHLEE', CX, 1090, 34, 800, D_G, 'center', 0.14); tie(250, 1180, 0.45); dMan(840, 1320, 210); } },
+    { type: 'art', sfx: [[4, 'dthud', 0.18]], draw(t, a, c, L) { head(); const q = ease.out(seg(t, ch(L, 3), ch(L, 4) + 0.5)); for (let i = 0; i < 9; i++) { const x = 250 + (i % 3) * 290, y = 560 + Math.floor(i / 3) * 190; fillRR(x - 120, y - 70, 240, 140, 18, `rgba(255,255,255,${0.9 - 0.75 * q})`); for (let j = 0; j < 4; j++) circle(x - 66 + j * 44, y, 14, INK); } dStamp('LOYALTY CARDS', CX, 410, t, ch(L, 1), 66, -0.04, true); dStamp('TOO COSTLY', CX, 1180, t, ch(L, 4), 86, -0.06, false); } },
+    { type: 'art', sfx: [[1, 'dding', 0.16]], draw(t, a, c, L) { head(); dBig('28%', 560, t, ch(L, 1), 340); const n = Math.round(14 * ease.out(seg(t, ch(L, 1), ch(L, 1) + 1.2))); for (let i = 0; i < 50; i++) { const x = 190 + (i % 10) * 78, y = 920 + Math.floor(i / 10) * 84; if (i < n) cup(x, y, 0.22); else circle(x, y, 18, D_D); } text('BY HIS COUNT', CX, 780, 34, 800, D_G, 'center', 0.14); } },
+    { type: 'art', draw(t, a, c, L) { rowsT(['What brings', 'them back?'], 440, 86, D_W); const l = t > ch(L, 3) - 0.1; fillRR(110, 700, 410, 480, 28, 'rgba(255,255,255,0.07)'); for (let i = 0; i < 6; i++) ring(215 + (i % 3) * 100, 850 + Math.floor(i / 3) * 110, 34, D_G, 7); text('A PUNCH CARD', 315, 1120, 36, 900, D_G, 'center', 0.05); fillRR(560, 700, 410, 480, 28, l ? D_W : 'rgba(255,255,255,0.07)'); dMan(765, 1060, 280, l ? INK : D_W, { arms: 'up', run: t * 3 }); text('BEING SEEN', 765, 1120, 40, 900, l ? INK : D_W, 'center', 0.05); } },
+    { type: 'art', draw(t, a, c, L) { floor(); dMan(CX, 1262, 430); rowsT(['Your regulars', 'want to be seen.'], 440, 80, D_W); dStamp('REGULAR', CX, 700, t, ch(L, 2), 70, -0.05, false); } },
+    { type: 'art', noWhoosh: true, sfx: [[2, 'dmsg', 0.2]], rows: [['Ava', 91], ['Nina', 84], ['Theo', 43], ['Joy', 29]], msg: ['Hey Theo, been a while.', 'Want your usual?'], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+  ];
+  window.REEL = { name: 'tiecoffee', who: 'Theo', scenes: S };
+})();

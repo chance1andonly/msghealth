@@ -1186,5 +1186,23 @@
     "sha1": "2364a9f158dd2b35d67d51a6b46b43da288ea1bb",
     "checked_at": "2026-12-14T00:18:27.076Z",
     "note": "validated 2026-12-13 19:25 ET (after 19:15 stats refresh): pronunciation OK (ASR clips + final mix), frames OK (contact sheet, one per line), caption OK; analytics: absurd-action hook (126 median, best bucket with more than a few reels), 36s two-voice split story, same shape as current winners, fresh format"
+  },
+  "199-nice-tie.mp4": {
+    "approved": true,
+    "sha1": "cef6836fc400062f90cba90284097e5a3934ea0c",
+    "checked_at": "2026-12-14T07:34:01.175Z",
+    "note": "Gate: qa.py ASR reads message health and all words/years right (style flags only); flicker none, contact sheets readable; predicted to match or beat recent median retention (judgment, unproven). moral: regulars who feel noticed are the business; pivot: Message Health spots who has gone quiet so you can say hi first; grip: staff picked who got free coffee, the guy in that tie (CEO quote 2015), 28% by his count; hook_type: absurd-action; experiment: none."
+  },
+  "200-deleted-name.mp4": {
+    "approved": true,
+    "sha1": "8281829aec34f1d1453a88da25c93a8249fb1dcf",
+    "checked_at": "2026-12-14T07:34:01.295Z",
+    "note": "Gate: qa.py ASR reads message health and all words/years right (style flags only); flicker none, contact sheets readable; predicted to match or beat recent median retention (judgment, unproven). moral: people drift when a brand stops talking to them and come back when called by name; pivot: text the quiet ones by name before they delete yours; grip: a soda removed its own logo, 150 names, +7% young adult consumption (2011); hook_type: absurd-action; experiment: none."
+  },
+  "201-safety-briefing.mp4": {
+    "approved": true,
+    "sha1": "a886fbc7466d76098b9f7a801c3516dc1f44d20e",
+    "checked_at": "2026-12-14T07:34:01.426Z",
+    "note": "Gate: qa.py ASR reads message health and all words/years right (style flags only); flicker none, contact sheets readable; predicted to match or beat recent median retention (judgment, unproven). moral: regulars drift away silently; pivot: Message Health spots who is overdue so you know who to text first; grip: your regular is missing, 3 weeks overdue (labelled made-up); hook_type: direct-warning; experiment: none."
   }
 }
