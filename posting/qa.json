@@ -806,8 +806,8 @@
   "135-kmart-layaway.mp4": {
     "approved": true,
     "sha1": "c6b27d1e8cc04a50526a2a1fa19bce0fe61fc6ab",
-    "checked_at": "2026-12-06T19:41:03.243Z",
-    "note": "release gate: (1) qa.py no flags, ASR hears message health, years right, toys reworded to gifts after ASR misheard; (2) flicker none, contact sheet read; (3) predicted: absurd hook 3.4 s, respectful Christmas story, female voice. HOLIDAY cut rush, not_before 12-14, expires 12-25, no cussing. moral: someone reaching out first changes the holiday; pivot: Message Health shows who went quiet so you text before the rush; grip: Omaha nurse 70 dollar balance, Dec 2011 (AP, NPR, Consumerist; Indianapolis count conflicts so unnumbered); hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-14T02:19:02.254Z",
+    "note": "validated 2026-12-13 21:20 ET: pronunciation OK (ASR matches, no flags), frames OK (contact sheet read, no flicker), analytics: absurd-action 3.4 s hook, reach-out-first family median 131 vs absurd-action 126, female voice 128 vs male 120, holiday story; caption trimmed to 3 hashtags"
   },
   "136-netflix-exit.mp4": {
     "approved": true,
