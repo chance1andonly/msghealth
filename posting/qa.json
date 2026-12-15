@@ -1234,5 +1234,11 @@
     "sha1": "3b1f984ea83d7e944b909332ff4075f9685ae83c",
     "checked_at": "2026-12-14T22:17:59.426Z",
     "note": "validated 2026-12-14 17:2x ET after 22:15 UTC stats: pronunciation OK (whisper base.en on clips and muxed mix hears every word incl Message Health; 'seen' heard as homophone 'scene'); frames OK (per-line sheet, flicker.py no A-B-A, caption zone clear); caption cut to 3 hashtags; analytics: judged prediction, unproven (new museum-tour format, female remember-details, short 36s, topic/style differs from 203 and 205; only other eligible reels are date-locked)"
+  },
+  "207-ten-yen-sorry.mp4": {
+    "approved": true,
+    "sha1": "e21012a6f17b882b19929cde8f25d1084f8e6d11",
+    "checked_at": "2026-12-15T00:21:52.155Z",
+    "note": "validated 2026-12-14 19:30 ET: pronunciation OK (sherpa whisper; Gari-gari-kun heard right), frames OK, flicker none; analytics: absurd-action number hook (10 yen), true food-company story like 149/179, 30s (shorter than the 35-40s recent reels; 24-38s reels held retention best), price-rise topic differs from last two posts. moral: tell people about a price change before they pay it; pivot: MsgHealth flags who drifts after"
   }
 }

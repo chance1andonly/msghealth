@@ -1,0 +1,15 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.05,
+ "lines": [
+  {"say": "A hundred people bowed on TV to say sorry for ten yen.", "caps": ["A hundred people", "*bowed* on TV", "to say sorry", "for *ten yen.*"], "gap": 0.4, "speed": 1.1},
+  {"say": "They make a Japanese ice pop called Gahree gahree koon.", "show": "They make a Japanese ice pop called Garigari-kun.", "caps": ["They make a", "Japanese ice pop", "called", "*Garigari-kun.*"], "gap": 0.3},
+  {"say": "It stayed at sixty yen for twenty five years.", "caps": ["It stayed at", "*sixty yen*", "for *25 years.*"], "gap": 0.35},
+  {"say": "In twenty sixteen they had to make it seventy.", "caps": ["In 2016", "they had to", "make it *seventy.*"], "gap": 0.4},
+  {"say": "So the bosses and the staff stood outside, and bowed to the whole country.", "caps": ["So the bosses", "and the staff", "stood outside,", "and *bowed*", "to the whole", "country."], "gap": 0.5},
+  {"say": "Now think about your last price raise. Did your regulars hear it from you, or from the register?", "caps": ["Now think about", "your last", "*price raise.*", "Did your regulars", "hear it from *you,*", "or from the", "*register?*"], "gap": 0.45},
+  {"say": "Tell them first. Message Health flags anyone who drifts after.", "show": "Tell them first. MsgHealth flags anyone who drifts after.", "caps": ["Tell them *first.*", "*MsgHealth* flags", "anyone who", "*drifts* after."], "gap": 0.35},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
+ ]
+}
