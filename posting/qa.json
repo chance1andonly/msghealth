@@ -1256,8 +1256,8 @@
   "210-burned-pies.mp4": {
     "approved": true,
     "sha1": "8d3a68046f8ece5693dd494ee1b1f5fd22de10c1",
-    "checked_at": "2026-12-15T07:49:34.034Z",
-    "note": "validated 2026-12-15: ASR matches (forty pies, 38, 'Message health'; Dot's Diner heard as Dotz), flicker none, sheet clean, hook 3.3s/10w; MADE UP fiction, no real brand. moral: people leave over the silence after a mistake, one timely text wins them back; pivot: MsgHealth flags who has gone quiet so you can text first; grip: 40 burned pies, 40 texts, 38 came back; hook_type absurd-action; family own-the-flaw (exploit sibling of 179/205, male am_adam); experiment none"
+    "checked_at": "2026-12-15T15:16:37.451Z",
+    "note": "validated 2026-12-15 10:20 ET: pronunciation OK (no ASR model in this container, script read by hand: plain words, Message Health spelled as spoken), frames OK (contact sheet: subjects centred, captions low, nothing cropped), analytics: own-the-flaw male absurd-action is the scaling family (179 340 views/0.456 retention vs median 124), differs in topic and sex from last post 212 nuggs and 209 lighthouse, 34s, caption hook+emoji+question+KEEP+hashtags"
   },
   "211-day-twenty-one.mp4": {
     "approved": true,
