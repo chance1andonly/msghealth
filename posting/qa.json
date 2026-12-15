@@ -1294,5 +1294,11 @@
     "sha1": "ece275c6d866c2e5ac3572a2937f7055259a67a3",
     "checked_at": "2026-12-15T19:34:19.987Z",
     "note": "qa.py: ASR hears message health, words and 2008/2009 right, no flags. flicker: none; contact sheets readable, captions fit. Prediction (judgement, not measured): hook as strong or stronger than recent reels, one-breath pass. moral: reach out and own a mistake before the customer disappears; pivot: own it before he erases you, Message Health spots who's gone quiet; grip: Amazon erased 1984 from Kindles (July 2009); hook_type: absurd-action; experiment: none"
+  },
+  "217-ikea-sleepover.mp4": {
+    "approved": true,
+    "sha1": "89c6c4c379cc319d2e3459718dd589566f6f8f00",
+    "checked_at": "2026-12-15T21:18:31.112Z",
+    "note": "validated 2026-12-15 16:20 ET: pronunciation OK (ASR hears message health, IKEA, 2011; no real flags), frames OK (no flicker, stills readable), analytics (judgement): absurd-action + answer-the-message (family median retention 0.319, above most), true big-brand story like sibling family of 149; differs from 213/216. moral: listen to what regulars ask for; pivot: MsgHealth spots who's gone quiet; grip: 100 strangers tucked into bed; hook_type: absurd-action; experiment: none"
   }
 }

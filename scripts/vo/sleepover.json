@@ -1,0 +1,116 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This store tucked a hundred strangers into bed.",
+   "caps": [
+    "This store tucked",
+    "a *hundred strangers*",
+    "into bed."
+   ],
+   "gap": 0.35,
+   "gain": 1.45,
+   "speed": 1.08
+  },
+  {
+   "say": "It was Eye-kee-uh, in England, back in 2011.",
+   "caps": [
+    "It was *IKEA,*",
+    "in England,",
+    "back in *2011.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45,
+   "show": "It was IKEA, in England, back in 2011."
+  },
+  {
+   "say": "Almost a hundred thousand people had joined a fan group, asking to sleep there.",
+   "caps": [
+    "Almost *100,000* people",
+    "had joined a fan group",
+    "asking to *sleep there.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "So the store said yes, and picked a hundred of them to stay the night.",
+   "caps": [
+    "So the store *said yes,*",
+    "and picked *100* of them",
+    "to stay the night."
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "They got manicures, massages, and a reality star reading them Goldilocks.",
+   "caps": [
+    "They got *manicures,*",
+    "massages,",
+    "and a reality star",
+    "reading *Goldilocks.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "Those customers said what they wanted, and somebody actually listened.",
+   "caps": [
+    "Those customers said",
+    "what they *wanted,*",
+    "and somebody",
+    "actually *listened.*"
+   ],
+   "gap": 0.5,
+   "gain": 1.45
+  },
+  {
+   "say": "So when a client says he wishes you opened earlier, try it for one morning.",
+   "caps": [
+    "So when a client says",
+    "he wishes you",
+    "*opened earlier,*",
+    "try it for one morning."
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Text him. You wanted early, so I've got eight o'clock Thursday. Want it?",
+   "caps": [
+    "Text him.",
+    "*You wanted early,*",
+    "so I've got",
+    "*8 o'clock* Thursday.",
+    "Want it?"
+   ],
+   "gap": 0.45,
+   "gain": 1.45,
+   "show": "Text him. You wanted early, so I've got 8 o'clock Thursday. Want it?"
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45,
+   "show": "MsgHealth spots who's gone quiet, so you can text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.45
+  }
+ ]
+}
