@@ -1300,5 +1300,11 @@
     "sha1": "89c6c4c379cc319d2e3459718dd589566f6f8f00",
     "checked_at": "2026-12-15T21:18:31.112Z",
     "note": "validated 2026-12-15 16:20 ET: pronunciation OK (ASR hears message health, IKEA, 2011; no real flags), frames OK (no flicker, stills readable), analytics (judgement): absurd-action + answer-the-message (family median retention 0.319, above most), true big-brand story like sibling family of 149; differs from 213/216. moral: listen to what regulars ask for; pivot: MsgHealth spots who's gone quiet; grip: 100 strangers tucked into bed; hook_type: absurd-action; experiment: none"
+  },
+  "218-arbys-farewell.mp4": {
+    "approved": true,
+    "sha1": "e1a9105bd3820ea984a269b6cca8a6ebb54a173e",
+    "checked_at": "2026-12-15T23:17:47.770Z",
+    "note": "validated 2026-12-15 18:20 ET: pronunciation OK (ASR matches), frames OK after stamp fixes, analytics: true story, absurd-action own-the-flaw male like top reels 149 (1320) and 180 (1264), above median 123"
   }
 }

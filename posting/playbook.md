@@ -681,3 +681,7 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Facts, 216: TechCrunch 2009-07-23 (deletion, unauthorized copies, refunds, Bezos "stupid, thoughtless" apology), phys.org/AP and Gizmodo 2009-09-03 (book and annotations back, or $30).
 - Holidays: both Christmas reels queued; New Year build from 12-21.
 - Process: int8 Kokoro, voices and sherpa-onnx whisper base.en from GitHub releases; pip install kokoro-onnx soundfile sherpa-onnx; global playwright linked into /home/claude/ext/msghealth/node_modules. IG research not run (no IG_TOKEN here). Page fetches worked this run. The optimizer is still at 10 posts a day against a goal of 5.
+
+### 2026-12-15 (18:08 ET posting run, stats 23:16 UTC)
+- Nothing eligible with the 17:00-18:00 gap slot due (queue held only not_before reels 214, 215, 140, 204), so built 218 Arby's farewell ad to Jon Stewart (male, absurd-action, own-the-flaw, sibling of 149/180). Story bank add (never repeat): Arby's and Jon Stewart 2015.
+- Facts, 218: Quartz 2015-08-06, Fast Company 2015-08-06, The Week 2015-08-06, Shorty Awards entry (job offer tweet, "We shall always be enemies", ads bought in the second-last episode, Golden Girls song). No sales lift claimed.

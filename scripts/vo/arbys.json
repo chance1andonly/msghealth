@@ -1,0 +1,116 @@
+{
+ "voice": "am_adam",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Arby's paid to put insults about Arby's on TV.",
+   "caps": [
+    "*Arby's* paid to put",
+    "*insults about Arby's*",
+    "on TV."
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "Jon Stewart had been roasting their food on The Daily Show for years.",
+   "caps": [
+    "*Jon Stewart*",
+    "had been roasting their food",
+    "on *The Daily Show*",
+    "for years."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Stuff like, why not challenge your stomach to a fight?",
+   "caps": [
+    "Stuff like,",
+    "why not *challenge your stomach*",
+    "to a *fight?*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "When he said he was leaving, Arby's offered him a job.",
+   "caps": [
+    "When he said",
+    "he was *leaving,*",
+    "Arby's offered him",
+    "a *job.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "He turned it down. We shall always be enemies, he said.",
+   "caps": [
+    "He turned it down.",
+    "*We shall always*",
+    "*be enemies,*",
+    "he said."
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "So near his last show, in 2015, they bought airtime and replayed his jokes,",
+   "caps": [
+    "So near his last show,",
+    "in *2015,*",
+    "they bought airtime",
+    "and *replayed his jokes,*"
+   ],
+   "gap": 0.2,
+   "show": "So near his last show, in 2015, they bought airtime and replayed his jokes,"
+  },
+  {
+   "say": "over a man singing, thank you for being a friend.",
+   "caps": [
+    "over a man singing,",
+    "*thank you for*",
+    "*being a friend.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "So when a regular gives you a hard time, don't get stiff about it.",
+   "caps": [
+    "So when a regular",
+    "gives you a *hard time,*",
+    "don't get *stiff*",
+    "about it."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Text him. I miss the abuse. Thursday at four thirty?",
+   "caps": [
+    "Text him.",
+    "*I miss the abuse.*",
+    "Thursday at",
+    "*4:30?*"
+   ],
+   "gap": 0.45,
+   "show": "Text him. I miss the abuse. Thursday at 4:30?"
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.35,
+   "show": "MsgHealth spots who's gone quiet, so you can text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
