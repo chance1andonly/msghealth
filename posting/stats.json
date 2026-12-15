@@ -17,7 +17,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 37,
+        "reels": 39,
         "median_views": 128,
         "median_share_rate": 0,
         "median_retention": 0.298
@@ -74,6 +74,13 @@
         "median_retention": 0.294
       },
       {
+        "value": "holiday-ritual",
+        "reels": 1,
+        "median_views": 130,
+        "median_share_rate": 0,
+        "median_retention": 0.244
+      },
+      {
         "value": "noticed-absence",
         "reels": 1,
         "median_views": 130,
@@ -96,7 +103,7 @@
       },
       {
         "value": "silent-churn",
-        "reels": 15,
+        "reels": 16,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.264
@@ -196,15 +203,15 @@
     "voice": [
       {
         "value": "female",
-        "reels": 26,
-        "median_views": 128,
+        "reels": 27,
+        "median_views": 130,
         "median_share_rate": 0,
         "median_retention": 0.294
       },
       {
         "value": "male",
-        "reels": 44,
-        "median_views": 124,
+        "reels": 45,
+        "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.283
       },
@@ -233,10 +240,10 @@
       },
       {
         "value": "story",
-        "reels": 53,
-        "median_views": 128,
+        "reels": 55,
+        "median_views": 130,
         "median_share_rate": 0,
-        "median_retention": 0.295
+        "median_retention": 0.294
       },
       {
         "value": "split-argument",
@@ -305,10 +312,10 @@
       },
       {
         "value": "30-45",
-        "reels": 102,
+        "reels": 104,
         "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.291
+        "median_retention": 0.29
       },
       {
         "value": "under30",
@@ -349,7 +356,7 @@
       },
       {
         "value": "none",
-        "reels": 47,
+        "reels": 49,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.285
@@ -369,6 +376,16 @@
         "file": "",
         "share_rate": 0.0017,
         "views": 1294
+      },
+      {
+        "file": "191-japan-bucket",
+        "share_rate": 0,
+        "views": 130
+      },
+      {
+        "file": "190-flavor-graveyard",
+        "share_rate": 0,
+        "views": 151
       },
       {
         "file": "189-taco-guy",
@@ -404,16 +421,6 @@
         "file": "183-jetblue-voucher",
         "share_rate": 0,
         "views": 130
-      },
-      {
-        "file": "182-dragon-phone",
-        "share_rate": 0,
-        "views": 142
-      },
-      {
-        "file": "181-chair-lawsuit",
-        "share_rate": 0,
-        "views": 79
       }
     ],
     "by_retention": [
@@ -507,13 +514,13 @@
     ]
   },
   "account_28d": {
-    "reach": 18754,
-    "profile_views": 37
+    "reach": 18565,
+    "profile_views": 36
   },
-  "updated": "2026-12-15T07:23:18.541Z",
+  "updated": "2026-12-15T13:24:07.120Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 180,
+  "reels_analyzed": 181,
   "by_hour": [
     {
       "hour": 23,
@@ -522,7 +529,7 @@
     },
     {
       "hour": 7,
-      "reels": 9,
+      "reels": 10,
       "median_score": 135
     },
     {
@@ -541,11 +548,6 @@
       "median_score": 127
     },
     {
-      "hour": 13,
-      "reels": 13,
-      "median_score": 126
-    },
-    {
       "hour": 19,
       "reels": 10,
       "median_score": 124
@@ -557,7 +559,7 @@
     },
     {
       "hour": 8,
-      "reels": 17,
+      "reels": 18,
       "median_score": 123
     },
     {
@@ -579,6 +581,11 @@
       "hour": 12,
       "reels": 10,
       "median_score": 117
+    },
+    {
+      "hour": 13,
+      "reels": 12,
+      "median_score": 116
     },
     {
       "hour": 14,
@@ -617,12 +624,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 75,
-      "median_score": 124
+      "reels": 77,
+      "median_score": 125
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "191-japan-bucket",
+      "posted": "2026-12-13T13:18:37+0000",
+      "dur": 34.8,
+      "views": 130,
+      "retention": 0.244,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "190-flavor-graveyard",
+      "posted": "2026-12-13T12:13:13+0000",
+      "dur": 33.9,
+      "views": 151,
+      "retention": 0.27,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "189-taco-guy",
       "posted": "2026-12-13T00:18:32+0000",
