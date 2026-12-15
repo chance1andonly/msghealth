@@ -354,3 +354,15 @@ SCALE: nothing clears 1.5x.
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels (3+ reels, under the account median).
 START: small-habit family (204) and the museum-tour format (206).
 SCALE: nothing clears 1.5x; keep following the company-against-itself breakouts (149, 179) with 205.
+
+## Daily review 2026-12-15, night batch (stats 07:23 UTC, 180 reels, GROWTH section 7)
+- Top 3 share_rate: coffin ship (unnamed file) 0.17% is the only non-zero in the leaders list; every named reel is 0%. Top save_rate: 108-twinkie-rush 4.2% (23 views, too small), 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120).
+- Top 3 retention (50+ views): 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178); 179-rude-beer 0.456 on 341 views is the best fresh breakout.
+- Bottom 3 (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 54-toy-monster-chase 0.129 (132).
+- Tags (stats.json by_tag): absurd-action 37 reels / 128 median views / 0.298 retention is the largest group; impossible-number 19 / 114 / 0.285; secret-reveal 6 / 114 / 0.213; accusation 5 / 109 / 0.239; countdown 2 / 137 / 0.28. Family: remember-details 3 / 137 / 0.312; reach-out-first 7 / 131 / 0.294; silent-churn 15 / 124 / 0.264; win-back 7 / 124 / 0.266. Account median 124 views, 0.286 retention. Nothing clears 1.5x with 3+ reels.
+- Account 28d: reach 18,754, profile views 37. Follows data missing, so posting days cannot be tied to follows.
+- Live: E-len-02 (179 24.5 s: 341 views, 0.456 retention; 180 56 s has no stats row yet). No verdict until 180 has a 48 h row.
+- Built: 209 lighthouse lamp, 210 burned pies, 211 day-21 countdown (all MADE UP fiction; real stories could not get a second source this run because page fetches were refused).
+STOP: new silent-churn and missed-signal reels; impossible-number, secret-reveal and accusation hooks.
+START: timing family and countdown format (211).
+SCALE: own-the-flaw (179, 210 as sibling); nothing else clears 1.5x.

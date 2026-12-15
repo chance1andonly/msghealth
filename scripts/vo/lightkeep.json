@@ -1,0 +1,115 @@
+{
+ "voice": "af_heart",
+ "speed": 1.16,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A lighthouse stayed lit eleven years for one missing boat.",
+   "caps": [
+    "A lighthouse stayed",
+    "lit *11 years*",
+    "for one",
+    "*missing boat.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "The keeper, Ada, kept the lamp burning and never radioed.",
+   "caps": [
+    "The keeper, *Ada,*",
+    "kept the *lamp*",
+    "burning and",
+    "never radioed."
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "The captain was fine. Forty miles out, sure she had moved on.",
+   "caps": [
+    "The captain was fine.",
+    "*40 miles* out,",
+    "sure she had",
+    "*moved on.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Neither one called. Eleven years of waiting.",
+   "caps": [
+    "Neither one",
+    "*called.*",
+    "*11 years*",
+    "of waiting."
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "Then one night Ada grabbed the radio. We kept the light on.",
+   "caps": [
+    "Then one night",
+    "Ada grabbed",
+    "the radio.",
+    "We kept the",
+    "*light* on."
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "He docked by morning.",
+   "caps": [
+    "He *docked*",
+    "by morning."
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "Boats drift away without meaning to, waiting for a sign.",
+   "caps": [
+    "Boats *drift away*",
+    "without meaning to,",
+    "waiting for",
+    "a *sign.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "So which regular is still out there, waiting for your light?",
+   "caps": [
+    "So which regular",
+    "is *still out there,*",
+    "waiting for",
+    "your *light?*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who is drifting from their own rhythm.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *drifting*",
+    "from their",
+    "own rhythm."
+   ],
+   "gap": 0.35,
+   "gain": 1.45,
+   "show": "MsgHealth spots who's drifting from their own rhythm."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.45
+  }
+ ]
+}

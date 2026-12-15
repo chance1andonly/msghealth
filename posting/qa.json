@@ -1246,5 +1246,23 @@
     "sha1": "c72eaf1ef769ae7fdc0cecc9f88ac6b3d6c33e29",
     "checked_at": "2026-12-15T01:31:47.424Z",
     "note": "validated 2026-12-14 20:32 EST after 01:30Z stats: pronunciation OK (ASR matches; 911, Kirk Alexander, Sarah Fuller right), frames OK (20-frame sheet, flicker none, captions clear), analytics: absurd-action hook (top count tag, 179 340 views), remember-details family (best median with 3+), female voice, 34s. moral: noticing a regular has gone quiet matters; pivot: MsgHealth checks each client against their own rhythm; grip: 11 days, 911; facts: Global News + ABC7 Houston 2016-05-10; hook_type absurd-action; experiment none"
+  },
+  "209-lighthouse-lamp.mp4": {
+    "approved": true,
+    "sha1": "cc0cb1d07673881893b5a28c3cf04072cb4d0424",
+    "checked_at": "2026-12-15T07:49:33.944Z",
+    "note": "validated 2026-12-15: ASR matches (Ada, 11 years, 40 miles, 'Message health'), flicker none, 10-frame sheet clean, hook 2.7s/10w; clearly labelled MADE UP fiction (no real brand/person). moral: reaching out first wins back people who drift without meaning to; pivot: MsgHealth spots who is drifting from their own rhythm; grip: 11 years, one boat, 40 miles; hook_type absurd-action; family reach-out-first (exploit, female); experiment none (E-len-02 stays live)"
+  },
+  "210-burned-pies.mp4": {
+    "approved": true,
+    "sha1": "8d3a68046f8ece5693dd494ee1b1f5fd22de10c1",
+    "checked_at": "2026-12-15T07:49:34.034Z",
+    "note": "validated 2026-12-15: ASR matches (forty pies, 38, 'Message health'; Dot's Diner heard as Dotz), flicker none, sheet clean, hook 3.3s/10w; MADE UP fiction, no real brand. moral: people leave over the silence after a mistake, one timely text wins them back; pivot: MsgHealth flags who has gone quiet so you can text first; grip: 40 burned pies, 40 texts, 38 came back; hook_type absurd-action; family own-the-flaw (exploit sibling of 179/205, male am_adam); experiment none"
+  },
+  "211-day-twenty-one.mp4": {
+    "approved": true,
+    "sha1": "db210e17f8755e6ae57d4202a12fa5b15691da87",
+    "checked_at": "2026-12-15T07:49:34.123Z",
+    "note": "validated 2026-12-15: ASR matches (Day 21/28/42/43/22, 'Message health'), flicker none, sheet clean, hook 2.0s/7w; MADE UP fiction. moral: the day a client passes their own rhythm is the day to text; pivot: MsgHealth flags each client the day they pass their own rhythm; grip: day 21 no booking, 6 years of 3-week visits; hook_type countdown; family timing (explore, new), format countdown (wild, new), female; experiment none"
   }
 }

@@ -1,0 +1,19 @@
+// MsgHealth · daytwentyone · original fiction (countdown of a regular who stopped booking), labelled made-up; no real person, brand or footage.
+(() => {
+  const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
+  const tag = (s) => text(s, CX, 250, 28, 800, D_G, 'center', 0.14);
+  const sea = (y) => { for (let i = 0; i < 4; i++) { ctx.beginPath(); for (let x = 0; x <= W; x += 40) { const yy = y + i * 46 + Math.sin(x / 70 + i) * 8; x ? ctx.lineTo(x, yy) : ctx.moveTo(x, yy); } ctx.strokeStyle = i ? D_G : D_W; ctx.lineWidth = 5; ctx.stroke(); } };
+  const cal = (t, a, upto, hi) => { for (let i = 0; i < 35; i++) { const x = 140 + (i % 7) * 133, y = 520 + Math.floor(i / 7) * 150, d = i + 1, on = d === hi; fillRR(x - 54, y - 54, 108, 108, 14, on ? D_W : D_K); strokeRR(x - 54, y - 54, 108, 108, 14, D_G, 3); text(String(d), x, y + 14, 40, 800, on ? '#000' : (d <= upto ? D_W : D_G), 'center', 0); if (d < hi && d <= upto) line(x - 30, y - 30, x + 30, y + 30, D_G, 6); } };
+  const S = [
+    { type: 'art', sfx: [[1, 'dthud', 0.18]], draw(t, a, c, L) { tag('MADE UP · A COUNTDOWN'); cal(t, a, 21, 21); dStamp('DAY 21', CX, 1290, t, ch(L, 0), 120, -0.04, false); dStamp('NO BOOKING', CX, 1400, t, ch(L, 2), 80, 0.03, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('MARCUS'); ground(1260); dMan(CX, 1260, 600, D_W); dStamp('EVERY 3 WEEKS', CX, 450, t, ch(L, 1), 80, -0.03, false); dStamp('6 YEARS', CX, 1400, t, ch(L, 2), 110, 0.03, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('YOU FIGURE'); cal(t, a, 28, 28); dStamp('DAY 28', CX, 1290, t, ch(L, 0), 120, -0.04, false); dStamp('HE IS BUSY', CX, 1400, t, ch(L, 3), 80, 0.03, true); } },
+    { type: 'art', sfx: [[1, 'dmsg', 0.18]], draw(t, a, c, L) { dHead('DAY 42'); fillRR(140, 520, 800, 360, 50, D_W); text('Hey Marcus, new guy here.', CX, 660, 56, 800, '#000', 'center', 0); text('Free fade Friday?', CX, 770, 56, 800, '#000', 'center', 0); dStamp('SOMEONE ELSE', CX, 1060, t, ch(L, 1), 100, -0.04, false); dStamp('FIRST', CX, 1240, t, ch(L, 3), 130, 0.03, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('DAY 43'); fillRR(190, 480, 700, 900, 40, D_W); fillRR(220, 520, 640, 620, 24, D_K); dMan(CX, 1130, 440, D_W); dStamp('FRESH CUT', CX, 1250, t, ch(L, 1), 90, -0.03, false); dStamp('NOT YOURS', CX, 1380, t, ch(L, 3), 110, 0.04, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('NOBODY TOLD'); ground(1260); fillRR(380, 860, 320, 60, 18, D_W); line(420, 920, 400, 1240, D_W, 18); line(660, 920, 680, 1240, D_W, 18); fillRR(400, 560, 280, 320, 40, D_L); dStamp('NOT ANGRY', CX, 440, t, ch(L, 1), 80, -0.03, false); dStamp('NOT TOLD', CX, 1380, t, ch(L, 2), 100, 0.03, true); } },
+    { type: 'art', sfx: [[1, 'dding', 0.18]], draw(t, a, c, L) { dHead('THE FIX'); cal(t, a, 22, 22); dStamp('DAY 22', CX, 1290, t, ch(L, 0), 120, -0.04, false); dStamp('ONE TEXT', CX, 1400, t, ch(L, 3), 90, 0.03, true); } },
+    { type: 'art', sfx: [[2, 'dglitch', 0.14]], rows: [["Marcus", 92], ["Nina", 84], ["Dee", 40], ["Joy", 26]], msg: ["Hey Marcus, been a while.", "Cut this week?"], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+    { type: 'art', noWhoosh: true, draw(t, a, c, L) { dHead('OWN RHYTHM'); [["MARCUS", "every 3 weeks", "3 weeks ago", 1], ["AVA", "every 8 weeks", "3 weeks ago", 0]].forEach(([n, u, last, late], i) => { const y = 440 + i * 430, k = dIn(t, a + i * 0.5); withFade(k, () => { fillRR(110, y, 860, 360, 30, late ? D_W : D_K); strokeRR(110, y, 860, 360, 30, D_G, 4); const ink = late ? '#000' : '#fff'; text(n, CX, y + 80, 70, 900, ink, 'center', 0.04); text('usually ' + u, CX, y + 165, 46, 700, ink, 'center', 0); text('last visit ' + last, CX, y + 232, 46, 700, ink, 'center', 0); text(late ? 'OVERDUE' : 'ON TRACK', CX, y + 312, 52, 900, ink, 'center', 0.1); }); }); } },
+  ];
+  window.REEL = { name: 'daytwentyone', who: 'Sam', scenes: S };
+})();

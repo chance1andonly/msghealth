@@ -1,0 +1,114 @@
+{
+ "voice": "am_adam",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A diner burned forty pies, then texted everyone about it.",
+   "caps": [
+    "A diner *burned*",
+    "40 pies, then",
+    "*texted* everyone",
+    "about it."
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Friday night. Dot's Diner, in a made-up town called Pine Hollow.",
+   "caps": [
+    "*Friday night.*",
+    "Dot's Diner,",
+    "in a made-up town",
+    "called *Pine Hollow.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Forty pies on order, every one black as hockey pucks.",
+   "caps": [
+    "*40 pies* on order,",
+    "every one black as",
+    "*hockey pucks.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Dot could say nothing and hope. Or she could text first.",
+   "caps": [
+    "Dot could *say nothing*",
+    "and hope. Or she",
+    "could *text first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "She wrote to all forty. We burned your pie. Come get a fresh one on us.",
+   "caps": [
+    "She wrote to all 40:",
+    "*We burned*",
+    "*your pie.*",
+    "Come get a fresh",
+    "one *on us.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.0
+  },
+  {
+   "say": "Thirty-eight came back that weekend. Two sent a heart.",
+   "caps": [
+    "*38 came back*",
+    "that weekend.",
+    "Two sent",
+    "a *heart.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "People rarely leave over the mistake. They leave over the silence.",
+   "caps": [
+    "People rarely leave",
+    "over the *mistake.*",
+    "They leave",
+    "over the *silence.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.0
+  },
+  {
+   "say": "So who's still waiting for you to text first?",
+   "caps": [
+    "So who's still",
+    "waiting for",
+    "you to *text first?*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Message Health flags who's gone quiet, so you can text first.",
+   "caps": [
+    "*MsgHealth* flags",
+    "who's *gone quiet,*",
+    "so you can",
+    "text *first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0,
+   "show": "MsgHealth flags who's gone quiet, so you can text first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.0
+  }
+ ]
+}

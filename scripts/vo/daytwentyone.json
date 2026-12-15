@@ -1,0 +1,114 @@
+{
+ "voice": "af_heart",
+ "speed": 1.16,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Day twenty-one. Marcus did not book.",
+   "caps": [
+    "*Day 21.*",
+    "Marcus did",
+    "not *book.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Every three weeks for six years, he had never missed.",
+   "caps": [
+    "Every *3 weeks*",
+    "for *6 years,*",
+    "he had never",
+    "*missed.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Day twenty-eight, still nothing, and you figure he's just busy.",
+   "caps": [
+    "*Day 28,*",
+    "still nothing,",
+    "and you figure",
+    "he's just *busy.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Day forty-two. Someone else texted him first.",
+   "caps": [
+    "*Day 42.*",
+    "Someone else",
+    "*texted him*",
+    "first."
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Day forty-three. A fresh cut shows up online. Not yours.",
+   "caps": [
+    "*Day 43.*",
+    "A fresh cut",
+    "shows up online.",
+    "*Not yours.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Nobody was angry, and nobody was even told he was late.",
+   "caps": [
+    "Nobody was angry,",
+    "and nobody was",
+    "told he was *late.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "Day twenty-two was the day to say something, with one text.",
+   "caps": [
+    "*Day 22*",
+    "was the day",
+    "to say something,",
+    "with *one text.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "So today is day twenty-one for somebody. Who?",
+   "caps": [
+    "So today is",
+    "*day 21*",
+    "for somebody.",
+    "*Who?*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health flags each client the day they pass their own rhythm.",
+   "caps": [
+    "*MsgHealth* flags",
+    "each client the day",
+    "they pass",
+    "their *own rhythm.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45,
+   "show": "MsgHealth flags each client the day they pass their own rhythm."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.45
+  }
+ ]
+}

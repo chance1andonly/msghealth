@@ -83,6 +83,16 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-15 (night batch, stats 07:23 UTC, 180 reels)
+- Queue held only date-locked 140 and 204 (not_before 12-23 and 12-24) with 10 posts a day draining it, so built 3 more (209, 210, 211).
+- Web page fetches were refused mid-run (permission timeouts), so no real story could get its second source (Avis "We try harder" and the Concierge Car Wash IPA abstract were single-source). All three reels are clearly labelled MADE UP original fiction, no real brand or person. Story bank add (never repeat): lighthouse that stayed lit (209), Dot's Diner burned pies (210), Marcus day-21 countdown (211). Candidates left for a run with web access: Concierge Car Wash (IPA Effectiveness Awards 2024 Silver, quirky win-back texts, revenue "more than five times its goal", abstract only), Newsweek 2025-01-29 café old-loyalty-card Reddit post (single source).
+- Environment note: this container had no Kokoro models, soundfile, sherpa ASR or playwright link; rebuilt them (models in /home/claude/models, ASR in /home/claude/work/ref, node_modules link). Renders take under 1 minute each.
+- No holiday inside the next 10 days is missing a reel (Christmas has 140 and 204; New Year's Eve is 16 days out).
+- Built: 209 lighthouse (exploit: absurd-action, reach-out-first, female), 210 burned pies (exploit sibling of 179/205: own-the-flaw, male), 211 day-21 countdown (explore+wild: new family timing, new format countdown, female).
+STOP: new silent-churn and missed-signal reels; impossible-number, secret-reveal, accusation hooks.
+START: timing family and countdown format (211).
+SCALE: own-the-flaw (179 340 views / 0.456 retention vs median 124 / 0.286), one reel only so far, keep siblings coming.
+
 ### 2026-12-14 (19:08 ET posting run, stats 2026-12-15 00:1x UTC)
 - Queue held only date-locked 204 and 140 with the 19:00 slot due, so built 207 Akagi Garigari-kun price-rise apology (male, absurd-action, reach-out-first, 30s). Story bank add (never repeat): Garigari-kun 60 to 70 yen apology ad 2016.
 - Facts, 207: GMA News/AFP 2016-04-06 (first rise since 1991, about 100 employees, group bow, nationwide TV) and SoraNews24 2016-04-04 (60 to 70 yen after 25 years, "We've worked hard for 25 years but"). No sales result found, none claimed.
