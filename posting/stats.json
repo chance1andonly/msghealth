@@ -322,9 +322,9 @@
       {
         "value": "E-len-02",
         "reels": 1,
-        "median_views": 340,
+        "median_views": 341,
         "median_share_rate": 0,
-        "median_retention": 0.457
+        "median_retention": 0.456
       },
       {
         "value": "E-voice-01",
@@ -473,9 +473,9 @@
       },
       {
         "file": "179-rude-beer",
-        "retention": 0.457,
-        "avg_watch_s": 11.198,
-        "views": 340
+        "retention": 0.456,
+        "avg_watch_s": 11.177,
+        "views": 341
       }
     ],
     "by_saves": [
@@ -507,13 +507,13 @@
     ]
   },
   "account_28d": {
-    "reach": 18585,
-    "profile_views": 35
+    "reach": 18754,
+    "profile_views": 37
   },
-  "updated": "2026-12-15T01:30:16.489Z",
+  "updated": "2026-12-15T06:54:58.276Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 181,
+  "reels_analyzed": 180,
   "by_hour": [
     {
       "hour": 23,
@@ -542,7 +542,7 @@
     },
     {
       "hour": 13,
-      "reels": 14,
+      "reels": 13,
       "median_score": 126
     },
     {
@@ -708,8 +708,8 @@
       "file": "179-rude-beer",
       "posted": "2026-12-12T12:13:47+0000",
       "dur": 24.5,
-      "views": 340,
-      "retention": 0.457,
+      "views": 341,
+      "retention": 0.456,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -2166,7 +2166,7 @@
         "experiment": "none"
       },
       "dur": 33,
-      "avg_watch_s": 14.483,
+      "avg_watch_s": 14.474,
       "retention": 0.439,
       "share_rate": 0,
       "save_rate": 0.0009,
@@ -2188,7 +2188,7 @@
       "file": "",
       "tags": {},
       "dur": null,
-      "avg_watch_s": 11.207,
+      "avg_watch_s": 11.206,
       "retention": null,
       "share_rate": 0.0017,
       "save_rate": 0.0025,
@@ -2260,22 +2260,22 @@
         "experiment": "E-len-02"
       },
       "dur": 24.5,
-      "avg_watch_s": 11.198,
-      "retention": 0.457,
+      "avg_watch_s": 11.177,
+      "retention": 0.456,
       "share_rate": 0,
       "save_rate": 0,
       "interactions": 0,
       "permalink": "https://www.instagram.com/reel/Dg2RvsKhMNE/",
       "hour": 7,
       "posted": "2026-12-12T12:13:47+0000",
-      "views": 340,
-      "reach": 298,
+      "views": 341,
+      "reach": 299,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "caption": "A beer company paid to advertise insults about its own beer 🍺\n\nWould you rather",
-      "score": 340
+      "score": 341
     },
     {
       "id": "18066957329795339",
@@ -2376,28 +2376,6 @@
       "comments": 0,
       "caption": "Can’t fix what you can’t see 🙈\n\nCure the disease in your business before it spr",
       "score": 191
-    },
-    {
-      "id": "18130034861511032",
-      "file": "",
-      "tags": {},
-      "dur": null,
-      "avg_watch_s": 6.685,
-      "retention": null,
-      "share_rate": 0,
-      "save_rate": 0,
-      "interactions": 0,
-      "permalink": "https://www.instagram.com/reel/Dfu4BfTN-Di/",
-      "hour": 13,
-      "posted": "2026-11-14T18:42:50+0000",
-      "views": 188,
-      "reach": 164,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0,
-      "caption": "Reasons you don’t need to know which clients are about to leave:\n\n\t1.\tYou love s",
-      "score": 188
     },
     {
       "id": "18403640407166458",
@@ -2520,6 +2498,28 @@
       "comments": 0,
       "caption": "14 days. 14. 15. 17. 21. 28. Then nothing.\n\nClients don't leave in a day. They l",
       "score": 173
+    },
+    {
+      "id": "18135472621787809",
+      "file": "59-heater-sign",
+      "tags": {},
+      "dur": 44.4,
+      "avg_watch_s": 23.192,
+      "retention": 0.522,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 0,
+      "permalink": "https://www.instagram.com/reel/DgQb25Txgbk/",
+      "hour": 14,
+      "posted": "2026-11-27T19:30:57+0000",
+      "views": 170,
+      "reach": 154,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "caption": "40 regulars quit in one winter. The heater was already fixed 🥶\n\n(Made-up story,",
+      "score": 170
     }
   ]
 }
