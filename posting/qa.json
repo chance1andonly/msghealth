@@ -1240,5 +1240,11 @@
     "sha1": "e21012a6f17b882b19929cde8f25d1084f8e6d11",
     "checked_at": "2026-12-15T00:21:52.155Z",
     "note": "validated 2026-12-14 19:30 ET: pronunciation OK (sherpa whisper; Gari-gari-kun heard right), frames OK, flicker none; analytics: absurd-action number hook (10 yen), true food-company story like 149/179, 30s (shorter than the 35-40s recent reels; 24-38s reels held retention best), price-rise topic differs from last two posts. moral: tell people about a price change before they pay it; pivot: MsgHealth flags who drifts after"
+  },
+  "208-missed-order.mp4": {
+    "approved": true,
+    "sha1": "c72eaf1ef769ae7fdc0cecc9f88ac6b3d6c33e29",
+    "checked_at": "2026-12-15T01:31:47.424Z",
+    "note": "validated 2026-12-14 20:32 EST after 01:30Z stats: pronunciation OK (ASR matches; 911, Kirk Alexander, Sarah Fuller right), frames OK (20-frame sheet, flicker none, captions clear), analytics: absurd-action hook (top count tag, 179 340 views), remember-details family (best median with 3+), female voice, 34s. moral: noticing a regular has gone quiet matters; pivot: MsgHealth checks each client against their own rhythm; grip: 11 days, 911; facts: Global News + ABC7 Houston 2016-05-10; hook_type absurd-action; experiment none"
   }
 }
