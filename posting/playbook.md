@@ -674,3 +674,10 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Also read, not used: Eunice Baily and Clare Brazil's card since 1956 (Irish Times, single source).
 - Holidays: both Christmas reels are now built (140 posts 12-23 to 12-25, 204 posts 12-24 or 12-25). Next: New Year, build 12-24 to 12-26.
 - Process: Kokoro, voices and sherpa-onnx whisper base.en from GitHub releases. New reel names must go in BOTH regexes; knockdoor (203) was missing from scripts/lib.mjs (the posted file is 1080x1920 anyway) and is added. IG research not run (no IG_TOKEN here). The optimizer is still at 10 posts a day against a goal of 5.
+
+## Daily review 2026-12-15, afternoon batch
+- Review in experiments.md. Only 213 was eligible (140 and 204 are locked to Christmas); 213 posted during the run. Built 214, 215 (E-voice-02 pair) and 216. Story bank add (never repeat): Virgin Atlantic complaint letter 2008, Amazon Kindle 1984 deletion 2009.
+- Facts, 214/215: Consumerist 2009-01-27 (letter: Mumbai to Heathrow 7 December 2008, custard, tomato, peas, cookie in a bag, photos), TwoCircles/IANS and domain-b 2009-01-30 (Branson phoned, airline invited the writer to help choose meals; spokesman confirmed). Passenger's name is single-source, left out.
+- Facts, 216: TechCrunch 2009-07-23 (deletion, unauthorized copies, refunds, Bezos "stupid, thoughtless" apology), phys.org/AP and Gizmodo 2009-09-03 (book and annotations back, or $30).
+- Holidays: both Christmas reels queued; New Year build from 12-21.
+- Process: int8 Kokoro, voices and sherpa-onnx whisper base.en from GitHub releases; pip install kokoro-onnx soundfile sherpa-onnx; global playwright linked into /home/claude/ext/msghealth/node_modules. IG research not run (no IG_TOKEN here). Page fetches worked this run. The optimizer is still at 10 posts a day against a goal of 5.

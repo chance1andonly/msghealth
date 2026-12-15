@@ -1,0 +1,106 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Amazon erased the book 1984 from people's Kindles.",
+   "caps": [
+    "Amazon *erased*",
+    "the book *1984*",
+    "from people's Kindles."
+   ],
+   "gap": 0.35,
+   "gain": 1.0,
+   "speed": 1.08
+  },
+  {
+   "say": "This was 2009. People had paid for it, and then it was gone.",
+   "caps": [
+    "This was *2009.*",
+    "People had paid for it,",
+    "and then",
+    "it was *gone.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "The seller had no rights to the book, so Amazon pulled it and refunded everyone.",
+   "caps": [
+    "The seller had",
+    "*no rights* to it,",
+    "so Amazon pulled it",
+    "and refunded everyone."
+   ],
+   "gap": 0.4,
+   "gain": 1.0
+  },
+  {
+   "say": "Legally, that's handled. But customers were furious, because of which book it was.",
+   "caps": [
+    "Legally, that's handled.",
+    "But customers were",
+    "*furious,* because of",
+    "*which book* it was."
+   ],
+   "gap": 0.45,
+   "gain": 1.0
+  },
+  {
+   "say": "So the boss, Jeff Bezos, apologized and called their fix stupid and thoughtless.",
+   "caps": [
+    "So the boss,",
+    "*Jeff Bezos,* apologized",
+    "and called their fix",
+    "*stupid and thoughtless.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.0
+  },
+  {
+   "say": "In September they offered the book back, notes and all, or 30 dollars.",
+   "caps": [
+    "In September they",
+    "offered the book back,",
+    "*notes and all,*",
+    "or *30 dollars.*"
+   ],
+   "gap": 0.5,
+   "gain": 1.0
+  },
+  {
+   "say": "So if you mess up a regular's cut, own it, before he erases you.",
+   "caps": [
+    "So if you mess up",
+    "a regular's cut,",
+    "*own it,*",
+    "before he *erases you.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.0
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can reach him first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "reach him *first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0,
+   "show": "MsgHealth spots who's gone quiet, so you can reach him first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.0,
+   "speed": 1.0
+  }
+ ]
+}

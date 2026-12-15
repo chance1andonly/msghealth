@@ -1276,5 +1276,23 @@
     "sha1": "344199e5d713a4738044cace39289593b158da2b",
     "checked_at": "2026-12-15T19:19:00.628Z",
     "note": "validated 2026-12-15 14:19 ET: pronunciation OK, frames OK, analytics: own-the-flaw true story (family median 341 views vs ~124; 180 1,264, 179 341), absurd-action hook, ~35s, female voice, differs in topic from 210/211"
+  },
+  "214-custard.mp4": {
+    "approved": true,
+    "sha1": "d03f7b6db60d306916726d3c801319ec20ee1e67",
+    "checked_at": "2026-12-15T19:34:19.786Z",
+    "note": "qa.py: ASR hears message health, words and 2008/2009 right, no flags. flicker: none; contact sheets readable, captions fit. Prediction (judgement, not measured): hook as strong or stronger than recent reels, one-breath pass. moral: answer the customer who complains, and go after the silent ones; pivot: most won't mention the peas, Message Health spots who's gone quiet; grip: peas in a dessert, Branson phoned (Dec 2008); hook_type: absurd-action; experiment: E-voice-02 A female."
+  },
+  "215-custard-male.mp4": {
+    "approved": true,
+    "sha1": "39cb59c872156fcfd616bf38342dd964685be608",
+    "checked_at": "2026-12-15T19:34:19.888Z",
+    "note": "qa.py: ASR hears message health, words and 2008/2009 right, no flags. flicker: none; contact sheets readable, captions fit. Prediction (judgement, not measured): hook as strong or stronger than recent reels, one-breath pass. moral: answer the customer who complains, and go after the silent ones; pivot: most won't mention the peas, Message Health spots who's gone quiet; grip: peas in a dessert, Branson phoned (Dec 2008); hook_type: absurd-action; experiment: E-voice-02 B male (ASR writes peas as peace, homophone)."
+  },
+  "216-erased.mp4": {
+    "approved": true,
+    "sha1": "ece275c6d866c2e5ac3572a2937f7055259a67a3",
+    "checked_at": "2026-12-15T19:34:19.987Z",
+    "note": "qa.py: ASR hears message health, words and 2008/2009 right, no flags. flicker: none; contact sheets readable, captions fit. Prediction (judgement, not measured): hook as strong or stronger than recent reels, one-breath pass. moral: reach out and own a mistake before the customer disappears; pivot: own it before he erases you, Message Health spots who's gone quiet; grip: Amazon erased 1984 from Kindles (July 2009); hook_type: absurd-action; experiment: none"
   }
 }

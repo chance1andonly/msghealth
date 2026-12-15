@@ -1,0 +1,17 @@
+// MsgHealth · erased · Amazon remotely deleted unlicensed Kindle copies of 1984, July 2009 (TechCrunch 2009-07-23 with Bezos apology; AP/phys.org and Gizmodo 2009-09-03: refunds, book and notes back or $30).
+// Drawings are our own; no logo, device art or book cover.
+(() => {
+  const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
+  const reader = (gone = 0, label = '1984') => { fillRR(320, 560, 440, 640, 34, D_D); strokeRR(320, 560, 440, 640, 34, D_W, 8); fillRR(355, 600, 370, 500, 10, D_W); withFade(1 - gone, () => { text(label, 540, 700, 80, 900, '#000', 'center', 0); for (let i = 0; i < 6; i++) line(395, 780 + i * 48, 395 + (i % 3 === 2 ? 210 : 290), 780 + i * 48, D_D, 10); }); ellipse(540, 1148, 22, 22, D_G); };
+  const S = [
+    { type: 'art', sfx: [[1, 'dglitch', 0.22]], draw(t, a, c, L) { dHead('THIS HAPPENED'); reader(seg(t, a + 0.5, a + 1.7)); dStamp('ERASED', CX, 440, t, a - 0.1, 140, -0.05, true); } },
+    { type: 'art', sfx: [[3, 'dglitch', 0.18]], draw(t, a, c, L) { dHead('JULY 2009'); reader(seg(t, ch(L, 2), ch(L, 3) + 0.3)); dStamp('PAID FOR', CX, 440, t, ch(L, 1) - 0.05, 96, -0.04, false); dStamp('GONE', CX, 860, t, ch(L, 3) - 0.05, 130, 0.05, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('WHY'); ground(); dMan(320, 1200, 420, D_G); dMan(760, 1200, 420, D_W); const k = seg(t, ch(L, 3), ch(L, 3) + 0.8); if (k > 0) { ellipse(720 - 340 * k, 860, 44, 44, D_W); text('$', 720 - 340 * k, 862, 52, 900, '#000', 'center', 0); } dStamp('NO RIGHTS', CX, 440, t, ch(L, 1) - 0.05, 96, -0.04, false); dStamp('REFUNDED', CX, 620, t, ch(L, 3) - 0.05, 80, 0.03, true); } },
+    { type: 'art', sfx: [[2, 'dthud', 0.18]], draw(t, a, c, L) { dHead('THE PROBLEM'); ground(); [240, 440, 640, 840].forEach((x, i) => dMan(x, 1200, 380, D_W, t > ch(L, 2) + i * 0.08 ? { arms: 'up' } : {})); dStamp('FURIOUS', CX, 440, t, ch(L, 2) - 0.05, 120, -0.04, true); dStamp('BECAUSE IT WAS THAT BOOK', CX, 640, t, ch(L, 3), 52, 0.03, false); } },
+    { type: 'art', sfx: [[1, 'dding', 0.18]], draw(t, a, c, L) { dHead('JEFF BEZOS'); ground(); const k = dIn(t, a + 0.05); withFade(k, () => { fillRR(120, 600 + (1 - k) * 40, 840, 420, 40, D_W); text('APOLOGY', CX, 690, 72, 900, '#000', 'center', 0.05); }); withFade(dIn(t, ch(L, 3) - 0.05), () => { text('"stupid,', CX, 820, 84, 900, '#000', 'center', 0); text('thoughtless"', CX, 920, 84, 900, '#000', 'center', 0); }); dStamp('THE BOSS', CX, 440, t, ch(L, 0), 80, -0.04, false); } },
+    { type: 'art', draw(t, a, c, L) { dHead('SEPTEMBER'); reader(1 - seg(t, ch(L, 1), ch(L, 2) + 0.3)); dStamp('BOOK BACK', CX, 440, t, ch(L, 1) - 0.05, 96, -0.04, false); dStamp('OR $30', CX, 860, t, ch(L, 3) - 0.05, 120, 0.05, true); } },
+    { type: 'art', sfx: [[3, 'dthud', 0.18]], draw(t, a, c, L) { dHead('YOUR SHOP'); ground(); dMan(300, 1200, 440, D_W); withFade(1 - seg(t, ch(L, 3) + 0.3, ch(L, 3) + 1.3), () => dMan(790, 1200, 440, D_G)); text('YOU', 300, 1260, 40, 900, D_W, 'center', 0.1); text('HIM', 790, 1260, 40, 900, D_G, 'center', 0.1); dStamp('BOTCHED CUT', CX, 470, t, ch(L, 1) - 0.05, 80, -0.03, false); dStamp('OWN IT FIRST', CX, 640, t, ch(L, 2) - 0.05, 72, 0.03, true); } },
+    { type: 'art', noWhoosh: true, sfx: [[2, 'dmsg', 0.2]], rows: [['Ava', 91], ['Nina', 84], ['Dan', 43], ['Joy', 29]], msg: ['Dan, that cut was on me.', 'Free fix this week?'], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+  ];
+  window.REEL = { name: 'erased', who: 'Dan', scenes: S };
+})();

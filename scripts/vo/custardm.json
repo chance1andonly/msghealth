@@ -1,0 +1,106 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "There were peas in this man's dessert.",
+   "caps": [
+    "There were *peas*",
+    "in this man's *dessert.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45,
+   "speed": 1.08
+  },
+  {
+   "say": "He was flying Virgin Atlantic, from Mumbai to London, in 2008.",
+   "caps": [
+    "He was flying",
+    "*Virgin Atlantic,*",
+    "Mumbai to London,",
+    "in *2008.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "So he wrote to the boss himself, Richard Branson, and attached photos.",
+   "caps": [
+    "So he wrote",
+    "to the boss himself,",
+    "*Richard Branson,*",
+    "and attached *photos.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "He complained about custard, a tomato, and a cookie in a sealed bag.",
+   "caps": [
+    "He complained about",
+    "*custard,* a tomato,",
+    "and a cookie in",
+    "a sealed *bag.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "You'd expect a form letter. Instead, Branson picked up the phone.",
+   "caps": [
+    "You'd expect",
+    "a form letter.",
+    "Instead, Branson",
+    "*picked up the phone.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45,
+   "speed": 1.08
+  },
+  {
+   "say": "Then the airline invited the man to help choose its next meals.",
+   "caps": [
+    "Then the airline",
+    "invited the man",
+    "to help choose",
+    "its *next meals.*"
+   ],
+   "gap": 0.5,
+   "gain": 1.45
+  },
+  {
+   "say": "Most people won't even mention the peas, and they're gone for good.",
+   "caps": [
+    "Most people won't",
+    "even mention the *peas,*",
+    "and they're",
+    "*gone for good.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can reach him first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "reach him *first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45,
+   "show": "MsgHealth spots who's gone quiet, so you can reach him first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.45,
+   "speed": 1.08
+  }
+ ]
+}

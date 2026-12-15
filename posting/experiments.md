@@ -366,3 +366,16 @@ SCALE: nothing clears 1.5x; keep following the company-against-itself breakouts 
 STOP: new silent-churn and missed-signal reels; impossible-number, secret-reveal and accusation hooks.
 START: timing family and countdown format (211).
 SCALE: own-the-flaw (179, 210 as sibling); nothing else clears 1.5x.
+
+## Daily review 2026-12-15, afternoon batch (stats 19:24 UTC, 183 reels, GROWTH section 7)
+- Top 3 share_rate: coffin ship (unnamed file) 0.17% is the only non-zero in the leaders list; every named reel is 0%. Top save_rate: 108-twinkie-rush 4.2% (23 views, too small), 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120).
+- Top 3 retention (50+ views): 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178).
+- Bottom 3 (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 54-toy-monster-chase 0.129 (132).
+- Tags (reels, median views / retention): hook_type absurd-action 43 / 130 / 0.298, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213, accusation 5 / 109 / 0.239. family: own-the-flaw 4 / 156 / 0.28, answer-the-message 5 / 142 / 0.319, silent-churn 16 / 124 / 0.264, missed-signal 8 / 111 / 0.285. voice: female 29 / 130 / 0.294, male 48 / 125 / 0.283. format: story 59 / 130 / 0.295, pov 4 / 114 / 0.213, ultra-short 6 / 114 / 0.258. Account median 125 views, 0.285 retention. No tag with 3+ reels clears 1.5x.
+- Account 28d: reach 18,817, profile views 36. Follows data missing, so posting days cannot be tied to follows.
+- E-len-02 CLOSED, no rule: 179 (24.5 s) 341 views, retention 0.456, avg watch 11.2 s; 180 (56 s) 1,264 views, retention 0.399, avg watch 22.3 s; shares 0 on both. Short wins retention by a little, long got 3.7x the views and 2x the watch time. One pair, different days and hours. Keep 30-40 s; do not cut to 25 s on this evidence.
+- E-voice-02 LIVE: 214 (female) vs 215 (male), same story and script, loudness matched by gain. 214 not before 12-16, 215 not before 12-17, both first in order so they should take the first slot of each day. Check log.json hours before judging; verdict 48 h after 215 posts.
+- Built: 214 and 215 peas in the airline dessert (exploit: answer-the-message), 216 Amazon erased 1984 (explore: new family say-sorry-first). No wild-format reel this run: the voice pair used two of the three places.
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels.
+START: E-voice-02; say-sorry-first family (216).
+SCALE: nothing clears 1.5x; keep following the own-the-flaw breakouts (149 1,320 views, 180 1,264).
