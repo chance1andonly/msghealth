@@ -83,6 +83,10 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-15 (08:08 ET posting run, stats 13:24 UTC)
+- Built 212 Wendy's #NuggsForCarter 2017 (male, absurd-action, loyal-regular, true story, sibling of 149). Story bank add (never repeat): Wendy's 18 million retweets nuggets. Facts: Guinness World Records 2017-05-09 and CBS/CNBC 2017-05-09 (Reno teen aged 16, tweet 2017-04-06, "18 million" reply, passed Ellen's ~3.4M record, nuggets for a year anyway, $100k to the Dave Thomas Foundation for Adoption). Ellen's count varies (3.3 to 3.4M), so reel says about 3.4 million.
+- Process: the checkout started stale (a foreground pull timed out) and I built a reel that already existed upstream as 209-211; always confirm with git fetch before building. Queue after this: 212, 210, 211 plus date-locked 140, 204: under 3 usable, build more.
+
 ### 2026-12-15 (night batch, stats 07:23 UTC, 180 reels)
 - Queue held only date-locked 140 and 204 (not_before 12-23 and 12-24) with 10 posts a day draining it, so built 3 more (209, 210, 211).
 - Web page fetches were refused mid-run (permission timeouts), so no real story could get its second source (Avis "We try harder" and the Concierge Car Wash IPA abstract were single-source). All three reels are clearly labelled MADE UP original fiction, no real brand or person. Story bank add (never repeat): lighthouse that stayed lit (209), Dot's Diner burned pies (210), Marcus day-21 countdown (211). Candidates left for a run with web access: Concierge Car Wash (IPA Effectiveness Awards 2024 Silver, quirky win-back texts, revenue "more than five times its goal", abstract only), Newsweek 2025-01-29 café old-loyalty-card Reddit post (single source).
