@@ -1,0 +1,119 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Wendy's told a teenager he needed eighteen million retweets for free nuggets.",
+   "caps": [
+    "Wendy's told a *teen*",
+    "he needed *18 million*",
+    "retweets for",
+    "free *nuggets.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35,
+   "speed": 1.05
+  },
+  {
+   "say": "Carter was sixteen, in Reno, Nevada, and he'd just asked what it would take.",
+   "caps": [
+    "*Carter* was 16,",
+    "in *Reno, Nevada,*",
+    "and he'd just asked",
+    "what it would take."
+   ],
+   "gap": 0.3,
+   "gain": 1.35
+  },
+  {
+   "say": "The all time record was Ellen's Oscar selfie, at about three point four million.",
+   "caps": [
+    "The all time record",
+    "was *Ellen's*",
+    "Oscar selfie,",
+    "at about *3.4 million.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35
+  },
+  {
+   "say": "But he posted, a man needs his nuggs, and strangers kept sharing it.",
+   "caps": [
+    "But he posted,",
+    "*\"A man needs his nuggs,\"*",
+    "and strangers",
+    "kept *sharing it.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.35
+  },
+  {
+   "say": "A month later, he passed Ellen's record.",
+   "caps": [
+    "A month later,",
+    "he *passed*",
+    "*Ellen's* record."
+   ],
+   "gap": 0.45,
+   "gain": 1.35
+  },
+  {
+   "say": "He was still millions short of eighteen million, and Wendy's said the nuggets were his anyway.",
+   "caps": [
+    "He was still",
+    "*millions short,*",
+    "and Wendy's said",
+    "the nuggets",
+    "were *his anyway.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.35
+  },
+  {
+   "say": "Free for a year, plus a hundred thousand dollars to an adoption charity.",
+   "caps": [
+    "Free for *a year,*",
+    "plus *$100,000*",
+    "to an",
+    "*adoption charity.*"
+   ],
+   "gap": 0.55,
+   "gain": 1.35
+  },
+  {
+   "say": "Your loyal regulars will ask you for favors too. The ones who leave won't say a word.",
+   "caps": [
+    "Your loyal regulars",
+    "will ask you",
+    "for *favors* too.",
+    "The ones who leave",
+    "won't say *a word.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.35,
+   "speed": 1.05
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.28,
+   "gain": 1.35,
+   "show": "MsgHealth spots who's gone quiet, so you can text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.35
+  }
+ ]
+}

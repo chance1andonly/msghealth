@@ -1264,5 +1264,11 @@
     "sha1": "db210e17f8755e6ae57d4202a12fa5b15691da87",
     "checked_at": "2026-12-15T07:49:34.123Z",
     "note": "validated 2026-12-15: ASR matches (Day 21/28/42/43/22, 'Message health'), flicker none, sheet clean, hook 2.0s/7w; MADE UP fiction. moral: the day a client passes their own rhythm is the day to text; pivot: MsgHealth flags each client the day they pass their own rhythm; grip: day 21 no booking, 6 years of 3-week visits; hook_type countdown; family timing (explore, new), format countdown (wild, new), female; experiment none"
+  },
+  "212-wendys-nuggs.mp4": {
+    "approved": true,
+    "sha1": "ed08ee400acc16be2359b4850665a0a5c430734b",
+    "checked_at": "2026-12-15T13:26:21.885Z",
+    "note": "validated 2026-12-15 08:35 ET after stats refresh 13:24 UTC: pronunciation OK (ASR clean; nuggs heard nugs, CTA first word masked like 208 which posted fine), frames OK (9 shots checked, art clear of caption zone), analytics: TRUE story, male absurd-action loyal-regular, same family as top reel 149 (1320 views) and unlike the last posts (209 female reach-out fiction, 208 female remember-details); hook 4.1s/12w with 18 million number; 42s; facts: Guinness 2017-05-09 + CBS/CNBC; caption hook+emoji+question+KEEP+3 hashtags"
   }
 }
