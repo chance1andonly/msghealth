@@ -1270,5 +1270,11 @@
     "sha1": "ed08ee400acc16be2359b4850665a0a5c430734b",
     "checked_at": "2026-12-15T13:26:21.885Z",
     "note": "validated 2026-12-15 08:35 ET after stats refresh 13:24 UTC: pronunciation OK (ASR clean; nuggs heard nugs, CTA first word masked like 208 which posted fine), frames OK (9 shots checked, art clear of caption zone), analytics: TRUE story, male absurd-action loyal-regular, same family as top reel 149 (1320 views) and unlike the last posts (209 female reach-out fiction, 208 female remember-details); hook 4.1s/12w with 18 million number; 42s; facts: Guinness 2017-05-09 + CBS/CNBC; caption hook+emoji+question+KEEP+3 hashtags"
+  },
+  "213-worst-hotel.mp4": {
+    "approved": true,
+    "sha1": "344199e5d713a4738044cace39289593b158da2b",
+    "checked_at": "2026-12-15T19:19:00.628Z",
+    "note": "validated 2026-12-15 14:19 ET: pronunciation OK, frames OK, analytics: own-the-flaw true story (family median 341 views vs ~124; 180 1,264, 179 341), absurd-action hook, ~35s, female voice, differs in topic from 210/211"
   }
 }

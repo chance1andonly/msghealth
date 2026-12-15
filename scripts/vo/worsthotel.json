@@ -1,0 +1,17 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {"say": "This hotel ran ads saying it was the worst in the world.", "caps": ["This hotel ran ads", "saying it was the", "*worst in the world.*"], "gap": 0.35, "gain": 1.45, "speed": 1.08},
+  {"say": "It's the Hahns Brinker, a cheap place to sleep in Amsterdam.", "show": "It's the Hans Brinker, a cheap place to sleep in Amsterdam.", "caps": ["It's the *Hans Brinker,*", "a cheap place to sleep", "in *Amsterdam.*"], "gap": 0.35, "gain": 1.45},
+  {"say": "One ad promised even more dog shit at the entrance.", "caps": ["One ad promised", "even more *dog shit*", "at the entrance."], "gap": 0.45, "gain": 1.45, "speed": 1.06},
+  {"say": "Another said, leave your towel on the floor. We still won't wash it.", "caps": ["Another said,", "leave your towel", "on the floor.", "We *still* won't", "wash it."], "gap": 0.45, "gain": 1.45},
+  {"say": "And the trade press reported the place was filling up every week.", "caps": ["And the trade press", "reported the place", "was *filling up*", "every week."], "gap": 0.45, "gain": 1.45},
+  {"say": "Guests couldn't feel tricked, because they heard the bad news first.", "caps": ["Guests couldn't", "feel tricked,", "because they heard", "the *bad news first.*"], "gap": 0.5, "gain": 1.45},
+  {"say": "So when you're running twenty minutes behind, tell him before he finds out.", "caps": ["So when you're running", "*20 minutes behind,*", "tell him before", "he *finds out.*"], "gap": 0.4, "gain": 1.45},
+  {"say": "Running behind, my fault. Want to wait, or move to Thursday?", "caps": ["Running behind,", "my fault.", "Want to wait,", "or move to *Thursday?*"], "gap": 0.45, "gain": 1.45},
+  {"say": "Message Health spots who's gone quiet, so you can text them first.", "caps": ["*MsgHealth* spots", "who's *gone quiet,*", "so you can", "text them *first.*"], "show": "MsgHealth spots who's gone quiet, so you can text them first.", "gap": 0.35, "gain": 1.45},
+  {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2, "gain": 1.45}
+ ]
+}

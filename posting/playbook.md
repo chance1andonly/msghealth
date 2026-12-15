@@ -83,6 +83,10 @@ Goal: new followers understand what we sell. Facts only from posting/PRODUCT.md.
 
 ## Daily review
 
+### 2026-12-15 (14:08 ET posting run, stats 19:1x UTC)
+- Nothing eligible with the 13:00 slot due (only date-locked 140 and 204 queued), so built 213 Hans Brinker "worst hotel in the world" (female, absurd-action, own-the-flaw, ~35s, one swear, none in the hook). Story bank add (never repeat): Hans Brinker Budget Hotel ads.
+- Facts, 213: Worldcrunch (2012) and ANI/Oneindia (2009-06-25) for the dog-shit and unwashed-towel lines; B&T and Travel Weekly (March 2018) for occupancy ("maximum occupancy on a weekly basis"), said as "the trade press reported".
+
 ### 2026-12-15 (08:08 ET posting run, stats 13:24 UTC)
 - Built 212 Wendy's #NuggsForCarter 2017 (male, absurd-action, loyal-regular, true story, sibling of 149). Story bank add (never repeat): Wendy's 18 million retweets nuggets. Facts: Guinness World Records 2017-05-09 and CBS/CNBC 2017-05-09 (Reno teen aged 16, tweet 2017-04-06, "18 million" reply, passed Ellen's ~3.4M record, nuggets for a year anyway, $100k to the Dave Thomas Foundation for Adoption). Ellen's count varies (3.3 to 3.4M), so reel says about 3.4 million.
 - Process: the checkout started stale (a foreground pull timed out) and I built a reel that already existed upstream as 209-211; always confirm with git fetch before building. Queue after this: 212, 210, 211 plus date-locked 140, 204: under 3 usable, build more.
