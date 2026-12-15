@@ -17,7 +17,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 41,
+        "reels": 43,
         "median_views": 130,
         "median_share_rate": 0,
         "median_retention": 0.298
@@ -54,10 +54,10 @@
     "family": [
       {
         "value": "own-the-flaw",
-        "reels": 3,
-        "median_views": 341,
+        "reels": 4,
+        "median_views": 156,
         "median_share_rate": 0,
-        "median_retention": 0.399
+        "median_retention": 0.28
       },
       {
         "value": "answer-the-message",
@@ -116,18 +116,18 @@
         "median_retention": 0.213
       },
       {
+        "value": "loyal-regular",
+        "reels": 8,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.298
+      },
+      {
         "value": "silent-churn",
         "reels": 16,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.264
-      },
-      {
-        "value": "loyal-regular",
-        "reels": 7,
-        "median_views": 124,
-        "median_share_rate": 0,
-        "median_retention": 0.298
       },
       {
         "value": "win-back",
@@ -210,14 +210,14 @@
     "voice": [
       {
         "value": "female",
-        "reels": 28,
+        "reels": 29,
         "median_views": 130,
         "median_share_rate": 0,
         "median_retention": 0.294
       },
       {
         "value": "male",
-        "reels": 47,
+        "reels": 48,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.283
@@ -247,7 +247,7 @@
       },
       {
         "value": "story",
-        "reels": 57,
+        "reels": 59,
         "median_views": 130,
         "median_share_rate": 0,
         "median_retention": 0.295
@@ -326,8 +326,8 @@
       },
       {
         "value": "30-45",
-        "reels": 104,
-        "median_views": 125,
+        "reels": 106,
+        "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.29
       },
@@ -362,18 +362,18 @@
         "median_retention": 0.264
       },
       {
+        "value": "none",
+        "reels": 53,
+        "median_views": 125,
+        "median_share_rate": 0,
+        "median_retention": 0.285
+      },
+      {
         "value": "E-loop-01",
         "reels": 18,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.28
-      },
-      {
-        "value": "none",
-        "reels": 51,
-        "median_views": 124,
-        "median_share_rate": 0,
-        "median_retention": 0.285
       },
       {
         "value": "E-len-01",
@@ -390,6 +390,16 @@
         "file": "",
         "share_rate": 0.0017,
         "views": 1294
+      },
+      {
+        "file": "195-drugstore-quit",
+        "share_rate": 0,
+        "views": 156
+      },
+      {
+        "file": "194-tire-return",
+        "share_rate": 0,
+        "views": 127
       },
       {
         "file": "193-bird-math",
@@ -425,16 +435,6 @@
         "file": "188-mail-mom",
         "share_rate": 0,
         "views": 130
-      },
-      {
-        "file": "187-free-beef",
-        "share_rate": 0,
-        "views": 178
-      },
-      {
-        "file": "186-buckleys-awful",
-        "share_rate": 0,
-        "views": 68
       }
     ],
     "by_retention": [
@@ -528,13 +528,13 @@
     ]
   },
   "account_28d": {
-    "reach": 18724,
+    "reach": 18817,
     "profile_views": 36
   },
-  "updated": "2026-12-15T17:15:12.821Z",
+  "updated": "2026-12-15T19:14:46.538Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 182,
+  "reels_analyzed": 183,
   "by_hour": [
     {
       "hour": 23,
@@ -557,9 +557,19 @@
       "median_score": 128
     },
     {
+      "hour": 12,
+      "reels": 11,
+      "median_score": 127
+    },
+    {
       "hour": 17,
       "reels": 19,
       "median_score": 127
+    },
+    {
+      "hour": 13,
+      "reels": 13,
+      "median_score": 126
     },
     {
       "hour": 19,
@@ -587,16 +597,6 @@
       "median_score": 117
     },
     {
-      "hour": 12,
-      "reels": 10,
-      "median_score": 117
-    },
-    {
-      "hour": 13,
-      "reels": 12,
-      "median_score": 116
-    },
-    {
       "hour": 9,
       "reels": 10,
       "median_score": 114
@@ -608,7 +608,7 @@
     },
     {
       "hour": 16,
-      "reels": 4,
+      "reels": 3,
       "median_score": 43
     }
   ],
@@ -638,12 +638,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 80,
+      "reels": 82,
       "median_score": 125
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "195-drugstore-quit",
+      "posted": "2026-12-13T18:20:12+0000",
+      "dur": 35.1,
+      "views": 156,
+      "retention": 0.28,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "194-tire-return",
+      "posted": "2026-12-13T17:19:19+0000",
+      "dur": 34,
+      "views": 127,
+      "retention": 0.317,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "193-bird-math",
       "posted": "2026-12-13T16:30:03+0000",
