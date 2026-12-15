@@ -1261,9 +1261,9 @@
   },
   "211-day-twenty-one.mp4": {
     "approved": true,
-    "sha1": "db210e17f8755e6ae57d4202a12fa5b15691da87",
-    "checked_at": "2026-12-15T07:49:34.123Z",
-    "note": "validated 2026-12-15: ASR matches (Day 21/28/42/43/22, 'Message health'), flicker none, sheet clean, hook 2.0s/7w; MADE UP fiction. moral: the day a client passes their own rhythm is the day to text; pivot: MsgHealth flags each client the day they pass their own rhythm; grip: day 21 no booking, 6 years of 3-week visits; hook_type countdown; family timing (explore, new), format countdown (wild, new), female; experiment none"
+    "sha1": "2cd54bcc66390f7947fcaa81497821116fcf46f8",
+    "checked_at": "2026-12-15T17:21:35.663Z",
+    "note": "validated 2026-12-15 12:40 ET: pronunciation OK (voice wavs and script unchanged since the 07:49Z ASR pass; no ASR model in this runner); frames FIXED and re-rendered (stamps moved out of the caption zone, no overlap, checked on contact sheet); analytics: only postable reel, fresh topic vs last three (lighthouse, nuggs, burned pies), 32s inside the winning 25-55s range, KEEP CTA caption, countdown format is an explore test"
   },
   "212-wendys-nuggs.mp4": {
     "approved": true,
