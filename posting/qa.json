@@ -1280,8 +1280,8 @@
   "214-custard.mp4": {
     "approved": true,
     "sha1": "d03f7b6db60d306916726d3c801319ec20ee1e67",
-    "checked_at": "2026-12-16T02:16:11.988Z",
-    "note": "validated 2026-12-15 21:16 ET: pronunciation OK (earlier qa.py ASR pass on the same file, not re-run tonight), frames OK (new contact sheet), analytics (judgement): absurd-action story in female voice, the hook and voice groups with solid medians; not eligible until 2026-12-16"
+    "checked_at": "2026-12-16T12:16:22.919Z",
+    "note": "validated 2026-12-16 07:18 ET: pronunciation OK (qa.py ASR re-run, no flags), frames OK (new contact sheet), analytics (judgement): absurd-action hook, female story voice, answer-the-message family (142 median vs 125 account), first arm of E-voice-02; caption hashtags trimmed to 3"
   },
   "215-custard-male.mp4": {
     "approved": true,
