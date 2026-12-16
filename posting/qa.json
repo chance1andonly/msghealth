@@ -1310,8 +1310,8 @@
   "219-soup-mustache.mp4": {
     "approved": true,
     "sha1": "edcbb199ce12af25ec2027ff183d03b40fa9160d",
-    "checked_at": "2026-12-16T07:32:56.241Z",
-    "note": "QA: ASR hears every line, 'Message health' clear, no years; one benign reversal flag on two different speakers. Flicker: none; contact sheet checked, bubbles match the voice. Prediction: sequel to 198-soup-split (935 views, share_rate 0.12%, 7x median), same split screen; hook passes one-breath test. moral: an awkward gap keeps a regular away until someone asks them back; pivot: Message Health spots who's gone quiet; grip: fake mustache / 9 weeks; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-16T14:18:47.173Z",
+    "note": "validated 2026-12-16 09:2x ET: pronunciation OK (ASR rerun, all 12 lines), frames OK (contact sheet), caption trimmed to 3 hashtags, analytics: Part 2 of 198-soup-split (935 views vs about 125 median, same split screen); differs from last two posts (214 custard, 218 Arby's)"
   },
   "220-loud-bag.mp4": {
     "approved": true,
