@@ -1340,8 +1340,8 @@
   "224-pad-boss.mp4": {
     "approved": true,
     "sha1": "63e57fc54f082be4848ed9b617601ee6f9fa3ef1",
-    "checked_at": "2026-12-16T21:20:46.935Z",
-    "note": "validated 2026-12-16 16:21 ET: pronunciation OK, frames OK (same file as the 14:44 ET check), analytics: answer-the-message 142 median; held one slot so it does not follow 223, same family"
+    "checked_at": "2026-12-16T23:20:03.087Z",
+    "note": "validated 2026-12-16 18:25 ET after the 18:18 stats refresh: pronunciation OK and frames OK (file unchanged since the 14:44 ET check, not re-run); analytics: absurd-action hook, the winning type in top reels; answer-the-message story; follows 225, not next to 223"
   },
   "225-pizza-meds.mp4": {
     "approved": true,
@@ -1352,7 +1352,7 @@
   "226-muffin-auction.mp4": {
     "approved": true,
     "sha1": "31d28d22c06e6cee7b3c1ef300c488f1e05d2ba9",
-    "checked_at": "2026-12-16T21:20:47.040Z",
-    "note": "validated 2026-12-16 16:21 ET: pronunciation OK, frames OK (same file as the 14:44 ET check), analytics: absurd-action hook, unproven auction format, posts after 225 and 224"
+    "checked_at": "2026-12-16T23:20:03.177Z",
+    "note": "validated 2026-12-16 18:25 ET after the 18:18 stats refresh: pronunciation OK and frames OK (file unchanged since the 14:44 ET check, not re-run); analytics: absurd-action hook, different family from 224; auction format unproven"
   }
 }
