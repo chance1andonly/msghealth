@@ -691,3 +691,7 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Queue after this run: 214, 219, 215, 220, 221 (5 usable) plus date-locked 140 and 204. Holidays: nothing missing in the next 10 days; New Year's Eve/Day builds from 12-21.
 - Facts, 220: NPR 2010-10-06 and The Week 2010-10-14 (95 dB, Air Force pilot J. Scot Heathman), CNN and CBS/AP 2010-10-05 (pulled from five of six flavors, Aurora Gonzalez "We need to listen to our consumers"). The 11% sales drop is in one source only: not used. Story bank add (never repeat): SunChips loud compostable bag, the soup mustache, the dry cleaner button.
 - Container needed models, sherpa ASR, pip packages and the playwright link rebuilt again. IG research not run (no IG_TOKEN in this session).
+
+### 2026-12-16 (13:08 ET posting run, stats 17:15 UTC)
+- Nothing eligible with the 12:00-13:00 slots due (only not_before 215, 140, 204), so built 222 Carlsberg's own mean tweets (male, absurd-action, own-the-flaw, sibling of 149/180). Story bank add (never repeat): Carlsberg "probably not the best beer" 2019.
+- Facts, 222: The Drum 2019-04-17, Express & Star 2019-04-17, City AM 2019-04-17 (tweets promoted, staff read them on video, "stale breadsticks", "drinking the bath water your nan died in", new recipe, VP marketing Liam Newton "we lost our way"). No sales result claimed.

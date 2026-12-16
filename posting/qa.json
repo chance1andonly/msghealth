@@ -1324,5 +1324,11 @@
     "sha1": "fe1e442ea925abcd07a8cd614b6ffdf7d6a5145f",
     "checked_at": "2026-12-16T15:22:39.935Z",
     "note": "validated 2026-12-16 10:25 ET: pronunciation OK (ASR matches all lines), frames OK, analytics: made-up mutual-silence style story like the breakout 198 (935 views), female POV, reply-comment format untested, ~35s; only eligible reel after 220"
+  },
+  "222-carlsberg-breadsticks.mp4": {
+    "approved": true,
+    "sha1": "c1dfc903e73f297fe2688826ba8bb4b0a4d62e30",
+    "checked_at": "2026-12-16T18:19:13.985Z",
+    "note": "validated 2026-12-16 13:20 ET: pronunciation OK (ASR matches; names and KEEP line as usual), frames OK, analytics: one odd true scene with a withheld outcome, own-the-flaw/absurd-action sibling of 149/180, different topic and style from the last two posts, 37s"
   }
 }

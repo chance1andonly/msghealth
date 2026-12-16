@@ -1,0 +1,111 @@
+{
+ "voice": "am_adam",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Carlsberg shared a tweet saying its beer tastes like stale breadsticks.",
+   "caps": [
+    "*Carlsberg* shared a tweet",
+    "saying its beer tastes like",
+    "*stale breadsticks.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "And they did it on purpose.",
+   "caps": [
+    "And they did it",
+    "*on purpose.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.05
+  },
+  {
+   "say": "Another tweet said it was like drinking the bathwater your nan died in.",
+   "caps": [
+    "Another tweet said",
+    "it was like drinking",
+    "the *bathwater*",
+    "your *nan died in.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Then they filmed their own staff reading the insults out loud.",
+   "caps": [
+    "Then they filmed",
+    "their *own staff*",
+    "reading the insults out loud."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "This is the company whose slogan was, probably the best.",
+   "caps": [
+    "This is the company",
+    "whose slogan was",
+    "*probably the best.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "In 2019, they changed it to, probably not. So we've changed the beer.",
+   "caps": [
+    "In *2019,* they changed it",
+    "to *probably not.*",
+    "So we've",
+    "changed the *beer.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "One of their bosses said it straight. We lost our way.",
+   "caps": [
+    "One of their bosses",
+    "said it straight.",
+    "*We lost our way.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "So when a client says your last cut wasn't it, don't get defensive.",
+   "caps": [
+    "So when a client says",
+    "your last cut *wasn't it,*",
+    "don't get *defensive.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Text her. You were right about the bangs. Fix is free. Thursday at four?",
+   "caps": [
+    "Text her.",
+    "*You were right*",
+    "*about the bangs.*",
+    "Fix is free.",
+    "*Thursday at 4?*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
