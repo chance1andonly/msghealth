@@ -1322,7 +1322,7 @@
   "221-dry-cleaner.mp4": {
     "approved": true,
     "sha1": "fe1e442ea925abcd07a8cd614b6ffdf7d6a5145f",
-    "checked_at": "2026-12-16T07:32:59.577Z",
-    "note": "QA: ASR hears every line, 'Message health' clear; one reversal flag judged fine. Flicker: none; contact sheet checked; comment and story labelled made up. Prediction: new family polite-lie + new reply-to-comment format (explore/wild), female voice; hook passes one-breath test. moral: people who leave often say everything was perfect; one later text gets the real reason; pivot: somebody told you it was perfect too; grip: 40 minutes; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-16T15:22:39.935Z",
+    "note": "validated 2026-12-16 10:25 ET: pronunciation OK (ASR matches all lines), frames OK, analytics: made-up mutual-silence style story like the breakout 198 (935 views), female POV, reply-comment format untested, ~35s; only eligible reel after 220"
   }
 }
