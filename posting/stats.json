@@ -17,10 +17,10 @@
       },
       {
         "value": "absurd-action",
-        "reels": 48,
+        "reels": 50,
         "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.295
+        "median_retention": 0.291
       },
       {
         "value": "before-after",
@@ -130,18 +130,18 @@
         "median_retention": 0.213
       },
       {
+        "value": "loyal-regular",
+        "reels": 9,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.298
+      },
+      {
         "value": "silent-churn",
         "reels": 17,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.27
-      },
-      {
-        "value": "loyal-regular",
-        "reels": 8,
-        "median_views": 124,
-        "median_share_rate": 0,
-        "median_retention": 0.298
       },
       {
         "value": "win-back",
@@ -187,10 +187,10 @@
       },
       {
         "value": "loyalty-thank-you",
-        "reels": 4,
+        "reels": 5,
         "median_views": 117,
         "median_share_rate": 0,
-        "median_retention": 0.196
+        "median_retention": 0.198
       },
       {
         "value": "reason-to-come-back",
@@ -245,17 +245,17 @@
     "voice": [
       {
         "value": "female",
-        "reels": 33,
-        "median_views": 130,
+        "reels": 34,
+        "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.28
       },
       {
         "value": "male",
-        "reels": 51,
-        "median_views": 125,
+        "reels": 52,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.285
+        "median_retention": 0.283
       },
       {
         "value": "mixed",
@@ -289,10 +289,10 @@
       },
       {
         "value": "story",
-        "reels": 64,
+        "reels": 66,
         "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.294
+        "median_retention": 0.288
       },
       {
         "value": "split-argument",
@@ -375,14 +375,14 @@
       },
       {
         "value": "30-45",
-        "reels": 113,
+        "reels": 115,
         "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.29
+        "median_retention": 0.286
       },
       {
         "value": "under30",
-        "reels": 44,
+        "reels": 43,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.286
@@ -419,10 +419,10 @@
       },
       {
         "value": "none",
-        "reels": 60,
-        "median_views": 124,
+        "reels": 62,
+        "median_views": 122,
         "median_share_rate": 0,
-        "median_retention": 0.283
+        "median_retention": 0.282
       },
       {
         "value": "E-len-01",
@@ -439,6 +439,16 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "203-knock-door",
+        "share_rate": 0,
+        "views": 52
+      },
+      {
+        "file": "202-crown-pilot",
+        "share_rate": 0,
+        "views": 88
       },
       {
         "file": "135-kmart-layaway",
@@ -474,16 +484,6 @@
         "file": "195-drugstore-quit",
         "share_rate": 0,
         "views": 156
-      },
-      {
-        "file": "194-tire-return",
-        "share_rate": 0,
-        "views": 127
-      },
-      {
-        "file": "193-bird-math",
-        "share_rate": 0,
-        "views": 146
       }
     ],
     "by_retention": [
@@ -580,10 +580,10 @@
     "reach": 19034,
     "profile_views": 37
   },
-  "updated": "2026-12-16T17:15:26.214Z",
+  "updated": "2026-12-16T19:19:31.532Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 182,
+  "reels_analyzed": 183,
   "by_hour": [
     {
       "hour": 7,
@@ -602,13 +602,8 @@
     },
     {
       "hour": 12,
-      "reels": 10,
+      "reels": 11,
       "median_score": 127
-    },
-    {
-      "hour": 13,
-      "reels": 13,
-      "median_score": 126
     },
     {
       "hour": 19,
@@ -622,8 +617,8 @@
     },
     {
       "hour": 20,
-      "reels": 17,
-      "median_score": 124
+      "reels": 16,
+      "median_score": 123
     },
     {
       "hour": 8,
@@ -639,6 +634,11 @@
       "hour": 11,
       "reels": 17,
       "median_score": 117
+    },
+    {
+      "hour": 13,
+      "reels": 14,
+      "median_score": 116
     },
     {
       "hour": 9,
@@ -658,7 +658,7 @@
   ],
   "per_day_scores": {
     "3": {
-      "reels": 2,
+      "reels": 1,
       "median_score": 122
     },
     "5": {
@@ -682,12 +682,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 89,
-      "median_score": 125
+      "reels": 91,
+      "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "203-knock-door",
+      "posted": "2026-12-14T18:21:14+0000",
+      "dur": 34.8,
+      "views": 52,
+      "retention": 0.198,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "202-crown-pilot",
+      "posted": "2026-12-14T17:31:45+0000",
+      "dur": 36,
+      "views": 88,
+      "retention": 0.121,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "135-kmart-layaway",
       "posted": "2026-12-14T16:21:38+0000",
@@ -2287,15 +2305,6 @@
       "dur": 21,
       "views": 122,
       "retention": 0.404,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "06-track",
-      "posted": "2026-11-18T01:09:57+0000",
-      "dur": 29.7,
-      "views": 139,
-      "retention": 0.359,
       "share_rate": 0,
       "save_rate": 0
     }
