@@ -17,10 +17,10 @@
       },
       {
         "value": "absurd-action",
-        "reels": 50,
+        "reels": 51,
         "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.291
+        "median_retention": 0.295
       },
       {
         "value": "before-after",
@@ -67,18 +67,18 @@
         "median_retention": 0.291
       },
       {
+        "value": "own-the-flaw",
+        "reels": 5,
+        "median_views": 156,
+        "median_share_rate": 0,
+        "median_retention": 0.369
+      },
+      {
         "value": "neglect-check",
         "reels": 1,
         "median_views": 156,
         "median_share_rate": 0,
         "median_retention": 0.312
-      },
-      {
-        "value": "own-the-flaw",
-        "reels": 4,
-        "median_views": 156,
-        "median_share_rate": 0,
-        "median_retention": 0.28
       },
       {
         "value": "answer-the-message",
@@ -245,10 +245,10 @@
     "voice": [
       {
         "value": "female",
-        "reels": 34,
+        "reels": 35,
         "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.28
+        "median_retention": 0.288
       },
       {
         "value": "male",
@@ -289,10 +289,10 @@
       },
       {
         "value": "story",
-        "reels": 66,
+        "reels": 67,
         "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.294
       },
       {
         "value": "split-argument",
@@ -375,17 +375,17 @@
       },
       {
         "value": "30-45",
-        "reels": 115,
-        "median_views": 125,
+        "reels": 116,
+        "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.286
       },
       {
         "value": "under30",
-        "reels": 43,
+        "reels": 42,
         "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.286
+        "median_retention": 0.285
       }
     ],
     "experiment": [
@@ -419,10 +419,10 @@
       },
       {
         "value": "none",
-        "reels": 62,
-        "median_views": 122,
+        "reels": 63,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.283
       },
       {
         "value": "E-len-01",
@@ -439,6 +439,11 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "205-locked-doors",
+        "share_rate": 0,
+        "views": 124
       },
       {
         "file": "203-knock-door",
@@ -477,11 +482,6 @@
       },
       {
         "file": "196-marmite-rescue",
-        "share_rate": 0,
-        "views": 156
-      },
-      {
-        "file": "195-drugstore-quit",
         "share_rate": 0,
         "views": 156
       }
@@ -577,10 +577,10 @@
     ]
   },
   "account_28d": {
-    "reach": 19034,
+    "reach": 19092,
     "profile_views": 37
   },
-  "updated": "2026-12-16T19:25:12.672Z",
+  "updated": "2026-12-16T21:19:22.716Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 183,
@@ -597,7 +597,7 @@
     },
     {
       "hour": 15,
-      "reels": 18,
+      "reels": 19,
       "median_score": 128
     },
     {
@@ -616,14 +616,14 @@
       "median_score": 124
     },
     {
-      "hour": 20,
-      "reels": 16,
+      "hour": 8,
+      "reels": 17,
       "median_score": 123
     },
     {
-      "hour": 8,
-      "reels": 18,
-      "median_score": 122
+      "hour": 20,
+      "reels": 16,
+      "median_score": 123
     },
     {
       "hour": 18,
@@ -657,10 +657,6 @@
     }
   ],
   "per_day_scores": {
-    "3": {
-      "reels": 1,
-      "median_score": 122
-    },
     "5": {
       "reels": 23,
       "median_score": 93
@@ -682,12 +678,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 91,
+      "reels": 92,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "205-locked-doors",
+      "posted": "2026-12-14T20:13:13+0000",
+      "dur": 40.2,
+      "views": 124,
+      "retention": 0.369,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "203-knock-door",
       "posted": "2026-12-14T18:21:14+0000",
@@ -2296,15 +2301,6 @@
       "dur": 19.1,
       "views": 105,
       "retention": 0.359,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "07-cut-two",
-      "posted": "2026-11-18T13:10:19+0000",
-      "dur": 21,
-      "views": 122,
-      "retention": 0.404,
       "share_rate": 0,
       "save_rate": 0
     }
