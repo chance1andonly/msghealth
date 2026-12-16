@@ -1,0 +1,132 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A teenager ran out of toilet paper on a moving train.",
+   "caps": [
+    "A teenager ran out",
+    "of *toilet paper*",
+    "on a *moving train.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So he didn't shout. He tweeted the train company.",
+   "caps": [
+    "So he didn't shout.",
+    "He *tweeted*",
+    "the *train company.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "And they actually wrote back. Which carriage are you in?",
+   "caps": [
+    "And they actually",
+    "*wrote back.*",
+    "Which *carriage*",
+    "are you in?"
+   ],
+   "gap": 0.4,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "So Adam, who was sixteen, checked the letter on the door and told them.",
+   "caps": [
+    "So Adam, who was *16,*",
+    "checked the letter",
+    "on the door",
+    "and told them."
+   ],
+   "gap": 0.35,
+   "speed": 1.15,
+   "gain": 1.45
+  },
+  {
+   "say": "Then came a knock.",
+   "caps": [
+    "Then came",
+    "a *knock.*"
+   ],
+   "gap": 0.55,
+   "speed": 1.0,
+   "gain": 1.45
+  },
+  {
+   "say": "A very worried man in a full black suit, holding a toilet roll.",
+   "caps": [
+    "A very *worried man*",
+    "in a full *black suit,*",
+    "holding a",
+    "*toilet roll.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.05,
+   "gain": 1.45
+  },
+  {
+   "say": "Adam's verdict? This wasn't awkward at all, I swear.",
+   "caps": [
+    "Adam's verdict?",
+    "*This wasn't awkward*",
+    "at all, I swear."
+   ],
+   "gap": 0.5,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Your clients send little cries for help too. Can you fit me in? Is Friday gone?",
+   "caps": [
+    "Your clients send little",
+    "*cries for help* too.",
+    "Can you fit me in?",
+    "Is *Friday* gone?"
+   ],
+   "gap": 0.35,
+   "speed": 1.15,
+   "gain": 1.45
+  },
+  {
+   "say": "So answer while she still needs you. Got you. Friday at five?",
+   "caps": [
+    "So answer while",
+    "she *still needs you.*",
+    "Got you.",
+    "*Friday at 5?*"
+   ],
+   "gap": 0.45,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.14,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.14,
+   "gain": 1.45
+  }
+ ]
+}

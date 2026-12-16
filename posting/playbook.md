@@ -695,3 +695,7 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 ### 2026-12-16 (13:08 ET posting run, stats 17:15 UTC)
 - Nothing eligible with the 12:00-13:00 slots due (only not_before 215, 140, 204), so built 222 Carlsberg's own mean tweets (male, absurd-action, own-the-flaw, sibling of 149/180). Story bank add (never repeat): Carlsberg "probably not the best beer" 2019.
 - Facts, 222: The Drum 2019-04-17, Express & Star 2019-04-17, City AM 2019-04-17 (tweets promoted, staff read them on video, "stale breadsticks", "drinking the bath water your nan died in", new recipe, VP marketing Liam Newton "we lost our way"). No sales result claimed.
+
+### 2026-12-16 (14:08 ET posting run, stats 19:19 UTC)
+- Nothing eligible with the 13:00 slot due (only not_before 215, 140, 204), so built 223 train toilet roll tweet (female, absurd-action, answer-the-message). Story bank add (never repeat): Virgin Trains loo roll, Adam Greenwood.
+- Facts, 223: ITV 2015-01-07, HuffPost UK, Consumerist 2015-01-06, BroBible 2015-01-06 (16-year-old, tweeted from the toilet, asked which carriage, man in a full black suit with toilet roll, "this wasn't awkward at all I swear"). Delivery detail is his own BuzzFeed quote. Exact tweets not readable: bubbles are labelled illustration.

@@ -1330,5 +1330,11 @@
     "sha1": "c1dfc903e73f297fe2688826ba8bb4b0a4d62e30",
     "checked_at": "2026-12-16T18:19:13.985Z",
     "note": "validated 2026-12-16 13:20 ET: pronunciation OK (ASR matches; names and KEEP line as usual), frames OK, analytics: one odd true scene with a withheld outcome, own-the-flaw/absurd-action sibling of 149/180, different topic and style from the last two posts, 37s"
+  },
+  "223-train-loo-roll.mp4": {
+    "approved": true,
+    "sha1": "69684904a7bb7abe51e24901bf0c9f04b6ae782d",
+    "checked_at": "2026-12-16T19:21:51.216Z",
+    "note": "validated 2026-12-16 14:25 ET: pronunciation OK (sherpa whisper transcript matches script), frames OK (contact sheet, flicker none), analytics: absurd-action hook + true answer-the-message story (142 median, giraffe 292) in female voice, 37s, breaks from the last two male reels"
   }
 }
