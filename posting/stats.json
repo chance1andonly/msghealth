@@ -375,10 +375,10 @@
       },
       {
         "value": "under30",
-        "reels": 47,
+        "reels": 46,
         "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.286
       }
     ],
     "experiment": [
@@ -571,12 +571,12 @@
   },
   "account_28d": {
     "reach": 19034,
-    "profile_views": 36
+    "profile_views": 37
   },
-  "updated": "2026-12-16T14:16:05.209Z",
+  "updated": "2026-12-16T15:16:18.165Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 183,
+  "reels_analyzed": 182,
   "by_hour": [
     {
       "hour": 7,
@@ -615,7 +615,7 @@
     },
     {
       "hour": 20,
-      "reels": 18,
+      "reels": 17,
       "median_score": 124
     },
     {
@@ -651,8 +651,8 @@
   ],
   "per_day_scores": {
     "3": {
-      "reels": 5,
-      "median_score": 139
+      "reels": 4,
+      "median_score": 122
     },
     "5": {
       "reels": 23,
@@ -2289,15 +2289,6 @@
       "dur": 24.5,
       "views": 173,
       "retention": 0.337,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "03-tuesday",
-      "posted": "2026-11-17T01:10:05+0000",
-      "dur": 24.3,
-      "views": 150,
-      "retention": 0.352,
       "share_rate": 0,
       "save_rate": 0
     }
