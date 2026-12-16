@@ -1,0 +1,131 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A pizza shop said, you don't need to order pizza.",
+   "caps": [
+    "A pizza shop said,",
+    "*you don't need*",
+    "to *order pizza.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "January 2014. Ligonier, Pennsylvania. Record cold, below zero.",
+   "caps": [
+    "January *2014.*",
+    "Ligonier, Pennsylvania.",
+    "Record cold,",
+    "*below zero.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "It's a town with a lot of older people.",
+   "caps": [
+    "It's a town with a lot",
+    "of *older people.*"
+   ],
+   "gap": 0.3,
+   "gain": 1.45
+  },
+  {
+   "say": "So the owner, Tom, tweeted an offer. Call my cell.",
+   "caps": [
+    "So the owner, Tom,",
+    "tweeted an offer.",
+    "*Call my cell.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "You're thinking, two for one deal. Nope.",
+   "caps": [
+    "You're thinking,",
+    "*two for one* deal.",
+    "Nope."
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "He was bringing people their prescriptions. No order needed.",
+   "caps": [
+    "He was bringing people",
+    "their *prescriptions.*",
+    "No order needed."
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "And how many took him up on it? Four.",
+   "caps": [
+    "And how many",
+    "took him up on it?",
+    "*Four.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "He said, you have to be there for your residents.",
+   "caps": [
+    "He said,",
+    "*you have to be there*",
+    "for your residents."
+   ],
+   "gap": 0.45,
+   "gain": 1.45
+  },
+  {
+   "say": "Your regulars get stuck too. A new baby. A new job. A bad month.",
+   "caps": [
+    "Your regulars",
+    "get stuck too.",
+    "A new baby.",
+    "A new job.",
+    "A *bad month.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Text her. You don't need to sell a thing. Just ask, you doing okay?",
+   "caps": [
+    "Text her.",
+    "*You don't need*",
+    "to sell a thing.",
+    "Just ask,",
+    "*you doing okay?*"
+   ],
+   "gap": 0.4,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you know who to check on.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you know",
+    "who to *check on.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.45
+  }
+ ]
+}

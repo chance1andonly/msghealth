@@ -1,0 +1,105 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A man just got auctioned off for one free muffin.",
+   "caps": [
+    "A man just got",
+    "*auctioned off*",
+    "for *one free muffin.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "His name is Marvin. He's hit the same bakery every Friday for three years.",
+   "caps": [
+    "His name is Marvin.",
+    "He's hit the same bakery",
+    "*every Friday*",
+    "for *three years.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Do I hear a muffin? Sold, to the cafe across the street.",
+   "caps": [
+    "Do I hear a muffin?",
+    "*Sold,*",
+    "to the cafe",
+    "across the street."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Next on the block is Priya, seven weeks quiet, starting bid one hello.",
+   "caps": [
+    "Next on the block",
+    "is Priya,",
+    "*seven weeks quiet,*",
+    "starting bid",
+    "*one hello.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Then the baker bursts in. You think she's going to outbid them.",
+   "caps": [
+    "Then the baker",
+    "*bursts in.*",
+    "You think she's going",
+    "to *outbid them.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "She doesn't bid a cent. She just texts. Saved you the corner slice. Friday?",
+   "caps": [
+    "She doesn't bid a cent.",
+    "She just texts.",
+    "*Saved you*",
+    "*the corner slice.*",
+    "Friday?"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Priya stands up and walks right out of the auction.",
+   "caps": [
+    "Priya stands up",
+    "and walks right out",
+    "of the *auction.*"
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "Your chair has one of these every week. Nobody bangs a gavel.",
+   "caps": [
+    "Your chair has one",
+    "of these every week.",
+    "Nobody bangs *a gavel.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Message Health spots who's drifting, so you can text before they're sold for a muffin.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *drifting,*",
+    "so you can text",
+    "before they're sold",
+    "for a *muffin.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

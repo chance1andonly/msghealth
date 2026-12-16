@@ -1336,5 +1336,23 @@
     "sha1": "69684904a7bb7abe51e24901bf0c9f04b6ae782d",
     "checked_at": "2026-12-16T19:30:58.704Z",
     "note": "validated 2026-12-16 14:32 ET after the 19:25 UTC stats refresh: pronunciation OK, frames OK, analytics: absurd-action hook + true answer-the-message story (142 median, giraffe 292), female voice, 37s, breaks from the last two male reels; top reels unchanged"
+  },
+  "224-pad-boss.mp4": {
+    "approved": true,
+    "sha1": "63e57fc54f082be4848ed9b617601ee6f9fa3ef1",
+    "checked_at": "2026-12-16T19:44:53.819Z",
+    "note": "validated 2026-12-16: sherpa whisper transcript matches script (Message Health heard), contact sheet readable, flicker none, expected: absurd-action hook, one-breath test passes, answer-the-message 142 median; moral: answering one unhappy customer by name wins people over; pivot: you don't need a fake boss to apologize to one client; grip: a fake CEO for one man, 80,000+ likes (Register; HuffPost UK; video 16 Oct 2012 per The Drum, Marketing Week); hook_type: absurd-action; experiment: none"
+  },
+  "225-pizza-meds.mp4": {
+    "approved": true,
+    "sha1": "1c2214b49019d6848ff0f239427daca4bbe53605",
+    "checked_at": "2026-12-16T19:44:55.344Z",
+    "note": "validated 2026-12-16: sherpa whisper transcript matches script (Message Health heard), contact sheet readable, flicker none, expected: absurd-action hook, one-breath test passes, new family/format test, not a proven winner; moral: regulars who can't come in still need to hear from you; pivot: text her, you don't need to sell a thing; grip: January 2014, below zero, prescriptions with no order, 4 deliveries (AP via Fox News and 6abc; ABC13; Washington Times); hook_type: absurd-action; experiment: none"
+  },
+  "226-muffin-auction.mp4": {
+    "approved": true,
+    "sha1": "31d28d22c06e6cee7b3c1ef300c488f1e05d2ba9",
+    "checked_at": "2026-12-16T19:44:56.918Z",
+    "note": "validated 2026-12-16: sherpa whisper transcript matches script (Message Health heard), contact sheet readable, flicker none, expected: absurd-action hook, one-breath test passes, new family/format test, not a proven winner; moral: a quiet regular goes to whoever pays attention first; pivot: your chair has one of these auctions every week; grip: auctioned for one free muffin (made up, labelled on screen); hook_type: absurd-action; experiment: none; wild format: auction"
   }
 }

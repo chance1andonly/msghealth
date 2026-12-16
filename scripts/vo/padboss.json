@@ -1,0 +1,110 @@
+{
+ "voice": "am_adam",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A pad company invented a boss to apologize to one man.",
+   "caps": [
+    "A pad company",
+    "*invented a boss*",
+    "to apologize",
+    "to *one man.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "His name was Richard, and he was furious.",
+   "caps": [
+    "His name was Richard,",
+    "and he was *furious.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "He said their ads lied. Periods looked like bike rides and parachute jumps.",
+   "caps": [
+    "He said their ads *lied.*",
+    "Periods looked like",
+    "*bike rides*",
+    "and *parachute jumps.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Over eighty thousand people liked it.",
+   "caps": [
+    "Over *80,000* people",
+    "liked it."
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "So you'd expect lawyers. Or total silence.",
+   "caps": [
+    "So you'd expect",
+    "lawyers.",
+    "Or total *silence.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Instead, a fake CEO looked into the camera and said, we lied to you, Richard. We're sorry.",
+   "caps": [
+    "Instead, a *fake CEO*",
+    "looked into the camera",
+    "and said,",
+    "*we lied to you,*",
+    "Richard. We're sorry."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "And then she farted.",
+   "caps": [
+    "And then",
+    "she *farted.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "You don't need a fake boss to apologize to one client.",
+   "caps": [
+    "You don't need",
+    "a fake boss",
+    "to apologize",
+    "to *one client.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Just text her. You're right, I ran late. Next one starts on time, and coffee's on me.",
+   "caps": [
+    "Just text her.",
+    "*You're right,*",
+    "*I ran late.*",
+    "Next one starts on time,",
+    "and coffee's on me."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can reach out first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "reach out *first.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
