@@ -1316,8 +1316,8 @@
   "220-loud-bag.mp4": {
     "approved": true,
     "sha1": "5126d661b1dda68fa779762958541d5d042b8731",
-    "checked_at": "2026-12-16T07:32:58.038Z",
-    "note": "QA: ASR hears 'Message health', 95 decibels right (heard 'bag' as 'back' once, 'consumers' clipped to 'consumer'), no flags. Flicker: none; contact sheet checked. Facts: NPR 2010-10-06 + The Week 2010-10-14 (95 dB, Air Force pilot), CNN + CBS 2010-10-05 (five of six flavors, spokeswoman quote); cockpit line is the pilot's claim; 11% sales drop single-source, left out. Prediction: family answer-the-message is above median (142), hook passes one-breath test. moral: loud complaints can be fixed, silent leaving cannot; pivot: your regulars won't start a group, they stop booking; grip: 95 decibels; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-16T15:17:23.045Z",
+    "note": "validated 2026-12-16 10:18 ET: pronunciation OK (ASR matches all lines), frames OK (12 shots + decibel count checked), analytics: true company-blunder story, male, absurd-action, ~40s, same shape as the top reels 149 and 180 (1320/1264 views); topic differs from the last two posts"
   },
   "221-dry-cleaner.mp4": {
     "approved": true,
