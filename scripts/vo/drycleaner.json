@@ -1,0 +1,116 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "She drives forty minutes to avoid her dry cleaner.",
+   "caps": [
+    "She drives",
+    "*40 minutes*",
+    "to *avoid*",
+    "her dry cleaner."
+   ],
+   "gap": 0.3,
+   "speed": 1.12
+  },
+  {
+   "say": "He's great, by the way. She'll tell anyone.",
+   "caps": [
+    "He's great,",
+    "by the way.",
+    "She'll tell",
+    "*anyone.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "One Friday, her shirt came back missing a button.",
+   "caps": [
+    "One Friday,",
+    "her shirt came back",
+    "missing a *button.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "He asked, everything good? She said, perfect, thank you so much.",
+   "caps": [
+    "He asked,",
+    "\"Everything good?\"",
+    "She said,",
+    "\"*Perfect,*",
+    "thank you so much.\""
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "And she never went back. Not one time.",
+   "caps": [
+    "And she",
+    "*never went back.*",
+    "Not one time."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "You'd think she found someone better. She found someone worse, and farther.",
+   "caps": [
+    "You'd think she",
+    "found someone better.",
+    "She found",
+    "*someone worse,*",
+    "and *farther.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "He still says his customers always tell him when something's wrong.",
+   "caps": [
+    "He still says his",
+    "customers always",
+    "*tell him* when",
+    "something's wrong."
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "One text a few weeks later, and she'd have mentioned the button.",
+   "caps": [
+    "*One text*",
+    "a few weeks later,",
+    "and she'd have",
+    "mentioned the *button.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Somebody told you it was perfect, too.",
+   "caps": [
+    "Somebody told you",
+    "it was *perfect,*",
+    "too."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

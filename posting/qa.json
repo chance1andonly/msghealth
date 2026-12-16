@@ -1306,5 +1306,23 @@
     "sha1": "e1a9105bd3820ea984a269b6cca8a6ebb54a173e",
     "checked_at": "2026-12-15T23:17:47.770Z",
     "note": "validated 2026-12-15 18:20 ET: pronunciation OK (ASR matches), frames OK after stamp fixes, analytics: true story, absurd-action own-the-flaw male like top reels 149 (1320) and 180 (1264), above median 123"
+  },
+  "219-soup-mustache.mp4": {
+    "approved": true,
+    "sha1": "edcbb199ce12af25ec2027ff183d03b40fa9160d",
+    "checked_at": "2026-12-16T07:32:56.241Z",
+    "note": "QA: ASR hears every line, 'Message health' clear, no years; one benign reversal flag on two different speakers. Flicker: none; contact sheet checked, bubbles match the voice. Prediction: sequel to 198-soup-split (935 views, share_rate 0.12%, 7x median), same split screen; hook passes one-breath test. moral: an awkward gap keeps a regular away until someone asks them back; pivot: Message Health spots who's gone quiet; grip: fake mustache / 9 weeks; hook_type: absurd-action; experiment: none"
+  },
+  "220-loud-bag.mp4": {
+    "approved": true,
+    "sha1": "5126d661b1dda68fa779762958541d5d042b8731",
+    "checked_at": "2026-12-16T07:32:58.038Z",
+    "note": "QA: ASR hears 'Message health', 95 decibels right (heard 'bag' as 'back' once, 'consumers' clipped to 'consumer'), no flags. Flicker: none; contact sheet checked. Facts: NPR 2010-10-06 + The Week 2010-10-14 (95 dB, Air Force pilot), CNN + CBS 2010-10-05 (five of six flavors, spokeswoman quote); cockpit line is the pilot's claim; 11% sales drop single-source, left out. Prediction: family answer-the-message is above median (142), hook passes one-breath test. moral: loud complaints can be fixed, silent leaving cannot; pivot: your regulars won't start a group, they stop booking; grip: 95 decibels; hook_type: absurd-action; experiment: none"
+  },
+  "221-dry-cleaner.mp4": {
+    "approved": true,
+    "sha1": "fe1e442ea925abcd07a8cd614b6ffdf7d6a5145f",
+    "checked_at": "2026-12-16T07:32:59.577Z",
+    "note": "QA: ASR hears every line, 'Message health' clear; one reversal flag judged fine. Flicker: none; contact sheet checked; comment and story labelled made up. Prediction: new family polite-lie + new reply-to-comment format (explore/wild), female voice; hook passes one-breath test. moral: people who leave often say everything was perfect; one later text gets the real reason; pivot: somebody told you it was perfect too; grip: 40 minutes; hook_type: absurd-action; experiment: none"
   }
 }

@@ -1,0 +1,126 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A man wore a fake mustache to order soup.",
+   "caps": [
+    "A man wore a",
+    "*fake mustache*",
+    "to order *soup.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.1
+  },
+  {
+   "say": "Nine weeks ago, Walt stormed out. Today, he's Gary.",
+   "caps": [
+    "*Nine weeks* ago,",
+    "Walt stormed out.",
+    "Today, he's",
+    "*Gary.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "She has no idea it's me. She didn't even miss me.",
+   "caps": [
+    "\"She has no idea",
+    "it's me.",
+    "She didn't even",
+    "*miss me.*\""
+   ],
+   "gap": 0.25,
+   "voice": "am_fenrir"
+  },
+  {
+   "say": "That's Walt. If I say his name, he'll bolt.",
+   "caps": [
+    "\"That's *Walt.*",
+    "If I say",
+    "his name,",
+    "he'll *bolt.*\""
+   ],
+   "gap": 0.35,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "So for a month, she served soup to Gary.",
+   "caps": [
+    "So for a *month,*",
+    "she served soup",
+    "to *Gary.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Then the mustache fell in the bowl.",
+   "caps": [
+    "Then the mustache",
+    "*fell in the bowl.*"
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "I saved your bowl every Thursday, Walt.",
+   "caps": [
+    "\"I saved your bowl",
+    "every *Thursday,*",
+    "Walt.\""
+   ],
+   "gap": 0.3,
+   "voice": "af_heart",
+   "gain": 1.45
+  },
+  {
+   "say": "So why did you never call me?",
+   "caps": [
+    "\"So why did you",
+    "*never call me?*\""
+   ],
+   "gap": 0.55,
+   "voice": "am_fenrir"
+  },
+  {
+   "say": "One message in week one, and that man never buys the mustache.",
+   "caps": [
+    "*One message*",
+    "in week one,",
+    "and that man never",
+    "buys a *mustache.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Somebody on your list is too awkward to come back.",
+   "caps": [
+    "Somebody on",
+    "your list is",
+    "*too awkward*",
+    "to come back."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "voice": "am_michael",
+ "speed": 1.14,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This chip bag was louder than a jet cockpit.",
+   "caps": [
+    "This *chip bag*",
+    "was louder than",
+    "a *jet cockpit.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.1
+  },
+  {
+   "say": "An Air Force pilot said so. He measured it. Ninety-five decibels.",
+   "caps": [
+    "An Air Force",
+    "pilot said so.",
+    "He measured it.",
+    "*95 decibels.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "The bag was Sun Chips. It could break down in compost, and the company was proud.",
+   "caps": [
+    "The bag was",
+    "*SunChips.*",
+    "It could break down",
+    "in compost,",
+    "and the company",
+    "was *proud.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Then someone started a group called, Nothing is louder than the Sun Chips bag.",
+   "caps": [
+    "Then someone",
+    "started a group:",
+    "\"*Nothing is louder*",
+    "than the SunChips bag.\""
+   ],
+   "gap": 0.45
+  },
+  {
+   "say": "You'd expect a lecture about the planet.",
+   "caps": [
+    "You'd expect",
+    "a lecture about",
+    "the *planet.*"
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Instead, they pulled it from five of their six flavors.",
+   "caps": [
+    "Instead, they",
+    "*pulled it* from",
+    "five of their",
+    "*six flavors.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "A spokeswoman said, we need to listen to our consumers.",
+   "caps": [
+    "A spokeswoman said,",
+    "\"We need to *listen*",
+    "to our consumers.\""
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "They got lucky. The bag was loud, and so were the customers.",
+   "caps": [
+    "They got lucky.",
+    "The bag was *loud,*",
+    "and so were",
+    "the *customers.*"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Your regulars won't start a group. They just stop booking.",
+   "caps": [
+    "Your regulars",
+    "won't start a group.",
+    "They just",
+    "*stop booking.*"
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "and helps you",
+    "*text them first.*"
+   ],
+   "gap": 0.3,
+   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2
+  }
+ ]
+}
