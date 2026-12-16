@@ -379,3 +379,16 @@ SCALE: own-the-flaw (179, 210 as sibling); nothing else clears 1.5x.
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels.
 START: E-voice-02; say-sorry-first family (216).
 SCALE: nothing clears 1.5x; keep following the own-the-flaw breakouts (149 1,320 views, 180 1,264).
+
+## Daily review 2026-12-16, night batch (stats 07:24 UTC, 182 reels, GROWTH section 7)
+- Top 3 share_rate: 198-soup-split 0.12% (935 views) is the first named reel with a share in the leaders; coffin ship (unnamed file) 0.17%; every other named reel is 0%.
+- Top 3 retention (50+ views): 08b-razor 1.389 (122), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178).
+- Bottom 3 (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 54-toy-monster-chase 0.129 (132).
+- Tags: split-screen 1 reel 935 views (7x the 125 median), mutual-silence the same single reel; story 61 reels 130 median; female 30 / 130 / 0.294 vs male 50 / 125 / 0.285; pov and ultra-short still under median. Nothing with 3+ reels clears 1.5x. Account median 125 views, 0.286 retention.
+- Account 28d: reach 19,385, profile views 36. Follows data missing, so posting days cannot be tied to follows.
+- Sequel rule FIRES: 198-soup-split (7x median, share_rate 0.12%), so 219 is Part 2 (same split screen).
+- Live: E-voice-02 (214 female, 215 male), no 48 h rows yet.
+- Built: 219 soup mustache (exploit: sequel), 220 SunChips loud bag (exploit: answer-the-message, real), 221 dry cleaner (explore+wild: new family polite-lie, reply-to-comment format, made-up). Correction for later runs: one reply-comment reel already has a stats row, so the format is not brand new.
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels.
+START: split-screen again (219); polite-lie family (221).
+SCALE: split-screen two-sides stories (one reel so far: confirm with 219 before making it a habit).

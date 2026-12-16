@@ -685,3 +685,9 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 ### 2026-12-15 (18:08 ET posting run, stats 23:16 UTC)
 - Nothing eligible with the 17:00-18:00 gap slot due (queue held only not_before reels 214, 215, 140, 204), so built 218 Arby's farewell ad to Jon Stewart (male, absurd-action, own-the-flaw, sibling of 149/180). Story bank add (never repeat): Arby's and Jon Stewart 2015.
 - Facts, 218: Quartz 2015-08-06, Fast Company 2015-08-06, The Week 2015-08-06, Shorty Awards entry (job offer tweet, "We shall always be enemies", ads bought in the second-last episode, Golden Girls song). No sales lift claimed.
+
+## Daily review 2026-12-16, night batch (stats 07:24 UTC)
+- 198-soup-split is the newest breakout: 935 views (median 125), 0.12% shares, retention 0.29. Built its Part 2 (219), plus 220 and 221. Full numbers in experiments.md.
+- Queue after this run: 214, 219, 215, 220, 221 (5 usable) plus date-locked 140 and 204. Holidays: nothing missing in the next 10 days; New Year's Eve/Day builds from 12-21.
+- Facts, 220: NPR 2010-10-06 and The Week 2010-10-14 (95 dB, Air Force pilot J. Scot Heathman), CNN and CBS/AP 2010-10-05 (pulled from five of six flavors, Aurora Gonzalez "We need to listen to our consumers"). The 11% sales drop is in one source only: not used. Story bank add (never repeat): SunChips loud compostable bag, the soup mustache, the dry cleaner button.
+- Container needed models, sherpa ASR, pip packages and the playwright link rebuilt again. IG research not run (no IG_TOKEN in this session).
