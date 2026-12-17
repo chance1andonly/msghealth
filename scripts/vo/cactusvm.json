@@ -1,0 +1,122 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A cactus just quit on the man who owned it.",
+   "caps": [
+    "A *cactus* just quit",
+    "on the man who",
+    "*owned it.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "It needs water about once a month. Gary forgot for eleven.",
+   "caps": [
+    "It needs water",
+    "about once a month.",
+    "Gary forgot",
+    "for *eleven.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "So it left him a voicemail.",
+   "caps": [
+    "So it left him",
+    "a *voicemail.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Gary, it's me. The easy one. I never asked you for a thing.",
+   "caps": [
+    "Gary, it's me.",
+    "The *easy one.*",
+    "I never asked you",
+    "for *a thing.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.05,
+   "gain": 1.45
+  },
+  {
+   "say": "You'd think it's dying. Nope. It packed for next door.",
+   "caps": [
+    "You'd think it's",
+    "*dying.* Nope.",
+    "It packed for",
+    "*next door.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "The neighbor said hello to it one time. One.",
+   "caps": [
+    "The neighbor said",
+    "hello to it",
+    "one time. *One.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Gary ran out with a watering can. Too damn late. New pot.",
+   "caps": [
+    "Gary ran out with",
+    "a *watering can.*",
+    "Too damn late.",
+    "*New pot.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Your easiest regular never complains either. One day they quit you too.",
+   "caps": [
+    "Your *easiest regular*",
+    "never complains",
+    "either. One day they",
+    "*quit* you too."
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

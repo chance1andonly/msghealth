@@ -1,0 +1,122 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A company bought ads bragging that it was losing.",
+   "caps": [
+    "A company bought ads",
+    "*bragging* that it",
+    "was *losing.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "It was 1962. Avis rented cars, and it was stuck behind Hertz.",
+   "caps": [
+    "It was *1962.*",
+    "*Avis* rented cars,",
+    "stuck *behind Hertz.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "It hadn't made a profit in more than ten years.",
+   "caps": [
+    "It hadn't made",
+    "a profit in more",
+    "than *ten years.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "So the ads said it out loud. When you're only number two, you try harder.",
+   "caps": [
+    "So the ads said it.",
+    "When you're only",
+    "*number two,*",
+    "you *try harder.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Testing said the idea was a disaster. They ran it anyway.",
+   "caps": [
+    "Testing said it",
+    "was a *disaster.*",
+    "They ran it *anyway.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "In about a year, a three million dollar loss turned into a profit.",
+   "caps": [
+    "In about a year,",
+    "a *$3 million loss*",
+    "turned into",
+    "a *profit.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "But then they had to mean it. Every dirty ashtray was a broken promise.",
+   "caps": [
+    "Then they had to",
+    "*mean it.*",
+    "Every dirty ashtray",
+    "was a *broken promise.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Even a number two shop can notice who stopped coming back.",
+   "caps": [
+    "Even a",
+    "*number two* shop",
+    "can notice who",
+    "*stopped coming back.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

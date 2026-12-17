@@ -1,0 +1,123 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A man tweeted a bookstore. Please let me out.",
+   "caps": [
+    "A man tweeted",
+    "a *bookstore:*",
+    "*Please let me out.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "David, from Texas, went upstairs in a London Waterstones, just before closing.",
+   "caps": [
+    "David, from *Texas,*",
+    "went upstairs in a",
+    "London *Waterstones,*",
+    "just before *closing.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "When he came down, the lights were off and everyone had gone home.",
+   "caps": [
+    "When he came down,",
+    "the *lights were off*",
+    "and everyone had",
+    "*gone home.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Two hours later he was still stuck. So he typed it to the store.",
+   "caps": [
+    "*Two hours* later",
+    "he was *still stuck.*",
+    "So he typed it",
+    "to the *store.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Thousands of people shared it. You'd expect the store to hide.",
+   "caps": [
+    "*Thousands* of people",
+    "shared it.",
+    "You'd expect the",
+    "store to *hide.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Instead it announced, he is a free man once more.",
+   "caps": [
+    "Instead it announced:",
+    "he is a *free man*",
+    "*once more.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Then it posted a reading list, for anyone else stuck in a bookshop.",
+   "caps": [
+    "Then it posted",
+    "a *reading list*",
+    "for anyone stuck",
+    "in a *bookshop.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Your quiet clients won't tweet you to let them out. They just leave.",
+   "caps": [
+    "Your *quiet clients*",
+    "won't tweet you",
+    "to let them out.",
+    "They just *leave.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.13,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.13,
+   "gain": 1.45
+  }
+ ]
+}
