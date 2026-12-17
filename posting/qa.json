@@ -1358,8 +1358,8 @@
   "227-avis-number-two.mp4": {
     "approved": true,
     "sha1": "3f46c4e64644c0287823719dcc6381f343dc5c7e",
-    "checked_at": "2026-12-17T07:46:39.248Z",
-    "note": "qa.py: ASR hears message health, words and years right. flicker: none; contact sheets readable, captions fit. Prediction (judgement, not measured): one-breath pass, sibling of the own-the-flaw breakouts. moral: trying harder to keep each customer wins even from second place; pivot: even a number two shop can notice who stopped coming back; grip: ads saying it was losing, 1962, $3.2M loss to $1.2M profit; hook_type: absurd-action; experiment: none."
+    "checked_at": "2026-12-17T14:19:43.252Z",
+    "note": "validated 2026-12-17 09:20 ET: pronunciation OK (qa.py no flags), frames OK (one per line), analytics: own-the-flaw story like the two top reels (149 1320, 180 1264 views), one-breath hook, male/absurd-action; caption trimmed to 3 hashtags. Judgement, not measured."
   },
   "228-locked-bookshop.mp4": {
     "approved": true,
