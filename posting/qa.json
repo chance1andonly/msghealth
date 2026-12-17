@@ -1388,8 +1388,8 @@
   "232-pizza-regular-missing.mp4": {
     "approved": true,
     "sha1": "39afe67a17d62796c010709e8507b181235ca2a8",
-    "checked_at": "2026-12-17T19:41:38.928Z",
-    "note": "validated 2026-12-17: ASR hears Message Health and years right; frames checked, flicker none; predicted on par or better than recent reels, hook under 4.5 s. moral: someone noticed a regular had gone quiet and reached out; pivot: who counted your regular's weeks away; grip: 11 days, 7 years; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-17T22:16:07.679Z",
+    "note": "validated 2026-12-17 17:25 ET: pronunciation OK (same sha as the 19:41Z ASR check, no re-render needed), frames OK (contact sheet: subject in frame, captions clear, nothing in caption zone), analytics: absurd-action hook plus story format and 43s length match top reels 149 and 180 (1.3k views); loyal-regular family; topic differs from last 6 posts (custard, avis, bookshop, cactus, VW, Kit Kat); caption has hook line, one emoji, question, KEEP CTA, 3 plus hashtags"
   },
   "233-slow-cooked-regular.mp4": {
     "approved": true,
