@@ -1,0 +1,123 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Today we're slow cooking your best customer.",
+   "caps": [
+    "Today we're",
+    "*slow cooking*",
+    "your *best customer.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Take one diner regular. Walt. Pancakes, every Saturday, eight sharp.",
+   "caps": [
+    "Take one diner",
+    "regular. *Walt.*",
+    "Pancakes, every",
+    "Saturday, *8 sharp.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Add one cold plate. Do not apologize.",
+   "caps": [
+    "Add one",
+    "*cold plate.*",
+    "Do *not* apologize."
+   ],
+   "gap": 0.35,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Let him sit there with no call, no text, and nothing at all.",
+   "caps": [
+    "Let him sit there",
+    "with no call,",
+    "no text, and",
+    "*nothing at all.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "By week six, somebody else has his booth.",
+   "caps": [
+    "By *week six,*",
+    "somebody else",
+    "has *his booth.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "You'd expect a nasty review. Nope. Walt just found better pan cakes.",
+   "caps": [
+    "You'd expect a",
+    "nasty review. *Nope.*",
+    "Walt just found",
+    "*better pancakes.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Week ten, he's fully cooked. He waves from across the street. Damn polite about it.",
+   "caps": [
+    "Week *ten,* he's",
+    "fully *cooked.*",
+    "He waves from",
+    "across the street.",
+    "Damn *polite* about it."
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Now swap that booth for your chair. Same recipe.",
+   "caps": [
+    "Now swap that booth",
+    "for *your chair.*",
+    "Same *recipe.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's overdue, so you can text them before they're done.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *overdue,*",
+    "so you can text them",
+    "before they're *done.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

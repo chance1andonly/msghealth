@@ -1,0 +1,138 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A man didn't order pizza, and deputies broke his door.",
+   "caps": [
+    "A man *didn't*",
+    "order pizza, and",
+    "deputies",
+    "*broke his door.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Salem, Oregon. Kirk ordered Domino's almost every day, for at least seven years.",
+   "caps": [
+    "Salem, Oregon.",
+    "Kirk ordered Domino's",
+    "almost *every day,*",
+    "for at least",
+    "*7 years.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Then the orders just stopped, for eleven days.",
+   "caps": [
+    "Then the orders",
+    "just *stopped,*",
+    "for *11 days.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.05,
+   "gain": 1.45
+  },
+  {
+   "say": "His drivers noticed first, and started asking where Kirk was.",
+   "caps": [
+    "His drivers",
+    "noticed first,",
+    "and started asking",
+    "*where Kirk was.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "The manager sent one over. The lights and TV were on, but nobody answered.",
+   "caps": [
+    "The manager",
+    "sent one over.",
+    "The lights and TV",
+    "were on, but",
+    "*nobody answered.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "So they called nine one one.",
+   "caps": [
+    "So they called",
+    "*911.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Deputies heard him yelling for help, broke in, and found him on the floor.",
+   "caps": [
+    "Deputies heard him",
+    "*yelling for help,*",
+    "broke in, and",
+    "found him on",
+    "the floor."
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "He made it to the hospital, because a pizza shop counted the days.",
+   "caps": [
+    "He made it to",
+    "the *hospital,*",
+    "because a pizza shop",
+    "*counted the days.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Your regular's been gone eleven weeks. Did anybody count?",
+   "caps": [
+    "Your regular's",
+    "been gone",
+    "*11 weeks.*",
+    "Did anybody *count?*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

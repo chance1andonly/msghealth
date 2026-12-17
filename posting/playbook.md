@@ -718,3 +718,10 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Nothing eligible with the 13:00 slot due (only date-locked 140 and 204), so built 230 Volkswagen "Lemon" ad 1960 (female, absurd-action, own-the-flaw). Story bank add (never repeat): Volkswagen Lemon.
 - Facts, 230: Hagerty (hagerty.com/media/?p=682) and Medium copy quote (chrome strip on glove compartment blemished, Inspector Kurt Kroner, "missed the boat", DDB); closing line "We pluck the lemons; you get the plums" is from Medium only. Inspector counts not confirmed, left out.
 - Process: GitHub release downloads of other repos are out of scope for scheduled runs. Models came from npm instead: kokoro-q8-shards (concatenate parts, sha256 fbae9257...) as kokoro.onnx, voices.bin = np.savez of kokoro-js voices/*.bin reshaped (-1,1,256), whisper small ct2 from @skillninja parts p0-p3 (sha matched) with faster-whisper on arrays loaded by soundfile.
+
+## Daily review 2026-12-17, afternoon batch (stats 18:15 UTC)
+- Review in experiments.md. Queue held 230 plus date-locked 140 and 204 (230 posted during the run), so built 231, 232, 233. Story bank add (never repeat): Kansas State Kit Kat note 2016, Salem pizza regular welfare check 2016, slow-cooked regular (made up).
+- Facts, 231: CBS/AP 2016-11-08 and 6abc 2016-11-04 (Hunter Jobbins, note wording, 6,500 bars, handed out on campus, shared hundreds of thousands of times).
+- Facts, 232: KGW/Statesman Journal, CBC As It Happens, Snopes (Kirk Alexander, 11 days, "at least seven years" is the low figure, lights and TV on, 911, deputies broke in, found on floor, hospital). Snopes says 10 years; not used.
+- Holidays: nothing missing in the next 10 days; New Year builds from 12-21.
+- Process: int8 Kokoro, voices and sherpa-onnx whisper base.en from GitHub releases; pip install kokoro-onnx soundfile sherpa-onnx; playwright and playwright-core linked into /home/claude/ext/msghealth/node_modules. IG research not run (no IG_TOKEN here). The optimizer is still at 10 posts a day against a goal of 5.

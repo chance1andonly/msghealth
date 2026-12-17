@@ -1,0 +1,124 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A thief left an apology note for one Kit Kat.",
+   "caps": [
+    "A *thief* left",
+    "an apology note",
+    "for *one Kit Kat.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Kansas State, twenty sixteen. A freshman named Hunter finds his candy gone.",
+   "caps": [
+    "Kansas State, *2016.*",
+    "A freshman",
+    "named Hunter",
+    "finds his *candy gone.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "The note said, I did not take anything else. I am sorry and hungry.",
+   "caps": [
+    "The note said,",
+    "I did not take",
+    "anything else.",
+    "I am *sorry* and",
+    "*hungry.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.06,
+   "gain": 1.45
+  },
+  {
+   "say": "Hunter posted it, and hundreds of thousands of people shared it.",
+   "caps": [
+    "Hunter posted it,",
+    "and *hundreds*",
+    "*of thousands*",
+    "shared it."
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Kit Kat could have liked the tweet and moved on.",
+   "caps": [
+    "Kit Kat could have",
+    "liked the tweet",
+    "and *moved on.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Instead, Hershey showed up with six thousand five hundred bars.",
+   "caps": [
+    "Instead, Hershey",
+    "showed up with",
+    "*6,500 bars.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Hunter handed them out all over campus. All of that, for one stolen snack.",
+   "caps": [
+    "Hunter handed them",
+    "out *all over campus.*",
+    "All of that, for",
+    "*one* stolen snack."
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Your clients don't even leave a note. They just stop coming.",
+   "caps": [
+    "Your clients don't",
+    "even leave *a note.*",
+    "They just",
+    "*stop coming.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can answer first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "answer *first.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
