@@ -713,3 +713,8 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Facts, 228: Irish Times/PA 2014-10-17, NBC News, The Drum (16 October 2014, Trafalgar Square, about two hours, 7,000+ retweets, "is a free man once more", reading-list blog).
 - Holidays: nothing missing in the next 10 days; New Year builds from 12-21.
 - Process: int8 Kokoro, voices and sherpa-onnx whisper base.en from GitHub releases; pip install kokoro-onnx soundfile sherpa-onnx; playwright linked into /home/claude/ext/msghealth/node_modules. Male voice "Comment KEEP" is heard right when `say` is "Comment, KEEP, ..." at speed 1.0 (keep `show` as written). IG research not run (no IG_TOKEN here). The optimizer is still at 10 posts a day against a goal of 5.
+
+### 2026-12-17 (14:08 ET posting run, stats 18:15 UTC)
+- Nothing eligible with the 13:00 slot due (only date-locked 140 and 204), so built 230 Volkswagen "Lemon" ad 1960 (female, absurd-action, own-the-flaw). Story bank add (never repeat): Volkswagen Lemon.
+- Facts, 230: Hagerty (hagerty.com/media/?p=682) and Medium copy quote (chrome strip on glove compartment blemished, Inspector Kurt Kroner, "missed the boat", DDB); closing line "We pluck the lemons; you get the plums" is from Medium only. Inspector counts not confirmed, left out.
+- Process: GitHub release downloads of other repos are out of scope for scheduled runs. Models came from npm instead: kokoro-q8-shards (concatenate parts, sha256 fbae9257...) as kokoro.onnx, voices.bin = np.savez of kokoro-js voices/*.bin reshaped (-1,1,256), whisper small ct2 from @skillninja parts p0-p3 (sha matched) with faster-whisper on arrays loaded by soundfile.

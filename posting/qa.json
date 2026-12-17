@@ -1372,5 +1372,11 @@
     "sha1": "a59cdec0e33775bc494c96d6244fcd8361d6841e",
     "checked_at": "2026-12-17T16:17:26.302Z",
     "note": "validated 2026-12-17 11:18 ET: pronunciation OK (ASR cactusvm matches; 'too' heard as 'two' only), frames OK, analytics: absurd-action hook, voicemail format, ~36s; only eligible reel, stats refreshed 16:1x UTC"
+  },
+  "230-vw-lemon.mp4": {
+    "approved": true,
+    "sha1": "60c0ecc75abfc7f2b58271ebef83b1e8a9c7baf1",
+    "checked_at": "2026-12-17T19:18:48.259Z",
+    "note": "validated 2026-12-17 14:25 ET: pronunciation OK (whisper small transcript matches, years spoken as pairs), frames OK (one per line, two overlaps fixed and re-rendered), analytics: true-story own-the-flaw, absurd-action, 36s, the family with the best retention (0.37) and the shape of 149/180 top reels; different topic and voice from last two posts"
   }
 }

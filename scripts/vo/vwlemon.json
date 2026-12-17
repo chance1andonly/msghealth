@@ -1,0 +1,121 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A car company called its own car a lemon.",
+   "caps": [
+    "A car company called",
+    "its own car a *lemon.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.05,
+   "gain": 1.45
+  },
+  {
+   "say": "It was a real ad. Volkswagen paid for it, in 1960.",
+   "caps": [
+    "It was a *real ad.*",
+    "*Volkswagen* paid for it,",
+    "in *1960.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "And the car in the picture looked perfect.",
+   "caps": [
+    "And the car",
+    "in the picture",
+    "looked *perfect.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "But the chrome strip on the glove box had a blemish.",
+   "caps": [
+    "But the *chrome strip*",
+    "on the glove box",
+    "had a *blemish.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "An inspector caught it, so that car missed the boat.",
+   "caps": [
+    "An inspector",
+    "caught it,",
+    "so that car",
+    "*missed the boat.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "The ad ended like this. We pluck the lemons, you get the plums.",
+   "caps": [
+    "The ad ended like this.",
+    "*We pluck the lemons,*",
+    "*you get the plums.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Think about your last off day. Somebody's fade came out uneven, and you saw it.",
+   "caps": [
+    "Think about your",
+    "*last off day.*",
+    "Somebody's fade",
+    "came out *uneven,*",
+    "and you saw it."
+   ],
+   "gap": 0.35,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "So text him first. Come back Friday, and I'll fix that line, free.",
+   "caps": [
+    "So *text him first.*",
+    "Come back Friday,",
+    "and I'll fix",
+    "that line, *free.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you can text them first.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you can",
+    "text them *first.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
