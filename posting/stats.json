@@ -17,7 +17,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 54,
+        "reels": 55,
         "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.291
@@ -102,13 +102,6 @@
         "median_retention": 0.311
       },
       {
-        "value": "reach-out-first",
-        "reels": 9,
-        "median_views": 130,
-        "median_share_rate": 0,
-        "median_retention": 0.294
-      },
-      {
         "value": "holiday-ritual",
         "reels": 1,
         "median_views": 130,
@@ -128,6 +121,13 @@
         "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.213
+      },
+      {
+        "value": "reach-out-first",
+        "reels": 10,
+        "median_views": 125,
+        "median_share_rate": 0,
+        "median_retention": 0.283
       },
       {
         "value": "loyal-regular",
@@ -245,10 +245,10 @@
     "voice": [
       {
         "value": "female",
-        "reels": 37,
-        "median_views": 128,
+        "reels": 38,
+        "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.28
+        "median_retention": 0.278
       },
       {
         "value": "male",
@@ -289,10 +289,10 @@
       },
       {
         "value": "story",
-        "reels": 69,
-        "median_views": 128,
+        "reels": 70,
+        "median_views": 127,
         "median_share_rate": 0,
-        "median_retention": 0.294
+        "median_retention": 0.288
       },
       {
         "value": "split-argument",
@@ -382,7 +382,7 @@
       },
       {
         "value": "30-45",
-        "reels": 118,
+        "reels": 119,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.283
@@ -426,7 +426,7 @@
       },
       {
         "value": "none",
-        "reels": 66,
+        "reels": 67,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.282
@@ -446,6 +446,11 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "209-lighthouse-lamp",
+        "share_rate": 0,
+        "views": 117
       },
       {
         "file": "208-missed-order",
@@ -486,11 +491,6 @@
         "file": "201-safety-briefing",
         "share_rate": 0,
         "views": 117
-      },
-      {
-        "file": "200-deleted-name",
-        "share_rate": 0,
-        "views": 122
       }
     ],
     "by_retention": [
@@ -584,19 +584,14 @@
     ]
   },
   "account_28d": {
-    "reach": 19526,
-    "profile_views": 37
+    "reach": 19322,
+    "profile_views": 36
   },
-  "updated": "2026-12-17T07:24:02.148Z",
+  "updated": "2026-12-17T12:15:17.572Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 183,
+  "reels_analyzed": 184,
   "by_hour": [
-    {
-      "hour": 7,
-      "reels": 11,
-      "median_score": 135
-    },
     {
       "hour": 10,
       "reels": 18,
@@ -636,6 +631,11 @@
       "hour": 18,
       "reels": 6,
       "median_score": 122
+    },
+    {
+      "hour": 7,
+      "reels": 12,
+      "median_score": 118
     },
     {
       "hour": 14,
@@ -685,12 +685,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 95,
+      "reels": 96,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "209-lighthouse-lamp",
+      "posted": "2026-12-15T12:12:52+0000",
+      "dur": 30.4,
+      "views": 117,
+      "retention": 0.251,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "208-missed-order",
       "posted": "2026-12-15T01:34:52+0000",
