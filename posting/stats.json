@@ -17,7 +17,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 55,
+        "reels": 56,
         "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.291
@@ -131,7 +131,7 @@
       },
       {
         "value": "loyal-regular",
-        "reels": 9,
+        "reels": 10,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.298
@@ -252,7 +252,7 @@
       },
       {
         "value": "male",
-        "reels": 53,
+        "reels": 54,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.285
@@ -289,10 +289,10 @@
       },
       {
         "value": "story",
-        "reels": 70,
-        "median_views": 127,
+        "reels": 71,
+        "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.294
       },
       {
         "value": "split-argument",
@@ -382,14 +382,14 @@
       },
       {
         "value": "30-45",
-        "reels": 119,
+        "reels": 120,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.283
       },
       {
         "value": "under30",
-        "reels": 40,
+        "reels": 39,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.285
@@ -426,7 +426,7 @@
       },
       {
         "value": "none",
-        "reels": 67,
+        "reels": 68,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.282
@@ -446,6 +446,11 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "212-wendys-nuggs",
+        "share_rate": 0,
+        "views": 169
       },
       {
         "file": "209-lighthouse-lamp",
@@ -486,11 +491,6 @@
         "file": "135-kmart-layaway",
         "share_rate": 0,
         "views": 113
-      },
-      {
-        "file": "201-safety-briefing",
-        "share_rate": 0,
-        "views": 117
       }
     ],
     "by_retention": [
@@ -584,10 +584,10 @@
     ]
   },
   "account_28d": {
-    "reach": 19322,
+    "reach": 19525,
     "profile_views": 36
   },
-  "updated": "2026-12-17T12:15:17.572Z",
+  "updated": "2026-12-17T14:16:15.280Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 184,
@@ -619,7 +619,7 @@
     },
     {
       "hour": 20,
-      "reels": 17,
+      "reels": 16,
       "median_score": 124
     },
     {
@@ -638,6 +638,11 @@
       "median_score": 118
     },
     {
+      "hour": 9,
+      "reels": 11,
+      "median_score": 118
+    },
+    {
       "hour": 14,
       "reels": 7,
       "median_score": 118
@@ -653,11 +658,6 @@
       "median_score": 116
     },
     {
-      "hour": 9,
-      "reels": 10,
-      "median_score": 114
-    },
-    {
       "hour": 16,
       "reels": 3,
       "median_score": 43
@@ -665,7 +665,7 @@
   ],
   "per_day_scores": {
     "5": {
-      "reels": 20,
+      "reels": 19,
       "median_score": 27
     },
     "6": {
@@ -685,12 +685,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 96,
+      "reels": 97,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "212-wendys-nuggs",
+      "posted": "2026-12-15T14:12:44+0000",
+      "dur": 39.8,
+      "views": 169,
+      "retention": 0.412,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "209-lighthouse-lamp",
       "posted": "2026-12-15T12:12:52+0000",
@@ -2310,15 +2319,6 @@
       "retention": 0.319,
       "share_rate": 0,
       "save_rate": 0
-    },
-    {
-      "file": "09-thursdays",
-      "posted": "2026-11-19T01:10:46+0000",
-      "dur": 23.2,
-      "views": 112,
-      "retention": 0.271,
-      "share_rate": 0,
-      "save_rate": 0
     }
   ],
   "top_reels": [
@@ -2679,32 +2679,32 @@
       "score": 170
     },
     {
-      "id": "18135619690867002",
-      "file": "125-card-strangers",
+      "id": "17992515141009018",
+      "file": "212-wendys-nuggs",
       "tags": {
-        "hook_type": "impossible-number",
-        "family": "reach-out-first",
+        "hook_type": "absurd-action",
+        "family": "loyal-regular",
         "voice": "male",
         "format": "story",
-        "experiment": "E-voice-01"
+        "experiment": "none"
       },
-      "dur": 29.9,
-      "avg_watch_s": 26.134,
-      "retention": 0.874,
+      "dur": 39.8,
+      "avg_watch_s": 16.395,
+      "retention": 0.412,
       "share_rate": 0,
       "save_rate": 0,
-      "interactions": 0,
-      "permalink": "https://www.instagram.com/reel/Dgkst6Ag3jo/",
-      "hour": 11,
-      "posted": "2026-12-05T16:23:08+0000",
-      "views": 164,
-      "reach": 129,
+      "interactions": 1,
+      "permalink": "https://www.instagram.com/reel/Dg-NvsJNCqR/",
+      "hour": 9,
+      "posted": "2026-12-15T14:12:44+0000",
+      "views": 169,
+      "reach": 138,
       "saved": 0,
       "shares": 0,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
-      "caption": "100+ strangers sent this man their family news 💌\n\nIn the 1970s a professor mail",
-      "score": 164
+      "caption": "Wendy's told a teen he needed 18 million retweets for free nuggets 🍗\n\nHe got ab",
+      "score": 169
     }
   ]
 }
