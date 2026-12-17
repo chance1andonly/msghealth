@@ -1394,7 +1394,7 @@
   "233-slow-cooked-regular.mp4": {
     "approved": true,
     "sha1": "e6b91f746efa1e3468883d5cafd97f0384d65632",
-    "checked_at": "2026-12-17T19:41:39.019Z",
-    "note": "validated 2026-12-17: ASR hears Message Health and years right; frames checked, flicker none; predicted on par or better than recent reels, hook under 4.5 s. MADE UP on screen. moral: regulars drift off quietly when nobody follows up; pivot: same recipe in your chair, Message Health spots who is overdue; grip: week ten; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-17T23:15:18.869Z",
+    "note": "validated 2026-12-17 18:20 ET: pronunciation OK (audio unchanged since 19:41Z ASR check, sha1 same; Message Health, no years), frames OK (checked earlier, no cropping or caption-zone overlap), analytics: stats refreshed 23:14Z, per_day 10 holding; recipe format and visit-rhythm family differ from last posts 231 Kit Kat and 232 pizza regular, absurd-action hook is the top hook_type (59 reels, median 128), 34s in the 30-45 band, female voice, caption has hook line, one emoji, question, KEEP CTA, 3 hashtags"
   }
 }
