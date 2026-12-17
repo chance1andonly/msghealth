@@ -1364,8 +1364,8 @@
   "228-locked-bookshop.mp4": {
     "approved": true,
     "sha1": "2955c6e108e9b1f9db9b0eeb868a17f697da3e8a",
-    "checked_at": "2026-12-17T07:46:39.386Z",
-    "note": "qa.py: ASR hears message health, words and years right. flicker: none; contact sheets readable, captions fit. Prediction (judgement, not measured): one-breath pass, answer-the-message exploit. moral: the one who speaks up can be answered, the silent ones just leave; pivot: your quiet clients won't tweet you; grip: locked in two hours, London 2014; hook_type: absurd-action; experiment: none."
+    "checked_at": "2026-12-17T15:19:34.609Z",
+    "note": "validated 2026-12-17 10:25 ET: pronunciation OK (ASR on clips and muxed mp4), frames OK, analytics: true odd scene with outcome withheld, 36s female story, like the top true-story reels (watered whiskey 1,320); differs in topic from the last two posts. Judgement, not measured."
   },
   "229-cactus-voicemail.mp4": {
     "approved": true,
