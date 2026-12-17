@@ -405,3 +405,15 @@ SCALE: split-screen two-sides stories (one reel so far: confirm with 219 before 
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels.
 START: come-to-them family (225); auction format (226).
 SCALE: nothing clears 1.5x; keep answer-the-message and own-the-flaw as the exploit slots.
+
+## Daily review 2026-12-17, night batch (stats 07:24 UTC, 180 reel rows, GROWTH section 7)
+- Top 3 share_rate: 198-soup-split 0.12% (935 views); every other named reel is 0%. Top save_rate: 108-twinkie-rush 4.2% (23 views, too small), 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120).
+- Top 3 retention (50+ views): 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 202-crown-pilot 0.121 (88).
+- Tags (reels, median views / retention): hook_type absurd-action 54 / 127 / 0.291, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213, accusation 5 / 109 / 0.239. family: own-the-flaw 5 / 156 / 0.369, answer-the-message 5 / 142 / 0.319, silent-churn 17 / 124 / 0.27. voice: female 37 / 128 / 0.28, male 53 / 124 / 0.285. format: story 69 / 128 / 0.294, pov 4 / 114 / 0.213, ultra-short 6 / 114 / 0.258. Account median 124 views, 0.282 retention. No tag with 3+ reels clears 1.5x.
+- Account 28d: reach 19,526, profile views 37. Follows data missing, so posting days cannot be tied to follows.
+- E-voice-02 LIVE: 214 (female) posted 2026-12-16 07:00 ET; 215 (male) is first in order for 12-17. No 48 h rows yet.
+- Built: 227 Avis number two (exploit: own-the-flaw, male), 228 locked bookshop (exploit: answer-the-message, female), 229 cactus voicemail (explore+wild: easy-regular family, voicemail format, male, made up).
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels.
+START: voicemail format and easy-regular family (229).
+SCALE: nothing clears 1.5x; own-the-flaw (156 median, 0.369 retention) and answer-the-message stay the exploit slots.

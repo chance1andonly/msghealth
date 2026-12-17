@@ -706,3 +706,10 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Facts, 224: The Register 2012-10-24, The Drum 2012-10-16, Marketing Week, HuffPost UK (Facebook post, 80,000+ likes, fake CEO Caroline Williams, "We lied to you, Richard", flatulence). Company is not named on screen.
 - Facts, 225: AP via Fox News and 6abc, ABC13, Washington Times 2014-01-08 (Ligonier, Tom Wynkoop, sub-zero, prescriptions, no order needed, four deliveries, "You have to be there for your residents"). No source says the delivery was free, so the reel does not say so.
 - Process: int8 Kokoro, voices and sherpa-onnx whisper base.en from GitHub releases; pip install kokoro-onnx soundfile sherpa-onnx; playwright symlinked into /home/claude/ext/msghealth/node_modules. IG research not run (no IG_TOKEN here). The optimizer is still at 10 posts a day against a goal of 5.
+
+## Daily review 2026-12-17, night batch (stats 07:24 UTC)
+- Review in experiments.md. Queue held only 215 plus date-locked 140 and 204, so built 227, 228, 229. Story bank add (never repeat): Avis "We try harder" 1962, David Willis locked in Waterstones 2014, cactus voicemail (made up).
+- Facts, 227: Star Tribune/Slate 2013-09-10 and WARC case study ($3.2M loss to $1.2M profit within a year, no profit in 10+ years, "When you're only No. 2, you try harder"; WARC quotes Paula Green "It researched miserably"), TIME 1964-07-24 (dirty ashtrays on the staff checklist). The Slate and WARC pages are not fully independent.
+- Facts, 228: Irish Times/PA 2014-10-17, NBC News, The Drum (16 October 2014, Trafalgar Square, about two hours, 7,000+ retweets, "is a free man once more", reading-list blog).
+- Holidays: nothing missing in the next 10 days; New Year builds from 12-21.
+- Process: int8 Kokoro, voices and sherpa-onnx whisper base.en from GitHub releases; pip install kokoro-onnx soundfile sherpa-onnx; playwright linked into /home/claude/ext/msghealth/node_modules. Male voice "Comment KEEP" is heard right when `say` is "Comment, KEEP, ..." at speed 1.0 (keep `show` as written). IG research not run (no IG_TOKEN here). The optimizer is still at 10 posts a day against a goal of 5.
