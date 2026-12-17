@@ -389,7 +389,7 @@
       },
       {
         "value": "under30",
-        "reels": 39,
+        "reels": 38,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.285
@@ -587,10 +587,10 @@
     "reach": 19525,
     "profile_views": 36
   },
-  "updated": "2026-12-17T14:16:15.280Z",
+  "updated": "2026-12-17T15:16:44.185Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 184,
+  "reels_analyzed": 183,
   "by_hour": [
     {
       "hour": 10,
@@ -624,7 +624,7 @@
     },
     {
       "hour": 8,
-      "reels": 17,
+      "reels": 16,
       "median_score": 123
     },
     {
@@ -665,8 +665,8 @@
   ],
   "per_day_scores": {
     "5": {
-      "reels": 19,
-      "median_score": 27
+      "reels": 18,
+      "median_score": 16
     },
     "6": {
       "reels": 15,
@@ -2308,15 +2308,6 @@
       "dur": 25,
       "views": 126,
       "retention": 0.307,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "09b-giraffe",
-      "posted": "2026-11-19T13:11:34+0000",
-      "dur": 20.3,
-      "views": 28,
-      "retention": 0.319,
       "share_rate": 0,
       "save_rate": 0
     }
