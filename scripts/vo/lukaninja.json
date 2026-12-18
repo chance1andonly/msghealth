@@ -1,0 +1,122 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A seven-year-old lost a toy ninja. A sensei wrote back.",
+   "caps": [
+    "A *seven-year-old*",
+    "lost a toy *ninja.*",
+    "A *sensei* wrote back."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Loo-ka, from England, lost his Jay mini figure at a supermarket.",
+   "caps": [
+    "Luka, from England,",
+    "lost his *Jay*",
+    "minifigure at a",
+    "*supermarket.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "His dad said to send an email. So Loo-ka did.",
+   "caps": [
+    "His dad said to",
+    "*send an email.*",
+    "So *Luka did.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Lego replied that it had spoken with Sensei Wu, who approved a new one.",
+   "caps": [
+    "Lego replied that",
+    "it spoke with",
+    "*Sensei Wu,*",
+    "who approved a *new one.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "A new Jay figure, plus something extra, for a fan who saved his Christmas money.",
+   "caps": [
+    "A *new Jay,*",
+    "plus *something extra,*",
+    "for a fan who saved",
+    "his *Christmas money.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "The reply ended, always listen to your dad.",
+   "caps": [
+    "The reply ended,",
+    "*always listen*",
+    "*to your dad.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "His dad posted it, and news sites picked it up.",
+   "caps": [
+    "His dad *posted it,*",
+    "and *news sites*",
+    "picked it up."
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Most of your quiet clients are just waiting for someone to write first.",
+   "caps": [
+    "Most of your *quiet*",
+    "clients are just",
+    "waiting for someone",
+    "to *write first.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's gone quiet, so you're the one who writes back.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *gone quiet,*",
+    "so you're the one",
+    "who *writes back.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

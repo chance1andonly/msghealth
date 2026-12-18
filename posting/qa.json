@@ -1396,5 +1396,23 @@
     "sha1": "e6b91f746efa1e3468883d5cafd97f0384d65632",
     "checked_at": "2026-12-17T23:15:18.869Z",
     "note": "validated 2026-12-17 18:20 ET: pronunciation OK (audio unchanged since 19:41Z ASR check, sha1 same; Message Health, no years), frames OK (checked earlier, no cropping or caption-zone overlap), analytics: stats refreshed 23:14Z, per_day 10 holding; recipe format and visit-rhythm family differ from last posts 231 Kit Kat and 232 pizza regular, absurd-action hook is the top hook_type (59 reels, median 128), 34s in the 30-45 band, female voice, caption has hook line, one emoji, question, KEEP CTA, 3 hashtags"
+  },
+  "234-old-timer-logo.mp4": {
+    "approved": true,
+    "sha1": "2b967cdde21b61bb03b337e1b3110b6830939add",
+    "checked_at": "2026-12-18T07:44:02.771Z",
+    "note": "validated 2026-12-18: (1) qa.py no flags, ASR hears message health, numbers/year right (twenty twenty-five, nearly 100 million; sources CBS+AOL+Fortune: unveiled Aug 19 2025, reversed Aug 26); (2) flicker none, contact sheet frames readable, captions clear; (3) absurd-action hook 9 words, new family regulars-revolt (explore), story format 34s in the 30-45 band, male voice. moral: loyal regulars are the business, change without them costs; pivot: your clients won't tweet, they just stop booking, Message Health spots who's slipping; grip: nearly 100 million dollars in one week; hook_type: absurd-action; experiment: none (E-voice-02 live elsewhere)"
+  },
+  "235-luka-ninja.mp4": {
+    "approved": true,
+    "sha1": "f79a04b8e0047d970d93cc141f1df61362058c5d",
+    "checked_at": "2026-12-18T07:44:02.889Z",
+    "note": "validated 2026-12-18: (1) qa.py no flags, ASR hears message health, hook respelled to toy ninja; facts from KSL Jan 2013 and Gizmodo Jan 2013 (Luka Apps, 7, Jay minifigure, Sensei Wu reply); (2) flicker none, frames readable; (3) absurd-action hook 11 words, exploit answer-the-message family, female voice, 35s. moral: one timely reply to a small message wins people for good; pivot: most quiet clients wait for someone to write first, Message Health spots who's gone quiet; grip: seven-year-old vs sensei reply; hook_type: absurd-action; experiment: none"
+  },
+  "236-the-streak.mp4": {
+    "approved": true,
+    "sha1": "90ae60eee21feabe2f606984666f934f945515aa",
+    "checked_at": "2026-12-18T07:44:03.015Z",
+    "note": "validated 2026-12-18: (1) qa.py no flags, ASR hears message health, made-up stamped MADE UP on screen; (2) flicker none, frames readable after fixing chair/stamp overlap; (3) wild format play-by-play commentary, male voice, 40s, hook 11 words. moral: regular streaks end quietly when nobody asks; pivot: Message Health watches every regular's rhythm; grip: 31 years never missed a Thursday; hook_type: countdown; experiment: none"
   }
 }

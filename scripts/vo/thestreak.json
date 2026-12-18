@@ -1,0 +1,123 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Thirty-one years, never missed a Thursday. Today, the chair's empty.",
+   "caps": [
+    "*31 years,*",
+    "never missed a *Thursday.*",
+    "Today, the",
+    "*chair's empty.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "A made-up shop. Walt has booked four thirty every Thursday since nineteen ninety-five.",
+   "caps": [
+    "A *made-up* shop.",
+    "Walt has booked",
+    "*4:30* every Thursday",
+    "since *1995.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "At four thirty, there's no Walt. By four thirty-five, there's still no Walt.",
+   "caps": [
+    "At *4:30,*",
+    "there's no Walt.",
+    "By *4:35,*",
+    "there's *still* no Walt."
+   ],
+   "gap": 0.4,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "The barber checks the door, then the phone. Nothing.",
+   "caps": [
+    "The barber checks",
+    "the door,",
+    "then the phone.",
+    "*Nothing.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "And in thirty-one years, folks, nobody ever texted him first.",
+   "caps": [
+    "And in *31 years,*",
+    "folks, nobody ever",
+    "*texted him first.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Today, the barber does. Hey Walt, your chair's waiting. You good?",
+   "caps": [
+    "Today, the barber does.",
+    "*Hey Walt,*",
+    "your chair's waiting.",
+    "*You good?*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Two minutes later. Flat tire, be there in ten.",
+   "caps": [
+    "*Two minutes* later.",
+    "*Flat tire,*",
+    "be there in *ten.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Most streaks end with one missed Thursday, and nobody asking why.",
+   "caps": [
+    "Most *streaks* end with",
+    "*one missed Thursday,*",
+    "and nobody *asking why.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health watches every regular's rhythm, so no streak ends quietly.",
+   "caps": [
+    "*MsgHealth* watches",
+    "every regular's *rhythm,*",
+    "so no *streak*",
+    "ends *quietly.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

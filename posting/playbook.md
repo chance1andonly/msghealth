@@ -725,3 +725,16 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 - Facts, 232: KGW/Statesman Journal, CBC As It Happens, Snopes (Kirk Alexander, 11 days, "at least seven years" is the low figure, lights and TV on, 911, deputies broke in, found on floor, hospital). Snopes says 10 years; not used.
 - Holidays: nothing missing in the next 10 days; New Year builds from 12-21.
 - Process: int8 Kokoro, voices and sherpa-onnx whisper base.en from GitHub releases; pip install kokoro-onnx soundfile sherpa-onnx; playwright and playwright-core linked into /home/claude/ext/msghealth/node_modules. IG research not run (no IG_TOKEN here). The optimizer is still at 10 posts a day against a goal of 5.
+
+## Daily review 2026-12-18, night batch (stats 02:14 UTC, 183 reels, GROWTH section 7)
+- Top 3 share_rate: 198-soup-split 0.12% (935 views); every other named reel is 0%. Top save_rate (50+ views): 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 74-kfc-no-chicken 0.95% (117).
+- Top 3 retention (50+ views): 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 202-crown-pilot 0.121 (88).
+- Tags (reels, median views / retention): hook_type absurd-action 61 / 128 / 0.295, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213, accusation 5 / 109 / 0.239. family: own-the-flaw 8 / 148 / 0.354, answer-the-message 6 / 132 / 0.272, silent-churn 17 / 124 / 0.27, win-back 7 / 124 / 0.266. voice: female 41 / 128 / 0.278, male 57 / 125 / 0.285. format: story 76 / 128 / 0.294, pov 4 / 114 / 0.213, ultra-short 6 / 114 / 0.258. Account median 125 views, 0.286 retention. No tag with 3+ reels clears 1.5x (own-the-flaw retention 0.354 is 1.24x).
+- Account 28d: reach 20,026, profile views 36. Follows data missing, so posting days cannot be tied to follows.
+- E-voice-02 LIVE: 214 (female) 2026-12-16, 215 (male) 2026-12-17; still no stats rows for either, verdict due 12-19.
+- Queue: only the two Christmas reels (140, 204; not_before 12-23/24) were approved ahead, so this run built 3 for the regular slots.
+- Built: 234 Cracker Barrel Old Timer logo (explore: new family regulars-revolt, real, male), 235 Lego letter to Luka (exploit: answer-the-message, real, female), 236 the streak (wild: sports play-by-play commentary, made up, male).
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels.
+START: regulars-revolt family (234); play-by-play format (236).
+SCALE: nothing clears 1.5x; own-the-flaw (0.354 retention) and answer-the-message stay the exploit slots.

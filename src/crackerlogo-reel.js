@@ -1,0 +1,20 @@
+// MsgHealth · crackerlogo · Cracker Barrel dropped its Old Timer logo Aug 19 2025, reversed Aug 26 (CBS, AOL/Wall Street Journal, Fortune/AP). Our own drawings: no logo artwork.
+(() => {
+  const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
+  const note = (y, lines, k, size = 58) => withFade(k, () => { fillRR(150, y, 780, 90 + lines.length * 90, 16, D_W); lines.forEach((l, i) => text(l, CX, y + 90 + i * 90, size, 800, '#000', 'center', 0)); });
+  const sign = (name) => { line(300, 560, 300, 1200, D_G, 14); line(780, 560, 780, 1200, D_G, 14); fillRR(150, 440, 780, 480, 24, D_D); strokeRR(150, 440, 780, 480, 24, D_W, 8); if (name) text(name, CX, 790, 70, 900, D_W, 'center', 0.04); };
+  const barrel = (x, y, s) => { fillRR(x - 90 * s, y - 150 * s, 180 * s, 150 * s, 30 * s, D_L); line(x - 88 * s, y - 100 * s, x + 88 * s, y - 100 * s, D_K, 6 * s); line(x - 88 * s, y - 50 * s, x + 88 * s, y - 50 * s, D_K, 6 * s); };
+  const oldman = (x, y, s, col = D_W) => { barrel(x + 70 * s, y, s); dMan(x - 20 * s, y, 330 * s, col, { rot: 0.12 }); };
+  const S = [
+    { type: 'art', sfx: [[2, 'dthud', 0.2]], draw(t, a, c, L) { dHead('THIS REALLY HAPPENED'); ground(); sign(''); const k = seg(t, ch(L, 2) - 0.2, ch(L, 2) + 0.6); oldman(540, 900, 1.2); fillRR(160, 450, 760 * k, 460, 20, D_D); dStamp('ERASED', CX, 1120, t, ch(L, 2), 100, -0.05, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('CRACKER BARREL, 2025'); ground(); sign(''); withFade(1 - seg(t, ch(L, 3) - 0.1, ch(L, 3) + 0.5), () => oldman(CX, 900, 1.2)); dStamp('THE OLD TIMER', CX, 1040, t, ch(L, 1) - 0.05, 60, -0.03, false); dStamp('GONE', 780, 700, t, ch(L, 3) - 0.05, 90, 0.07, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('THE NEW SIGN'); ground(); sign('NAME ONLY'); dStamp('NO MAN', 330, 1060, t, ch(L, 2) - 0.05, 62, -0.05, false); dStamp('NO BARREL', 760, 1060, t, ch(L, 2) + 0.4, 62, 0.05, true); } },
+    { type: 'art', sfx: [[3, 'dthud', 0.18]], draw(t, a, c, L) { dHead('ONE WEEK'); const k = seg(t, ch(L, 1), ch(L, 3) + 0.3); line(160, 520, 160, 1160, D_G, 6); line(160, 1160, 940, 1160, D_G, 6); const pts = [[160, 560], [300, 580], [440, 640], [580, 760], [720, 900], [860, 1060]]; ctx.save(); ctx.beginPath(); ctx.rect(150, 400, 800 * k, 900); ctx.clip(); ctx.beginPath(); pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.strokeStyle = D_W; ctx.lineWidth = 14; ctx.lineJoin = 'round'; ctx.stroke(); ctx.restore(); dStamp('NEARLY $100 MILLION', CX, 1290, t, ch(L, 3) - 0.05, 60, -0.03, true); } },
+    { type: 'art', sfx: [[1, 'dmsg', 0.18]], draw(t, a, c, L) { dHead('THE COMPANY WRITES'); note(430, ['We said we', 'would listen,'], dIn(t, ch(L, 1) - 0.05), 70); note(790, ['and we have.'], dIn(t, ch(L, 3) - 0.05), 74); } },
+    { type: 'art', sfx: [[1, 'dding', 0.18]], draw(t, a, c, L) { dHead('SEVEN DAYS LATER'); ground(); sign(''); const k = dIn(t, ch(L, 1) - 0.1, 0.8); withFade(k, () => oldman(540, 900 + (1 - k) * 60, 1.2)); dStamp('BACK', CX, 1120, t, ch(L, 2) - 0.05, 110, 0.04, false); } },
+    { type: 'art', draw(t, a, c, L) { dHead('THE ADMISSION'); const cols = 7; for (let i = 0; i < cols; i++) { const x = 130 + i * 120, y = 560; fillRR(x, y, 100, 100, 12, D_W); text(String(i + 1), x + 50, y + 54, 44, 900, '#000', 'center', 0); } dStamp('COULD HAVE ROLLED IT', CX, 840, t, ch(L, 1) - 0.05, 56, -0.03, false); dStamp('OUT BETTER', CX, 960, t, ch(L, 2) - 0.05, 80, 0.03, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('YOUR CLIENTS'); ground(); for (let i = 0; i < 5; i++) { const k = seg(t, ch(L, 2), ch(L, 3) + 0.8); dMan(220 + i * 150 + k * (i % 2 ? 180 : -60) * (i + 1) * 0.4, 1200, 300, i === 2 ? D_W : D_G, { run: t * 4 + i * 1.7 }); } dStamp('NO TWEET', CX, 480, t, ch(L, 1) - 0.05, 90, -0.04, false); dStamp('JUST GONE', CX, 700, t, ch(L, 3) - 0.05, 90, 0.04, true); } },
+    { type: 'art', noWhoosh: true, sfx: [[2, 'dmsg', 0.2]], rows: [['Dana', 92], ['Luis', 85], ['Andre', 41], ['Kim', 30]], msg: ['Hey Andre, we miss you.', 'Want your usual?'], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+  ];
+  window.REEL = { name: 'crackerlogo', who: 'Andre', scenes: S };
+})();

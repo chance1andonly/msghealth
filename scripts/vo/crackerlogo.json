@@ -1,0 +1,121 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A restaurant erased one old man from its logo.",
+   "caps": [
+    "A *restaurant* erased",
+    "one *old man*",
+    "from its logo."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Cracker Barrel, twenty twenty-five. The Old Timer, leaning on his barrel, was gone.",
+   "caps": [
+    "Cracker Barrel, *2025.*",
+    "The *Old Timer,*",
+    "leaning on his barrel,",
+    "was *gone.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "The new logo was just the name. No man, no barrel.",
+   "caps": [
+    "The new logo was",
+    "just the name.",
+    "*No man,* no barrel."
+   ],
+   "gap": 0.4,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "People pushed back hard. In one week, the stock lost nearly a hundred million dollars.",
+   "caps": [
+    "People pushed back.",
+    "In *one week,*",
+    "the stock lost nearly",
+    "*$100 million.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then the company wrote, we said we would listen, and we have.",
+   "caps": [
+    "Then the company wrote,",
+    "*we said we*",
+    "*would listen,*",
+    "and we have."
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "The old man came back.",
+   "caps": [
+    "The *old man*",
+    "came *back.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "The company said it could have rolled it out better.",
+   "caps": [
+    "It said it could have",
+    "*rolled it out*",
+    "*better.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Your clients won't tweet at you. They just stop booking.",
+   "caps": [
+    "Your clients won't",
+    "*tweet* at you.",
+    "They just",
+    "*stop booking.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who's slipping, before they erase you.",
+   "caps": [
+    "*MsgHealth* spots",
+    "who's *slipping,*",
+    "before they",
+    "*erase you.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
