@@ -738,3 +738,9 @@ SCALE: nothing yet (no tag with 3+ reels clears 1.5x).
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels.
 START: regulars-revolt family (234); play-by-play format (236).
 SCALE: nothing clears 1.5x; own-the-flaw (0.354 retention) and answer-the-message stay the exploit slots.
+
+## Daily review 2026-12-18, afternoon batch (stats 19:27 UTC)
+- Review in experiments.md. Queue held only date-locked 140 and 204, so built 237, 238, 239. Story bank add (never repeat): Microsoft passport.com $35 lapse 1999 (Michael Chaney), Nunes and Dreze car wash loyalty card 2006, unclaimed Thursday carousel (made up).
+- Facts, 237: CNET News.com via LinuxToday 1999-12-27, Reuters 1999-12-29, Computerworld 2000-07-10 (passport.com fee $35 to Network Solutions unpaid, expired Dec 24 1999, Hotmail login blocked for some users over the Christmas weekend, Linux consultant Michael Chaney paid by credit card). Sources disagree on his city (Nashville vs Antioch), on how many users were hit and on what Microsoft gave him ($35 refund vs $500 check); none of those is in the reel.
+- Facts, 238: Wharton 2006 (300 customers, 8-stamp card vs 10-stamp card with 2 pre-stamped, same free wash, completed sooner) and Psychology of Games 2010 (34% vs 19% redeemed, cites JCR 2006). The percentages are single-source: keep them attributed as reported. A follow-up study found the effect did not always persist.
+- Process: models rebuilt from npm in a fresh container (kokoro-q8-shards concatenated as kokoro.onnx, voices.bin from kokoro-js voices, whisper small ct2 from @skillninja/shortmovie-telop-model-p0..p3 concatenated, faster-whisper); playwright linked into /home/claude/ext/msghealth/node_modules. IG research not run (no IG_TOKEN here). Optimizer still at 10 posts a day against a goal of 5.

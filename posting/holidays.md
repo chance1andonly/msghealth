@@ -14,7 +14,7 @@ Tie the story back to retention where it fits (regulars, gone-quiet clients, hol
 | Fri 2026-12-04 to Sat 12-12 | Hanukkah | DONE: 73-hanukkah-gelt (no cussing) |
 | Dec 14-24 | Holiday cut rush | DONE 2026-12-06 (checked again 2026-12-07 and 2026-12-11, Christmas reels still to build 12-16 to 12-18): 135-kmart-layaway (not_before 12-14, expires 12-25). booking-rush stories. 1 built: 118-rudolph-giveaway (queued 12-04, may post before the window; expires 12-25). Second one built 2026-12-13: 191-japan-bucket (Japan's Christmas chicken, expires 12-25). 125/126 (Christmas card strangers, queued 12-05) are season stories but may post before the window |
 | Fri 2026-12-25 | Christmas (post Dec 23-25) | 2 reels: Dec 24 and Dec 25. 1 built 2026-12-07: 140-sears-santa (not_before 12-23, expires 12-26). Second one built 2026-12-14: 204-one-card (not_before 12-24, expires 12-26). DONE |
-| Thu 2026-12-31 / Fri 2027-01-01 | New Year's Eve / Day (checked 2026-12-15, 16 days out, build from 12-21) | new year, new cut; fresh-start story |
+| Thu 2026-12-31 / Fri 2027-01-01 | New Year's Eve / Day (checked 2026-12-15, 16 days out, build from 12-21) (rechecked 2026-12-18: 13 days out, not yet in window) | new year, new cut; fresh-start story |
 | Mon 2027-01-18 | MLK Day | respectful, no cussing |
 | Feb 2027 | Black History Month | barbershop culture stories, respectful |
 | Sun 2027-02-14 | Valentine's Day (also Super Bowl Sunday, verify) | 2 reels: love/ghosting story Feb 12-14 |

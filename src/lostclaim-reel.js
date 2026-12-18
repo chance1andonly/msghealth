@@ -1,0 +1,19 @@
+// MsgHealth · lostclaim · made-up story: an airport carousel circling one unclaimed haircut slot. Fiction, stamped MADE UP on screen.
+(() => {
+  const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
+  const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);
+  const note = (y, lines, k, size = 58) => withFade(k, () => { fillRR(150, y, 780, 90 + lines.length * 90, 16, D_W); lines.forEach((l, i) => text(l, CX, y + 90 + i * 90, size, 800, '#000', 'center', 0)); });
+  const belt = (t, speed = 0.12, tag = true) => { ctx.save(); ctx.lineWidth = 70; ctx.strokeStyle = D_D; ctx.beginPath(); ctx.ellipse(CX, 900, 400, 230, 0, 0, Math.PI * 2); ctx.stroke(); ctx.lineWidth = 6; ctx.strokeStyle = D_W; ctx.beginPath(); ctx.ellipse(CX, 900, 440, 266, 0, 0, Math.PI * 2); ctx.stroke(); ctx.restore(); for (let i = 0; i < 4; i++) { const ang = t * speed * 6.28 + i * 1.57; const x = CX + Math.cos(ang) * 400, y = 900 + Math.sin(ang) * 230; if (i === 0 && tag) { fillRR(x - 70, y - 50, 140, 100, 12, D_W); text('THU', x, y - 4, 40, 900, '#000', 'center', 0.05); text('4:30', x, y + 34, 34, 900, '#000', 'center', 0.05); } else { fillRR(x - 55, y - 40, 110, 80, 10, D_G); line(x - 55, y - 40, x + 55, y + 40, D_D, 4); } } };
+  const S = [
+    { type: 'art', sfx: [[2, 'dthud', 0.16]], draw(t, a, c, L) { dHead('CAROUSEL FOUR'); made(); belt(t); dStamp('UNCLAIMED', CX, 520, t, ch(L, 2) - 0.05, 90, -0.04, true); dStamp('9 MONTHS', CX, 1300, t, ch(L, 3) - 0.05, 80, 0.04, false); } },
+    { type: 'art', draw(t, a, c, L) { dHead('THE TAG'); made(); const k = dIn(t, 0.05, 0.35); withFade(k, () => { fillRR(210, 440, 660, 560, 24, D_W); circle(CX, 480, 22, '#000'); text('MARCUS', CX, 680, 110, 900, '#000', 'center', 0.02); text('THURSDAY', CX, 800, 74, 800, '#333', 'center', 0.05); text('4:30', CX, 930, 100, 900, '#000', 'center', 0); }); dStamp('REGULAR', CX, 1150, t, ch(L, 2) - 0.05, 80, -0.04, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('EVERY THURSDAY'); belt(t, 0.2); const n = 1 + Math.floor(clamp(t / 4) * 8); dBig(String(n), 1300, t, 0.0, 150, D_G); text('MONTHS', CX, 1370, 40, 800, D_G, 'center', 0.2); dStamp('NOBODY CLAIMS IT', CX, 520, t, ch(L, 0) - 0.05, 66, -0.03, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('THE LOG'); ground(); dMan(300, 1200, 470, D_W); fillRR(560, 560, 340, 460, 14, D_W); for (let i = 0; i < 6; i++) line(600, 640 + i * 55, 860 - (i % 3) * 40, 640 + i * 55, '#aaa', 8); dStamp('A REGULAR', CX, 420, t, ch(L, 2) - 0.05, 80, -0.04, true); dStamp('DRIFTED', CX, 1130, t, ch(L, 3) - 0.05, 70, 0.04, false); } },
+    { type: 'art', draw(t, a, c, L) { dHead('SINCE THEN'); dBig('0', 700, t, ch(L, 0) - 0.1, 420); dStamp('CALLS', 300, 1000, t, ch(L, 0) - 0.05, 66, -0.04, false); dStamp('TEXTS', 760, 1000, t, ch(L, 1) - 0.05, 66, 0.04, false); dStamp('STILL CIRCLING', CX, 1200, t, ch(L, 3) - 0.05, 70, -0.03, true); } },
+    { type: 'art', sfx: [[1, 'dmsg', 0.2]], draw(t, a, c, L) { dHead('SHE TEXTS FIRST'); made(); note(430, ['Hey Marcus,', 'your Thursday is', 'still here.'], dIn(t, ch(L, 1) - 0.05), 66); } },
+    { type: 'art', sfx: [[1, 'dding', 0.16]], draw(t, a, c, L) { dHead('ONE MINUTE LATER'); made(); note(430, ['I thought you', 'gave it away.'], dIn(t, ch(L, 2) - 0.05), 70); dStamp('CLAIMED', CX, 1000, t, ch(L, 3) - 0.05, 110, -0.05, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('THE TRUTH'); belt(t, 0.12, false); dStamp('NOT LOST', CX, 520, t, ch(L, 1) - 0.05, 100, -0.04, true); dStamp('WAITING TO BE ASKED', CX, 1300, t, ch(L, 3) - 0.05, 58, 0.03, false); } },
+    { type: 'art', noWhoosh: true, sfx: [[2, 'dmsg', 0.2]], rows: [['Dana', 90], ['Andre', 84], ['Marcus', 38], ['Kim', 33]], msg: ['Hey Marcus,', 'your Thursday is open.'], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+  ];
+  window.REEL = { name: 'lostclaim', who: 'Marcus', scenes: S };
+})();

@@ -442,3 +442,16 @@ SCALE: nothing clears 1.5x; answer-the-message stays the exploit slot.
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; new silent-churn and missed-signal reels.
 START: regulars-revolt family (234); play-by-play format (236).
 SCALE: nothing clears 1.5x; own-the-flaw (0.354 retention) and answer-the-message stay the exploit slots.
+
+## Daily review 2026-12-18, afternoon batch (stats 19:27 UTC, 185 reels, GROWTH section 7)
+- Top 3 share_rate: 198-soup-split 0.12% (935 views); every other named reel is 0% (222-carlsberg 201 views, 221-dry-cleaner 136). Top save_rate (50+ views): 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 74-kfc-no-chicken 0.95% (117).
+- Top 3 retention (50+ views): 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 202-crown-pilot 0.121 (88).
+- Tags (reels, median views / retention): hook_type absurd-action 66 / 130 / 0.298, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213. family: own-the-flaw 9 / 153 / 0.369, answer-the-message 8 / 140 / 0.308, silent-churn 17 / 124 / 0.27, loyalty-math 3 / 126 / 0.213. voice: female 43 / 130 / 0.28, male 60 / 126 / 0.285. format: story 79 / 130 / 0.298. Account median 127 views, 0.283 retention. Nothing with 3+ reels clears 1.5x (own-the-flaw is closest: 1.2x views, 1.3x retention).
+- Account 28d: reach 20,188, profile views 34. Follows data missing, so posting days cannot be tied to follows. IG research not run (no IG_TOKEN in this session).
+- Live: E-voice-02 (214 female 140 views / 0.308 retention; 215 male has no stats row yet), verdict due 12-19. 234-236 have no stats rows yet.
+- Queue was empty except date-locked 140 and 204 (235 and 236 posted today), so built 237, 238, 239. Holidays: Christmas covered (140, 204), nothing missing in the next 10 days; New Year builds from 12-21.
+- Built: 237 passport-bill (explore: new family forgotten-followup, female, true: Microsoft passport.com $35, Christmas Eve 1999), 238 two-free-stamps (loyalty-math, male, true: Nunes and Dreze car wash card, weak family so watch it: 3 reels, 0.213 retention), 239 unclaimed-thursday (wild: airport-carousel format, female, made up).
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; more than one loyalty-math reel per batch (0.213 retention).
+START: forgotten-followup family (237); airport-carousel format (239).
+SCALE: nothing clears 1.5x; own-the-flaw and answer-the-message stay the exploit slots (none built this batch: the queue lacked fresh verified own-the-flaw stories, next run should build one).

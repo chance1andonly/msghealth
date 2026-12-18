@@ -1,0 +1,115 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Microsoft forgot a thirty-five dollar bill. Hotmail broke on Christmas Eve.",
+   "caps": [
+    "*Microsoft* forgot a",
+    "*$35* bill.",
+    "Hotmail broke on",
+    "*Christmas Eve.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "A fee for passport dot com, the login behind Hotmail, went unpaid.",
+   "caps": [
+    "A *$35* fee for",
+    "*passport.com,*",
+    "the login behind Hotmail,",
+    "went *unpaid.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45,
+   "show": "A fee for passport.com, the login behind Hotmail, went unpaid."
+  },
+  {
+   "say": "Christmas Eve, nineteen ninety-nine. Some Hotmail users were locked out of their email.",
+   "caps": [
+    "*Christmas Eve,*",
+    "*1999.*",
+    "Some Hotmail users",
+    "were *locked out.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A customer stepped in. A Linux consultant named Michael Chaney.",
+   "caps": [
+    "A *customer*",
+    "stepped in.",
+    "A Linux consultant,",
+    "*Michael Chaney.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He paid the thirty-five dollars himself, on his own credit card.",
+   "caps": [
+    "He paid the *$35*",
+    "himself,",
+    "on his own",
+    "*credit card.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A giant company missed one small bill, and a stranger covered it.",
+   "caps": [
+    "A *giant* company",
+    "missed one *small* bill,",
+    "and a *stranger*",
+    "covered it."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Small follow-ups slip. Then someone else is left holding the bill.",
+   "caps": [
+    "Small *follow-ups* slip.",
+    "Then someone else",
+    "is left holding",
+    "the *bill.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots the regular who slipped, so nothing breaks on Christmas Eve.",
+   "caps": [
+    "*Message Health* spots",
+    "the regular who *slipped,*",
+    "so nothing *breaks*",
+    "on *Christmas Eve.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

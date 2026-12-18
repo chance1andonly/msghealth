@@ -1,0 +1,125 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A car wash gave away two free stamps. Almost twice as many came back.",
+   "caps": [
+    "A car wash gave",
+    "*two free stamps.*",
+    "Almost *twice* as many",
+    "*came back.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Researchers handed three hundred car wash customers a loyalty card, in twenty oh six.",
+   "caps": [
+    "*300* customers.",
+    "One loyalty card each.",
+    "Study published",
+    "in *2006.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45,
+   "show": "Researchers handed three hundred car wash customers a loyalty card, in 2006."
+  },
+  {
+   "say": "The first card needed eight stamps for a free wash. Blank.",
+   "caps": [
+    "The *first* card",
+    "needed *eight* stamps",
+    "for a free wash.",
+    "*Blank.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The second needed ten stamps, but two were already stamped.",
+   "caps": [
+    "The *second* needed",
+    "*ten* stamps,",
+    "but *two* were",
+    "*already stamped.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Both cards meant eight washes, the same free wash, for the same price.",
+   "caps": [
+    "Both meant *eight* washes,",
+    "the same *free wash,*",
+    "for the same price."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Nineteen percent completed the blank card. Thirty-four percent completed the head-start card.",
+   "caps": [
+    "*19%* completed",
+    "the *blank* card.",
+    "*34%* completed",
+    "the *head-start* card."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "And they came back sooner, too.",
+   "caps": [
+    "And they came",
+    "back *sooner,*",
+    "too."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "People hate starting from zero. Two free stamps, almost twice the comebacks.",
+   "caps": [
+    "People hate",
+    "starting from *zero.*",
+    "*Two free stamps,*",
+    "almost *twice* the comebacks."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health gives your quiet regulars that head start, with one text.",
+   "caps": [
+    "*Message Health* gives",
+    "your *quiet regulars*",
+    "that *head start,*",
+    "with *one text.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

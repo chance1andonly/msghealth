@@ -1414,5 +1414,23 @@
     "sha1": "90ae60eee21feabe2f606984666f934f945515aa",
     "checked_at": "2026-12-18T15:16:48.179Z",
     "note": "validated 2026-12-18 10:18 ET: pronunciation OK (lines read, years as pairs, qa no flags), frames OK (10 shots checked, nothing in caption zone), analytics: number-stake countdown hook, male story style, 40s, differs from last two posts (logo, ninja); caption has KEEP+3 hashtags"
+  },
+  "237-passport-bill.mp4": {
+    "approved": true,
+    "sha1": "bf8cf49db6761dc98d553f65bd5d420dbace6e0e",
+    "checked_at": "2026-12-18T20:03:16.133Z",
+    "note": "3 checks: QA ASR clean no flags, flicker none, contact sheet readable; hook one-breath. moral: a forgotten follow-up on a small bill broke a giant's login and a stranger had to cover it; pivot: Message Health spots the regular who slipped so nothing breaks; grip: $35 / Christmas Eve 1999 / Hotmail; hook_type: absurd-action; experiment: none (explore: new family forgotten-followup, female). Facts: CNET via LinuxToday 1999-12-27, Reuters 1999-12-29, Computerworld 2000; Techdirt $500 check/auction not used; city and 'some users' kept to what sources agree on."
+  },
+  "238-two-free-stamps.mp4": {
+    "approved": true,
+    "sha1": "f7497189ee8bae323ca2d6f2d10a5cfc9cc3b03d",
+    "checked_at": "2026-12-18T20:03:16.251Z",
+    "note": "3 checks: QA ASR clean no flags, flicker none, contact sheet readable; hook one-breath. moral: a small head start makes people come back and finish; pivot: Message Health gives quiet regulars that head start with one text; grip: 2 free stamps / 300 customers / 19% vs 34%; hook_type: number-shock; experiment: none (explore, male, loyalty-math). Facts: Wharton 2006 podcast and Psychology of Games 2010 agree on 8 vs 10-with-2 design; 300 customers from Wharton; 19%/34% from PoG only (cites JCR 2006 Nunes and Dreze), attributed as reported."
+  },
+  "239-unclaimed-thursday.mp4": {
+    "approved": true,
+    "sha1": "0aff9ce624b12b0a59a4ce10ba1b95607eb66ae9",
+    "checked_at": "2026-12-18T20:03:16.356Z",
+    "note": "3 checks: QA ASR clean no flags, flicker none, contact sheet readable; hook one-breath. moral: lost clients are mostly regulars waiting to be asked; pivot: Message Health finds the unclaimed regulars and texts first; grip: nine months / Thursday 4:30 / Marcus; hook_type: absurd-action; experiment: none (wild format: airport carousel, original fiction stamped MADE UP, female)."
   }
 }

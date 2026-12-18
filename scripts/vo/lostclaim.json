@@ -1,0 +1,126 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This airport carousel has circled one unclaimed haircut for nine months.",
+   "caps": [
+    "This carousel has",
+    "circled one *unclaimed*",
+    "*haircut* for",
+    "*nine months.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In a made-up airport, one tag reads: Marcus, every Thursday at four thirty.",
+   "caps": [
+    "A *made-up* airport,",
+    "one tag reads:",
+    "*Marcus,* every Thursday",
+    "at *4:30.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Every Thursday it rides past again, still unclaimed.",
+   "caps": [
+    "Every *Thursday*",
+    "it rides *past* again,",
+    "still",
+    "*unclaimed.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The clerk checks the log. Marcus was a regular who drifted.",
+   "caps": [
+    "The clerk checks",
+    "the *log.* Marcus",
+    "was a *regular*",
+    "who *drifted.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Nobody called him, and nobody texted, so the tag kept circling.",
+   "caps": [
+    "Nobody *called* him,",
+    "and nobody *texted,*",
+    "so the tag",
+    "kept *circling.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So she texts him. Hey Marcus, your Thursday is still here.",
+   "caps": [
+    "So *she texts* him.",
+    "Hey Marcus,",
+    "your *Thursday*",
+    "is still *here.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He answers in one minute: I thought you had given it away.",
+   "caps": [
+    "He answers in",
+    "*one minute.*",
+    "I thought you",
+    "had *given it away.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Most lost clients are still out there, quietly waiting to be asked.",
+   "caps": [
+    "Most lost clients",
+    "are *still* out there,",
+    "quietly *waiting*",
+    "to be *asked.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health finds the unclaimed regulars and texts first, so no Thursday circles.",
+   "caps": [
+    "*Message Health* finds",
+    "the *unclaimed* regulars,",
+    "texts *first,*",
+    "so no *Thursday* circles."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
