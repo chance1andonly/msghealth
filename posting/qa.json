@@ -1400,8 +1400,8 @@
   "234-old-timer-logo.mp4": {
     "approved": true,
     "sha1": "2b967cdde21b61bb03b337e1b3110b6830939add",
-    "checked_at": "2026-12-18T07:44:02.771Z",
-    "note": "validated 2026-12-18: (1) qa.py no flags, ASR hears message health, numbers/year right (twenty twenty-five, nearly 100 million; sources CBS+AOL+Fortune: unveiled Aug 19 2025, reversed Aug 26); (2) flicker none, contact sheet frames readable, captions clear; (3) absurd-action hook 9 words, new family regulars-revolt (explore), story format 34s in the 30-45 band, male voice. moral: loyal regulars are the business, change without them costs; pivot: your clients won't tweet, they just stop booking, Message Health spots who's slipping; grip: nearly 100 million dollars in one week; hook_type: absurd-action; experiment: none (E-voice-02 live elsewhere)"
+    "checked_at": "2026-12-18T12:18:38.753Z",
+    "note": "validated 2026-12-18 07:30 ET after 12:10Z stats refresh: pronunciation OK (qa.py no flags, years spoken as pairs, ASR model unavailable so lines read), frames OK (contact sheet: subject in frame, caption zone clear, readable), analytics: playbook START regulars-revolt explore, absurd-action hook 9 words (top tag 128 median), story format 128 median, 35s, differs from last posts (noticed-absence/visit-rhythm); real story, KEEP CTA"
   },
   "235-luka-ninja.mp4": {
     "approved": true,
