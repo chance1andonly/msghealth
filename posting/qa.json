@@ -1406,8 +1406,8 @@
   "235-luka-ninja.mp4": {
     "approved": true,
     "sha1": "f79a04b8e0047d970d93cc141f1df61362058c5d",
-    "checked_at": "2026-12-18T07:44:02.889Z",
-    "note": "validated 2026-12-18: (1) qa.py no flags, ASR hears message health, hook respelled to toy ninja; facts from KSL Jan 2013 and Gizmodo Jan 2013 (Luka Apps, 7, Jay minifigure, Sensei Wu reply); (2) flicker none, frames readable; (3) absurd-action hook 11 words, exploit answer-the-message family, female voice, 35s. moral: one timely reply to a small message wins people for good; pivot: most quiet clients wait for someone to write first, Message Health spots who's gone quiet; grip: seven-year-old vs sensei reply; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-18T13:17:38.067Z",
+    "note": "validated 2026-12-18 08:20 ET: pronunciation OK (ASR: Luka respelled Loo-ka, Jay, Sensei Wu, years none), frames OK (10 shots, subjects in frame, captions clear of callouts), analytics: absurd-action hook + illustrated story ~36s matches top reels (149, 180, 146 giraffe answer-the-message), new topic (Lego kid email) vs last 6 brand/restaurant posts, caption hook+emoji+question+KEEP+4 tags like recent"
   },
   "236-the-streak.mp4": {
     "approved": true,
