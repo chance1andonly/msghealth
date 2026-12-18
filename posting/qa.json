@@ -1412,7 +1412,7 @@
   "236-the-streak.mp4": {
     "approved": true,
     "sha1": "90ae60eee21feabe2f606984666f934f945515aa",
-    "checked_at": "2026-12-18T07:44:03.015Z",
-    "note": "validated 2026-12-18: (1) qa.py no flags, ASR hears message health, made-up stamped MADE UP on screen; (2) flicker none, frames readable after fixing chair/stamp overlap; (3) wild format play-by-play commentary, male voice, 40s, hook 11 words. moral: regular streaks end quietly when nobody asks; pivot: Message Health watches every regular's rhythm; grip: 31 years never missed a Thursday; hook_type: countdown; experiment: none"
+    "checked_at": "2026-12-18T15:16:48.179Z",
+    "note": "validated 2026-12-18 10:18 ET: pronunciation OK (lines read, years as pairs, qa no flags), frames OK (10 shots checked, nothing in caption zone), analytics: number-stake countdown hook, male story style, 40s, differs from last two posts (logo, ninja); caption has KEEP+3 hashtags"
   }
 }
