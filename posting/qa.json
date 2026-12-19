@@ -1442,8 +1442,8 @@
   "241-nuggs-for-carter.mp4": {
     "approved": true,
     "sha1": "e69f69d86573d4b0b263b887866c618655b25dfb",
-    "checked_at": "2026-12-19T07:50:20.671Z",
-    "note": "3 checks: QA ASR clean no flags, flicker none, contact sheet readable; hook one-breath (9 words). moral: one customer who gets a real answer is watched by everyone; pivot: Message Health sends the one text to a quiet client; grip: 18 million / 3.4 million retweets / $100,000 (NPR, Fortune, TechCrunch 2017-05-09); hook_type: impossible-number; experiment: none (exploit answer-the-message, male)."
+    "checked_at": "2026-12-19T15:18:11.642Z",
+    "note": "validated 2026-12-19 10:25 ET after stats refresh 15:16Z: pronunciation OK (script read line by line, plain words; ASR model unavailable this run but same sha1 passed QA ASR clean at 07:50); frames OK (contact sheet: subjects in frame, nothing in caption zone, text readable); analytics: male real-story absurd/impossible-number hook matches top reels (149 whiskey 1320, 180 rude-beer 1264 male stories 33-56s), 40s length, differs in voice/topic from last post 240 jet-sorry (female) and 239; caption hook line + one emoji + question + KEEP + 3 hashtags"
   },
   "242-door-camera.mp4": {
     "approved": true,
