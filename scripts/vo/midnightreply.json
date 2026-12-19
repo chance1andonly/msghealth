@@ -1,0 +1,114 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A bakery got a text at two a.m., and answered in one minute.",
+   "caps": [
+    "A bakery got a *text*",
+    "at two *a.m.,*",
+    "and *answered*",
+    "in one *minute.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up story, the text asked, can you do a birthday cake by noon?",
+   "caps": [
+    "In this *made-up* story,",
+    "the text asked,",
+    "can you do a *birthday*",
+    "*cake* by noon?"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Nine other bakeries replied the next morning. By then, she had already ordered.",
+   "caps": [
+    "Nine other *bakeries*",
+    "replied the *next morning.*",
+    "By then,",
+    "she had *ordered.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Her phone was on loud. The owner said yes, and asked for a name.",
+   "caps": [
+    "Her phone was",
+    "on *loud.*",
+    "The owner said *yes,*",
+    "and asked for a *name.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Pickup was at eleven. The cake cost forty dollars.",
+   "caps": [
+    "*Pickup* was at",
+    "*eleven.*",
+    "The cake cost",
+    "*forty dollars.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "But the woman came back. Her office ordered eleven cakes that year.",
+   "caps": [
+    "But the woman",
+    "came *back.*",
+    "Her office ordered",
+    "*eleven cakes.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The bakery that answered first got the cake, and the office.",
+   "caps": [
+    "The bakery that",
+    "*answered first*",
+    "got the *cake,*",
+    "and the *office.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health helps you answer every text, so the first reply is yours.",
+   "caps": [
+    "*Message Health* helps",
+    "you answer every *text,*",
+    "so the first",
+    "*reply* is yours."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

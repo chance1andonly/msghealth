@@ -1456,5 +1456,11 @@
     "sha1": "0f13c2788c99b0e2c4e217e15e7f7ecbb19c8809",
     "checked_at": "2026-12-19T18:19:45.664Z",
     "note": "validated 2026-12-19 13:25 ET after stats refresh 18:15Z: pronunciation OK (qa.py ASR matches script, no respelled names, numbers spoken plainly); frames OK (contact sheet of every line: subject in frame, nothing in caption zone, text readable, stamp overlap fixed and re-rendered, flicker none); analytics: own-the-flaw is the top family (0.369 retention vs 0.285 median) and absurd-action the top hook, 36s is in the best length band, male voice and apology topic differ from last post 242 (female door-camera win-back) and 241; caption hook line + one emoji + question + KEEP + 3 hashtags"
+  },
+  "244-midnight-reply.mp4": {
+    "approved": true,
+    "sha1": "4f0b0b1a5a4c18ac09160a595e7983f08d1a75ff",
+    "checked_at": "2026-12-19T19:22:02.034Z",
+    "note": "validated 2026-12-19 14:25 ET: pronunciation OK (ASR matches script, no flags), frames OK (8 shots checked, nothing in caption zone), analytics: answer-the-message female story ~35s absurd-action hook, same exploit family/length as top reels (149 whiskey 1320, 180 rude-beer 1264); differs from last posts 243 own-the-flaw male, 242 security-log, 241 answer-the-message male; stats refreshed 19:16Z"
   }
 }
