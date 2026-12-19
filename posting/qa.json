@@ -1462,5 +1462,23 @@
     "sha1": "4f0b0b1a5a4c18ac09160a595e7983f08d1a75ff",
     "checked_at": "2026-12-19T19:22:02.034Z",
     "note": "validated 2026-12-19 14:25 ET: pronunciation OK (ASR matches script, no flags), frames OK (8 shots checked, nothing in caption zone), analytics: answer-the-message female story ~35s absurd-action hook, same exploit family/length as top reels (149 whiskey 1320, 180 rude-beer 1264); differs from last posts 243 own-the-flaw male, 242 security-log, 241 answer-the-message male; stats refreshed 19:16Z"
+  },
+  "245-two-in-one-chair.mp4": {
+    "approved": true,
+    "sha1": "e57782691dd8586a39fd96cccd3aa53a8c5060f4",
+    "checked_at": "2026-12-19T19:46:29.097Z",
+    "note": "validated 2026-12-19 after stats 19:16Z: (1) qa.py ASR heard 'Message Health' and every line, no flags; (2) flicker none, contact sheet of every scene readable, nothing cropped, captions in strip; (3) own-the-flaw is top family (0.354 retention vs 0.283 median), absurd-action top hook, 8-word hook 1.9s passes one-breath test, ~31s, female voice (243 and 244 male/female alternate). moral: a mistake told first keeps the client; pivot: Message Health helps you text first; grip: two men one chair, six weeks, three o'clock; hook_type: absurd-action; experiment: none"
+  },
+  "246-fourteen-months.mp4": {
+    "approved": true,
+    "sha1": "62d5b50aaa5ffbe8d61ea8eac58db8ee38739bd3",
+    "checked_at": "2026-12-19T19:46:29.210Z",
+    "note": "validated 2026-12-19 after stats 19:16Z: (1) qa.py ASR heard 'Message Health' and every line, no flags (reworded line 1, 2, 4 after first QA flags); (2) flicker none, contact sheet readable, nothing cropped; (3) guilt-free-return reel has 0.331 retention vs 0.283 median (1 reel, explore slot), 3.7s hook under 14 words, ~39s in best band, male voice. moral: a door left open brings the quiet client back; pivot: Message Health sends the open-door text; grip: fourteen months, one text, eleven months unanswered; hook_type: before-after; experiment: none"
+  },
+  "247-state-v-quiet-shop.mp4": {
+    "approved": true,
+    "sha1": "39d6cd909b00ebb3660b676161a0589bd9b3f902",
+    "checked_at": "2026-12-19T19:46:29.321Z",
+    "note": "validated 2026-12-19 after stats 19:16Z: (1) qa.py ASR heard 'Message Health' and every line, no flags (hook reworded after ASR miss); (2) flicker none, contact sheet readable, nothing cropped; (3) wild slot: new courtroom format (never tried), 2.5s hook 9 words, ~33s, male voice am_adam. moral: silence is assumption, regulars drift when nobody texts first; pivot: Message Health flags who is overdue; grip: 90 days, empty chair since March, verdict in four seconds; hook_type: absurd-action; experiment: none (format test)"
   }
 }

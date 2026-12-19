@@ -1,0 +1,113 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A barber went on trial for never texting first.",
+   "caps": [
+    "A barber *went on trial*",
+    "for never",
+    "*texting first.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up court, the evidence was one chair, empty since March.",
+   "caps": [
+    "In this *made-up* court,",
+    "the evidence was",
+    "one *chair,*",
+    "empty since *March.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The prosecutor called her first witness, a client who had stopped coming.",
+   "caps": [
+    "The prosecutor called",
+    "her first *witness,*",
+    "a client who had",
+    "*stopped coming.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He said, I waited ninety days for a text. None came.",
+   "caps": [
+    "He said, I waited",
+    "*ninety days*",
+    "for a *text.*",
+    "None came."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The barber said, I thought he was busy. The judge said, he was gone.",
+   "caps": [
+    "The barber said,",
+    "I thought he was *busy.*",
+    "The judge said,",
+    "he was *gone.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The verdict took four seconds. Guilty of assuming they would come back.",
+   "caps": [
+    "The verdict took",
+    "*four seconds.*",
+    "Guilty of *assuming*",
+    "they'd come *back.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The sentence: one text, to every client past their usual visit. Today.",
+   "caps": [
+    "The sentence:",
+    "*one text,* to every",
+    "client past their",
+    "usual visit. *Today.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health flags who is overdue, so no barber faces trial for silence.",
+   "caps": [
+    "*Message Health* flags",
+    "who is *overdue,*",
+    "so no barber faces",
+    "*trial for silence.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

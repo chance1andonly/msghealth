@@ -1,0 +1,113 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A barber booked two men into one chair.",
+   "caps": [
+    "A barber *booked*",
+    "two men into",
+    "*one chair.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up shop, three o'clock came, and both men walked in.",
+   "caps": [
+    "In this *made-up* shop,",
+    "three o'clock came,",
+    "and *both men*",
+    "walked in."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "And she froze. One of them had waited six weeks for this cut.",
+   "caps": [
+    "And she *froze.*",
+    "One of them had waited",
+    "*six weeks*",
+    "for this cut."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "She texted the second man right there: I messed up. Your next cut is free.",
+   "caps": [
+    "She *texted* the",
+    "second man: I *messed up.*",
+    "Your next cut",
+    "is *free.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "And he wrote back in two minutes. Thanks for telling me.",
+   "caps": [
+    "And he wrote back",
+    "in *two minutes.*",
+    "Thanks for",
+    "*telling me.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He had one foot out the door. Instead, he booked three months ahead.",
+   "caps": [
+    "He had one foot",
+    "*out the door.*",
+    "Instead, he booked",
+    "*three months* ahead."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "People forgive the mess. They never forgive being ignored.",
+   "caps": [
+    "People *forgive*",
+    "the mess.",
+    "They never forgive",
+    "*being ignored.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health helps you text first, so no chair holds two men.",
+   "caps": [
+    "*Message Health* helps",
+    "you *text first,*",
+    "so no chair",
+    "holds *two men.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

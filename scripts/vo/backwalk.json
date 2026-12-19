@@ -1,0 +1,113 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "He ghosted his barber for fourteen months. Then he walked back in.",
+   "caps": [
+    "He *ghosted* his",
+    "barber for",
+    "*fourteen months.*",
+    "Then he walked in."
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up shop, the barber sent one text. No explanation needed. Your chair is open.",
+   "caps": [
+    "In this *made-up* shop,",
+    "one text, no *questions:*",
+    "Your chair is *open,*",
+    "no explanation needed."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "And for eleven months he said nothing, but he kept the text.",
+   "caps": [
+    "And for *eleven months*",
+    "he said *nothing,*",
+    "but he kept",
+    "*the text.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then one Friday he typed, still open? And the barber wrote back in one minute. Always.",
+   "caps": [
+    "Then one Friday he typed,",
+    "*still open?*",
+    "Barber, one minute later:",
+    "*Always.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A lecture was what he expected. He got a chair, and no questions.",
+   "caps": [
+    "A *lecture* was",
+    "what he expected.",
+    "He got a *chair,*",
+    "and *no questions.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Now he comes every four weeks, and he brought his brother.",
+   "caps": [
+    "Now he comes",
+    "*every four weeks,*",
+    "and he brought",
+    "*his brother.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "People come back to the door that stayed open.",
+   "caps": [
+    "People come back",
+    "to the *door*",
+    "that stayed *open.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health sends that open door text for you, so nobody stays gone fourteen months.",
+   "caps": [
+    "*Message Health* sends",
+    "that *open door* text,",
+    "so nobody stays gone",
+    "*fourteen months.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
