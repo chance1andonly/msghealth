@@ -1,0 +1,114 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A barber texted a client, your fade was crooked, I'm sorry.",
+   "caps": [
+    "A barber *texted*",
+    "a client, your fade",
+    "was *crooked,*",
+    "I'm *sorry.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up shop, nobody had noticed. The line was two millimeters off.",
+   "caps": [
+    "In this *made-up* shop,",
+    "nobody had *noticed.*",
+    "The line was",
+    "*two millimeters* off."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "But he saw it in the mirror, and it bugged him all week.",
+   "caps": [
+    "But he saw it",
+    "in the *mirror,*",
+    "and it bugged him",
+    "all *week.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Most shops stay quiet. He sent the text, and a free touch-up.",
+   "caps": [
+    "Most shops stay *quiet.*",
+    "He sent the *text,*",
+    "and a free",
+    "*touch-up.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The client wrote back in four minutes. I never saw it, but thank you.",
+   "caps": [
+    "The client wrote back",
+    "in *four minutes.*",
+    "I never saw it,",
+    "but *thank you.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He booked the touch-up, and then he booked every month after that.",
+   "caps": [
+    "He booked the *touch-up,*",
+    "and then he booked",
+    "*every month*",
+    "after *that.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clients forgive the mistake. They remember who told them first.",
+   "caps": [
+    "Clients *forgive*",
+    "the mistake.",
+    "They remember who",
+    "*told them first.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health helps you send that text, so saying sorry takes seconds.",
+   "caps": [
+    "*Message Health* helps",
+    "you send that *text,*",
+    "so saying sorry",
+    "takes *seconds.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

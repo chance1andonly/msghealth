@@ -1450,5 +1450,11 @@
     "sha1": "b5af73295928138ae074da014acd6ecb153a515e",
     "checked_at": "2026-12-19T16:11:27.984Z",
     "note": "validated 2026-12-19 11:15 ET after stats refresh 15:16Z: pronunciation OK (plain words, years/numbers spelled out; ASR model unavailable this run, same sha1 passed QA ASR clean 07:50); frames OK (contact sheet: subjects in frame, nothing in caption zone, text readable, figure exits door-cam frame on purpose); analytics: absurd-action number hook (11 Saturdays) matches top hook type, 36s length in the 30-45 best band, differs from last post 241 (male real story, Wendy's) in voice/topic/format, caption hook line + one emoji + question + KEEP + hashtags as 241"
+  },
+  "243-crooked-line.mp4": {
+    "approved": true,
+    "sha1": "0f13c2788c99b0e2c4e217e15e7f7ecbb19c8809",
+    "checked_at": "2026-12-19T18:19:45.664Z",
+    "note": "validated 2026-12-19 13:25 ET after stats refresh 18:15Z: pronunciation OK (qa.py ASR matches script, no respelled names, numbers spoken plainly); frames OK (contact sheet of every line: subject in frame, nothing in caption zone, text readable, stamp overlap fixed and re-rendered, flicker none); analytics: own-the-flaw is the top family (0.369 retention vs 0.285 median) and absurd-action the top hook, 36s is in the best length band, male voice and apology topic differ from last post 242 (female door-camera win-back) and 241; caption hook line + one emoji + question + KEEP + 3 hashtags"
   }
 }
