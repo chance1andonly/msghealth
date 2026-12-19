@@ -1448,7 +1448,7 @@
   "242-door-camera.mp4": {
     "approved": true,
     "sha1": "b5af73295928138ae074da014acd6ecb153a515e",
-    "checked_at": "2026-12-19T07:50:20.775Z",
-    "note": "3 checks: QA ASR clean no flags, flicker none, contact sheet readable; hook one-breath (11 words). moral: drifted clients stand outside waiting to be asked back; pivot: Message Health spots who is standing outside and texts first; grip: 11 Saturdays / 9:50 / week twelve; hook_type: absurd-action; experiment: none (wild format: door-camera log, original fiction stamped MADE UP, female)."
+    "checked_at": "2026-12-19T16:11:27.984Z",
+    "note": "validated 2026-12-19 11:15 ET after stats refresh 15:16Z: pronunciation OK (plain words, years/numbers spelled out; ASR model unavailable this run, same sha1 passed QA ASR clean 07:50); frames OK (contact sheet: subjects in frame, nothing in caption zone, text readable, figure exits door-cam frame on purpose); analytics: absurd-action number hook (11 Saturdays) matches top hook type, 36s length in the 30-45 best band, differs from last post 241 (male real story, Wendy's) in voice/topic/format, caption hook line + one emoji + question + KEEP + hashtags as 241"
   }
 }
