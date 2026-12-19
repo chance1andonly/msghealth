@@ -17,7 +17,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 70,
+        "reels": 72,
         "median_views": 128,
         "median_share_rate": 0,
         "median_retention": 0.291
@@ -68,10 +68,10 @@
       },
       {
         "value": "own-the-flaw",
-        "reels": 9,
-        "median_views": 153,
+        "reels": 10,
+        "median_views": 148,
         "median_share_rate": 0,
-        "median_retention": 0.369
+        "median_retention": 0.354
       },
       {
         "value": "polite-lie",
@@ -103,10 +103,10 @@
       },
       {
         "value": "answer-the-message",
-        "reels": 10,
+        "reels": 11,
         "median_views": 132,
         "median_share_rate": 0,
-        "median_retention": 0.272
+        "median_retention": 0.308
       },
       {
         "value": "holiday-ritual",
@@ -287,8 +287,8 @@
       },
       {
         "value": "male",
-        "reels": 62,
-        "median_views": 125,
+        "reels": 64,
+        "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.285
       },
@@ -324,7 +324,7 @@
       },
       {
         "value": "story",
-        "reels": 82,
+        "reels": 84,
         "median_views": 128,
         "median_share_rate": 0,
         "median_retention": 0.294
@@ -424,17 +424,17 @@
       },
       {
         "value": "30-45",
-        "reels": 134,
+        "reels": 136,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.281
       },
       {
         "value": "under30",
-        "reels": 28,
-        "median_views": 123,
+        "reels": 27,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.286
+        "median_retention": 0.288
       }
     ],
     "experiment": [
@@ -444,13 +444,6 @@
         "median_views": 341,
         "median_share_rate": 0,
         "median_retention": 0.399
-      },
-      {
-        "value": "E-voice-02",
-        "reels": 1,
-        "median_views": 140,
-        "median_share_rate": 0,
-        "median_retention": 0.308
       },
       {
         "value": "E-voice-01",
@@ -475,10 +468,17 @@
       },
       {
         "value": "none",
-        "reels": 82,
+        "reels": 83,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.281
+      },
+      {
+        "value": "E-voice-02",
+        "reels": 2,
+        "median_views": 122,
+        "median_share_rate": 0,
+        "median_retention": 0.308
       },
       {
         "value": "E-len-01",
@@ -495,6 +495,16 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "227-avis-number-two",
+        "share_rate": 0,
+        "views": 3
+      },
+      {
+        "file": "215-custard-male",
+        "share_rate": 0,
+        "views": 122
       },
       {
         "file": "226-muffin-auction",
@@ -530,16 +540,6 @@
         "file": "220-loud-bag",
         "share_rate": 0,
         "views": 192
-      },
-      {
-        "file": "219-soup-mustache",
-        "share_rate": 0,
-        "views": 129
-      },
-      {
-        "file": "214-custard",
-        "share_rate": 0,
-        "views": 140
       }
     ],
     "by_retention": [
@@ -633,18 +633,18 @@
     ]
   },
   "account_28d": {
-    "reach": 20585,
-    "profile_views": 34
+    "reach": 20503,
+    "profile_views": 33
   },
-  "updated": "2026-12-19T07:24:07.946Z",
+  "updated": "2026-12-19T15:16:19.080Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 186,
+  "reels_analyzed": 187,
   "by_hour": [
     {
-      "hour": 7,
-      "reels": 13,
-      "median_score": 135
+      "hour": 14,
+      "reels": 5,
+      "median_score": 148
     },
     {
       "hour": 10,
@@ -660,11 +660,6 @@
       "hour": 15,
       "reels": 21,
       "median_score": 128
-    },
-    {
-      "hour": 14,
-      "reels": 6,
-      "median_score": 127
     },
     {
       "hour": 17,
@@ -692,13 +687,18 @@
       "median_score": 123
     },
     {
+      "hour": 7,
+      "reels": 14,
+      "median_score": 122
+    },
+    {
       "hour": 18,
       "reels": 6,
       "median_score": 122
     },
     {
       "hour": 9,
-      "reels": 12,
+      "reels": 13,
       "median_score": 118
     },
     {
@@ -714,7 +714,7 @@
   ],
   "per_day_scores": {
     "5": {
-      "reels": 7,
+      "reels": 6,
       "median_score": 117
     },
     "6": {
@@ -734,12 +734,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 112,
+      "reels": 114,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "227-avis-number-two",
+      "posted": "2026-12-17T14:24:51+0000",
+      "dur": 38.6,
+      "views": 3,
+      "retention": 0.044,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "215-custard-male",
+      "posted": "2026-12-17T12:22:29+0000",
+      "dur": 35,
+      "views": 122,
+      "retention": 0.309,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "226-muffin-auction",
       "posted": "2026-12-17T01:14:41+0000",
@@ -2384,15 +2402,6 @@
       "dur": 32,
       "views": 3,
       "retention": 0.101,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "21-empty-chair",
-      "posted": "2026-11-21T19:11:12+0000",
-      "dur": 26.2,
-      "views": 12,
-      "retention": 0.193,
       "share_rate": 0,
       "save_rate": 0
     }
