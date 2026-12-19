@@ -455,3 +455,20 @@ SCALE: nothing clears 1.5x; own-the-flaw (0.354 retention) and answer-the-messag
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; more than one loyalty-math reel per batch (0.213 retention).
 START: forgotten-followup family (237); airport-carousel format (239).
 SCALE: nothing clears 1.5x; own-the-flaw and answer-the-message stay the exploit slots (none built this batch: the queue lacked fresh verified own-the-flaw stories, next run should build one).
+
+## Daily review 2026-12-19, night batch (full entry in playbook.md)
+### Daily review 2026-12-19, night batch (stats 07:24 UTC, 186 reels, GROWTH section 7)
+- Top 3 share_rate: 198-soup-split 0.12% (935 views); every other reel with 50+ views is 0%. Top save_rate (50+ views): 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 74-kfc-no-chicken 0.95% (117).
+- Top 3 retention (50+ views): 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 202-crown-pilot 0.121 (88).
+- Tags (3+ reels, median views / retention): hook_type absurd-action 70 / 128 / 0.291, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213, accusation 5 / 109 / 0.239. family: own-the-flaw 9 / 153 / 0.369, answer-the-message 10 / 132 / 0.272, reason-to-come-back 4 / 114 / 0.353, loyalty-math 3 / 126 / 0.213, loyalty-thank-you 5 / 117 / 0.198. voice: female 45 / 128 / 0.278, male 62 / 125 / 0.285. format: story 82 / 128 / 0.294, pov 4 / 114 / 0.213. Account median 126.5 views, 0.2825 retention. Nothing with 3+ reels clears 1.5x (own-the-flaw 1.2x views, 1.3x retention).
+- Account 28d: reach 20,585, profile views 34. Follows data missing, so posting days cannot be tied to follows. IG research not run (no IG_TOKEN here).
+- E-voice-02 LIVE: 214 (female) 140 views / 0.308 retention; 215 (male) still has no stats row, so no verdict yet (carried over).
+- Queue held only date-locked 140 and 204, so built 240, 241, 242 (Christmas covered; New Year builds from 12-21).
+- Built: 240 JetBlue Valentine's Day 2007 apology (exploit: own-the-flaw, female, true), 241 Wendy's nuggets for Carter 2017 (exploit: answer-the-message, male, true), 242 door camera eleven Saturdays (wild: new security-log format, made up, female).
+- Facts, 240: HBS Working Knowledge 2008 (six hours to return to a gate, Feb 14 2007), NPR 2007-02-20 (more than 10 hours on runways is NPR only: not used; Bill of Rights vouchers, about $30M), NBC News (about $20M to $30M; four hours or more free ticket), CBS 2007-02-21 (video and newspaper apology, nearly a week). Low figures used: six hours, at least $20 million. Story bank add (never repeat): JetBlue Valentine's Day 2007.
+- Facts, 241: NPR, Fortune, TechCrunch all 2017-05-09 (Wendy's reply 18 million; about 3.4 million retweets, Ellen selfie record; nuggets for a year; $100,000 to the Dave Thomas Foundation for Adoption; NPR says pledged, others donated). NPR says 3.47M, TechCrunch 3.42M: reel says 3.4 million. Story bank add (never repeat): Wendy's #NuggsForCarter.
+- Process: models rebuilt from npm in a fresh container (kokoro-q8-shards, kokoro-js voices, @skillninja whisper small ct2 parts, faster-whisper); playwright linked from /opt/npm-tools.
+STOP: impossible-number, secret-reveal and accusation hooks; pov format; loyalty-math and loyalty-thank-you (0.213 and 0.198 retention).
+START: security-log format (242); almost-returned family (242).
+SCALE: nothing clears 1.5x; own-the-flaw (0.369) and answer-the-message stay the exploit slots (both built this batch).

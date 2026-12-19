@@ -1432,5 +1432,23 @@
     "sha1": "0aff9ce624b12b0a59a4ce10ba1b95607eb66ae9",
     "checked_at": "2026-12-18T20:03:16.356Z",
     "note": "3 checks: QA ASR clean no flags, flicker none, contact sheet readable; hook one-breath. moral: lost clients are mostly regulars waiting to be asked; pivot: Message Health finds the unclaimed regulars and texts first; grip: nine months / Thursday 4:30 / Marcus; hook_type: absurd-action; experiment: none (wild format: airport carousel, original fiction stamped MADE UP, female)."
+  },
+  "240-jet-sorry.mp4": {
+    "approved": true,
+    "sha1": "554ab9cd8744aca8370268aa4d37e4f83ef3c302",
+    "checked_at": "2026-12-19T07:50:20.567Z",
+    "note": "3 checks: QA ASR clean no flags, flicker none, contact sheet readable; hook one-breath (10 words). moral: one honest apology sent first keeps people; pivot: Message Health texts quiet clients first so sorry never waits; grip: six hours / Valentine's Day 2007 / $20M+ (low of NPR 30M, NBC 20-30M); hook_type: absurd-action; experiment: none (exploit own-the-flaw, female; facts HBS, NPR, NBC, CBS)."
+  },
+  "241-nuggs-for-carter.mp4": {
+    "approved": true,
+    "sha1": "e69f69d86573d4b0b263b887866c618655b25dfb",
+    "checked_at": "2026-12-19T07:50:20.671Z",
+    "note": "3 checks: QA ASR clean no flags, flicker none, contact sheet readable; hook one-breath (9 words). moral: one customer who gets a real answer is watched by everyone; pivot: Message Health sends the one text to a quiet client; grip: 18 million / 3.4 million retweets / $100,000 (NPR, Fortune, TechCrunch 2017-05-09); hook_type: impossible-number; experiment: none (exploit answer-the-message, male)."
+  },
+  "242-door-camera.mp4": {
+    "approved": true,
+    "sha1": "b5af73295928138ae074da014acd6ecb153a515e",
+    "checked_at": "2026-12-19T07:50:20.775Z",
+    "note": "3 checks: QA ASR clean no flags, flicker none, contact sheet readable; hook one-breath (11 words). moral: drifted clients stand outside waiting to be asked back; pivot: Message Health spots who is standing outside and texts first; grip: 11 Saturdays / 9:50 / week twelve; hook_type: absurd-action; experiment: none (wild format: door-camera log, original fiction stamped MADE UP, female)."
   }
 }

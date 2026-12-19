@@ -1,0 +1,112 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Passengers waited six hours aboard JetBlue. On Valentine's Day.",
+   "caps": [
+    "*Six hours*",
+    "aboard *JetBlue.*",
+    "On *Valentine's*",
+    "*Day.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "An ice storm hit in twenty oh seven. Cancellations ran for nearly a week.",
+   "caps": [
+    "An *ice storm*",
+    "hit in *2007.*",
+    "Cancellations ran for",
+    "nearly a *week.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The CEO, David Neelman, apologized on video, and in newspaper ads.",
+   "caps": [
+    "The *CEO,*",
+    "David *Neeleman,*",
+    "apologized on *video,*",
+    "and in *newspapers.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45,
+   "show": "The CEO, David Neeleman, apologized on video, and in newspaper ads."
+  },
+  {
+   "say": "Then came a Customer Bill of Rights.",
+   "caps": [
+    "Then came a",
+    "*Customer*",
+    "*Bill of Rights.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Stuck four hours or more? A free ticket.",
+   "caps": [
+    "Stuck *four hours*",
+    "or more?",
+    "A *free ticket.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The storm cost at least twenty million dollars. They paid anyway.",
+   "caps": [
+    "The storm cost",
+    "at least *$20 million.*",
+    "They *paid* anyway."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "People forgive a bad week. They do not forgive silence.",
+   "caps": [
+    "People forgive a",
+    "*bad week.*",
+    "They do not forgive",
+    "*silence.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health texts your quiet clients first, so sorry never waits six hours.",
+   "caps": [
+    "*Message Health* texts",
+    "your *quiet clients* first,",
+    "so *sorry* never waits",
+    "*six hours.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

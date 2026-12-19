@@ -1,0 +1,114 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A teenager needed eighteen million strangers for free nuggets.",
+   "caps": [
+    "A *teenager* needed",
+    "*18 million*",
+    "strangers for",
+    "free *nuggets.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "He asked Wendy's how many retweets. The reply was eighteen million.",
+   "caps": [
+    "He asked *Wendy's*",
+    "how many *retweets.*",
+    "The reply was",
+    "*18 million.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He begged the internet: help me please. The internet showed up.",
+   "caps": [
+    "He *begged* the internet:",
+    "*help me please.*",
+    "The internet",
+    "*showed up.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He fell short, but three point four million still set the record for retweets.",
+   "caps": [
+    "He fell *short,*",
+    "but *3.4 million*",
+    "still set the record",
+    "for *retweets.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Wendy's did not hide behind the number. It gave him the nuggets for a year.",
+   "caps": [
+    "Wendy's did not",
+    "hide behind the number.",
+    "It gave him",
+    "nuggets for a *year.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "And one hundred thousand dollars to the Dave Thomas Foundation for Adoption.",
+   "caps": [
+    "And *$100,000*",
+    "to the *Dave Thomas*",
+    "Foundation",
+    "for *Adoption.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "One customer got a real answer, and everyone watched.",
+   "caps": [
+    "One *customer*",
+    "got a *real answer,*",
+    "and *everyone*",
+    "*watched.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Your quiet clients do not need eighteen million shares. Message Health sends the one text.",
+   "caps": [
+    "Your *quiet clients*",
+    "do not need *18 million*",
+    "shares. *Message Health*",
+    "sends the *one text.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

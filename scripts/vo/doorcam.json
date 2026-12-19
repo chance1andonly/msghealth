@@ -1,0 +1,115 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "The door camera caught one man outside, eleven Saturdays in a row.",
+   "caps": [
+    "The *door camera*",
+    "caught one man *outside,*",
+    "*eleven* Saturdays",
+    "in a *row.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up shop, the footage is plain. He walks up, reads the sign, leaves.",
+   "caps": [
+    "In this *made-up* shop,",
+    "the footage is plain.",
+    "He walks up,",
+    "reads the sign, *leaves.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Eleven weeks ago he missed one visit, and felt too awkward to return.",
+   "caps": [
+    "*Eleven* weeks ago",
+    "he missed *one visit,*",
+    "and felt too *awkward*",
+    "to *return.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The owner sent no text. He figured the man had moved on.",
+   "caps": [
+    "The owner *sent*",
+    "*no text.*",
+    "He figured the man",
+    "had *moved on.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The man was waiting for one line. No worries, come on in.",
+   "caps": [
+    "The man was waiting",
+    "for *one line.*",
+    "No worries,",
+    "*come on in.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Week twelve, the owner sends one text. The door opens.",
+   "caps": [
+    "Week *twelve,*",
+    "the owner sends",
+    "*one text.*",
+    "The door *opens.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45,
+   "show": "Week twelve, the owner sends one text. The door opens."
+  },
+  {
+   "say": "Most quiet clients are standing outside, waiting to be asked back.",
+   "caps": [
+    "Most *quiet clients*",
+    "are standing *outside,*",
+    "waiting to be",
+    "*asked back.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health spots who is standing outside, so nobody waits eleven Saturdays.",
+   "caps": [
+    "*Message Health* spots",
+    "who is *standing outside,*",
+    "so nobody waits",
+    "*eleven Saturdays.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
