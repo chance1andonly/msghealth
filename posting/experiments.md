@@ -472,3 +472,18 @@ SCALE: nothing clears 1.5x; own-the-flaw and answer-the-message stay the exploit
 STOP: impossible-number, secret-reveal and accusation hooks; pov format; loyalty-math and loyalty-thank-you (0.213 and 0.198 retention).
 START: security-log format (242); almost-returned family (242).
 SCALE: nothing clears 1.5x; own-the-flaw (0.369) and answer-the-message stay the exploit slots (both built this batch).
+## Daily review 2026-12-19, evening batch (stats 19:25 UTC, 186 reels, GROWTH section 7)
+- Top 3 share_rate (50+ views): 198-soup-split 0.12% (935 views); all other reels 0%. Top save_rate: 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 74-kfc-no-chicken 0.95% (117).
+- Top 3 retention (50+ views): 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 202-crown-pilot 0.121 (88).
+- Tags (3+ reels, median views / retention): hook_type absurd-action 74 / 127 / 0.285, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213, accusation 5 / 109 / 0.239. family: own-the-flaw 10 / 148 / 0.354 (best), reason-to-come-back 4 / 114 / 0.353, loyalty-math 3 / 126 / 0.213, loyalty-thank-you 5 / 117 / 0.198. voice: female 46 / 125 / 0.276, male 65 / 124 / 0.285. format: story 85 / 128 / 0.294, countdown 3 / 137 / 0.32, pov 4 / 114 / 0.213. Account median about 127 views, 0.283 retention. Nothing with 3+ reels clears 1.5x.
+- Account 28d: reach 20,691, profile views 35. Follows data missing, so posting days cannot be tied to follows. IG research not run (no IG_TOKEN in this session).
+- Live: E-voice-02 (214 female 140 views / 0.308; 215 male 122 / 0.309): no winner, margin 0.001 retention, voice is not a lever; closed. No new one-variable experiment started (queue reels tagged none).
+- Queue held date-locked 140 and 204 plus 244 (built by another run, posted since), so built 245, 246, 247. Holidays: Christmas covered, nothing missing in the next 10 days; New Year builds from 12-21.
+- Built: 245 two men one chair (exploit: own-the-flaw, female, made up), 246 fourteen months (explore: guilt-free-return, male, made up), 247 State v. the Quiet Shop (wild: courtroom format, male am_adam, made up). All stamped MADE UP; no real brands. Story bank add (never repeat): double-booked chair apology, fourteen-month return, courtroom trial (all made up).
+- Research note: Duolingo streak restore (June 2026) had only one source for its figures, so it was dropped; A&W Third Pounder is disputed (Snopes), not used.
+- Process: models rebuilt from npm again (kokoro-q8-shards sha fbae9257, kokoro-js voices, @skillninja whisper small parts sha ca732cb1); node_modules symlink target recreated from /opt/npm-tools. QA flags fixed before approval: line over 20 words, "not X, it's Y" reversal, hook "stood" misheard (reworded to "went on trial").
+STOP: impossible-number, secret-reveal and accusation hooks; pov format; loyalty-math and loyalty-thank-you.
+START: courtroom format (247); guilt-free-return family at scale (246).
+SCALE: own-the-flaw (0.354) stays the exploit slot (245); nothing clears 1.5x.
+
