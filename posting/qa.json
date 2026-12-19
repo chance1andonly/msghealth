@@ -1478,7 +1478,7 @@
   "247-state-v-quiet-shop.mp4": {
     "approved": true,
     "sha1": "39d6cd909b00ebb3660b676161a0589bd9b3f902",
-    "checked_at": "2026-12-19T19:46:29.321Z",
-    "note": "validated 2026-12-19 after stats 19:16Z: (1) qa.py ASR heard 'Message Health' and every line, no flags (hook reworded after ASR miss); (2) flicker none, contact sheet readable, nothing cropped; (3) wild slot: new courtroom format (never tried), 2.5s hook 9 words, ~33s, male voice am_adam. moral: silence is assumption, regulars drift when nobody texts first; pivot: Message Health flags who is overdue; grip: 90 days, empty chair since March, verdict in four seconds; hook_type: absurd-action; experiment: none (format test)"
+    "checked_at": "2026-12-19T23:17:35.210Z",
+    "note": "validated 2026-12-19 18:20 ET after stats 23:15Z: (1) pronunciation OK, file sha unchanged since qa.py ASR pass heard Message Health and every line; (2) frames OK, same file, contact sheet readable earlier, nothing cropped; (3) analytics: hook absurd-action is top hook_type (77 reels, median 128 views, top reels 149/180/198 same type), male voice story-length ~33s like top reel 149, family reach-out-first differs from last two (246, 245), caption has hook line, one emoji, question, KEEP CTA, 3+ hashtags; courtroom format is the wild-slot test"
   }
 }
