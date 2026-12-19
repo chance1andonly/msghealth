@@ -1472,8 +1472,8 @@
   "246-fourteen-months.mp4": {
     "approved": true,
     "sha1": "62d5b50aaa5ffbe8d61ea8eac58db8ee38739bd3",
-    "checked_at": "2026-12-19T19:46:29.210Z",
-    "note": "validated 2026-12-19 after stats 19:16Z: (1) qa.py ASR heard 'Message Health' and every line, no flags (reworded line 1, 2, 4 after first QA flags); (2) flicker none, contact sheet readable, nothing cropped; (3) guilt-free-return reel has 0.331 retention vs 0.283 median (1 reel, explore slot), 3.7s hook under 14 words, ~39s in best band, male voice. moral: a door left open brings the quiet client back; pivot: Message Health sends the open-door text; grip: fourteen months, one text, eleven months unanswered; hook_type: before-after; experiment: none"
+    "checked_at": "2026-12-19T21:22:22.795Z",
+    "note": "validated 2026-12-19 16:3x ET after stats 21:20Z: pronunciation OK (ASR 19:46Z, no script change since), frames re-checked 7 stills readable/in frame/caption zone clear (entry frame is an intentional walk-in), analytics: before-after hook 0.331 retention vs 0.283 median, topic differs from 244/245 (silent regular vs bakery reply, two men one chair), ~39s best band, male voice; 247 next"
   },
   "247-state-v-quiet-shop.mp4": {
     "approved": true,
