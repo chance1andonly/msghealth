@@ -1496,7 +1496,7 @@
   "250-gps-recalculating.mp4": {
     "approved": true,
     "sha1": "6902cea92a6401ff76bbeef3b840cc960aeca370",
-    "checked_at": "2026-12-20T15:13:09.192Z",
-    "note": "validated 2026-12-20 10:20 ET: pronunciation OK (same sha1 as 07:48 ASR-clean build, no ASR model in this run), frames OK (contact sheet: subject centered, nothing in caption zone, text readable), analytics: absurd-action hook = all top-3 reels (149, 180, 198); new GPS format and made-up story differ from last two posts (true michelin, true skoda); 32s, KEEP CTA caption, 3 hashtags"
+    "checked_at": "2026-12-20T15:16:53.920Z",
+    "note": "validated 2026-12-20 10:20 ET after 15:14Z stats refresh: pronunciation OK (same sha1 as 07:48 ASR-clean build), frames OK (contact sheet), analytics: absurd-action hook matches top reels (149, 180, 198 unchanged); new GPS format and made-up story differ from last two posts (michelin, skoda); 32s, KEEP CTA, 3 hashtags"
   }
 }
