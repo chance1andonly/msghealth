@@ -1,0 +1,88 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A barber's back in ten minutes sign stayed up for three years.",
+   "caps": [
+    "A barber's",
+    "*back in ten minutes*",
+    "sign stayed up",
+    "for *three years.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up story, he went to lunch on a Tuesday, and forgot it.",
+   "caps": [
+    "In this *made-up* story,",
+    "he went to *lunch*",
+    "on a Tuesday,",
+    "and *forgot it.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clients walked up, read it, and figured he was out.",
+   "caps": [
+    "Clients walked up,",
+    "read it, and",
+    "figured he was *out.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Nobody knocked, and nobody texted him to ask.",
+   "caps": [
+    "*Nobody knocked,*",
+    "and nobody *texted*",
+    "him to ask."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The shop was open the whole time. The sign just said it wasn't.",
+   "caps": [
+    "The shop was *open*",
+    "the whole time.",
+    "The sign just said",
+    "it *wasn't.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.05,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health texts the clients who go quiet: we're back, your chair is open.",
+   "caps": [
+    "*Message Health* texts",
+    "the clients who go quiet:",
+    "*we're back,*",
+    "your chair is *open.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
