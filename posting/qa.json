@@ -1490,8 +1490,8 @@
   "249-skoda-honest.mp4": {
     "approved": true,
     "sha1": "cb19ec938e31080edbe16a94d563bc7a34e09fdb",
-    "checked_at": "2026-12-20T07:48:14.747Z",
-    "note": "QA clean, ASR ok, flicker none, contact sheet ok. moral: say the awkward thing first; pivot: Message Health texts the gone-quiet before they become a joke; grip: Skoda 2000, 60% to 42% (IPA case study only, attributed); hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-20T14:17:13.112Z",
+    "note": "validated 2026-12-20 09:20 ET: pronunciation OK (script read, years as pairs, no ASR model in container), frames OK (contact sheet, 7 shots, subject framed, caption zone clear), analytics: absurd-action true story about a company owning its flaw, 33s, same shape as top 149 (1320) and 180/179 own-the-flaw; topic/style differ from last two posts (state-v-quiet-shop, Michelin)"
   },
   "250-gps-recalculating.mp4": {
     "approved": true,
