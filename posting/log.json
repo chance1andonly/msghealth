@@ -2321,5 +2321,15 @@
     "trial": null,
     "per_day": 10,
     "posted_at": "2026-12-20T00:17:34.902Z"
+  },
+  {
+    "date": "2026-12-20",
+    "slot": 7,
+    "hour": 7,
+    "file": "248-michelin-free-guide.mp4",
+    "media_id": "18110526955998404",
+    "trial": null,
+    "per_day": 10,
+    "posted_at": "2026-12-20T12:16:02.558Z"
   }
 ]
