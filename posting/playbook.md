@@ -778,3 +778,19 @@ STOP: impossible-number, secret-reveal and accusation hooks; pov format; loyalty
 START: courtroom format (247); guilt-free-return family at scale (246).
 SCALE: own-the-flaw (0.354) stays the exploit slot (245); nothing clears 1.5x.
 
+
+## Daily review 2026-12-20, night batch (stats 02:14 UTC, 186 reels, GROWTH section 7)
+- Top 3 share_rate (50+ views): 198-soup-split 0.12% (935 views); every other reel 0%. Top save_rate: 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 74-kfc-no-chicken 0.95% (117).
+- Top 3 retention (50+ views): 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178), 59-heater-sign 0.522 (170).
+- Bottom 3 (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 202-crown-pilot 0.121 (88).
+- Tags (3+ reels, median views / retention): hook_type absurd-action 78 / 128 / 0.291, impossible-number 19 / 114 / 0.285, secret-reveal 6 / 114 / 0.213, accusation 5 / 109 / 0.239. family: own-the-flaw 11 / 148 / 0.369, answer-the-message 13 / 130 / 0.308, reason-to-come-back 4 / 114 / 0.353, loyalty-math 3 / 126 / 0.213, loyalty-thank-you 5 / 117 / 0.198. voice: female 49 / 129 / 0.28, male 66 / 124 / 0.283. format: story 88 / 128 / 0.294, pov 4 / 114 / 0.213, ultra-short 6 / 114 / 0.258. length: under30 0.321 retention vs 45-60 0.247 (22 reels each). Account median 127 views, 0.286 retention. Nothing with 3+ reels clears 1.5x.
+- Account 28d: reach 21,194, profile views 36. Follows data missing, so posting days cannot be tied to follows. IG research not run (no IG_TOKEN here).
+- Experiments: E-voice-02 closed 12-19 (no winner). NEW E-len-01 live: michelintire is the ~27 s cut (tag E-len-01); the 55 s cut of the same story is due next run, post both in the same hour band >= 12 h apart.
+- Queue held only date-locked 140 and 204 (245-247 posted), so built michelintire, skodahonest, gpsrecalc. Holidays: Christmas covered; New Year is 11 days out, builds from 12-21.
+- Facts, michelintire: Wikipedia Guide Michelin and Belles and Gals (1900; about 35,000 copies free; goal more driving and tire wear; copies used to prop up a workbench; 7 francs). Sources disagree on the year charging began (1920 vs 1922) and on the exact quote: reel says only "charged seven francs". The fewer-than-3,000-cars figure is Wikipedia only: not used. Story bank add (never repeat): Michelin guide 1900.
+- Facts, skodahonest: Campaign Adwatch (motor show and vandal-badge ads, tagline "It's a Skoda. Honest.") and Wikipedia (early 2000 Fabia launch, Fallon). 60% to 42% marque rejection is the IPA case study only, so voiced as "the industry's own case study". Campaign-only figures (49% recall, 4m pounds, 30% sales) not used. Story bank add (never repeat): Skoda "It's a Skoda. Honest." 2000.
+- Built: michelintire (exploit: reason-to-come-back, female af_sarah, true, E-len-01 short), skodahonest (exploit: own-the-flaw, male am_michael, true), gpsrecalc (wild: GPS navigation format, female af_heart, made up). Story bank add (never repeat): GPS recalculating regular (made up).
+- Process: models rebuilt from npm again (kokoro-q8-shards sha fbae9257, whisper small parts sha ca732cb1); voices.bin made from kokoro-js voice files as an npz; playwright linked from /opt/npm-tools.
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
+START: GPS navigation format (gpsrecalc); the E-len-01 length test (short cut now, 55 s cut next run).
+SCALE: own-the-flaw (0.369 retention, 1.3x) and reason-to-come-back (0.353) stay the exploit slots; nothing clears 1.5x.

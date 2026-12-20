@@ -1480,5 +1480,23 @@
     "sha1": "39d6cd909b00ebb3660b676161a0589bd9b3f902",
     "checked_at": "2026-12-19T23:17:35.210Z",
     "note": "validated 2026-12-19 18:20 ET after stats 23:15Z: (1) pronunciation OK, file sha unchanged since qa.py ASR pass heard Message Health and every line; (2) frames OK, same file, contact sheet readable earlier, nothing cropped; (3) analytics: hook absurd-action is top hook_type (77 reels, median 128 views, top reels 149/180/198 same type), male voice story-length ~33s like top reel 149, family reach-out-first differs from last two (246, 245), caption has hook line, one emoji, question, KEEP CTA, 3+ hashtags; courtroom format is the wild-slot test"
+  },
+  "248-michelin-free-guide.mp4": {
+    "approved": true,
+    "sha1": "deee4f98462d611adb494098a92f36bae3a975d2",
+    "checked_at": "2026-12-20T07:48:14.661Z",
+    "note": "QA clean, ASR ok, flicker none, contact sheet ok; E-len-01 short cut (~27s), 55s cut next run. moral: a free thing gets used as a table leg, give people a reason to come back; pivot: Message Health gives quiet clients a reason to drive back; grip: 1900, 35,000 free guides; hook_type: absurd-action; experiment: E-len-01"
+  },
+  "249-skoda-honest.mp4": {
+    "approved": true,
+    "sha1": "cb19ec938e31080edbe16a94d563bc7a34e09fdb",
+    "checked_at": "2026-12-20T07:48:14.747Z",
+    "note": "QA clean, ASR ok, flicker none, contact sheet ok. moral: say the awkward thing first; pivot: Message Health texts the gone-quiet before they become a joke; grip: Skoda 2000, 60% to 42% (IPA case study only, attributed); hook_type: absurd-action; experiment: none"
+  },
+  "250-gps-recalculating.mp4": {
+    "approved": true,
+    "sha1": "6902cea92a6401ff76bbeef3b840cc960aeca370",
+    "checked_at": "2026-12-20T07:48:14.836Z",
+    "note": "QA clean, ASR ok, flicker none, contact sheet ok. MADE UP, new GPS format. moral: quiet clients never hear the road is open; pivot: Message Health texts turn around your chair is open; grip: 90 days driving away; hook_type: absurd-action; experiment: none"
   }
 }

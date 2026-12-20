@@ -1,0 +1,92 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A car company ran commercials laughing at its own cars.",
+   "caps": [
+    "A car company ran",
+    "*commercials laughing*",
+    "at its *own cars.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "Skoda, 2000. In Britain, Skoda jokes were everywhere.",
+   "caps": [
+    "*Skoda,* 2000.",
+    "In Britain,",
+    "*Skoda jokes*",
+    "were everywhere."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "At a motor show, staff won't put the new car on the Skoda stand.",
+   "caps": [
+    "At a motor show,",
+    "staff won't put the",
+    "new car on the",
+    "*Skoda stand.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Next, vandals stick a Skoda badge on a man's car, and the attendant apologizes.",
+   "caps": [
+    "Next, vandals",
+    "stick a *Skoda badge*",
+    "on a man's car,",
+    "and the *attendant*",
+    "*apologizes.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The line: It's a Skoda. Honest. One study says rejection fell from sixty percent to forty-two.",
+   "caps": [
+    "The line:",
+    "*It's a Skoda. Honest.*",
+    "One study says",
+    "rejection fell *60%*",
+    "to *42%.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health texts every client who went quiet, before anyone laughs at the empty chair.",
+   "caps": [
+    "*Message Health* texts",
+    "every client who",
+    "went *quiet,* before",
+    "anyone laughs at",
+    "the *empty chair.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Recalculating. You have been driving away from the barbershop for ninety days.",
+   "caps": [
+    "*Recalculating.*",
+    "You have been",
+    "*driving away* from",
+    "the barbershop",
+    "for *ninety days.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up navigation, the shop is still two miles away, and he keeps driving past.",
+   "caps": [
+    "In this *made-up*",
+    "navigation, the shop",
+    "is still *two miles*",
+    "away, and he",
+    "keeps *driving past.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Recalculating. Turn around. You missed your usual Thursday.",
+   "caps": [
+    "*Recalculating.*",
+    "*Turn around.*",
+    "You missed your",
+    "usual *Thursday.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Recalculating. Turn around. No text came in all ninety days.",
+   "caps": [
+    "*Recalculating.*",
+    "*Turn around.*",
+    "No *text* came in",
+    "all *ninety days.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Still, the road stayed open the whole time he was driving away.",
+   "caps": [
+    "Still, the road",
+    "stayed *open*",
+    "the whole time he was",
+    "*driving away.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health texts every client who drifts: turn around, your chair is open. No more recalculating.",
+   "caps": [
+    "*Message Health* texts",
+    "every client who drifts:",
+    "*turn around,*",
+    "your chair is *open.*",
+    "No more *recalculating.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

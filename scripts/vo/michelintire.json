@@ -1,0 +1,90 @@
+{
+ "voice": "af_sarah",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A tire company printed a free book to wear out your tires.",
+   "caps": [
+    "A tire company",
+    "printed a *free book*",
+    "to wear out",
+    "your *tires.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In 1900, Michelin gave away about thirty-five thousand copies.",
+   "caps": [
+    "In *1900,* Michelin",
+    "gave away about",
+    "*35,000* copies."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Maps, hotels, mechanics. Every page was a reason to go driving.",
+   "caps": [
+    "Maps, hotels, mechanics.",
+    "Every page was",
+    "a *reason* to",
+    "go *driving.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then the boss saw guides propping up a workbench. Free books were not valued.",
+   "caps": [
+    "Then the boss saw",
+    "guides *propping up*",
+    "a workbench.",
+    "Free books were",
+    "*not valued.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So he charged seven francs, and finally, people read it.",
+   "caps": [
+    "So he charged",
+    "*seven francs,*",
+    "and finally,",
+    "people *read it.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health gives quiet clients a reason to drive back.",
+   "caps": [
+    "*Message Health* gives",
+    "quiet clients a",
+    "*reason* to",
+    "*drive back.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
