@@ -1504,5 +1504,17 @@
     "sha1": "56486378301cb9392c4500c819fae52d9c4155d0",
     "checked_at": "2026-12-20T16:15:01.451Z",
     "note": "validated 2026-12-20 11:20 ET after 15:14Z stats: pronunciation OK (plain words, no years or names, read aloud; no ASR model in container), frames OK (7 stills: sign, door, stamps readable, caption zone clear, no crop), analytics: absurd-action hook = top type (149/180/198), male voice, made-up story ~29s like 198, topic (forgotten sign) and shape differ from last two posts (skoda, gps); caption has hook line, one emoji, question, KEEP, 4 hashtags"
+  },
+  "252-car-wash-texts.mp4": {
+    "approved": true,
+    "sha1": "2bde9356fc4b0609a6603b2731351059b286831f",
+    "checked_at": "2026-12-20T19:39:49.602Z",
+    "note": "QA: ASR clean no flags; flicker none, contact sheet read, captions fit; hook 'A car wash texted lost customers. Nearly twenty dollars per dollar.' ~4 s, one breath; predicted: win-back with a real number is the product's job, no family >1.5x so this is an explore slot. moral: lost customers can be won back by a well-written text; pivot: Message Health texts a barber's lost clients first; grip: nearly twenty dollars profit per dollar, 62% more returning customers; hook_type: number-shock; experiment: none. Facts: Concierge Car Wash (AU/NZ) IPA Effectiveness Awards 2024 silver, LBB + B&T Oct 2024 (62%, 1,988% ROI = $19.88/$1) and IPA abstract (thin database, tiny budget, no price cuts, quirky tailored texts)."
+  },
+  "253-nature-doc-regular.mp4": {
+    "approved": true,
+    "sha1": "c00c6f6dbd3d2dfb42a002af1bd276ac82012c49",
+    "checked_at": "2026-12-20T19:39:49.674Z",
+    "note": "QA: ASR clean no flags; flicker none, contact sheet read, captions fit; hook 'Observe the regular, who has been gone forty days while nobody noticed.' 3.7 s; wild format (nature documentary), clearly MADE UP on screen. moral: regulars drift away silently and nobody notices; pivot: Message Health spots the quiet ones so somebody notices; grip: forty days gone, zero texts sent; hook_type: countdown (best median views 137, retention 0.265); experiment: none"
   }
 }

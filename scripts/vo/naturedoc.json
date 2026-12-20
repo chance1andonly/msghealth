@@ -1,0 +1,100 @@
+{
+ "voice": "am_adam",
+ "speed": 1.06,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Observe the regular, who has been gone forty days while nobody noticed.",
+   "caps": [
+    "Observe *the regular,*",
+    "who has been gone",
+    "*forty days* while",
+    "nobody *noticed.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.0
+  },
+  {
+   "say": "Every four weeks for years, he returned, as regular as clockwork.",
+   "caps": [
+    "Every *four weeks*",
+    "for years, he returned,",
+    "as regular as",
+    "*clockwork.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.06,
+   "gain": 1.0
+  },
+  {
+   "say": "By week six there was no call, and the shop assumed he was busy.",
+   "caps": [
+    "By *week six*",
+    "there was *no call,*",
+    "and the shop",
+    "assumed he was *busy.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.06,
+   "gain": 1.0
+  },
+  {
+   "say": "At week eight he walked right past, toward a new door with its light on.",
+   "caps": [
+    "At *week eight*",
+    "he walked *right past,*",
+    "toward a *new door*",
+    "with its light on."
+   ],
+   "gap": 0.45,
+   "speed": 1.06,
+   "gain": 1.0
+  },
+  {
+   "say": "By week twelve he had moved on, and zero texts had been sent.",
+   "caps": [
+    "By *week twelve*",
+    "he had *moved on,*",
+    "and *zero texts*",
+    "had been sent."
+   ],
+   "gap": 0.45,
+   "speed": 1.06,
+   "gain": 1.0
+  },
+  {
+   "say": "In this made-up documentary, the shop never saw it happen.",
+   "caps": [
+    "In this *made-up*",
+    "documentary, the shop",
+    "never *saw it* happen."
+   ],
+   "gap": 0.45,
+   "speed": 1.06,
+   "gain": 1.0
+  },
+  {
+   "say": "Message Health spots the quiet ones, so somebody notices.",
+   "caps": [
+    "*Message Health* spots",
+    "the *quiet ones,*",
+    "so somebody *notices.*"
+   ],
+   "gap": 0.45,
+   "speed": 1.06,
+   "gain": 1.0
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.0,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

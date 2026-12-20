@@ -1,0 +1,100 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A car wash texted lost customers. Nearly twenty dollars per dollar.",
+   "caps": [
+    "A car wash *texted*",
+    "lost customers.",
+    "Nearly *twenty*",
+    "*dollars* per",
+    "*dollar.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.14,
+   "gain": 1.45
+  },
+  {
+   "say": "Concierge Car Wash was rebuilding after Covid, with a thin customer list and a tiny budget.",
+   "caps": [
+    "Concierge Car Wash",
+    "rebuilding after *Covid,*",
+    "a *thin* customer list",
+    "and a *tiny* budget."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "No price cuts. Just quirky texts, written for each kind of customer.",
+   "caps": [
+    "*No price cuts.*",
+    "Just *quirky texts,*",
+    "written for each",
+    "kind of *customer.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Returning customers rose sixty-two percent.",
+   "caps": [
+    "*Returning* customers",
+    "rose",
+    "*sixty-two* percent."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The win-back goal was beaten more than four times over.",
+   "caps": [
+    "The *win-back* goal",
+    "was beaten",
+    "more than",
+    "*four times* over."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "That case study won silver in twenty twenty-four.",
+   "caps": [
+    "That case study",
+    "won *silver* in",
+    "*2024.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health texts a barber's lost clients first.",
+   "caps": [
+    "*Message Health* texts",
+    "a barber's *lost*",
+    "clients *first.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
