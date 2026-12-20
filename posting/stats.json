@@ -290,7 +290,7 @@
         "reels": 49,
         "median_views": 129,
         "median_share_rate": 0,
-        "median_retention": 0.28
+        "median_retention": 0.285
       },
       {
         "value": "male",
@@ -448,7 +448,7 @@
         "reels": 140,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.283
       },
       {
         "value": "under30",
@@ -492,7 +492,7 @@
         "reels": 89,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.282
       },
       {
         "value": "E-voice-02",
@@ -654,10 +654,10 @@
     ]
   },
   "account_28d": {
-    "reach": 21194,
+    "reach": 21236,
     "profile_views": 36
   },
-  "updated": "2026-12-20T02:14:49.077Z",
+  "updated": "2026-12-20T07:23:47.013Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 186,
@@ -1103,8 +1103,8 @@
       "file": "195-drugstore-quit",
       "posted": "2026-12-13T18:20:12+0000",
       "dur": 35.1,
-      "views": 156,
-      "retention": 0.28,
+      "views": 157,
+      "retention": 0.285,
       "share_rate": 0,
       "save_rate": 0
     },
