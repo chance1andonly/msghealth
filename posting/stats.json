@@ -17,10 +17,10 @@
       },
       {
         "value": "absurd-action",
-        "reels": 79,
+        "reels": 80,
         "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.291
+        "median_retention": 0.285
       },
       {
         "value": "before-after",
@@ -103,10 +103,10 @@
       },
       {
         "value": "answer-the-message",
-        "reels": 13,
+        "reels": 14,
         "median_views": 130,
         "median_share_rate": 0,
-        "median_retention": 0.308
+        "median_retention": 0.281
       },
       {
         "value": "holiday-ritual",
@@ -294,10 +294,10 @@
     "voice": [
       {
         "value": "female",
-        "reels": 49,
+        "reels": 50,
         "median_views": 129,
         "median_share_rate": 0,
-        "median_retention": 0.285
+        "median_retention": 0.281
       },
       {
         "value": "male",
@@ -345,10 +345,10 @@
       },
       {
         "value": "story",
-        "reels": 89,
+        "reels": 90,
         "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.294
+        "median_retention": 0.288
       },
       {
         "value": "split-argument",
@@ -496,7 +496,7 @@
       },
       {
         "value": "none",
-        "reels": 90,
+        "reels": 91,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.281
@@ -519,6 +519,11 @@
   },
   "leaders": {
     "by_shares": [
+      {
+        "file": "235-luka-ninja",
+        "share_rate": 0.0081,
+        "views": 137
+      },
       {
         "file": "198-soup-split",
         "share_rate": 0.0012,
@@ -563,11 +568,6 @@
         "file": "227-avis-number-two",
         "share_rate": 0,
         "views": 3
-      },
-      {
-        "file": "215-custard-male",
-        "share_rate": 0,
-        "views": 122
       }
     ],
     "by_retention": [
@@ -664,7 +664,7 @@
     "reach": 20860,
     "profile_views": 35
   },
-  "updated": "2026-12-20T14:15:43.795Z",
+  "updated": "2026-12-20T15:14:43.663Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 186,
@@ -721,12 +721,12 @@
     },
     {
       "hour": 18,
-      "reels": 6,
+      "reels": 5,
       "median_score": 122
     },
     {
       "hour": 9,
-      "reels": 13,
+      "reels": 14,
       "median_score": 118
     },
     {
@@ -742,8 +742,8 @@
   ],
   "per_day_scores": {
     "6": {
-      "reels": 13,
-      "median_score": 127
+      "reels": 12,
+      "median_score": 122
     },
     "7": {
       "reels": 16,
@@ -758,12 +758,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 121,
+      "reels": 122,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "235-luka-ninja",
+      "posted": "2026-12-18T14:17:03+0000",
+      "dur": 36.5,
+      "views": 137,
+      "retention": 0.281,
+      "share_rate": 0.0081,
+      "save_rate": 0
+    },
     {
       "file": "234-old-timer-logo",
       "posted": "2026-12-18T12:23:25+0000",
@@ -2408,15 +2417,6 @@
       "dur": 49,
       "views": 127,
       "retention": 0.144,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "50-toy-three-steps",
-      "posted": "2026-11-23T23:12:31+0000",
-      "dur": 35.8,
-      "views": 136,
-      "retention": 0.227,
       "share_rate": 0,
       "save_rate": 0
     }
