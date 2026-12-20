@@ -1514,7 +1514,7 @@
   "253-nature-doc-regular.mp4": {
     "approved": true,
     "sha1": "c00c6f6dbd3d2dfb42a002af1bd276ac82012c49",
-    "checked_at": "2026-12-20T19:39:49.674Z",
-    "note": "QA: ASR clean no flags; flicker none, contact sheet read, captions fit; hook 'Observe the regular, who has been gone forty days while nobody noticed.' 3.7 s; wild format (nature documentary), clearly MADE UP on screen. moral: regulars drift away silently and nobody notices; pivot: Message Health spots the quiet ones so somebody notices; grip: forty days gone, zero texts sent; hook_type: countdown (best median views 137, retention 0.265); experiment: none"
+    "checked_at": "2026-12-20T22:18:39.997Z",
+    "note": "validated 2026-12-20 17:25 ET: pronunciation OK (no tricky words, Message Health spelled out), frames OK (8 line frames, subject centered, captions clear of zone, no crop), analytics: countdown hook is top median views (137) after 22:17Z refresh, new documentary format and silent-churn topic differ from last posts (car wash texts, back-in-ten, GPS)"
   }
 }
