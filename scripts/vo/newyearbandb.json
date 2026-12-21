@@ -1,0 +1,111 @@
+{
+ "voice": "am_adam",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Guy Lombardo played Auld Lang Zyne every New Year's Eve for forty-eight years.",
+   "caps": [
+    "*Guy Lombardo* played",
+    "*Auld Lang Syne*",
+    "every New Year's Eve",
+    "for *48 years.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "He and his Royal Canadians started it at midnight, nineteen twenty-nine.",
+   "caps": [
+    "He & his *Royal Canadians*",
+    "started it at midnight,",
+    "*1929.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "At midnight, they played Auld Lang Zyne. Every year until nineteen seventy-six.",
+   "caps": [
+    "At midnight, they",
+    "played *Auld Lang Syne.*",
+    "Every year until",
+    "*1976.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Radio first, then television, without a miss.",
+   "caps": [
+    "*Radio,* then TV,",
+    "without a *miss.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "In nineteen sixty-five, Life magazine said a deep uneasiness would run through America if he skipped it.",
+   "caps": [
+    "In *1965,* Life magazine",
+    "said a deep *uneasiness*",
+    "would run through",
+    "America if he *skipped.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "One song, one minute, and never a miss.",
+   "caps": [
+    "*One song,*",
+    "one minute,",
+    "and *never a miss.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "A regular's haircut runs on a rhythm, until one week it breaks.",
+   "caps": [
+    "A regular's haircut",
+    "runs on a *rhythm,*",
+    "until one week",
+    "it *breaks.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Message Health flags the regular who's gone off rhythm, so you can text first.",
+   "caps": [
+    "*MsgHealth* flags",
+    "the regular who's",
+    "*off rhythm,* so you",
+    "can *text first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0,
+   "show": "MsgHealth flags the regular who's gone off rhythm, so you can text first."
+  },
+  {
+   "say": "Be the band your regulars wait for.",
+   "caps": [
+    "Be the *band*",
+    "your regulars",
+    "*wait for.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.0
+  }
+ ]
+}

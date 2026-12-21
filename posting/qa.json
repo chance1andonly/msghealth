@@ -1522,5 +1522,23 @@
     "sha1": "47f885639fbf18bc28e151c500bfeb8a258c8993",
     "checked_at": "2026-12-21T01:15:52.973Z",
     "note": "validated 2026-12-20 20:25 ET: pronunciation OK (ASR matches script), frames OK (10 lines checked, nothing in caption zone), analytics: own-the-flaw is best family (0.369 retention, 1.3x), absurd-action story hook like top reels 149/180, 34s, differs from last two posts (nature-doc, car-wash)"
+  },
+  "255-new-year-band.mp4": {
+    "approved": true,
+    "sha1": "8cf99187fa3f03e1b0f223f6e226313db93235ce",
+    "checked_at": "2026-12-21T07:49:25.447Z",
+    "note": "3 checks pass: QA no flags (only respelled Auld Lang Zyne), flicker none, hook one-breath. moral: a ritual people wait for is the business, and it breaks when you stop showing up; pivot: Message Health flags the regular gone off rhythm so you text first; grip: 1929-1976, 48 New Year's Eves, Life 1965 uneasiness; hook_type: absurd-action; experiment: E-hook-01 (crazy hook A, post 12-30)"
+  },
+  "257-new-year-band-fact.mp4": {
+    "approved": true,
+    "sha1": "e11bad555f039ff05514fb8a2d3a952eb65136ff",
+    "checked_at": "2026-12-21T07:49:25.559Z",
+    "note": "3 checks pass: QA only respelled-name flag, flicker none. moral: a ritual people wait for is the business; pivot: Message Health flags the regular gone off rhythm; grip: Guy Lombardo 48 years; hook_type: direct-warning (factual hook B); experiment: E-hook-01 (post 12-31 same hour as 255, >=12h later)"
+  },
+  "256-quitters-day.mp4": {
+    "approved": true,
+    "sha1": "02cce1dc9e9941f6836648ccb7456f0e67bc06ca",
+    "checked_at": "2026-12-21T07:49:25.667Z",
+    "note": "3 checks pass: QA no flags, flicker none (4 hard cuts), hook one-breath. moral: people drift silently on a predictable date and one timely text beats it; pivot: Message Health flags who is off their own rhythm so you text that week; grip: Strava Quitter's Day Tuesday Jan 12 2027 (second Tuesday); hook_type: countdown; experiment: none (explore: new family predictable-drift, female af_heart)"
   }
 }

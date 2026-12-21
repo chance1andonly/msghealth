@@ -1,0 +1,112 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Strava can predict the day you'll quit. Tuesday, January twelfth.",
+   "caps": [
+    "Strava can predict",
+    "the day you'll *quit.*",
+    "*Tuesday,*",
+    "*January 12th.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Every January, its data shows the same drop. The second Tuesday.",
+   "caps": [
+    "Every January,",
+    "its data shows",
+    "the same *drop.*",
+    "The *second Tuesday.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "They skip one workout, and then another. No goodbye, no warning.",
+   "caps": [
+    "They skip *one workout,*",
+    "and then *another.*",
+    "No goodbye,",
+    "no *warning.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Strava named it Quitter's Day.",
+   "caps": [
+    "Strava named it",
+    "*Quitter's Day.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Its advice? Don't go it alone. Join a club, or train with friends.",
+   "caps": [
+    "Its advice?",
+    "Don't *go it alone.*",
+    "Join a club, or",
+    "train with *friends.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Because skipping one Tuesday looks small. And nobody calls.",
+   "caps": [
+    "Because *skipping one*",
+    "*Tuesday* looks small.",
+    "And *nobody calls.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Your clients run on a rhythm too. One skipped visit is how they start to leave.",
+   "caps": [
+    "Your clients run on",
+    "a *rhythm* too.",
+    "One *skipped visit* is",
+    "how they start to *leave.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Message Health flags who's gone off their own rhythm, so you can text that week.",
+   "caps": [
+    "*MsgHealth* flags who's",
+    "gone *off their own*",
+    "*rhythm,* so you can",
+    "text *that week.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0,
+   "show": "MsgHealth flags who's gone off their own rhythm, so you can text that week."
+  },
+  {
+   "say": "Text them before their own Quitter's Day.",
+   "caps": [
+    "Text them before",
+    "their own",
+    "*Quitter's Day.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.0
+  }
+ ]
+}

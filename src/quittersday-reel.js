@@ -1,0 +1,18 @@
+// MsgHealth · quittersday · true (Strava "Quitter's Day" = second Tuesday of January; 2027 date Jan 12; advice: club/friends). Sources: endurance.biz 2026, TechRadar 2025, GearJunkie 2019. Black/white graphics.
+(() => {
+  const cal = (t, a, hot, k = 1) => { const days = ['S', 'M', 'T', 'W', 'T', 'F', 'S']; days.forEach((d, i) => text(d, 150 + i * 130, 470, 40, 800, D_G, 'center', 0)); for (let d = 1; d <= 31; d++) { const idx = d + 4, col = idx % 7, row = Math.floor(idx / 7), x = 150 + col * 130, y = 560 + row * 130, is = d === hot; if (is) { const p = 1 + 0.06 * Math.sin(t * 6); circle(x, y, 54 * p, D_W); text(String(d), x, y + 2, 52, 900, '#000', 'center', 0); } else text(String(d), x, y + 2, 44, 700, d < hot ? D_L : D_D, 'center', 0); } };
+  const bars = (t, a) => { const v = [90, 82, 76, 70, 64, 58, 34, 24, 18, 14, 11, 9]; v.forEach((h, i) => { const k = dIn(t, a + i * 0.16, 0.3); const hh = h * 6 * k, x = 130 + i * 70; fillRR(x, 1150 - hh, 52, hh, 8, i === 6 ? D_W : D_G); }); line(110, 1156, 970, 1156, D_D, 6); };
+  const shoes = (x, y, s, col) => { fillRR(x - 90 * s, y - 40 * s, 180 * s, 60 * s, 24 * s, col); line(x - 90 * s, y + 24 * s, x + 90 * s, y + 24 * s, D_G, 8 * s); };
+  const S = [
+    { type: 'art', sfx: [[1, 'dding', 0.14]], draw(t, a, c, L) { dHead('JANUARY 2027'); cal(t, a, 12); dStamp('YOU QUIT', CX, 1330, t, ch(L, 3), 100, -0.04, false); } },
+    { type: 'art', draw(t, a, c, L) { dHead('THE DROP · ILLUSTRATION'); bars(t, a); dStamp('2ND TUESDAY', CX, 1300, t, ch(L, 3), 90, -0.03, true); } },
+    { type: 'art', sfx: [[3, 'dglitch', 0.14]], draw(t, a, c, L) { dHead('NO ANNOUNCEMENT'); for (let i = 0; i < 6; i++) { const x = 90 + i * 150, gone = i >= 3, k = dIn(t, a + i * 0.2); withFade(k, () => { fillRR(x, 600, 130, 130, 16, gone ? D_K : D_W); strokeRR(x, 600, 130, 130, 16, gone ? D_G : '#000', 5); text(gone ? '—' : '✓', x + 65, 672, 70, 900, gone ? D_G : '#000', 'center', 0); }); } dStamp('NO GOODBYE', CX, 1000, t, ch(L, 3), 100, -0.04, false); } },
+    { type: 'art', draw(t, a, c, L) { dHead('STRAVA'); dStamp("QUITTER'S DAY", CX, 760, t, ch(L, 1), 96, -0.04, false); dStamp('IT HAS A NAME', CX, 1000, t, ch(L, 1) + 0.5, 64, 0.03, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('THE ADVICE'); [[220, 0.85], [400, 1], [580, 0.9], [760, 1], [900, 0.85]].forEach(([x, s], i) => dMan(x, 1000, 300 * s, D_W, { arms: 'up', run: t * 5 + i })); dStamp('DON\'T GO ALONE', CX, 1230, t, ch(L, 1), 84, -0.04, false); } },
+    { type: 'art', draw(t, a, c, L) { dHead('TUESDAY'); fillRR(250, 520, 580, 560, 20, D_W); text('TUE', CX, 640, 70, 900, '#000', 'center', 0.1); text('12', CX, 880, 300, 900, '#000', 'center', -0.03); line(300, 580, 780, 1040, '#000', 18); dStamp('NOBODY CALLS', CX, 1260, t, ch(L, 2), 90, -0.03, true); } },
+    { type: 'art', draw(t, a, c, L) { dHead('YOUR CLIENTS'); for (let i = 0; i < 5; i++) { const y = 480 + i * 150, k = dIn(t, a + i * 0.18); withFade(k, () => { fillRR(130, y, 820, 112, 24, i === 3 ? D_K : D_W); strokeRR(130, y, 820, 112, 24, i === 3 ? D_G : '#000', 4); text(i === 3 ? 'SKIPPED' : 'BOOKED', 220, y + 58, 46, 900, i === 3 ? D_G : '#000', 'left', 0.06); }); } dStamp('ONE SKIPPED VISIT', CX, 1290, t, ch(L, 2), 70, -0.03, false); } },
+    { type: 'art', sfx: [[2, 'dglitch', 0.14]], rows: [['Ava', 91], ['Nina', 84], ['Sam', 38], ['Joy', 26]], msg: ['Hey Sam, we noticed you', 'missed us. Cut this week?'], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+    { type: 'art', noWhoosh: true, draw(t, a, c, L) { dHead('JANUARY 2027'); cal(t, a, 12); dStamp('TEXT FIRST', CX, 1330, t, ch(L, 1), 100, -0.04, true); } },
+  ];
+  window.REEL = { name: 'quittersday', who: 'Sam', scenes: S };
+})();
