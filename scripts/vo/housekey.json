@@ -1,0 +1,110 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A barber kept a stranger's house key for eleven months.",
+   "caps": [
+    "A barber kept",
+    "a *stranger's* house key",
+    "for *eleven months.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up shop, it fell out of a coat. The client never came back.",
+   "caps": [
+    "In this *made-up* shop,",
+    "it fell out of a coat.",
+    "The client",
+    "*never came back.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A coupon would have been easy. Instead he texted the truth: I have your key.",
+   "caps": [
+    "A coupon would have",
+    "been easy. Instead he texted",
+    "the *truth:*",
+    "*I have your key.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The client answered in two minutes. He had changed his locks months ago.",
+   "caps": [
+    "The client answered",
+    "in *two minutes.*",
+    "He had changed his locks",
+    "*months ago.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "But he came by that Saturday, laughing, and booked a cut for next month.",
+   "caps": [
+    "But he came by that Saturday,",
+    "laughing, and *booked*",
+    "a cut for",
+    "*next month.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Eleven months of silence ended with four words.",
+   "caps": [
+    "Eleven months of silence",
+    "ended with *four words.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "You may be holding a key for someone right now. Text them first.",
+   "caps": [
+    "You may be holding a key",
+    "for *someone* right now.",
+    "Text them *first.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health shows who has gone quiet, so you never wait eleven months.",
+   "caps": [
+    "*Message Health* shows who",
+    "has gone *quiet,*",
+    "so you never wait",
+    "*eleven months.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

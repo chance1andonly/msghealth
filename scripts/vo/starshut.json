@@ -1,0 +1,100 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Starbucks shut down seven thousand stores on purpose.",
+   "caps": [
+    "*Starbucks* shut down",
+    "*seven thousand* stores",
+    "on *purpose.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "One Tuesday night in February, twenty oh eight, every store went dark for three and a half hours.",
+   "caps": [
+    "One Tuesday night in February,",
+    "*twenty oh eight,*",
+    "every store went dark",
+    "for *three and a half hours.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "There were no sales and no lines. The staff relearned how to pull espresso.",
+   "caps": [
+    "There were *no sales*",
+    "and no lines. The staff",
+    "relearned how",
+    "to pull *espresso.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Its founder said the chain had lost some of its romance and soul. Sales were slipping.",
+   "caps": [
+    "Its founder said the chain",
+    "had lost some of its",
+    "*romance and soul.*",
+    "Sales were *slipping.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "That is how customers leave. No complaint. Just a slow drift.",
+   "caps": [
+    "That is how customers leave.",
+    "*No complaint.*",
+    "Just a *slow drift.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A one-chair shop can't shut down seven thousand stores to fix that. It needs one text.",
+   "caps": [
+    "A one-chair shop can't",
+    "shut down *seven thousand*",
+    "stores to fix that.",
+    "It needs *one text.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health scores every regular, and texts the ones drifting, before the chair goes empty.",
+   "caps": [
+    "*Message Health* scores every regular,",
+    "and texts the ones *drifting,*",
+    "before the chair",
+    "goes *empty.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

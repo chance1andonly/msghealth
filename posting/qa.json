@@ -1540,5 +1540,23 @@
     "sha1": "02cce1dc9e9941f6836648ccb7456f0e67bc06ca",
     "checked_at": "2026-12-21T07:49:25.667Z",
     "note": "3 checks pass: QA no flags, flicker none (4 hard cuts), hook one-breath. moral: people drift silently on a predictable date and one timely text beats it; pivot: Message Health flags who is off their own rhythm so you text that week; grip: Strava Quitter's Day Tuesday Jan 12 2027 (second Tuesday); hook_type: countdown; experiment: none (explore: new family predictable-drift, female af_heart)"
+  },
+  "258-starbucks-shutdown.mp4": {
+    "approved": true,
+    "sha1": "365ccf1c4b174216794b34355e48c965edd75e42",
+    "checked_at": "2026-12-21T19:55:12.631Z",
+    "note": "QA clean (ASR hears message health, 2008 and 7,000 right, no flags); flicker none, contact sheet readable; beats recent reels: own-the-flaw is best retention tag (0.369), hook 8 words. moral: customers drift without a complaint and the fix is to reach them before the numbers say so; pivot: Message Health scores every regular and texts the drifting ones; grip: 7,000 stores shut on purpose, 3.5 hours, Feb 26 2008 (NPR + ABC); hook_type: absurd-action; experiment: none (E-hook-01 live elsewhere)"
+  },
+  "259-house-key.mp4": {
+    "approved": true,
+    "sha1": "7319e1b2d63b2731bbf1e2c2668ea7387f5c4fe1",
+    "checked_at": "2026-12-21T19:55:12.737Z",
+    "note": "QA clean, flicker none, sheet readable; reason-to-come-back is 2nd best retention tag (0.353). moral: one honest message gives a lapsed client a reason to return; pivot: Message Health shows who has gone quiet so you never wait 11 months; grip: stranger's key held 11 months, 4 words (made up, stamped); hook_type: absurd-action; experiment: none"
+  },
+  "260-seven-voicemails.mp4": {
+    "approved": true,
+    "sha1": "d8a19b073d3fed27e8b120db3459dea22b52264a",
+    "checked_at": "2026-12-21T19:55:12.842Z",
+    "note": "QA clean, flicker none, sheet readable; wild format (voicemail list), new missed-signal angle. moral: a regular leaves quietly when messages go unanswered; pivot: Message Health keeps every client message in one shared inbox; grip: 7 voicemails 0 callbacks (made up, stamped); hook_type: countdown; experiment: none"
   }
 }

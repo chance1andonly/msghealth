@@ -1,0 +1,99 @@
+{
+ "voice": "af_sarah",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A client left seven voicemails. Nobody called back.",
+   "caps": [
+    "A client left",
+    "*seven voicemails.*",
+    "Nobody called *back.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up shop, the phone sat in the back room. The first message was polite.",
+   "caps": [
+    "In this *made-up* shop,",
+    "the phone sat in the back room.",
+    "The first message",
+    "was *polite.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The fourth was a question. Number six just sounded tired.",
+   "caps": [
+    "The fourth was a *question.*",
+    "Number six",
+    "just sounded *tired.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The last voicemail was a single word, never mind.",
+   "caps": [
+    "The last voicemail",
+    "was a single word,",
+    "*never mind.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Nobody ever played them, so the client booked a chair across town.",
+   "caps": [
+    "Nobody ever *played* them,",
+    "so the client",
+    "booked a chair",
+    "*across town.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A shop can lose a regular through a phone it never checked. Seven voicemails. Zero callbacks.",
+   "caps": [
+    "A shop can lose a regular",
+    "through a phone",
+    "it *never checked.*",
+    "Seven voicemails. *Zero* callbacks."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health keeps every client message in one shared inbox, so none sit unanswered.",
+   "caps": [
+    "*Message Health* keeps every",
+    "client message in one",
+    "*shared inbox,*",
+    "so none sit *unanswered.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
