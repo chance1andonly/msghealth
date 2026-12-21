@@ -10,10 +10,10 @@
       },
       {
         "value": "absurd-action",
-        "reels": 81,
+        "reels": 82,
         "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.291
+        "median_retention": 0.285
       },
       {
         "value": "before-after",
@@ -207,6 +207,13 @@
         "median_retention": 0.264
       },
       {
+        "value": "lost-and-found",
+        "reels": 1,
+        "median_views": 120,
+        "median_share_rate": 0,
+        "median_retention": 0.225
+      },
+      {
         "value": "regulars-revolt",
         "reels": 1,
         "median_views": 120,
@@ -308,10 +315,10 @@
     "voice": [
       {
         "value": "female",
-        "reels": 51,
-        "median_views": 130,
+        "reels": 52,
+        "median_views": 129,
         "median_share_rate": 0,
-        "median_retention": 0.285
+        "median_retention": 0.281
       },
       {
         "value": "male",
@@ -384,6 +391,13 @@
         "median_views": 121,
         "median_share_rate": 0,
         "median_retention": 0.258
+      },
+      {
+        "value": "airport-carousel",
+        "reels": 1,
+        "median_views": 120,
+        "median_share_rate": 0,
+        "median_retention": 0.225
       },
       {
         "value": "safety-briefing",
@@ -466,14 +480,14 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 20,
-        "median_views": 127,
+        "reels": 19,
+        "median_views": 132,
         "median_share_rate": 0,
-        "median_retention": 0.252
+        "median_retention": 0.258
       },
       {
         "value": "30-45",
-        "reels": 142,
+        "reels": 143,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.283
@@ -517,7 +531,7 @@
       },
       {
         "value": "none",
-        "reels": 94,
+        "reels": 95,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.281
@@ -549,6 +563,11 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "239-unclaimed-thursday",
+        "share_rate": 0,
+        "views": 120
       },
       {
         "file": "238-two-free-stamps",
@@ -584,11 +603,6 @@
         "file": "231-kit-kat-thief",
         "share_rate": 0,
         "views": 130
-      },
-      {
-        "file": "230-vw-lemon",
-        "share_rate": 0,
-        "views": 129
       }
     ],
     "by_retention": [
@@ -682,10 +696,10 @@
     ]
   },
   "account_28d": {
-    "reach": 21072,
+    "reach": 21205,
     "profile_views": 36
   },
-  "updated": "2026-12-20T22:17:09.355Z",
+  "updated": "2026-12-21T00:14:17.147Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 186,
@@ -702,7 +716,7 @@
     },
     {
       "hour": 15,
-      "reels": 21,
+      "reels": 20,
       "median_score": 130
     },
     {
@@ -717,7 +731,7 @@
     },
     {
       "hour": 17,
-      "reels": 19,
+      "reels": 20,
       "median_score": 127
     },
     {
@@ -763,8 +777,8 @@
   ],
   "per_day_scores": {
     "6": {
-      "reels": 9,
-      "median_score": 112
+      "reels": 8,
+      "median_score": 7
     },
     "7": {
       "reels": 16,
@@ -779,12 +793,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 125,
-      "median_score": 125
+      "reels": 126,
+      "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "239-unclaimed-thursday",
+      "posted": "2026-12-18T22:16:03+0000",
+      "dur": 39.6,
+      "views": 120,
+      "retention": 0.225,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "238-two-free-stamps",
       "posted": "2026-12-18T21:21:56+0000",
@@ -2429,15 +2452,6 @@
       "dur": 35,
       "views": 122,
       "retention": 0.188,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "53-toy-wedding-helicopter",
-      "posted": "2026-11-24T20:13:08+0000",
-      "dur": 48.7,
-      "views": 127,
-      "retention": 0.156,
       "share_rate": 0,
       "save_rate": 0
     }
