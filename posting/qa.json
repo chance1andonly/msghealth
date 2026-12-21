@@ -1556,7 +1556,7 @@
   "260-seven-voicemails.mp4": {
     "approved": true,
     "sha1": "d8a19b073d3fed27e8b120db3459dea22b52264a",
-    "checked_at": "2026-12-21T19:55:12.842Z",
-    "note": "QA clean, flicker none, sheet readable; wild format (voicemail list), new missed-signal angle. moral: a regular leaves quietly when messages go unanswered; pivot: Message Health keeps every client message in one shared inbox; grip: 7 voicemails 0 callbacks (made up, stamped); hook_type: countdown; experiment: none"
+    "checked_at": "2026-12-21T23:21:39.174Z",
+    "note": "validated 2026-12-21 18:35 ET: pronunciation OK (script read, no odd words), frames OK (8 shots checked, nothing in caption zone), analytics: countdown hook has best median views (137) of hook types, 32s inside the 30-45s band (130 median), made-up missed-signal topic differs from last two posts (Starbucks, house key), caption has hook line, one emoji, question, KEEP CTA"
   }
 }
