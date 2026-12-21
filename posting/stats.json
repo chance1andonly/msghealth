@@ -10,10 +10,10 @@
       },
       {
         "value": "absurd-action",
-        "reels": 86,
+        "reels": 88,
         "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.285
+        "median_retention": 0.289
       },
       {
         "value": "before-after",
@@ -67,13 +67,6 @@
         "median_retention": 0.312
       },
       {
-        "value": "own-the-flaw",
-        "reels": 13,
-        "median_views": 148,
-        "median_share_rate": 0,
-        "median_retention": 0.369
-      },
-      {
         "value": "regular-streak",
         "reels": 1,
         "median_views": 146,
@@ -124,10 +117,10 @@
       },
       {
         "value": "answer-the-message",
-        "reels": 15,
-        "median_views": 132,
+        "reels": 16,
+        "median_views": 130,
         "median_share_rate": 0,
-        "median_retention": 0.308
+        "median_retention": 0.289
       },
       {
         "value": "holiday-ritual",
@@ -135,6 +128,13 @@
         "median_views": 130,
         "median_share_rate": 0,
         "median_retention": 0.244
+      },
+      {
+        "value": "own-the-flaw",
+        "reels": 14,
+        "median_views": 129,
+        "median_share_rate": 0,
+        "median_retention": 0.354
       },
       {
         "value": "mutual-silence",
@@ -322,10 +322,10 @@
     "voice": [
       {
         "value": "female",
-        "reels": 54,
-        "median_views": 129,
+        "reels": 56,
+        "median_views": 128,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.284
       },
       {
         "value": "male",
@@ -387,7 +387,7 @@
       },
       {
         "value": "story",
-        "reels": 95,
+        "reels": 97,
         "median_views": 128,
         "median_share_rate": 0,
         "median_retention": 0.294
@@ -494,17 +494,17 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 19,
-        "median_views": 132,
+        "reels": 18,
+        "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.258
       },
       {
         "value": "30-45",
-        "reels": 146,
-        "median_views": 126,
+        "reels": 148,
+        "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.284
+        "median_retention": 0.285
       },
       {
         "value": "under30",
@@ -545,10 +545,10 @@
       },
       {
         "value": "none",
-        "reels": 99,
+        "reels": 101,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.282
       },
       {
         "value": "E-voice-02",
@@ -579,6 +579,16 @@
         "views": 935
       },
       {
+        "file": "245-two-in-one-chair",
+        "share_rate": 0,
+        "views": 117
+      },
+      {
+        "file": "244-midnight-reply",
+        "share_rate": 0,
+        "views": 110
+      },
+      {
         "file": "243-crooked-line",
         "share_rate": 0,
         "views": 213
@@ -607,16 +617,6 @@
         "file": "238-two-free-stamps",
         "share_rate": 0,
         "views": 121
-      },
-      {
-        "file": "237-passport-bill",
-        "share_rate": 0,
-        "views": 140
-      },
-      {
-        "file": "236-the-streak",
-        "share_rate": 0,
-        "views": 146
       }
     ],
     "by_retention": [
@@ -713,16 +713,11 @@
     "reach": 20758,
     "profile_views": 34
   },
-  "updated": "2026-12-21T19:25:27.642Z",
+  "updated": "2026-12-21T22:16:13.853Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 189,
+  "reels_analyzed": 190,
   "by_hour": [
-    {
-      "hour": 20,
-      "reels": 13,
-      "median_score": 132
-    },
     {
       "hour": 10,
       "reels": 22,
@@ -735,12 +730,12 @@
     },
     {
       "hour": 15,
-      "reels": 20,
+      "reels": 21,
       "median_score": 130
     },
     {
       "hour": 14,
-      "reels": 6,
+      "reels": 7,
       "median_score": 129
     },
     {
@@ -756,6 +751,11 @@
     {
       "hour": 19,
       "reels": 14,
+      "median_score": 124
+    },
+    {
+      "hour": 20,
+      "reels": 12,
       "median_score": 124
     },
     {
@@ -791,8 +791,8 @@
   ],
   "per_day_scores": {
     "6": {
-      "reels": 7,
-      "median_score": 7
+      "reels": 6,
+      "median_score": 3
     },
     "7": {
       "reels": 16,
@@ -807,12 +807,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 130,
-      "median_score": 125
+      "reels": 132,
+      "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "245-two-in-one-chair",
+      "posted": "2026-12-19T20:14:56+0000",
+      "dur": 31.8,
+      "views": 117,
+      "retention": 0.297,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "244-midnight-reply",
+      "posted": "2026-12-19T19:31:03+0000",
+      "dur": 35.6,
+      "views": 110,
+      "retention": 0.289,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "243-crooked-line",
       "posted": "2026-12-19T18:24:23+0000",
@@ -2484,15 +2502,6 @@
       "dur": 42.3,
       "views": 7,
       "retention": 0.154,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "54-toy-monster-chase",
-      "posted": "2026-11-25T01:13:09+0000",
-      "dur": 45.9,
-      "views": 132,
-      "retention": 0.129,
       "share_rate": 0,
       "save_rate": 0
     }
