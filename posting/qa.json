@@ -1516,5 +1516,11 @@
     "sha1": "c00c6f6dbd3d2dfb42a002af1bd276ac82012c49",
     "checked_at": "2026-12-20T22:18:39.997Z",
     "note": "validated 2026-12-20 17:25 ET: pronunciation OK (no tricky words, Message Health spelled out), frames OK (8 line frames, subject centered, captions clear of zone, no crop), analytics: countdown hook is top median views (137) after 22:17Z refresh, new documentary format and silent-churn topic differ from last posts (car wash texts, back-in-ten, GPS)"
+  },
+  "254-salted-cake.mp4": {
+    "approved": true,
+    "sha1": "47f885639fbf18bc28e151c500bfeb8a258c8993",
+    "checked_at": "2026-12-21T01:15:52.973Z",
+    "note": "validated 2026-12-20 20:25 ET: pronunciation OK (ASR matches script), frames OK (10 lines checked, nothing in caption zone), analytics: own-the-flaw is best family (0.369 retention, 1.3x), absurd-action story hook like top reels 149/180, 34s, differs from last two posts (nature-doc, car-wash)"
   }
 }

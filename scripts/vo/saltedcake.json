@@ -1,0 +1,114 @@
+{
+ "voice": "am_adam",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A bakery put salt in forty cakes, then texted every family.",
+   "caps": [
+    "A bakery *salted*",
+    "40 cakes, then",
+    "*texted* every",
+    "family."
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Saturday morning. Marlow's Bakery, in a made-up town called Cedar Falls.",
+   "caps": [
+    "*Saturday morning.*",
+    "Marlow's Bakery,",
+    "in a made-up town",
+    "called *Cedar Falls.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Forty cakes boxed and picked up, every one tasting like the sea.",
+   "caps": [
+    "*40 cakes* picked up,",
+    "every one tasting",
+    "like the *sea.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Marlow could stay quiet and hope. Or she could text first.",
+   "caps": [
+    "Marlow could *stay quiet*",
+    "and hope. Or she",
+    "could *text first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "She wrote to all forty. We salted your cake. A fresh one is on us.",
+   "caps": [
+    "She wrote to all 40:",
+    "*We salted*",
+    "*your cake.*",
+    "A fresh one",
+    "is *on us.*"
+   ],
+   "gap": 0.4,
+   "gain": 1.0
+  },
+  {
+   "say": "Thirty-seven came back by Sunday. Three sent a heart.",
+   "caps": [
+    "*37 came back*",
+    "by Sunday.",
+    "Three sent",
+    "a *heart.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "The mistake is forgiven in a day. The silence gets remembered.",
+   "caps": [
+    "The mistake is",
+    "*forgiven* in a day.",
+    "The silence gets",
+    "*remembered.*"
+   ],
+   "gap": 0.45,
+   "gain": 1.0
+  },
+  {
+   "say": "And who's still waiting for you to text first?",
+   "caps": [
+    "And who's still",
+    "waiting for",
+    "you to *text first?*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0
+  },
+  {
+   "say": "Message Health flags who's gone quiet, so you can text first.",
+   "caps": [
+    "*MsgHealth* flags",
+    "who's *gone quiet,*",
+    "so you can",
+    "text *first.*"
+   ],
+   "gap": 0.35,
+   "gain": 1.0,
+   "show": "MsgHealth flags who's gone quiet, so you can text first."
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "gain": 1.0
+  }
+ ]
+}
