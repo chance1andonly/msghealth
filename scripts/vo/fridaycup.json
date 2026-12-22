@@ -1,0 +1,122 @@
+{
+ "voice": "af_sarah",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Every Friday at six fourteen, a coffee got poured for an empty chair.",
+   "caps": [
+    "Every Friday at *6:14,*",
+    "a coffee got poured",
+    "for an *empty chair.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up shop, the chair belonged to Mr. Alvarez. Nine years of Fridays, never missed once.",
+   "caps": [
+    "In this *made-up* shop,",
+    "the chair was *Mr. Alvarez's.*",
+    "*Nine years* of Fridays,",
+    "never missed once."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then one Friday he didn't come, and nobody called, and the cup went cold.",
+   "caps": [
+    "Then one Friday",
+    "he *didn't come,*",
+    "and *nobody called,*",
+    "the cup went *cold.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Five Fridays passed. They kept pouring anyway, still waiting for him.",
+   "caps": [
+    "*Five Fridays* passed.",
+    "They kept *pouring,*",
+    "still waiting for him."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Week six, the owner said, he's just busy. Everyone says that, about everyone who's gone.",
+   "caps": [
+    "Week six, the owner said,",
+    "*he's just busy.*",
+    "Everyone says that."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then she sent one text. Cup's hot on Friday, Mr. Alvarez. No pressure.",
+   "caps": [
+    "Then she sent *one text.*",
+    "Cup's hot on Friday,",
+    "*Mr. Alvarez.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He wrote back in a minute. I broke my hip, I figured you'd forgotten me.",
+   "caps": [
+    "He wrote back in *a minute.*",
+    "*I broke my hip,*",
+    "I figured you'd",
+    "*forgotten me.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health finds the regulars going quiet, and writes that text for you.",
+   "caps": [
+    "*Message Health* finds",
+    "the regulars going *quiet,*",
+    "and writes that",
+    "*text* for you."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He came that Friday. Six cold cups, one warm one. Who is your empty chair?",
+   "caps": [
+    "He came *that Friday.*",
+    "Six cold cups,",
+    "one warm one.",
+    "Who is your *empty chair?*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

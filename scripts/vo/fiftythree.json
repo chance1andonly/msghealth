@@ -1,0 +1,109 @@
+{
+ "voice": "am_adam",
+ "speed": 1.12,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Fifty-three people watched one movie eighteen days straight.",
+   "caps": [
+    "*Fifty-three* people",
+    "watched one movie",
+    "*eighteen days* straight."
+   ],
+   "gap": 0.35,
+   "speed": 1.1,
+   "gain": 1.45
+  },
+  {
+   "say": "December eleventh, twenty seventeen. Netflix tweeted at them: who hurt you?",
+   "caps": [
+    "*December 11,* *2017.*",
+    "Netflix tweeted at them:",
+    "*who hurt you?*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The movie was A Christmas Prince. Nobody had asked Netflix to check in.",
+   "caps": [
+    "The movie was",
+    "*A Christmas Prince.*",
+    "Nobody had asked",
+    "Netflix to *check in.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "It had seen the pattern. Same people, every single day. Then the pattern was the news.",
+   "caps": [
+    "It had seen the *pattern.*",
+    "Same people,",
+    "*every single day.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A writer asked why. Netflix answered, I just want to make sure you're okay.",
+   "caps": [
+    "A writer asked why.",
+    "Netflix answered:",
+    "*I just want to make*",
+    "*sure you're okay.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Every business has people with a pattern. Same day, same time. When it breaks, nobody tells you.",
+   "caps": [
+    "Everyone has a *pattern.*",
+    "Same day, same time.",
+    "When it breaks,",
+    "*nobody tells you.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A one-chair shop can't watch every regular. Message Health scores them all, and texts the ones drifting.",
+   "caps": [
+    "A one-chair shop can't",
+    "watch every *regular.*",
+    "*Message Health* texts",
+    "the ones *drifting.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Netflix noticed fifty-three people. Who is noticing yours?",
+   "caps": [
+    "Netflix noticed *fifty-three.*",
+    "Who is noticing *yours?*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

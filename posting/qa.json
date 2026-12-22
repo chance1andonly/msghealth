@@ -1558,5 +1558,23 @@
     "sha1": "d8a19b073d3fed27e8b120db3459dea22b52264a",
     "checked_at": "2026-12-21T23:21:39.174Z",
     "note": "validated 2026-12-21 18:35 ET: pronunciation OK (script read, no odd words), frames OK (8 shots checked, nothing in caption zone), analytics: countdown hook has best median views (137) of hook types, 32s inside the 30-45s band (130 median), made-up missed-signal topic differs from last two posts (Starbucks, house key), caption has hook line, one emoji, question, KEEP CTA"
+  },
+  "261-fifty-three.mp4": {
+    "approved": true,
+    "sha1": "e3ec9e3d9fd9bed5e4de32a865d932e857feb56f",
+    "checked_at": "2026-12-22T07:51:51.355Z",
+    "note": "QA clean (ASR hears message health, no flags), flicker none, contact sheet readable; predicted >= median retention (~38 s, hook 9 words). moral: a business that notices its regulars' pattern can check in; pivot: a one-chair shop can't watch every regular, Message Health texts the ones drifting; grip: 53 people, 18 days (TIME + Daily Dot 2017-12-11), tweet reply 'I just want to make sure you're okay' (Daily Dot); hook_type: impossible-number; experiment: none (explore: new family noticed-regulars)"
+  },
+  "262-chicken-fries.mp4": {
+    "approved": true,
+    "sha1": "4a82bc688ecaa6e7cb2311a839be9cc285958897",
+    "checked_at": "2026-12-22T07:51:51.476Z",
+    "note": "QA clean, flicker none, sheet readable; moral: customers who miss you rarely say a word, the ones who do bring it back; pivot: Message Health texts the clients going quiet so they hear you miss them; grip: Chicken Fries dropped 2012, back Aug 2014 after fans kept asking on Facebook and Twitter (TIME, Bloomberg, CSM; 'outcry from the day they left' quote is CSM only, Bloomberg says complaints began in 2012); hook_type: absurd-action; experiment: none (exploit: reason-to-come-back, female voice)"
+  },
+  "263-friday-cup.mp4": {
+    "approved": true,
+    "sha1": "f525e35385438aa56575f422fb3984a2e36ba72a",
+    "checked_at": "2026-12-22T07:51:51.610Z",
+    "note": "QA clean, flicker none, sheet readable; clearly fiction (MADE UP stamp + 'made-up shop' spoken); moral: a regular who goes quiet is usually waiting for one text; pivot: Message Health finds the regulars going quiet and writes that text; grip: 6:14 every Friday, nine years, empty chair, six weeks; hook_type: countdown; format countdown-tally (wild slot); experiment: none"
   }
 }

@@ -1,0 +1,108 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Fans begged Burger King for two years for chicken fries.",
+   "caps": [
+    "Fans *begged* Burger King",
+    "for *two years*",
+    "for chicken fries."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "They launched in two thousand five. In twenty twelve, they were dropped from the menu.",
+   "caps": [
+    "Launched in *2005.*",
+    "Dropped from the menu",
+    "in *2012.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Fans posted on Facebook and Twitter, month after month.",
+   "caps": [
+    "Fans posted on *Facebook*",
+    "and *Twitter,*",
+    "month after month."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The chain's marketing chief said the outcry started the day they left.",
+   "caps": [
+    "The marketing chief said",
+    "the *outcry* started",
+    "the *day they left.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "In August, twenty fourteen, Burger King listened. Chicken fries came back, for about three months.",
+   "caps": [
+    "In *August 2014,*",
+    "Burger King *listened.*",
+    "Chicken fries *came back.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The customers who miss you will tell you, if somebody is listening. Most never say a word.",
+   "caps": [
+    "Customers who miss you",
+    "will *tell* you,",
+    "if somebody's *listening.*",
+    "Most never say a word."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health texts the clients going quiet, so they hear you miss them.",
+   "caps": [
+    "*Message Health* texts",
+    "the clients going *quiet,*",
+    "so they hear",
+    "you *miss them.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Fans begged for two years. Yours won't beg. They will just stop.",
+   "caps": [
+    "Fans begged for *two years.*",
+    "Yours won't beg.",
+    "They will just *stop.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
