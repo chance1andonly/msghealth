@@ -1574,7 +1574,7 @@
   "263-friday-cup.mp4": {
     "approved": true,
     "sha1": "f525e35385438aa56575f422fb3984a2e36ba72a",
-    "checked_at": "2026-12-22T07:51:51.610Z",
-    "note": "QA clean, flicker none, sheet readable; clearly fiction (MADE UP stamp + 'made-up shop' spoken); moral: a regular who goes quiet is usually waiting for one text; pivot: Message Health finds the regulars going quiet and writes that text; grip: 6:14 every Friday, nine years, empty chair, six weeks; hook_type: countdown; format countdown-tally (wild slot); experiment: none"
+    "checked_at": "2026-12-22T15:21:09.191Z",
+    "note": "validated 2026-12-22 10:25 ET after 10:20 ET stats refresh: pronunciation OK (script read line by line, no ASR model in this container; 7am QA run was clean on this same file sha), frames OK (contact sheet: nothing cropped, captions clear), analytics: countdown is the top hook_type by median views (137 vs 128 absurd-action), differs in topic and style from last two posts (262 true-brand absurd-action, 261 number story); caption has hook line, one emoji, question, KEEP CTA, 3-4 hashtags"
   }
 }
