@@ -1568,8 +1568,8 @@
   "262-chicken-fries.mp4": {
     "approved": true,
     "sha1": "4a82bc688ecaa6e7cb2311a839be9cc285958897",
-    "checked_at": "2026-12-22T07:51:51.476Z",
-    "note": "QA clean, flicker none, sheet readable; moral: customers who miss you rarely say a word, the ones who do bring it back; pivot: Message Health texts the clients going quiet so they hear you miss them; grip: Chicken Fries dropped 2012, back Aug 2014 after fans kept asking on Facebook and Twitter (TIME, Bloomberg, CSM; 'outcry from the day they left' quote is CSM only, Bloomberg says complaints began in 2012); hook_type: absurd-action; experiment: none (exploit: reason-to-come-back, female voice)"
+    "checked_at": "2026-12-22T14:18:30.814Z",
+    "note": "validated 2026-12-22 09:35 ET: pronunciation OK (script read line by line, years as words, no ASR model in this container), frames OK (9 shots contact sheet, nothing cropped, captions clear), analytics: true-brand absurd-action story like top reel 149 whiskey (1320 views) and 180; differs in topic/style from last posts 259-261; 38s; caption 3 hashtags KEEP CTA"
   },
   "263-friday-cup.mp4": {
     "approved": true,
