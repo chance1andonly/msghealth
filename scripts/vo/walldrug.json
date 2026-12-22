@@ -1,0 +1,130 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Almost nobody walked into this drugstore for five years.",
+   "caps": [
+    "*Almost nobody* walked in",
+    "to this drugstore",
+    "for *five years.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "South Dakota, nineteen thirty-one. The town had two hundred thirty-one people.",
+   "caps": [
+    "*South Dakota, 1931.*",
+    "A town of",
+    "*231 people.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Ted Hustead bought the store, and the cars just drove right past it.",
+   "caps": [
+    "*Ted Hustead* bought it,",
+    "and the cars",
+    "*drove right past.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Summer, nineteen thirty-six. His wife, Dorothy, had an idea: free ice water for travelers.",
+   "caps": [
+    "*Summer 1936.*",
+    "His wife *Dorothy*",
+    "offered travelers",
+    "*free ice water.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Ted painted signs and put them up along the highway.",
+   "caps": [
+    "Ted *painted signs*",
+    "and put them up",
+    "along the *highway.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "By the end of that summer, he was putting signs more than twenty miles out.",
+   "caps": [
+    "By summer's end,",
+    "signs went up",
+    "*20 miles* out."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Today, more than two million people a year stop at Wall Drug.",
+   "caps": [
+    "Today, *2 million*",
+    "people a year",
+    "*stop at Wall Drug.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Your old regulars are driving past your shop right now. Nobody has told them to stop.",
+   "caps": [
+    "Your old regulars",
+    "are *driving past*",
+    "right now. Nobody",
+    "told them to *stop.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health puts that sign in their pocket, one text, sent first.",
+   "caps": [
+    "*Message Health* puts",
+    "that sign in their pocket.",
+    "One *text,* sent *first.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Almost nobody walked in. Until somebody said, stop here.",
+   "caps": [
+    "*Almost nobody* walked in.",
+    "Until somebody said,",
+    "*stop here.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

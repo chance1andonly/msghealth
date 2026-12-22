@@ -1,0 +1,129 @@
+{
+ "voice": "am_adam",
+ "speed": 1.15,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Hyundai promised to take your car back if you got fired.",
+   "caps": [
+    "Hyundai promised",
+    "to take your car back",
+    "if you *got fired.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "January, two thousand nine. New car sales fell thirty-seven percent that month.",
+   "caps": [
+    "*January 2009.*",
+    "New car sales fell",
+    "*37%* that month."
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "Buyers feared one thing: losing the job and still owing on the car.",
+   "caps": [
+    "Buyers feared *one thing:*",
+    "losing the job and",
+    "*still owing* on the car."
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "So Hyundai made an offer. Lose your job within a year, and they take the car back.",
+   "caps": [
+    "Lose your job",
+    "within a year,",
+    "they *take it back.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "That same January, Hyundai sales rose fourteen percent.",
+   "caps": [
+    "Same month,",
+    "Hyundai sales *rose*",
+    "*14 percent.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "Two months in, only two cars had come back.",
+   "caps": [
+    "Two months in,",
+    "only *two cars*",
+    "had come back."
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "The CEO said the offer took the fear off the table.",
+   "caps": [
+    "The CEO said it",
+    "took the *fear*",
+    "off the table."
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "Clients who drift away may be too embarrassed to walk back in.",
+   "caps": [
+    "Drifting clients may be",
+    "*too embarrassed*",
+    "to walk back in."
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "Message Health texts them first, so coming back costs them nothing.",
+   "caps": [
+    "*Message Health* texts",
+    "them *first,*",
+    "so coming back",
+    "*costs nothing.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "Hyundai promised to take the car back. Hardly anyone ever asked.",
+   "caps": [
+    "Hyundai promised",
+    "to take the car back.",
+    "*Hardly anyone* asked."
+   ],
+   "gap": 0.35,
+   "speed": 1.12,
+   "gain": 1.0
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.0,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

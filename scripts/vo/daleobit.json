@@ -1,0 +1,106 @@
+{
+ "voice": "af_sarah",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Dale's haircut routine died last March. Nobody noticed.",
+   "caps": [
+    "Dale's *haircut routine*",
+    "died last *March.*",
+    "*Nobody noticed.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Every three weeks for eleven years, Dale sat in the same chair.",
+   "caps": [
+    "Every *3 weeks*",
+    "for *11 years,*",
+    "same chair."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then he skipped a week, and after that another, and soon a whole month was gone.",
+   "caps": [
+    "He *skipped* a week,",
+    "then *another,*",
+    "soon a *month* was gone."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The calendar still looked full, so the shop assumed Dale was fine.",
+   "caps": [
+    "The calendar still",
+    "looked *full,* so the shop",
+    "*assumed* Dale was fine."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He quietly found another shop, and kept going there instead.",
+   "caps": [
+    "He *quietly* found",
+    "*another shop,* and kept",
+    "going there *instead.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Dale is made up. Your version of Dale is not.",
+   "caps": [
+    "Dale is *made up.*",
+    "Your version",
+    "of Dale is *not.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Message Health shows you who is going quiet, and sends the first text.",
+   "caps": [
+    "*Message Health* shows",
+    "who is going *quiet,*",
+    "and sends the *first text.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Do not write Dale's obituary. Text him.",
+   "caps": [
+    "Don't write *Dale's*",
+    "*obituary.*",
+    "*Text him.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
