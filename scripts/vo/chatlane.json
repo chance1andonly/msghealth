@@ -1,0 +1,120 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A supermarket built a checkout lane that is slow on purpose.",
+   "caps": [
+    "A supermarket built",
+    "a checkout lane that is",
+    "*slow on purpose.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The chain is called Jumbo, in the Netherlands, and the lane is the chat checkout.",
+   "caps": [
+    "It's *Jumbo,* in the",
+    "*Netherlands,* and it's",
+    "the *chat checkout.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Nobody rushes you there. If you want to talk, the cashier talks back.",
+   "caps": [
+    "*Nobody rushes* you.",
+    "If you want to talk,",
+    "the cashier *talks back.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "It started in twenty nineteen, with loneliness in mind.",
+   "caps": [
+    "It started in *2019,*",
+    "with *loneliness*",
+    "in mind."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Two years later, Jumbo announced plans for two hundred of them.",
+   "caps": [
+    "Two years later,",
+    "Jumbo planned",
+    "*200* of them."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Picture the man who chats there every week. Who notices when he stops coming?",
+   "caps": [
+    "Picture the man who",
+    "chats there *every week.*",
+    "Who notices when he",
+    "*stops coming?*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Behind the chair, you are the chat lane, and it is hard to spot every empty week.",
+   "caps": [
+    "Behind the chair,",
+    "*you* are the chat lane.",
+    "Empty weeks are",
+    "*easy to miss.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance learns each client's rhythm and notices when it breaks.",
+   "caps": [
+    "*Clance* learns each",
+    "client's *rhythm* and",
+    "notices when it *breaks.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Stay slow on purpose at the chair. Just be quick when somebody disappears.",
+   "caps": [
+    "Stay *slow on purpose*",
+    "at the chair. Just",
+    "*be quick* when",
+    "somebody disappears."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

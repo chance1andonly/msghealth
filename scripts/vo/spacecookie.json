@@ -1,0 +1,131 @@
+{
+ "voice": "am_adam",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A hotel sent its cookie dough into outer space.",
+   "caps": [
+    "A hotel sent its",
+    "*cookie dough*",
+    "into *outer space.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "DoubleTree hands guests a warm chocolate chip cookie when they check in.",
+   "caps": [
+    "*DoubleTree* hands",
+    "guests a *warm cookie*",
+    "at check in."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "In twenty nineteen, that dough was on the space station.",
+   "caps": [
+    "In *2019,*",
+    "that dough was on",
+    "the *space station.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "On Earth it bakes in under twenty minutes. Up there, it was still underdone at twenty-five.",
+   "caps": [
+    "On Earth, *under 20*",
+    "*minutes.* Up there,",
+    "it was still",
+    "*underdone* at 25."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The best ones needed two hours.",
+   "caps": [
+    "The best ones",
+    "needed *two hours.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "And nobody could eat them until they had been tested.",
+   "caps": [
+    "And *nobody could eat*",
+    "them until they",
+    "had been *tested.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "One of them is now in a Smithsonian museum. It's a front desk snack.",
+   "caps": [
+    "One is now in a",
+    "*Smithsonian* museum.",
+    "It's a",
+    "*front desk snack.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Your shop has a warm cookie too. Some regulars haven't come back for it in months.",
+   "caps": [
+    "Your shop has a",
+    "*warm cookie* too.",
+    "Some regulars haven't",
+    "been back in *months.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices who stopped coming, and drafts the text that invites them back.",
+   "caps": [
+    "*Clance* notices",
+    "who *stopped coming,*",
+    "and drafts the text",
+    "to *invite them back.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A cookie made it to space. All you have to send is a text.",
+   "caps": [
+    "A cookie made it",
+    "*to space.* All you",
+    "have to *send is a text.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

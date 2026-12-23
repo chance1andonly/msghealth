@@ -1,0 +1,130 @@
+{
+ "voice": "af_sarah",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Urgent recall. A Tuesday regular has stopped working.",
+   "caps": [
+    "*Urgent recall.*",
+    "A *Tuesday regular*",
+    "has stopped working."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Model name: Gary. Delivered every week for four years.",
+   "caps": [
+    "Model name: *Gary.*",
+    "Delivered *every week*",
+    "for *four years.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Symptoms include one missed Tuesday, then two, then total silence.",
+   "caps": [
+    "Symptoms: one *missed*",
+    "Tuesday, then two,",
+    "then *total silence.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He filed no complaint and left zero bad reviews.",
+   "caps": [
+    "He filed *no complaint*",
+    "and left",
+    "*zero bad reviews.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Everyone assumed he was on vacation. That vacation started in March.",
+   "caps": [
+    "Everyone assumed he",
+    "was on *vacation.*",
+    "It started in *March.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Since then, he has been buying the same coffee two hundred feet away.",
+   "caps": [
+    "Since then, he buys",
+    "the *same coffee*",
+    "*200 feet* away."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Here is what the staff missed. Gary would have come back if anyone had asked.",
+   "caps": [
+    "What the staff missed:",
+    "Gary would have",
+    "*come back*",
+    "if anyone had *asked.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "If you cut hair, you have a Gary, and probably more than one.",
+   "caps": [
+    "If you cut hair,",
+    "you *have a Gary,*",
+    "probably *more than one.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance spots the skipped week and drafts a text to invite him back.",
+   "caps": [
+    "*Clance* spots the",
+    "*skipped week* and drafts",
+    "a text to",
+    "*invite him back.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Check your own chairs. A regular may have stopped working.",
+   "caps": [
+    "Check your own chairs.",
+    "A *regular* may have",
+    "*stopped working.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

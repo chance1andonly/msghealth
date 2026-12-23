@@ -876,3 +876,19 @@ SCALE: own-the-flaw (0.354) and reason-to-come-back (0.353) stay the exploit slo
 STOP: impossible-number, secret-reveal and accusation hooks beyond what is queued; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
 START: obituary format (266) as the wild slot; guilt-free-return as an exploit-slot family (265, 0.331 on 2 reels so far).
 SCALE: own-the-flaw (0.354) and reason-to-come-back (0.353) stay the exploit slots (264 is reason-to-come-back); nothing clears 1.5x.
+
+## Daily review 2026-12-23, night batch (stats 07:23 UTC, 191 reels, GROWTH section 7)
+- Top 3 share_rate (50+ views): 235-luka-ninja 0.81% (137 views, one share, noise at this sample), 198-soup-split 0.12% (935), 254-salted-cake 0% (114). Top save_rate: 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 74-kfc-no-chicken 0.95% (117).
+- Top 3 retention (50+ views): 243-crooked-line 0.919 (213), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178).
+- Bottom 3 retention (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 202-crown-pilot 0.121 (88).
+- Tags (3+ reels, median views / retention): family reason-to-come-back 134 / 0.353 (best), own-the-flaw 124 / 0.335, loyal-regular 124 / 0.298, answer-the-message 130 / 0.287, silent-churn 121 / 0.27, win-back 121 / 0.214, loyalty-math 121 / 0.213, loyalty-thank-you 117 / 0.198. hook absurd-action 127 / 0.285, impossible-number 114 / 0.285, secret-reveal 114 / 0.213, accusation 109 / 0.239. voice female 128 / 0.284 vs male 122 / 0.283. format story 127 / 0.294. length under30 0.321, 30-45 0.284, 45-60 0.258. Account median 125 views, 0.285 retention. Nothing with 3+ reels clears 1.5x.
+- Account 28d: reach 20,613, profile views 34. Follows data missing, so posting days cannot be tied to follows. IG research not run (no IG_TOKEN here).
+- Experiments: E-hook-01 live (255 crazy hook posts 12-30, 257 factual hook posts 12-31; the earlier E-hook-01 rows in by_tag are older reels). E-len-01 still owes its 55 s Michelin cut; the pace change on 12-23 now confounds it with the 27 s cut, so restart it on a new story. Sequel owed: 235-luka-ninja (one share, not acted on).
+- Queue: 5 approved before this run (140, 204, 255, 256, 257), all date-locked, so built 267, 268, 269. 140 and 204 set first in order.json so the Christmas reels post on 12-23 and 12-24. Holidays: next is MLK 2027-01-18 (build from 01-08).
+- Built: 267 space-cookie (exploit: reason-to-come-back, male am_adam, true), 268 chat-checkout (explore: new family slow-down-and-chat, female af_heart, true), 269 gary-recall (wild: product-recall format, silent-churn, female af_sarah, made up and labelled).
+- Facts, 267: Hilton release 2020-01-23 and FAQ, space.com (25 min underbaked, best ones 120 and 130 min at Luca Parmitano's oven, Earth 16-18 min, not edible until tested, dough on the ISS 2019), WTOP 2024 (one at the Smithsonian; only source for the museum besides space.com's offer story). 268: DutchNews 2021-09-28 and The New Daily 2021-10-12 (Jumbo, Netherlands, first opened 2019, aimed at loneliness, plans for 200); the current count over 200 is one source and is not used.
+- Story bank add (never repeat): DoubleTree space cookie 2019; Jumbo chat checkout; Gary recall notice (made up).
+- Process: kokoro and whisper models downloaded from the GitHub releases named in the task (works; no npm rebuild needed). node_modules is a tracked symlink to /home/claude/ext/msghealth/node_modules: point that folder at /opt/npm-tools/node_modules instead of editing the link. New reel names must be added to the regex on line 29 of scripts/lib.mjs ("^(" not "/^(").
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
+START: product-recall format (269); slow-down-and-chat family (268).
+SCALE: reason-to-come-back (0.353) and own-the-flaw (0.335) stay the exploit slots (267); nothing clears 1.5x.
