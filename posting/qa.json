@@ -835,9 +835,9 @@
   },
   "140-sears-santa.mp4": {
     "approved": true,
-    "sha1": "71a2790fb636c67b334322b27f72488e9f8468b1",
-    "checked_at": "2026-12-23T05:08:42.950Z",
-    "note": "validated 2026-12-23: Clance rebrand, caption spelling checked on frames"
+    "sha1": "8a695185fbdfba6f645c30d7146b00a7b16617c8",
+    "checked_at": "2026-12-23T06:31:48.293Z",
+    "note": "validated 2026-12-23: slower voice and longer pauses (owner), ASR no flags, Clance branding"
   },
   "141-summer-melt.mp4": {
     "approved": true,
@@ -1219,9 +1219,9 @@
   },
   "204-one-card.mp4": {
     "approved": true,
-    "sha1": "fd5e3a6776efad60510c3bfdb601257f3c594212",
-    "checked_at": "2026-12-23T05:05:03.811Z",
-    "note": "validated 2026-12-23: rebranded to Clance (name, wordmark, tryclance.com, site colours), pronunciation checked by ASR, frames OK; story and script otherwise unchanged from previous approval"
+    "sha1": "04f9a8764e0efb08eb050898a1e53cced610dc85",
+    "checked_at": "2026-12-23T06:43:00.410Z",
+    "note": "validated 2026-12-23: slower pace (owner), Clance branding, ASR checked (quittersday line 3 flag is the same as in the earlier approved cut)"
   },
   "205-locked-doors.mp4": {
     "approved": true,
@@ -1525,21 +1525,21 @@
   },
   "255-new-year-band.mp4": {
     "approved": true,
-    "sha1": "026709f4a2f98498a00ea22ece23333b4ec7f4ce",
-    "checked_at": "2026-12-23T05:05:07.779Z",
-    "note": "validated 2026-12-23: rebranded to Clance (name, wordmark, tryclance.com, site colours), pronunciation checked by ASR, frames OK; story and script otherwise unchanged from previous approval"
+    "sha1": "124f9b05d189340af1ce2842f27a14cce59412d2",
+    "checked_at": "2026-12-23T06:43:03.647Z",
+    "note": "validated 2026-12-23: slower pace (owner), Clance branding, ASR checked (quittersday line 3 flag is the same as in the earlier approved cut)"
   },
   "257-new-year-band-fact.mp4": {
     "approved": true,
-    "sha1": "058b86eb378f32180694a6e3a307a33b31d67acb",
-    "checked_at": "2026-12-23T05:05:13.744Z",
-    "note": "validated 2026-12-23: rebranded to Clance (name, wordmark, tryclance.com, site colours), pronunciation checked by ASR, frames OK; story and script otherwise unchanged from previous approval"
+    "sha1": "b8af5f0d1bcce287052df6a07dbe797814e45982",
+    "checked_at": "2026-12-23T06:43:09.487Z",
+    "note": "validated 2026-12-23: slower pace (owner), Clance branding, ASR checked (quittersday line 3 flag is the same as in the earlier approved cut)"
   },
   "256-quitters-day.mp4": {
     "approved": true,
-    "sha1": "e097980546d17497bfb906e6333b1dfc8367d0f8",
-    "checked_at": "2026-12-23T05:05:10.450Z",
-    "note": "validated 2026-12-23: rebranded to Clance (name, wordmark, tryclance.com, site colours), pronunciation checked by ASR, frames OK; story and script otherwise unchanged from previous approval"
+    "sha1": "9753c46c2cc5bdbea9b917230476ed9b751afd6a",
+    "checked_at": "2026-12-23T06:43:06.231Z",
+    "note": "validated 2026-12-23: slower pace (owner), Clance branding, ASR checked (quittersday line 3 flag is the same as in the earlier approved cut)"
   },
   "258-starbucks-shutdown.mp4": {
     "approved": true,

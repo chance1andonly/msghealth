@@ -4,3 +4,4 @@
 - src/brand.js holds these and maps pure black/white to the brand tones. End card: wordmark, "Every regular has a rhythm.", TRYCLANCE.COM, CTA.
 - File names (dist/msghealth-*, repo name) stay as they are.
 - Instagram handle: @tryclance (owner 2026-12-23). It replaces @msghealthco wherever that still appears, including scheduled-task instructions.
+- Pace (owner 2026-12-23): slow enough to follow. scripts/ads-vo.py caps speed (1.0, brand lines 0.88) and widens pauses; don't work around it. Keep scripts short: fewer words, not faster speech.
