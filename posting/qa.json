@@ -1634,7 +1634,7 @@
   "273-tech-support.mp4": {
     "approved": true,
     "sha1": "ce920a2536ae2a3521c1df0500760605dbfe43b4",
-    "checked_at": "2026-12-23T19:40:59.759Z",
-    "note": "checks: (1) qa.py ASR matches, Clance heard, no flags; (2) flicker none, contact sheet checked, Clance only; (3) wild format (support call), under 30s of story, labelled made up. moral: nobody checked in; pivot: Clance notices the missed visit and drafts the text; grip: 11 weeks, zero messages; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-23T21:16:00.453Z",
+    "note": "validated 2026-12-23 16:16 ET: pronunciation OK (qa.py whisper transcript matches, Clance heard, no flags), frames OK (contact sheet and spot frames, Clance only), analytics (stats 21:14 UTC): under 35s, absurd-action hook like the leaders, support-call format breaks the run of stories in the last posts"
   }
 }
