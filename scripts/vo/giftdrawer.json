@@ -1,0 +1,117 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Twenty billion dollars is hiding in junk drawers.",
+   "caps": [
+    "*20 billion dollars*",
+    "is hiding in",
+    "*junk drawers.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "It's sitting there as unused gift cards and store credit.",
+   "caps": [
+    "It's sitting there as",
+    "*unused gift cards*",
+    "and store credit."
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Bankrate found forty-three percent of adults have some.",
+   "caps": [
+    "*Bankrate* found",
+    "*43%* of adults",
+    "have some."
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The average stash was two hundred forty-four dollars.",
+   "caps": [
+    "The average stash",
+    "was *244 dollars.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Somebody already paid for it. Nobody showed up.",
+   "caps": [
+    "Somebody *already paid*",
+    "for it. *Nobody*",
+    "*showed up.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Someone may walk into your shop holding one.",
+   "caps": [
+    "Someone may walk",
+    "into your shop",
+    "*holding one.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "That first visit is a gift. The second one is up to you.",
+   "caps": [
+    "That first visit is",
+    "a gift. The *second*",
+    "*one* is up to you."
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "When someone becomes a regular, Clance notices if they go quiet, and drafts the text.",
+   "caps": [
+    "When they're *regular,*",
+    "*Clance* notices if",
+    "they *go quiet,*",
+    "and drafts the text."
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Don't leave your next regular sitting in a drawer.",
+   "caps": [
+    "Don't leave your",
+    "*next regular* sitting",
+    "in a *drawer.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

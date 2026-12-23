@@ -1,0 +1,129 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Cracker Jack took the toy out of the box.",
+   "caps": [
+    "*Cracker Jack* took",
+    "the *toy out* of",
+    "the box."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Since nineteen twelve, every box had a prize inside.",
+   "caps": [
+    "Since *1912,*",
+    "every box had a",
+    "*prize inside.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Kids dug for it before they ate a single peanut.",
+   "caps": [
+    "Kids *dug for it*",
+    "before they ate",
+    "a single peanut."
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then in twenty sixteen, they swapped the toys for a sticker with a code.",
+   "caps": [
+    "Then in *2016,*",
+    "they swapped the toys",
+    "for a *sticker code.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "To get your prize, you had to download an app.",
+   "caps": [
+    "To get your prize,",
+    "you had to",
+    "*download an app.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A lot of fans hated it.",
+   "caps": [
+    "A lot of fans",
+    "*hated it.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The snack stayed. The little reason to dig was gone.",
+   "caps": [
+    "The snack stayed.",
+    "The little *reason*",
+    "*to dig* was gone."
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Your shop has a prize too. It's the way you treat a regular.",
+   "caps": [
+    "Your shop has a",
+    "*prize* too. It's the",
+    "way you *treat*",
+    "*a regular.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when one stops coming, and drafts the text to bring them back.",
+   "caps": [
+    "*Clance* notices when",
+    "one *stops coming,*",
+    "and drafts the text",
+    "to *bring them back.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Check your box before a regular finds it empty.",
+   "caps": [
+    "*Check your box*",
+    "before a regular",
+    "finds it *empty.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

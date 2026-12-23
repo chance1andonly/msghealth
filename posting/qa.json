@@ -1618,5 +1618,23 @@
     "sha1": "be24f43fc491eee211776000cdc437a817524ae3",
     "checked_at": "2026-12-23T19:20:10.441Z",
     "note": "validated 2026-12-23 14:2x ET: pronunciation OK (ASR clips and final mix match; Clance heard right), frames OK (contact sheet, flicker clean, own drawings, no logo, Clance only), facts Marketing Dive + CNN/6abc + Fox Business 2020-02-19; analytics: true own-the-flaw story with a visual shock hook, same family as top reels 149 (1,320) and 180 (1,264), stats 19:13 UTC"
+  },
+  "271-cracker-jack.mp4": {
+    "approved": true,
+    "sha1": "635227342f67aa453740f3390f5209da1b54be54",
+    "checked_at": "2026-12-23T19:40:59.506Z",
+    "note": "checks: (1) qa.py ASR matches, Clance heard, no flags; (2) flicker none, contact sheet checked, Clance only; (3) best-retention family (reason-to-come-back 0.353), concrete true hook. moral: take away the small reason and people stop looking forward to it; pivot: your shop's prize is how you treat a regular, Clance notices who stops coming; grip: 1912 to 2016 toy swapped for a code; hook_type: absurd-action; experiment: none"
+  },
+  "272-gift-drawer.mp4": {
+    "approved": true,
+    "sha1": "40d41977b6d5e779d03ba68b60505ab62331094c",
+    "checked_at": "2026-12-23T19:40:59.634Z",
+    "note": "checks: (1) qa.py ASR matches, Clance heard, no flags; (2) flicker none, contact sheet checked, Clance only; (3) explore family with a timely post-Christmas hook; reach of impossible-number hooks is average so this is the explore slot. moral: a first visit is not a regular until they come back; pivot: Clance notices when a regular goes quiet; grip: 20 billion dollars unused, 43% of adults, 244 dollars (Bankrate 2024); hook_type: impossible-number; experiment: none"
+  },
+  "273-tech-support.mp4": {
+    "approved": true,
+    "sha1": "ce920a2536ae2a3521c1df0500760605dbfe43b4",
+    "checked_at": "2026-12-23T19:40:59.759Z",
+    "note": "checks: (1) qa.py ASR matches, Clance heard, no flags; (2) flicker none, contact sheet checked, Clance only; (3) wild format (support call), under 30s of story, labelled made up. moral: nobody checked in; pivot: Clance notices the missed visit and drafts the text; grip: 11 weeks, zero messages; hook_type: absurd-action; experiment: none"
   }
 }

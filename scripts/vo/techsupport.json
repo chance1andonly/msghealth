@@ -1,0 +1,106 @@
+{
+ "voice": "af_sarah",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Tech support. Your Denise has stopped responding.",
+   "caps": [
+    "*Tech support.*",
+    "Your *Denise* has",
+    "*stopped responding.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Have you tried waiting for eleven whole weeks?",
+   "caps": [
+    "Have you tried",
+    "waiting for",
+    "*eleven whole weeks?*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Did you try spinning the empty chair? That doesn't count.",
+   "caps": [
+    "Did you try spinning",
+    "the *empty chair?*",
+    "That doesn't count."
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Is she connected to someone else's chair? Please say no.",
+   "caps": [
+    "Is she connected to",
+    "*someone else's* chair?",
+    "Please say no."
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "I searched for your last message to her, and found zero results.",
+   "caps": [
+    "Your last message",
+    "to her? I found",
+    "*zero results.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The fix is one text, sent while she still likes you.",
+   "caps": [
+    "The fix is *one text,*",
+    "sent while she",
+    "*still likes you.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices the missed visit and drafts that text for you.",
+   "caps": [
+    "*Clance* notices the",
+    "*missed visit* and",
+    "drafts it for you."
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Thank you for holding. Denise is still not responding.",
+   "caps": [
+    "Thank you for holding.",
+    "*Denise* is still",
+    "*not responding.*"
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

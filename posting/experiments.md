@@ -599,3 +599,16 @@ SCALE: own-the-flaw (0.354) and reason-to-come-back (0.353) stay the exploit slo
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
 START: product-recall format (269); slow-down-and-chat family (268).
 SCALE: reason-to-come-back (0.353) and own-the-flaw (0.335) stay the exploit slots (267); nothing clears 1.5x.
+
+## Daily review 2026-12-23, afternoon batch (stats 19:24 UTC, 187 reels, GROWTH section 7)
+- Top 3 share_rate (50+ views): 235-luka-ninja 0.81% (137 views, one share), 198-soup-split 0.12% (935), 254-salted-cake 0% (114). Top save_rate: 145-fine-text 1.1%, 167-soda-billboard 0.95%, 74-kfc-no-chicken 0.95%.
+- Top 3 retention (50+ views): 243-crooked-line 0.919 (213), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178). Bottom 3: 186-buckleys-awful 0.107, 76-big-mac-regular 0.119, 202-crown-pilot 0.121.
+- Tags (3+ reels): family reason-to-come-back 134 views / 0.353 retention (winner). hook countdown 137 / 0.28, absurd-action 127 / 0.285, impossible-number 114 / 0.285, accusation 109 / 0.239 (loser), secret-reveal 114 / 0.213 (loser). voice female 128 / 0.284 vs male 122 / 0.283. format story 127 / 0.294. length under30 0.321 vs 45-60 0.258. Nothing with 3+ reels clears 1.5x.
+- Account 28d: reach 20,615, profile views 34. Follows data missing. IG research not run (no IG_TOKEN here).
+- Experiments: E-hook-01 live (255 posts 12-30, 257 posts 12-31). E-len-01 still owes a 55 s cut; restart on a new story.
+- Built: 271 cracker-jack (exploit: reason-to-come-back, female, true), 272 gift-drawer (explore: unredeemed-gift, male am_michael, true), 273 tech-support (wild: support-call format, missed-signal, female af_sarah, made up and labelled).
+- Facts, 271: CBS News and Fox News (prize in every box from Feb 19, 1912); NPR, Fortune, Mental Floss April 2016 (sticker code, Blippar app games, fan backlash); KSDK. The 23 billion toys figure is one source, not used. 272: Bankrate press release 2024-09-23, YouGov, 2,373 adults (43%, $244, about $27B); Capital One Shopping and GCN give about $23B, so the reel says 20 billion. The 43% and $244 trace to the one Bankrate survey.
+- Story bank add (never repeat): Cracker Jack toy swap 2016; unused gift cards; Denise tech support call (made up).
+STOP: impossible-number beyond 272, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
+START: support-call format (273); unredeemed-gift family (272).
+SCALE: reason-to-come-back stays the exploit slot (271); nothing clears 1.5x.
