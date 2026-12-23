@@ -4,17 +4,17 @@
   "slots": [
     7,
     9,
-    10,
     11,
     12,
     13,
     14,
     15,
     17,
-    19
+    19,
+    20
   ],
   "per_day": 10,
   "trial": null,
   "basis": "median views of your own reels by posting hour",
-  "slots_updated": "2026-12-22T19:25:47.806Z"
+  "slots_updated": "2026-12-23T00:16:39.266Z"
 }
