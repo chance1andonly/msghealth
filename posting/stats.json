@@ -508,7 +508,7 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 17,
+        "reels": 16,
         "median_views": 135,
         "median_share_rate": 0,
         "median_retention": 0.258
@@ -724,13 +724,13 @@
     ]
   },
   "account_28d": {
-    "reach": 20429,
+    "reach": 20615,
     "profile_views": 34
   },
-  "updated": "2026-12-23T16:14:25.872Z",
+  "updated": "2026-12-23T19:13:26.961Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 189,
+  "reels_analyzed": 187,
   "by_hour": [
     {
       "hour": 18,
@@ -748,13 +748,13 @@
       "median_score": 130
     },
     {
-      "hour": 14,
-      "reels": 7,
-      "median_score": 129
-    },
-    {
       "hour": 13,
       "reels": 14,
+      "median_score": 127
+    },
+    {
+      "hour": 14,
+      "reels": 6,
       "median_score": 127
     },
     {
@@ -799,13 +799,13 @@
     },
     {
       "hour": 16,
-      "reels": 4,
-      "median_score": 43
+      "reels": 3,
+      "median_score": 112
     }
   ],
   "per_day_scores": {
     "7": {
-      "reels": 12,
+      "reels": 11,
       "median_score": 123
     },
     "8": {
@@ -2496,15 +2496,6 @@
       "retention": 0.363,
       "share_rate": 0,
       "save_rate": 0
-    },
-    {
-      "file": "63-thanksgiving-tv-dinner",
-      "posted": "2026-11-26T21:20:18+0000",
-      "dur": 45.9,
-      "views": 43,
-      "retention": 0.212,
-      "share_rate": 0,
-      "save_rate": 0
     }
   ],
   "top_reels": [
@@ -2663,28 +2654,6 @@
       "comments": 0,
       "caption": "A beer company paid to advertise insults about its own beer 🍺\n\nWould you rather",
       "score": 341
-    },
-    {
-      "id": "18066957329795339",
-      "file": "",
-      "tags": {},
-      "dur": null,
-      "avg_watch_s": 11.433,
-      "retention": null,
-      "share_rate": 0,
-      "save_rate": 0,
-      "interactions": 6,
-      "permalink": "https://www.instagram.com/reel/DgN2AiQh9za/",
-      "hour": 14,
-      "posted": "2026-11-26T19:21:46+0000",
-      "views": 313,
-      "reach": 272,
-      "saved": 0,
-      "shares": 0,
-      "likes": 6,
-      "comments": 0,
-      "caption": "In 1814, a London beer vat burst and killed eight people. The hoop had slipped t",
-      "score": 313
     },
     {
       "id": "17884971723548589",
@@ -2897,6 +2866,34 @@
       "comments": 0,
       "caption": "He skipped pizza for 11 days, and somebody actually noticed 🍕\n\nHow long could y",
       "score": 175
+    },
+    {
+      "id": "17906333277607641",
+      "file": "122-penny-cds",
+      "tags": {
+        "hook_type": "impossible-number",
+        "family": "silent-churn",
+        "voice": "male",
+        "format": "story",
+        "experiment": "none"
+      },
+      "dur": 36.5,
+      "avg_watch_s": 11.755,
+      "retention": 0.322,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 1,
+      "permalink": "https://www.instagram.com/reel/Dgiw0GuKEFK/",
+      "hour": 17,
+      "posted": "2026-12-04T22:20:29+0000",
+      "views": 174,
+      "reach": 153,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "caption": "A company sold eight CDs for one penny 💿\n\nColumbia House went from $1.4 billion",
+      "score": 174
     }
   ]
 }
