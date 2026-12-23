@@ -77,7 +77,8 @@
     "in *one inbox,*",
     "so none go *unanswered.*"
    ],
-   "gap": 0.26
+   "gap": 0.26,
+   "show": "Clance puts every client text in one inbox, so none go unanswered."
   },
   {
    "say": "Comment KEEP to get a full retention audit.",
