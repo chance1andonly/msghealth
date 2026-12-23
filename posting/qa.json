@@ -1610,7 +1610,7 @@
   "269-gary-recall.mp4": {
     "approved": true,
     "sha1": "75e96db69c73ec8f2c005e8b3762e6cb9fe63ec5",
-    "checked_at": "2026-12-23T16:23:57.729Z",
-    "note": "validated 2026-12-23 11:27 ET: pronunciation OK (ASR matches script, Clance correct), frames OK (Clance only, labelled made-up, nothing cropped), analytics: concrete absurd-action hook, female recall-notice format unlike the last two posts (chat checkout, space cookie)"
+    "checked_at": "2026-12-23T17:11:17.374Z",
+    "note": "validated 2026-12-23 12:12 ET: pronunciation OK, frames OK (11:27 check, same file), caption trimmed to 3 hashtags; analytics: concrete absurd-action hook, female recall-notice format unlike the last two posts"
   }
 }
