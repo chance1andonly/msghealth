@@ -892,3 +892,7 @@ SCALE: own-the-flaw (0.354) and reason-to-come-back (0.353) stay the exploit slo
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
 START: product-recall format (269); slow-down-and-chat family (268).
 SCALE: reason-to-come-back (0.353) and own-the-flaw (0.335) stay the exploit slots (267); nothing clears 1.5x.
+
+### 2026-12-23 (14:08 ET posting run, stats 19:13 UTC)
+- Only date-locked 204/255/256/257 were queued with slots due, so built 270 Burger King moldy Whopper ad 2020 (female af_heart, absurd-action, own-the-flaw). Story bank add (never repeat): Moldy Whopper.
+- Facts, 270: Marketing Dive, CNN via 6abc and Fox Business, all 2020-02-19 (34-day time lapse; artificial preservatives being removed in most European countries and 400+ US restaurants). No sales result claimed.

@@ -1,0 +1,123 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Burger King paid to show you a moldy burger.",
+   "caps": [
+    "Burger King *paid*",
+    "to show you a",
+    "*moldy burger.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "In twenty twenty, they filmed one Whopper rotting for thirty four days.",
+   "caps": [
+    "In *2020,* they filmed",
+    "one Whopper *rotting*",
+    "for *34 days.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Green fuzz all over the bun. And that was the ad.",
+   "caps": [
+    "*Green fuzz* all",
+    "over the bun.",
+    "And that was *the ad.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "They were taking artificial preservatives out, so the food could go bad.",
+   "caps": [
+    "They were taking",
+    "artificial",
+    "*preservatives out,*",
+    "so the food",
+    "could *go bad.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Burger King showed the ugly part first, on purpose.",
+   "caps": [
+    "Burger King showed",
+    "the *ugly part first,*",
+    "on purpose."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Your shop has an ugly part too. Some regulars left, and nobody wrote.",
+   "caps": [
+    "Your shop has an",
+    "*ugly part* too.",
+    "Some regulars left,",
+    "and *nobody wrote.*"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So be honest with them. We got busy, and we forgot to check on you.",
+   "caps": [
+    "So be honest:",
+    "*we got busy* and",
+    "we *forgot* to",
+    "check on you."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices who stopped coming, and drafts that text for you.",
+   "caps": [
+    "*Clance* notices",
+    "who *stopped coming,*",
+    "and drafts that",
+    "*text* for you."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A burger got thirty four days of attention. How long has your client been gone?",
+   "caps": [
+    "A burger got",
+    "*34 days* of attention.",
+    "How long has your",
+    "*client* been gone?"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
