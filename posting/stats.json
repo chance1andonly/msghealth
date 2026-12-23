@@ -10,7 +10,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 94,
+        "reels": 95,
         "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.285
@@ -152,7 +152,7 @@
       },
       {
         "value": "own-the-flaw",
-        "reels": 16,
+        "reels": 17,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.335
@@ -329,7 +329,7 @@
       },
       {
         "value": "male",
-        "reels": 78,
+        "reels": 79,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.283
@@ -387,10 +387,10 @@
       },
       {
         "value": "story",
-        "reels": 103,
+        "reels": 104,
         "median_views": 127,
         "median_share_rate": 0,
-        "median_retention": 0.294
+        "median_retention": 0.288
       },
       {
         "value": "split-argument",
@@ -518,7 +518,7 @@
         "reels": 146,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.284
+        "median_retention": 0.283
       },
       {
         "value": "under30",
@@ -559,10 +559,10 @@
       },
       {
         "value": "none",
-        "reels": 109,
+        "reels": 110,
         "median_views": 122,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.281
       },
       {
         "value": "E-voice-02",
@@ -591,6 +591,11 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "258-starbucks-shutdown",
+        "share_rate": 0,
+        "views": 4
       },
       {
         "file": "254-salted-cake",
@@ -626,11 +631,6 @@
         "file": "248-michelin-free-guide",
         "share_rate": 0,
         "views": 134
-      },
-      {
-        "file": "247-state-v-quiet-shop",
-        "share_rate": 0,
-        "views": 6
       }
     ],
     "by_retention": [
@@ -724,13 +724,13 @@
     ]
   },
   "account_28d": {
-    "reach": 20615,
+    "reach": 20637,
     "profile_views": 34
   },
-  "updated": "2026-12-23T19:24:14.221Z",
+  "updated": "2026-12-23T21:14:39.787Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 187,
+  "reels_analyzed": 186,
   "by_hour": [
     {
       "hour": 18,
@@ -744,8 +744,8 @@
     },
     {
       "hour": 15,
-      "reels": 21,
-      "median_score": 130
+      "reels": 22,
+      "median_score": 128
     },
     {
       "hour": 13,
@@ -773,13 +773,13 @@
       "median_score": 124
     },
     {
-      "hour": 8,
-      "reels": 10,
-      "median_score": 123
+      "hour": 20,
+      "reels": 11,
+      "median_score": 124
     },
     {
-      "hour": 20,
-      "reels": 12,
+      "hour": 8,
+      "reels": 10,
       "median_score": 123
     },
     {
@@ -805,7 +805,7 @@
   ],
   "per_day_scores": {
     "7": {
-      "reels": 11,
+      "reels": 10,
       "median_score": 123
     },
     "8": {
@@ -817,12 +817,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 141,
+      "reels": 142,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "258-starbucks-shutdown",
+      "posted": "2026-12-21T20:16:25+0000",
+      "dur": 35.8,
+      "views": 4,
+      "retention": 0.066,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "254-salted-cake",
       "posted": "2026-12-21T01:21:45+0000",
@@ -2485,15 +2494,6 @@
       "dur": 47.2,
       "views": 123,
       "retention": 0.283,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "58-fortyone-miles",
-      "posted": "2026-11-27T01:14:21+0000",
-      "dur": 39.2,
-      "views": 123,
-      "retention": 0.363,
       "share_rate": 0,
       "save_rate": 0
     }
