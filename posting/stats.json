@@ -515,10 +515,10 @@
       },
       {
         "value": "30-45",
-        "reels": 148,
+        "reels": 147,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.284
+        "median_retention": 0.285
       },
       {
         "value": "under30",
@@ -727,10 +727,10 @@
     "reach": 20395,
     "profile_views": 34
   },
-  "updated": "2026-12-23T12:15:23.618Z",
+  "updated": "2026-12-23T14:14:41.235Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 191,
+  "reels_analyzed": 190,
   "by_hour": [
     {
       "hour": 18,
@@ -794,7 +794,7 @@
     },
     {
       "hour": 12,
-      "reels": 12,
+      "reels": 11,
       "median_score": 118
     },
     {
@@ -805,7 +805,7 @@
   ],
   "per_day_scores": {
     "7": {
-      "reels": 14,
+      "reels": 13,
       "median_score": 123
     },
     "8": {
@@ -2512,15 +2512,6 @@
       "dur": 38.8,
       "views": 9,
       "retention": 0.396,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "68-meat-shower",
-      "posted": "2026-11-26T17:20:21+0000",
-      "dur": 43.5,
-      "views": 130,
-      "retention": 0.208,
       "share_rate": 0,
       "save_rate": 0
     }
