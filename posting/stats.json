@@ -515,10 +515,10 @@
       },
       {
         "value": "30-45",
-        "reels": 147,
+        "reels": 146,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.285
+        "median_retention": 0.284
       },
       {
         "value": "under30",
@@ -724,13 +724,13 @@
     ]
   },
   "account_28d": {
-    "reach": 20395,
+    "reach": 20429,
     "profile_views": 34
   },
-  "updated": "2026-12-23T14:14:41.235Z",
+  "updated": "2026-12-23T16:14:25.872Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 190,
+  "reels_analyzed": 189,
   "by_hour": [
     {
       "hour": 18,
@@ -754,7 +754,7 @@
     },
     {
       "hour": 13,
-      "reels": 15,
+      "reels": 14,
       "median_score": 127
     },
     {
@@ -805,7 +805,7 @@
   ],
   "per_day_scores": {
     "7": {
-      "reels": 13,
+      "reels": 12,
       "median_score": 123
     },
     "8": {
@@ -2503,15 +2503,6 @@
       "dur": 45.9,
       "views": 43,
       "retention": 0.212,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "65-headless-mike",
-      "posted": "2026-11-26T18:12:41+0000",
-      "dur": 38.8,
-      "views": 9,
-      "retention": 0.396,
       "share_rate": 0,
       "save_rate": 0
     }
