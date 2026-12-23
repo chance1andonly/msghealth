@@ -10,7 +10,7 @@
       },
       {
         "value": "absurd-action",
-        "reels": 93,
+        "reels": 94,
         "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.285
@@ -137,13 +137,6 @@
         "median_retention": 0.244
       },
       {
-        "value": "own-the-flaw",
-        "reels": 15,
-        "median_views": 129,
-        "median_share_rate": 0,
-        "median_retention": 0.354
-      },
-      {
         "value": "mutual-silence",
         "reels": 2,
         "median_views": 129,
@@ -156,6 +149,13 @@
         "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.279
+      },
+      {
+        "value": "own-the-flaw",
+        "reels": 16,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.335
       },
       {
         "value": "loyal-regular",
@@ -329,8 +329,8 @@
       },
       {
         "value": "male",
-        "reels": 77,
-        "median_views": 124,
+        "reels": 78,
+        "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.283
       },
@@ -387,10 +387,10 @@
       },
       {
         "value": "story",
-        "reels": 102,
+        "reels": 103,
         "median_views": 127,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.294
       },
       {
         "value": "split-argument",
@@ -515,8 +515,8 @@
       },
       {
         "value": "30-45",
-        "reels": 147,
-        "median_views": 125,
+        "reels": 148,
+        "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.284
       },
@@ -559,10 +559,10 @@
       },
       {
         "value": "none",
-        "reels": 108,
+        "reels": 109,
         "median_views": 122,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.282
       },
       {
         "value": "E-voice-02",
@@ -591,6 +591,11 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "254-salted-cake",
+        "share_rate": 0,
+        "views": 114
       },
       {
         "file": "253-nature-doc-regular",
@@ -626,11 +631,6 @@
         "file": "247-state-v-quiet-shop",
         "share_rate": 0,
         "views": 6
-      },
-      {
-        "file": "246-fourteen-months",
-        "share_rate": 0,
-        "views": 137
       }
     ],
     "by_retention": [
@@ -724,13 +724,13 @@
     ]
   },
   "account_28d": {
-    "reach": 20589,
+    "reach": 20613,
     "profile_views": 34
   },
-  "updated": "2026-12-23T00:16:39.265Z",
+  "updated": "2026-12-23T07:23:28.965Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 190,
+  "reels_analyzed": 191,
   "by_hour": [
     {
       "hour": 18,
@@ -773,13 +773,13 @@
       "median_score": 124
     },
     {
-      "hour": 20,
-      "reels": 11,
-      "median_score": 124
-    },
-    {
       "hour": 8,
       "reels": 10,
+      "median_score": 123
+    },
+    {
+      "hour": 20,
+      "reels": 12,
       "median_score": 123
     },
     {
@@ -817,12 +817,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 140,
+      "reels": 141,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "254-salted-cake",
+      "posted": "2026-12-21T01:21:45+0000",
+      "dur": 35.4,
+      "views": 114,
+      "retention": 0.335,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "253-nature-doc-regular",
       "posted": "2026-12-20T22:24:14+0000",
