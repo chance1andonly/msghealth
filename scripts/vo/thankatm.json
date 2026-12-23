@@ -79,9 +79,9 @@
    "speed": 1.12
   },
   {
-   "say": "Message Health shows who's gone quiet, and sends them a text.",
+   "say": "Clance shows who's gone quiet, and sends them a text.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "shows who's",
     "gone *quiet,*",
     "and *sends a text.*"

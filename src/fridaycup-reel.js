@@ -1,4 +1,4 @@
-// MsgHealth · fridaycup · made-up story (clearly fiction, stamped MADE UP): a shop keeps pouring a cup for a regular who stopped coming. No real brands.
+// Clance · fridaycup · made-up story (clearly fiction, stamped MADE UP): a shop keeps pouring a cup for a regular who stopped coming. No real brands.
 (() => {
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);
   const cup = (x, y, s, t, hot, col = D_W) => { fillRR(x - 70 * s, y - 80 * s, 140 * s, 150 * s, 20 * s, col); ring(x + 84 * s, y - 10 * s, 34 * s, col, 12 * s); if (hot) for (let i = 0; i < 3; i++) { const k = (t * 0.6 + i / 3) % 1; line(x - 34 * s + i * 34 * s, y - 100 * s - k * 70 * s, x - 34 * s + i * 34 * s + Math.sin(k * 6) * 9 * s, y - 126 * s - k * 70 * s, `rgba(255,255,255,${0.7 * (1 - k)})`, 7 * s); } };

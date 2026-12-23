@@ -4,9 +4,9 @@
  "start": 0.3,
  "lines": [
   {
-   "say": "What is MsgHealth? It's the app that brings your clients back.",
+   "say": "What is Clance? It's the app that brings your clients back.",
    "caps": [
-    "What is *MsgHealth?*",
+    "What is *Clance?*",
     "The app that *brings clients back.*"
    ],
    "gap": 0.4

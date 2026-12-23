@@ -84,9 +84,9 @@
    "gap": 0.45
   },
   {
-   "say": "Message Health spots the booth four in your client list, and shows you why they went quiet.",
+   "say": "Clance spots the booth four in your client list, and shows you why they went quiet.",
    "caps": [
-    "*Message Health* spots",
+    "*Clance* spots",
     "the *booth four*",
     "in your list."
    ],

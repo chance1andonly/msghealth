@@ -95,9 +95,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health spots who's slipping, before they erase you.",
+   "say": "Clance spots who's slipping, before they erase you.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *slipping,*",
     "before they",
     "*erase you.*"

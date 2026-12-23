@@ -1,4 +1,4 @@
-// MsgHealth · marketbasket · the 2014 Market Basket customer boycott. Sources: CSMonitor 2014-08-28 and Consumerist 2014-08-28 (boycott, bare shelves,
+// Clance · marketbasket · the 2014 Market Basket customer boycott. Sources: CSMonitor 2014-08-28 and Consumerist 2014-08-28 (boycott, bare shelves,
 // deal for Arthur T. Demoulas to buy the company), NPR 2014-07-30 (barren produce, ousted chief); receipts on windows: Boston Globe 2014-12-21,
 // Labor Notes 2014-09-22, Nashua Telegraph 2014-12-31. Drawings are our own generic storefront and shelves; no real logo or photo is reproduced.
 (() => {

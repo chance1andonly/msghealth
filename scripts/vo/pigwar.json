@@ -77,9 +77,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health puts a real person one tap away.",
+   "say": "Clance puts a real person one tap away.",
    "caps": [
-    "*MsgHealth* puts a *real person*",
+    "*Clance* puts a *real person*",
     "one *tap* away."
    ],
    "gap": 0.4
@@ -109,9 +109,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

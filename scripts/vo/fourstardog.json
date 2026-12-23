@@ -80,11 +80,11 @@
    "gap": 0.3
   },
   {
-   "say": "Your regulars drift when nobody notices. Message Health shows who's slipping, and texts them.",
+   "say": "Your regulars drift when nobody notices. Clance shows who's slipping, and texts them.",
    "caps": [
     "Regulars drift when",
     "nobody *notices.*",
-    "*Message Health*",
+    "*Clance*",
     "shows who's *slipping*",
     "and *texts them.*"
    ],

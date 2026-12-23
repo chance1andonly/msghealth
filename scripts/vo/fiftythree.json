@@ -73,11 +73,11 @@
    "gain": 1.45
   },
   {
-   "say": "A one-chair shop can't watch every regular. Message Health scores them all, and texts the ones drifting.",
+   "say": "A one-chair shop can't watch every regular. Clance scores them all, and texts the ones drifting.",
    "caps": [
     "A one-chair shop can't",
     "watch every *regular.*",
-    "*Message Health* texts",
+    "*Clance* texts",
     "the ones *drifting.*"
    ],
    "gap": 0.4,

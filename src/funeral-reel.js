@@ -1,4 +1,4 @@
-// MsgHealth · funeral (Timothy Dexter, Small Business Saturday) · black/white story reel for src/hist.js (drawings use src/doc.js)
+// Clance · funeral (Timothy Dexter, Small Business Saturday) · black/white story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   const hat = (x, y, s, col = D_G) => { poly([[x - 62 * s, y], [x - 30 * s, y - 40 * s], [x, y - 22 * s], [x + 30 * s, y - 40 * s], [x + 62 * s, y], [x, y - 8 * s]], col); };
   const gent = (x, y, h, col = D_W, o = {}) => { dMan(x, y, h, col, o); hat(x, y - h * 0.95, h / 220, o.hatCol || D_G); };

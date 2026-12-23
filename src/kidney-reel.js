@@ -1,4 +1,4 @@
-// MsgHealth · kidney (Seattle, 2008: Starbucks barista Sandie Andersen is a match and gives a kidney to Annamarie Ausnes, a customer of three years) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · kidney (Seattle, 2008: Starbucks barista Sandie Andersen is a match and gives a kidney to Annamarie Ausnes, a customer of three years) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const bean = (x, y, s = 1, col = D_W, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(40, -170);

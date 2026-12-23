@@ -1,4 +1,4 @@
-// MsgHealth · guitar (Dave Carroll, "United Breaks Guitars", 2008-2009) · black/white story reel for src/hist.js (drawings use src/doc.js)
+// Clance · guitar (Dave Carroll, "United Breaks Guitars", 2008-2009) · black/white story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   const guitar = (x, y, s, rot, o = {}) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); const col = o.col || D_L;
     fillRR(-22, -300, 44, 250, 8, D_G); fillRR(-40, -360, 80, 78, 14, col); [-1, 1].forEach((d) => [0, 1, 2].forEach((i) => circle(d * 52, -345 + i * 26, 9, D_G)));

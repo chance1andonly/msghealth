@@ -94,15 +94,15 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health spots who's gone quiet, and helps you text them first.",
+   "say": "Clance spots who's gone quiet, and helps you text them first.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *gone quiet,*",
     "and helps you",
     "*text them first.*"
    ],
    "gap": 0.3,
-   "show": "MsgHealth spots who's gone quiet, and helps you text them first."
+   "show": "Clance spots who's gone quiet, and helps you text them first."
   },
   {
    "say": "Comment KEEP to get a full retention audit.",

@@ -27,13 +27,13 @@ function drawCaption(caps, t, hide) { // black label, white words, accent word i
   ctx.save(); ctx.translate(CX, CAP_Y); ctx.scale(sc, sc); ctx.translate(-CX, -CAP_Y);
   fillRR(CX - tot / 2 - 28, CAP_Y - 40, tot + 56, 80, 12, 'rgba(0,0,0,0.94)'); strokeRR(CX - tot / 2 - 28, CAP_Y - 40, tot + 56, 80, 12, 'rgba(255,255,255,0.35)', 2);
   let x = CX - tot / 2;
-  words.forEach((w) => { if (w.acc) fillRR(x - 8, CAP_Y - 31, w.width + 16, 62, 8, '#fff'); text(w.w, x, CAP_Y + 2, CAP_SIZE, 800, w.acc ? '#000' : '#fff', 'left', 0.01); x += w.width + sp; });
+  words.forEach((w) => { if (w.acc) fillRR(x - 8, CAP_Y - 31, w.width + 16, 62, 8, BRAND.colors.accent); text(w.w, x, CAP_Y + 2, CAP_SIZE, 800, w.acc ? '#000' : '#fff', 'left', 0.01); x += w.width + sp; });
   ctx.restore();
 }
 function finale(t, at) { // the toy end card: black, wordmark, tagline, url, then the KEEP line
   const k = ease.quint(seg(t, at, at + 0.4)); ctx.fillStyle = '#000'; ctx.fillRect(0, 0, 1080, 1920); ctx.save(); ctx.globalAlpha = k;
-  text('MsgHealth', 540, 700, 130, 900, '#fff', 'center', 0); text('Know your customers. Keep your customers.', 540, 800, 36, 500, '#bbb', 'center', 0); ctx.fillStyle = '#fff'; ctx.fillRect(300, 880, 480, 4); text('MSGHEALTH.NET', 540, 960, 40, 800, '#fff', 'center', 0.12); ctx.restore();
-  withFade(seg(t, at + 0.9, at + 1.2), () => { fillRR(120, 1090, 840, 130, 20, '#fff'); text((R.cta || ['Comment KEEP to get a full', 'retention audit.'])[0], 540, 1137, 44, 800, '#000', 'center', 0); text((R.cta || ['Comment KEEP to get a full', 'retention audit.'])[1], 540, 1189, 44, 800, '#000', 'center', 0); });
+  wordmark(540, 690, 620); text(BRAND.tagline, 540, 810, 36, 500, '#bbb', 'center', 0); ctx.fillStyle = '#fff'; ctx.fillRect(300, 880, 480, 4); text('TRYCLANCE.COM', 540, 960, 40, 800, '#fff', 'center', 0.12); ctx.restore();
+  withFade(seg(t, at + 0.9, at + 1.2), () => { fillRR(120, 1090, 840, 130, 65, BRAND.colors.accent); text((R.cta || ['Comment KEEP to get a full', 'retention audit.'])[0], 540, 1137, 44, 800, '#000', 'center', 0); text((R.cta || ['Comment KEEP to get a full', 'retention audit.'])[1], 540, 1189, 44, 800, '#000', 'center', 0); });
 }
 const fit = (s, size, maxW, w = 800) => Math.min(size, size * maxW / tw(s, size, w));
 const ch = (l, k) => wordAt(l, Math.min(k, VO_CLIPS[l].chunks.length - 1)) - 0.05; // time of caption chunk k of line l

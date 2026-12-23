@@ -82,9 +82,9 @@
    "speed": 1.13
   },
   {
-   "say": "Message Health scores every client, spots who's going quiet, and sends them a text for you.",
+   "say": "Clance scores every client, spots who's going quiet, and sends them a text for you.",
    "caps": [
-    "Message Health scores clients,",
+    "Clance scores clients,",
     "spots who's *going quiet,*",
     "and *texts them for you.*"
    ],

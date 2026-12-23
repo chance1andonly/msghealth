@@ -1,4 +1,4 @@
-// MsgHealth · toysaturn · Saturn Homecoming 1994 · toy-world reel config for src/toy.js
+// Clance · toysaturn · Saturn Homecoming 1994 · toy-world reel config for src/toy.js
 window.TOY = { name: 'toysaturn', who: 'Jay', scenes: [
   { set: 'lot', trees: 6, cam: { p: [[0, 0, 3.8, 17], [5.0, 0, 3.4, 15.5]], look: [[0, 0, 2.2, 0]] },
     shops: [{ x: 0, name: 'SATURN FACTORY', w: 16, col: '#9fb6d9', signBg: '#2b55c8', signFg: '#fff', pole: false }],

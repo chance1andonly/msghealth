@@ -1,0 +1,5 @@
+# Clance brand (owner 2026-12-22, overrides every older brand, name and colour note)
+- Name: Clance. Domain: tryclance.com (spoken "try Clance dot com"). Wordmark: assets/clance-wordmark.png (off-white) / clance-wordmark-dark.png. Never set the name in another font as a logo.
+- Colours from tryclance.com: background #0a0a0b, off-white #efeeea, warm grey #b4b2ad / #7d7b78, orange accent #ff7a45 (caption highlight and CTA button only; sparingly). No purple. Fonts Inter / Inter Tight.
+- src/brand.js holds these and maps pure black/white to the brand tones. End card: wordmark, "Every regular has a rhythm.", TRYCLANCE.COM, CTA.
+- File names (dist/msghealth-*, repo name) stay as they are.

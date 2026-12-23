@@ -66,9 +66,9 @@
    "gap": 0.45
   },
   {
-   "say": "Message Health spots the slipping ones and texts them for you, before it bursts.",
+   "say": "Clance spots the slipping ones and texts them for you, before it bursts.",
    "caps": [
-    "MsgHealth spots",
+    "Clance spots",
     "the slipping ones and",
     "*texts them for you,*",
     "before it bursts."

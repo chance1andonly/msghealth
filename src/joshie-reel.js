@@ -1,4 +1,4 @@
-// MsgHealth · joshie · hotel + stuffed giraffe (Ritz-Carlton Amelia Island 2012; Gadling, Jack Morton) · black/white illustrated
+// Clance · joshie · hotel + stuffed giraffe (Ritz-Carlton Amelia Island 2012; Gadling, Jack Morton) · black/white illustrated
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const giraffe = (x, y, s = 1, o = {}) => { ctx.save(); ctx.translate(x, y); ctx.rotate(o.rot || 0); ctx.scale(s, s);

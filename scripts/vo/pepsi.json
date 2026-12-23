@@ -99,9 +99,9 @@
    "speed": 1.13
   },
   {
-   "say": "Message Health spots who's going quiet, and sends each one a text.",
+   "say": "Clance spots who's going quiet, and sends each one a text.",
    "caps": [
-    "Message Health spots",
+    "Clance spots",
     "who's *going quiet,*",
     "and *sends each one a text.*"
    ],

@@ -1,4 +1,4 @@
-// MsgHealth · monalisa (Mon 21 Aug 1911: the Mona Lisa is stolen from the Louvre; nobody notices for more than a day because paintings were often pulled for photos; a visiting artist asks a guard; thousands come to stare at the empty wall; about two years missing, recovered when the thief tries to sell it to a dealer) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain generic portrait silhouette only.
+// Clance · monalisa (Mon 21 Aug 1911: the Mona Lisa is stolen from the Louvre; nobody notices for more than a day because paintings were often pulled for photos; a visiting artist asks a guard; thousands come to stare at the empty wall; about two years missing, recovered when the thief tries to sell it to a dealer) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain generic portrait silhouette only.
 (() => {
   const wall = () => { fillRR(0, 400, W, 820, 0, D_K); line(0, 1220, W, 1220, D_D, 8); line(0, 1160, W, 1160, 'rgba(255,255,255,0.12)', 4); };
   // a framed portrait (generic seated silhouette), or an empty frame with a nail; k = fraction still on the wall

@@ -59,9 +59,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health scores every customer's health.",
+   "say": "Clance scores every customer's health.",
    "caps": [
-    "*MsgHealth* scores every",
+    "*Clance* scores every",
     "customer's *health.*"
    ],
    "gap": 0.3
@@ -83,9 +83,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

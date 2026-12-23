@@ -1,4 +1,4 @@
-// MsgHealth · crystal (2013-2016: Kevin Strahle drinks a 20-year-old Crystal Pepsi on camera, campaigns, Pepsi brings it back) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · crystal (2013-2016: Kevin Strahle drinks a 20-year-old Crystal Pepsi on camera, campaigns, Pepsi brings it back) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   // a clear soda bottle standing on (x, y), about 150 wide and 460 tall at s = 1
   const bottle = (x, y, s = 1, rot = 0, label = true) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);

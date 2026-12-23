@@ -1,4 +1,4 @@
-// MsgHealth · nuggsrt · Carter Wilkerson asked Wendy's how many retweets for a year of nuggets; reply 18 million; he got about 3.4 million, a record; Wendy's gave the nuggets and $100,000 to the Dave Thomas Foundation for Adoption (NPR, Fortune, TechCrunch 2017-05-09). True story, own drawings.
+// Clance · nuggsrt · Carter Wilkerson asked Wendy's how many retweets for a year of nuggets; reply 18 million; he got about 3.4 million, a record; Wendy's gave the nuggets and $100,000 to the Dave Thomas Foundation for Adoption (NPR, Fortune, TechCrunch 2017-05-09). True story, own drawings.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const card = (y, who, lines, k, inv = false, size = 46) => withFade(k, () => { fillRR(130, y, 820, 130 + lines.length * 70, 20, inv ? '#000' : D_W); strokeRR(130, y, 820, 130 + lines.length * 70, 20, D_W, 5); text(who, 170, y + 55, 30, 800, inv ? D_G : '#555', 'left', 0.1); lines.forEach((l, i) => text(l, 170, y + 120 + i * 70, size, 800, inv ? D_W : '#000', 'left', 0)); });

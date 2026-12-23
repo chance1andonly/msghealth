@@ -1,4 +1,4 @@
-// MsgHealth · harrierjet · Pepsi Stuff 1996 Harrier jet ad (7,000,000 points), points sold at 10 cents each, Leonard mailed 15 labels + $700,008.50 check from five investors,
+// Clance · harrierjet · Pepsi Stuff 1996 Harrier jet ad (7,000,000 points), points sold at 10 cents each, Leonard mailed 15 labels + $700,008.50 check from five investors,
 // Pepsi: "obviously a joke"; SDNY Judge Kimba Wood ruled for Pepsi Aug 1999 (Wikipedia Leonard v. Pepsico, Snopes, CBS News). Jet, check and tally are illustrations, no logos.
 (() => {
   const jet = (x, y, s, col = '#fff') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);

@@ -1,4 +1,4 @@
-// MsgHealth · college "summer melt" and text nudges (OES/GSA: control 64.9% vs 68% enrolled; low-income 66.4% to 72.1%; eight personalized texts; HGSE: up to 20% of college-intending seniors never attend; NEBHE Castleman & Page).
+// Clance · college "summer melt" and text nudges (OES/GSA: control 64.9% vs 68% enrolled; low-income 66.4% to 72.1%; eight personalized texts; HGSE: up to 20% of college-intending seniors never attend; NEBHE Castleman & Page).
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const crowd = (t, n, gone, y = 640, fadeAt = 0.3, fadeEnd = 1.6, a = 0) => { const k = ease.out(seg(t, a + fadeAt, a + fadeEnd)); for (let i = 0; i < n; i++) { const x = 110 + (i % 7) * 140, yy = y + Math.floor(i / 7) * 200, off = i % 5 === 3; ctx.save(); ctx.globalAlpha *= off ? 1 - (1 - gone) * k : 1; dMan(x, yy, 160, D_W); ctx.restore(); } };

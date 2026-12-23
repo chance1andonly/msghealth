@@ -1,19 +1,13 @@
-// ─────────────────────────────────────────────────────────────────────────────
-// MsgHealth brand configuration
-//
-// Official logo mark: assets/logo.png (transparent PNG). Brand colour: #4F46E5.
-// Every scene reads its colours from this object, so the whole film re-themes.
-// Re-render after changes:  npm run render
-// ─────────────────────────────────────────────────────────────────────────────
+// Clance brand (owner 2026-12-22; colours taken from tryclance.com). Official wordmark: assets/clance-wordmark.png.
 window.BRAND = {
-  name: 'MsgHealth',
-  tagline: 'Know your customers. Keep your customers.',
+  name: 'Clance',
+  tagline: 'Every regular has a rhythm.',
   closingLine: 'Stop guessing when your customers are planning to leave.',
-  url: 'msghealth.net',
+  url: 'tryclance.com',
   logoFile: 'assets/logo.png', // official mark; a fallback mark is drawn if missing
 
   colors: {
-    primary: '#3a3a3a',   // official brand colour (UI chrome, logo)
+    primary: '#3a3a3a', bg: '#0a0a0b', paper: '#efeeea', muted: '#b4b2ad', accent: '#ff7a45',   // official brand colour (UI chrome, logo)
     primaryDark: '#222222',
     ink: '#111111',       // dark text / wordmark
     healthy: '#3dbb74',
@@ -25,3 +19,7 @@ window.BRAND = {
   // Feature names shown on screen. Only features listed in the brief are used.
   nav: ['Client Health', 'Inbox', 'Bookings', 'Reviews', 'Loyalty', 'Payments', 'Reports', 'Automations'],
 };
+
+// Every canvas draw uses the site's near-black and off-white instead of pure black and white.
+(() => { const MAP = { '#000': '#0a0a0b', '#000000': '#0a0a0b', '#fff': '#efeeea', '#ffffff': '#efeeea' }; const P = CanvasRenderingContext2D.prototype;
+  for (const k of ['fillStyle', 'strokeStyle']) { const d = Object.getOwnPropertyDescriptor(P, k); Object.defineProperty(P, k, { get: d.get, set(v) { d.set.call(this, typeof v === 'string' ? MAP[v.toLowerCase()] || v : v); }, configurable: true }); } })();

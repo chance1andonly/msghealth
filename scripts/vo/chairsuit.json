@@ -101,10 +101,10 @@
    "voice": "am_adam"
   },
   {
-   "say": "In a barbershop, Message Health spots that gap, and helps you text him first.",
+   "say": "In a barbershop, Clance spots that gap, and helps you text him first.",
    "caps": [
     "In a barbershop,",
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "that *gap,*",
     "and helps you",
     "*text him first.*"

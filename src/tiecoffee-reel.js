@@ -1,4 +1,4 @@
-// MsgHealth · tiecoffee · Pret staff could give away drinks to regulars they liked (CEO Clive Schlee, April 2015; Time, The Week, The Drum, HuffPost UK).
+// Clance · tiecoffee · Pret staff could give away drinks to regulars they liked (CEO Clive Schlee, April 2015; Time, The Week, The Drum, HuffPost UK).
 (() => {
   const INK = '#000';
   const white = (y, h) => fillRR(110, y, 860, h, 30, '#fff');

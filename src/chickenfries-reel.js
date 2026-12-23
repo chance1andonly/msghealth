@@ -1,4 +1,4 @@
-// MsgHealth · chickenfries · true story: Burger King dropped Chicken Fries in 2012 (launched 2005) and brought them back Aug 11 2014 after fans kept asking on Facebook and Twitter (TIME 2014-08-11; Bloomberg 2014-08-11; Christian Science Monitor 2014-08-12). Plain drawings only, no logos or packaging.
+// Clance · chickenfries · true story: Burger King dropped Chicken Fries in 2012 (launched 2005) and brought them back Aug 11 2014 after fans kept asking on Facebook and Twitter (TIME 2014-08-11; Bloomberg 2014-08-11; Christian Science Monitor 2014-08-12). Plain drawings only, no logos or packaging.
 (() => {
   const sticks = (x, y, s, n, col) => { for (let i = 0; i < n; i++) fillRR(x + (i % 5) * 70 * s, y + Math.floor(i / 5) * 190 * s, 52 * s, 170 * s, 22 * s, col); };
   const post = (t, at, y, s, big) => { const k = dIn(t, at, 0.35); if (k <= 0) return; ctx.save(); ctx.globalAlpha *= k; ctx.translate((1 - k) * 90, 0); fillRR(120, y, 840, 110, 22, 'rgba(255,255,255,0.1)'); strokeRR(120, y, 840, 110, 22, 'rgba(255,255,255,0.35)', 2); circle(190, y + 55, 28, D_W); text(s, 250, y + 62, 40, 700, D_W, 'left', 0.01); ctx.restore(); };

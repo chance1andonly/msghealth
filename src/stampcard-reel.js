@@ -1,4 +1,4 @@
-// MsgHealth · stampcard · Nunes & Dreze car wash loyalty card study (J. Consumer Research 2006): 8 blank stamps vs 10 with 2 free; 300 customers (Wharton 2006), 19% vs 34% finished (Psychology of Games 2010). True study.
+// Clance · stampcard · Nunes & Dreze car wash loyalty card study (J. Consumer Research 2006): 8 blank stamps vs 10 with 2 free; 300 customers (Wharton 2006), 19% vs 34% finished (Psychology of Games 2010). True study.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const card = (x, y, slots, filled, t, at, label) => { fillRR(x, y, 440, slots > 8 ? 360 : 360, 20, D_D); strokeRR(x, y, 440, 360, 20, D_W, 5); text(label, x + 220, y + 60, 36, 900, D_W, 'center', 0.1); for (let i = 0; i < slots; i++) { const cx = x + 60 + (i % 5) * 80, cy = y + 140 + Math.floor(i / 5) * 100; ring(cx, cy, 32, D_L, 5); if (i < filled) { const k = dIn(t, at + i * 0.12, 0.25); if (k > 0) { circle(cx, cy, 30 * k, D_W); text('OK', cx, cy + 10, 34 * k, 900, '#000', 'center', 0); } } } };

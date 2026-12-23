@@ -1,4 +1,4 @@
-// MsgHealth · lukaninja · Luka Apps, 7, lost a Ninjago Jay minifigure; Lego's reply (KSL Jan 11 2013, Gizmodo Jan 21 2013). Our own drawings: no Lego artwork.
+// Clance · lukaninja · Luka Apps, 7, lost a Ninjago Jay minifigure; Lego's reply (KSL Jan 11 2013, Gizmodo Jan 21 2013). Our own drawings: no Lego artwork.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const note = (y, lines, k, size = 58) => withFade(k, () => { fillRR(150, y, 780, 90 + lines.length * 90, 16, D_W); lines.forEach((l, i) => text(l, CX, y + 90 + i * 90, size, 800, '#000', 'center', 0)); });

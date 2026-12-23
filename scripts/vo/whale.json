@@ -81,9 +81,9 @@
    "speed": 1.13
   },
   {
-   "say": "Message Health finds who's actually going quiet, and sends them a win-back text.",
+   "say": "Clance finds who's actually going quiet, and sends them a win-back text.",
    "caps": [
-    "Message Health finds",
+    "Clance finds",
     "who's *going quiet,*",
     "and sends a *win-back text.*"
    ],

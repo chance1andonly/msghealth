@@ -1,4 +1,4 @@
-// MsgHealth · pizzaden · Fox's Pizza Den, Ligonier PA, January 2014 (AP via Fox News and 6abc; ABC13; Washington Times 2014-01-08).
+// Clance · pizzaden · Fox's Pizza Den, Ligonier PA, January 2014 (AP via Fox News and 6abc; ABC13; Washington Times 2014-01-08).
 // Drawings are our own; no logo or likeness. Hooks tried: you don't need to order pizza (used) / a pizza shop started delivering pills /
 // pizza not required / the pizza guy brought your heart medicine / four doors, zero pizzas.
 (() => {

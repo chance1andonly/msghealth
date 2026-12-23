@@ -87,16 +87,16 @@
    "gain": 1.35
   },
   {
-   "say": "Message Health knows each client's usual rhythm and flags who's overdue.",
+   "say": "Clance knows each client's usual rhythm and flags who's overdue.",
    "caps": [
-    "*MsgHealth* knows",
+    "*Clance* knows",
     "each client's",
     "usual rhythm",
     "and flags",
     "who's *overdue.*"
    ],
    "gap": 0.35,
-   "show": "MsgHealth knows each client's usual rhythm and flags who's overdue.",
+   "show": "Clance knows each client's usual rhythm and flags who's overdue.",
    "gain": 1.35
   },
   {

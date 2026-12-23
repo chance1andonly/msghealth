@@ -1,4 +1,4 @@
-// MsgHealth · soupstache · original fiction, Part 2 of soupsplit (labelled on screen). Split-screen.
+// Clance · soupstache · original fiction, Part 2 of soupsplit (labelled on screen). Split-screen.
 (() => {
   const INK = '#000';
   const card = (y, h) => fillRR(110, y, 860, h, 30, '#fff');

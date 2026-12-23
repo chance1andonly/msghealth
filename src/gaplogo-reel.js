@@ -1,4 +1,4 @@
-// MsgHealth · gaplogo · the 2010 Gap logo change, withdrawn after about a week. Sources: Gap Inc. statement 2010-10-11 ("All roads were leading us back to
+// Clance · gaplogo · the 2010 Gap logo change, withdrawn after about a week. Sources: Gap Inc. statement 2010-10-11 ("All roads were leading us back to
 // the blue box"; "we missed the opportunity to engage with the online community"), CSMonitor 2010-10-12 (one week; more than a thousand negative Facebook
 // comments), NPR 2010-10-12 (black letters and a little blue square). Drawings are our own generic tiles; no real logo is reproduced.
 (() => {

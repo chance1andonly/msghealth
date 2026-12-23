@@ -81,9 +81,9 @@
    "speed": 1.13
   },
   {
-   "say": "Message Health spots who's drifting, and follows up for you.",
+   "say": "Clance spots who's drifting, and follows up for you.",
    "caps": [
-    "MsgHealth spots",
+    "Clance spots",
     "who's *drifting,*",
     "and *follows up for you.*"
    ],

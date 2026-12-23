@@ -1,4 +1,4 @@
-// MsgHealth · nuggs · Wendy's #NuggsForCarter, April-May 2017 (Guinness World Records and CBS/CNBC 2017-05-09: Reno teen, 18 million asked, passed Ellen's ~3.4M record, nuggets for a year anyway, $100k to adoption charity). Drawings are our own; no logo, footage or real tweet.
+// Clance · nuggs · Wendy's #NuggsForCarter, April-May 2017 (Guinness World Records and CBS/CNBC 2017-05-09: Reno teen, 18 million asked, passed Ellen's ~3.4M record, nuggets for a year anyway, $100k to adoption charity). Drawings are our own; no logo, footage or real tweet.
 (() => {
   const ground = (y = 1262) => line(120, y, 960, y, D_W, 6);
   const nugget = (x, y, s = 1, rot = 0, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-150, -105, 300, 210, 90, col); circle(-95, -85, 62, col); circle(100, 70, 70, col); strokeRR(-150, -105, 300, 210, 90, D_G, 6); [[-50, -20], [30, 25], [70, -40]].forEach(([a, b]) => circle(a, b, 9, D_G)); ctx.restore(); };

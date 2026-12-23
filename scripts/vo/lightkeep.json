@@ -91,16 +91,16 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health spots who is drifting from their own rhythm.",
+   "say": "Clance spots who is drifting from their own rhythm.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *drifting*",
     "from their",
     "own rhythm."
    ],
    "gap": 0.35,
    "gain": 1.45,
-   "show": "MsgHealth spots who's drifting from their own rhythm."
+   "show": "Clance spots who's drifting from their own rhythm."
   },
   {
    "say": "Comment KEEP to get a full retention audit.",

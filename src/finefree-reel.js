@@ -1,4 +1,4 @@
-// MsgHealth · finefree · Chicago Public Library drops overdue fines, Oct 1 2019, erasing old fees. Sources: NBC Chicago 2019-11-03 (returns up 240%;
+// Clance · finefree · Chicago Public Library drops overdue fines, Oct 1 2019, erasing old fees. Sources: NBC Chicago 2019-11-03 (returns up 240%;
 // Commissioner Andrea Telli relaying a patron: "I've been hesitant to come back to the library because I owe these fines"), Fox News/AP same week. Drawings are our own.
 (() => {
   const INK = '#000';

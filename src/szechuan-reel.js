@@ -1,4 +1,4 @@
-// MsgHealth · szechuan (7 Oct 2017: McDonald's brings back a 1998 dipping sauce for one day, some stores get about 20 packets for crowds of hundreds, police are called, the company admits the batch clearly wasn't enough) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos, no show characters.
+// Clance · szechuan (7 Oct 2017: McDonald's brings back a 1998 dipping sauce for one day, some stores get about 20 packets for crowds of hundreds, police are called, the company admits the batch clearly wasn't enough) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos, no show characters.
 (() => {
   // dipping sauce cup, centre (x, y), scale s
   const cup = (x, y, s, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); poly([[-54, -26], [54, -26], [40, 44], [-40, 44]], col); line(-36, -4, -29, 32, 'rgba(0,0,0,0.35)', 7); fillRR(-64, -44, 128, 22, 8, D_G); strokeRR(-64, -44, 128, 22, 8, '#000', 4); fillRR(-28, 2, 56, 24, 5, '#000'); ctx.restore(); };

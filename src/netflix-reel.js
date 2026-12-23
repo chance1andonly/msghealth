@@ -1,4 +1,4 @@
-// MsgHealth · netflix · history-hook reel config for src/hist.js
+// Clance · netflix · history-hook reel config for src/hist.js
 window.REEL = {"name": "netflix", "who": "Marcus", "scenes": [
 {"type": "stat", "eyebrow": "NETFLIX · JULY TO SEPTEMBER 2011", "to": 800000, "unit": "US SUBSCRIBERS LOST", "sub": "in one quarter", "chip": "NETFLIX"},
 {"type": "versus", "eyebrow": "SAME TWO SERVICES", "l": {"title": "BEFORE", "big": "$10", "sub": ["streaming", "+ DVDs"]}, "r": {"title": "AFTER", "big": "$15.98", "sub": ["streaming", "+ DVDs"]}},

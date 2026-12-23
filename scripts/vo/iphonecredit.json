@@ -62,9 +62,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health does that for a barber's regulars, texting the loyal ones first, before they drift.",
+   "say": "Clance does that for a barber's regulars, texting the loyal ones first, before they drift.",
    "caps": [
-    "*MsgHealth* texts",
+    "*Clance* texts",
     "your *loyal ones*",
     "*first,*",
     "before they *drift.*"

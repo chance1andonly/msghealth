@@ -1,4 +1,4 @@
-// MsgHealth · birthdaydraft · Farrell's Ice Cream Parlour birthday club names bought by Selective Service (Snopes "Draft Noticed": 167,000 names from a list broker in 1983, brothers' made-up "Johnny Klomberg", Farrell's "outraged", names discarded;
+// Clance · birthdaydraft · Farrell's Ice Cream Parlour birthday club names bought by Selective Service (Snopes "Draft Noticed": 167,000 names from a list broker in 1983, brothers' made-up "Johnny Klomberg", Farrell's "outraged", names discarded;
 // Wikipedia "Farrell's Ice Cream Parlour": invented child to get an extra membership, government said it would stop using the list). Sundae, card, letter and list art are illustrations, no logos.
 (() => {
   const sundae = (x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);

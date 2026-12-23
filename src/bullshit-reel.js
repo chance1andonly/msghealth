@@ -1,4 +1,4 @@
-// MsgHealth · bullshit (Black Friday) · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
+// Clance · bullshit (Black Friday) · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   const box = (x, y, w, h, label, size = 0) => {
     poly([[x - w / 2, y - h / 2], [x - w / 2 + w * 0.1, y - h / 2 - h * 0.16], [x + w / 2 + w * 0.1, y - h / 2 - h * 0.16], [x + w / 2, y - h / 2]], '#6a6a6a');

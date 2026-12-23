@@ -1,4 +1,4 @@
-// MsgHealth · hoover (Britain, 1992: buy a vacuum, get two flights to America) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · hoover (Britain, 1992: buy a vacuum, get two flights to America) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   // an upright vacuum cleaner, floor at (x, y), about 620 tall at s = 1
   const vac = (x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);

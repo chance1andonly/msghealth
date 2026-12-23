@@ -12,7 +12,7 @@
   {"say": "Her mom posted the letters, and months later the internet lost it.", "caps": ["Her mom posted", "the letters,", "and months later", "the internet", "*lost it.*"], "gap": 0.3},
   {"say": "In January 2012, the store renamed it. Giraffe bread.", "caps": ["In January *2012,*", "the store", "*renamed it.*", "*Giraffe* bread."], "gap": 0.5, "speed": 1.08},
   {"say": "It started with one guy answering a little kid like she mattered.", "caps": ["It started with", "one guy answering", "a little kid", "like she *mattered.*"], "gap": 0.35},
-  {"say": "Your regulars tell you things too. Message Health shows who's gone quiet, and texts them.", "caps": ["Your regulars", "tell you things too.", "*Message Health*", "shows who's *quiet*", "and *texts them.*"], "gap": 0.28},
+  {"say": "Your regulars tell you things too. Clance shows who's gone quiet, and texts them.", "caps": ["Your regulars", "tell you things too.", "*Clance*", "shows who's *quiet*", "and *texts them.*"], "gap": 0.28},
   {"say": "So if somebody's waiting on an answer, write back.", "caps": ["So if somebody's", "waiting on an answer,", "*write back.*"], "gap": 0.24},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get", "a full", "*retention audit.*"], "gap": 0.24}
  ]

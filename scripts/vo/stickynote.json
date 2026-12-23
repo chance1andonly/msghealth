@@ -12,7 +12,7 @@
   {"say": "She wrote back, she failed twice. She passed this morning.", "caps": ["She wrote back,", "she *failed twice.*", "She passed", "*this morning.*"], "gap": 0.4},
   {"say": "On Saturday she's in my chair, asking how I remembered.", "caps": ["On Saturday", "she's in my chair,", "asking how", "I *remembered.*"], "gap": 0.2},
   {"say": "I showed her the note, and that's when she cried.", "caps": ["I showed her the note,", "and *that's* when", "she *cried.*"], "gap": 0.45},
-  {"say": "Message Health flags your late regulars, so you can text them while you still know what to ask.", "caps": ["*Message Health* flags", "your late regulars,", "so you can *text them*", "while you still know", "what to *ask.*"], "gap": 0.4},
+  {"say": "Clance flags your late regulars, so you can text them while you still know what to ask.", "caps": ["*Clance* flags", "your late regulars,", "so you can *text them*", "while you still know", "what to *ask.*"], "gap": 0.4},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
  ]
 }

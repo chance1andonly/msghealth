@@ -1,4 +1,4 @@
-// MsgHealth · wishbelt (WestJet Christmas Miracle, December 2013: passengers flying from Toronto and Hamilton to Calgary told a Santa on a screen what they wanted; 175 volunteers bought the gifts during the flight; wrapped presents came down the baggage belt) · black/white story reel. Plain drawings only, no logos.
+// Clance · wishbelt (WestJet Christmas Miracle, December 2013: passengers flying from Toronto and Hamilton to Calgary told a Santa on a screen what they wanted; 175 volunteers bought the gifts during the flight; wrapped presents came down the baggage belt) · black/white story reel. Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const sock = (x, y, s = 1, col = D_W, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-70, -190, 140, 270, 30, col); fillRR(-70, 20, 260, 130, 62, col); fillRR(-78, -205, 156, 55, 14, D_G); line(-70, -110, 70, -110, D_G, 18); line(-70, -66, 70, -66, D_G, 18); circle(150, 86, 52, D_G); ctx.restore(); };

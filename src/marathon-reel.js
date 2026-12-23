@@ -1,4 +1,4 @@
-// MsgHealth · marathon · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
+// Clance · marathon · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   // runner / person with jointed legs, feet at (x, y), height h. o: { run, hat, bag, long, lean, col }
   const runner = (x, y, h, o = {}) => {

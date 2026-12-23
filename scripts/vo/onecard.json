@@ -93,16 +93,16 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health shows a barber who's overdue, so you can send it first.",
+   "say": "Clance shows a barber who's overdue, so you can send it first.",
    "caps": [
-    "*MsgHealth* shows",
+    "*Clance* shows",
     "a barber",
     "who's *overdue,*",
     "so you can",
     "*send it first.*"
    ],
    "gap": 0.35,
-   "show": "MsgHealth shows a barber who's overdue, so you can send it first."
+   "show": "Clance shows a barber who's overdue, so you can send it first."
   },
   {
    "say": "Merry Christmas. Go mail one right back.",

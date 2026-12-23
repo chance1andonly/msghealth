@@ -1,4 +1,4 @@
-// MsgHealth · airsteak (August 2011: Peter Shankman, a Morton's regular with 100,000+ followers, jokingly tweets for a porterhouse before flying Tampa to Newark; a man in a tuxedo meets him with a Morton's bag, the nearest location over 20 miles away) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos, no quoted tweet.
+// Clance · airsteak (August 2011: Peter Shankman, a Morton's regular with 100,000+ followers, jokingly tweets for a porterhouse before flying Tampa to Newark; a man in a tuxedo meets him with a Morton's bag, the nearest location over 20 miles away) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos, no quoted tweet.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const blob = (pts, col) => { ctx.beginPath(); const n = pts.length, mid = (i) => [(pts[i][0] + pts[(i + 1) % n][0]) / 2, (pts[i][1] + pts[(i + 1) % n][1]) / 2]; ctx.moveTo(...mid(n - 1)); for (let i = 0; i < n; i++) ctx.quadraticCurveTo(pts[i][0], pts[i][1], ...mid(i)); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); };

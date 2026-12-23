@@ -67,9 +67,9 @@
    "gap": 0.45
   },
   {
-   "say": "Message Health runs your loyaltee program.",
+   "say": "Clance runs your loyaltee program.",
    "caps": [
-    "*MsgHealth* runs your",
+    "*Clance* runs your",
     "*loyalty program.*"
    ],
    "gap": 0.4
@@ -100,9 +100,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

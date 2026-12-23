@@ -89,9 +89,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health finds who quit booking, and sends each one a win back text.",
+   "say": "Clance finds who quit booking, and sends each one a win back text.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "finds who quit",
     "booking, and sends",
     "each one a",

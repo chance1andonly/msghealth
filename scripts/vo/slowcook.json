@@ -97,9 +97,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health spots who's overdue, so you can text them before they're done.",
+   "say": "Clance spots who's overdue, so you can text them before they're done.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *overdue,*",
     "so you can text them",
     "before they're *done.*"

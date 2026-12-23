@@ -1,4 +1,4 @@
-// MsgHealth · chairsuit · ORIGINAL FICTION (labelled on screen): an empty chair takes its owner to court over a regular who stopped coming.
+// Clance · chairsuit · ORIGINAL FICTION (labelled on screen): an empty chair takes its owner to court over a regular who stopped coming.
 (() => {
   const chair = (x, y, s, col = '#fff') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); // armchair, feet at 0
     fillRR(-130, -520, 260, 290, 60, col); fillRR(-170, -250, 340, 90, 30, col); fillRR(-200, -350, 60, 130, 24, col); fillRR(140, -350, 60, 130, 24, col);

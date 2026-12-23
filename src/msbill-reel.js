@@ -1,4 +1,4 @@
-// MsgHealth · msbill (Christmas 1999: Microsoft had not paid the $35 fee for passport.com, Hotmail sign-in broke, Linux consultant Michael Chaney paid it) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos. Sources: Wikipedia "Microsoft account", Slashdot 1999-12-25.
+// Clance · msbill (Christmas 1999: Microsoft had not paid the $35 fee for passport.com, Hotmail sign-in broke, Linux consultant Michael Chaney paid it) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos. Sources: Wikipedia "Microsoft account", Slashdot 1999-12-25.
 (() => {
   const floor = (y = 1220) => line(60, y, 1020, y, D_D, 8);
   const envl = (x, y, s = 1, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-200, -130, 400, 260, 18, col); line(-188, -118, 0, 26, '#000', 8); line(188, -118, 0, 26, '#000', 8); ctx.restore(); };

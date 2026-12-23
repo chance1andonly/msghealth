@@ -81,16 +81,16 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health spots who's gone quiet, so you can reach him first.",
+   "say": "Clance spots who's gone quiet, so you can reach him first.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *gone quiet,*",
     "so you can",
     "reach him *first.*"
    ],
    "gap": 0.35,
    "gain": 1.45,
-   "show": "MsgHealth spots who's gone quiet, so you can reach him first."
+   "show": "Clance spots who's gone quiet, so you can reach him first."
   },
   {
    "say": "Comment KEEP to get a full retention audit.",

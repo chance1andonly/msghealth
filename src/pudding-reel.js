@@ -1,4 +1,4 @@
-// MsgHealth · pudding (California, 1999: 12,150 cups of pudding for 1.25 million airline miles) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · pudding (California, 1999: 12,150 cups of pudding for 1.25 million airline miles) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   // a pudding cup, base centred on (x, y), about 200 wide at s = 1
   const cup = (x, y, s = 1, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); poly([[-72, 0], [72, 0], [100, -170], [-100, -170]], D_L); poly([[-86, -50], [86, -50], [95, -118], [-95, -118]], '#222'); text('PUDDING', 0, -83, 34, 900, '#fff', 'center', 0.04); fillRR(-112, -192, 224, 28, 10, D_W); line(-82, -178, 82, -178, '#aaa', 4); ctx.restore(); };

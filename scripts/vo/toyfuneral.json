@@ -69,12 +69,12 @@
    "gap": 0.34
   },
   {
-   "say": "So now I use Message Health. It spots who's gone quiet, and texts them for me. Week three, not month two.",
+   "say": "So now I use Clance. It spots who's gone quiet, and texts them for me. Week three, not month two.",
    "caps": [
-    "So now I use *MsgHealth.*",
+    "So now I use *Clance.*",
     "Week three. Not month two."
    ],
-   "show": "So now I use MsgHealth. It spots who's gone quiet, and texts them for me. Week three, not month two.",
+   "show": "So now I use Clance. It spots who's gone quiet, and texts them for me. Week three, not month two.",
    "gap": 0.34
   },
   {

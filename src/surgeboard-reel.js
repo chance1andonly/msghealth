@@ -1,4 +1,4 @@
-// MsgHealth · surgeboard (SURGE soda fan billboard 2013 and return 2014: GeekWire, ABC7, MSUM) · black/white story reel. Plain original drawings only: no logos or brand art.
+// Clance · surgeboard (SURGE soda fan billboard 2013 and return 2014: GeekWire, ABC7, MSUM) · black/white story reel. Plain original drawings only: no logos or brand art.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
 

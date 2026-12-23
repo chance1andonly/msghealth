@@ -1,4 +1,4 @@
-// MsgHealth · meatshower (Bath County, Kentucky, 1876) · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
+// Clance · meatshower (Bath County, Kentucky, 1876) · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   // a lumpy chunk of meat with white marbling (cartoon, grey)
   const meat = (x, y, r, rot = 0, seed = 1) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot);

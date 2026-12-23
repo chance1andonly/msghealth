@@ -1,4 +1,4 @@
-// MsgHealth · iphonecredit · Apple iPhone price cut, Sept 2007: iPhone launched June 29 2007; on Sept 5 the 8GB model went from $599 to $399 ($200 cut);
+// Clance · iphonecredit · Apple iPhone price cut, Sept 2007: iPhone launched June 29 2007; on Sept 5 the 8GB model went from $599 to $399 ($200 cut);
 // Steve Jobs open letter Sept 6 2007 ("Our early customers trusted us, and we must live up to that trust with our actions in moments like these"), $100 store credit at Apple Retail/Online Store
 // for iPhone customers who bought from Apple or AT&T and got no other rebate. Sources: Apple letter copy (lists.apple.com fed-talk), MacRumors 2007-09-06, CBS News 2007-09-06. Illustrations only, no logos.
 (() => {

@@ -1,4 +1,4 @@
-// MsgHealth · jetblue · JetBlue's Valentine's Day 2007 ice storm. Sources: NPR 2007-02-20 (planes stuck on the runway more than 10 hours; vouchers from $25 to
+// Clance · jetblue · JetBlue's Valentine's Day 2007 ice storm. Sources: NPR 2007-02-20 (planes stuck on the runway more than 10 hours; vouchers from $25 to
 // the full ticket; Neeleman put the cost of this storm at about $30 million), Daily Record/AP 2007-02-21 (Feb. 14 storm, up to 10 1/2 hours at JFK, hundreds of
 // flights canceled, Neeleman "was absolutely painful to watch", Customer Bill of Rights). Drawings are our own; no logos or liveries.
 (() => {

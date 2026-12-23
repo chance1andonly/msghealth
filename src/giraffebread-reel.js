@@ -1,4 +1,4 @@
-// MsgHealth · Sainsbury's tiger bread renamed giraffe bread (HuffPost UK, The Next Web, Irish Examiner: Lily Robinson 3 1/2, letter May 2011, Chris King 27 & 1/3 replied June 2011 with a £3 gift card, renamed 31 Jan 2012). Letters on screen are redrawn illustrations.
+// Clance · Sainsbury's tiger bread renamed giraffe bread (HuffPost UK, The Next Web, Irish Examiner: Lily Robinson 3 1/2, letter May 2011, Chris King 27 & 1/3 replied June 2011 with a £3 gift card, renamed 31 Jan 2012). Letters on screen are redrawn illustrations.
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const BLOT = [[-270, 10, 70], [-150, -85, 66], [-130, 55, 74], [0, -20, 78], [10, -135, 56], [130, -90, 70], [140, 55, 76], [270, -5, 72], [-30, 100, 54], [-285, 100, 42], [285, 95, 44], [-250, -80, 44], [240, -105, 40]];

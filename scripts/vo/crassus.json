@@ -63,9 +63,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health shows you the price up front. Starter is fifty dollars a month.",
+   "say": "Clance shows you the price up front. Starter is fifty dollars a month.",
    "caps": [
-    "*MsgHealth* shows you",
+    "*Clance* shows you",
     "the price *up front.*",
     "Starter is *fifty dollars* a month."
    ],
@@ -114,9 +114,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

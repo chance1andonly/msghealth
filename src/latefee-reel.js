@@ -1,4 +1,4 @@
-// MsgHealth · latefee · history-hook reel config for src/hist.js
+// Clance · latefee · history-hook reel config for src/hist.js
 window.REEL = {"name": "latefee", "who": "Marcus", "scenes": [
 {"type": "stat", "eyebrow": "BLOCKBUSTER · THE YEAR 2000", "pre": "$", "to": 800, "suffix": "M", "unit": "FROM LATE FEES", "sub": "in one year", "chip": "BLOCKBUSTER"},
 {"type": "quote", "eyebrow": "SHARE OF ALL ITS REVENUE", "big": ["16%"], "size": 200, "hl": true, "sub": "from customers already coming in"},

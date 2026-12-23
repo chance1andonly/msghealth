@@ -1,4 +1,4 @@
-// MsgHealth · devreceipt (original fiction, labelled on screen: one made-up client, Dev, as an endless receipt; $35 x 17 visits = $595 a year) · black/white receipt-format reel.
+// Clance · devreceipt (original fiction, labelled on screen: one made-up client, Dev, as an endless receipt; $35 x 17 visits = $595 a year) · black/white receipt-format reel.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
 

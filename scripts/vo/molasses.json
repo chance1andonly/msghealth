@@ -76,9 +76,9 @@
    "gap": 0.45
   },
   {
-   "say": "Message Health shows you who's leaking before the tank blows, and texts them for you.",
+   "say": "Clance shows you who's leaking before the tank blows, and texts them for you.",
    "caps": [
-    "Message Health shows you",
+    "Clance shows you",
     "*who's leaking,* and texts them."
    ],
    "gap": 0.5

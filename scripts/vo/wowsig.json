@@ -57,9 +57,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health's reports show what is working, and what is not.",
+   "say": "Clance's reports show what is working, and what is not.",
    "caps": [
-    "*MsgHealth's* reports show",
+    "*Clance's* reports show",
     "what's *working,* and what isn't."
    ],
    "gap": 0.3
@@ -81,9 +81,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

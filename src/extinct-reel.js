@@ -1,4 +1,4 @@
-// MsgHealth · extinct · original fiction, labelled on screen: a nature-documentary parody about a coffee-shop regular ("the Tuesday Man"). Wild-format test.
+// Clance · extinct · original fiction, labelled on screen: a nature-documentary parody about a coffee-shop regular ("the Tuesday Man"). Wild-format test.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, '#4a4a4a', 8);
   // field camera overlay: corner brackets, REC dot, label

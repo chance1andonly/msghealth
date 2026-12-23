@@ -52,9 +52,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health's workflow builder follows up, sends reminders, and wins customers back.",
+   "say": "Clance's workflow builder follows up, sends reminders, and wins customers back.",
    "caps": [
-    "*MsgHealth's* workflow builder",
+    "*Clance's* workflow builder",
     "*follows up,* sends reminders,",
     "and *wins customers back.*"
    ],
@@ -84,9 +84,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

@@ -1,4 +1,4 @@
-// MsgHealth · ninjawu (Luka Apps, 7, lost the Jay minifigure, LEGO's Richard answered via Sensei Wu, January 2013: KSL, Gizmodo, IBTimes) · black/white story reel. Plain original drawings only: no brand figures or logos.
+// Clance · ninjawu (Luka Apps, 7, lost the Jay minifigure, LEGO's Richard answered via Sensei Wu, January 2013: KSL, Gizmodo, IBTimes) · black/white story reel. Plain original drawings only: no brand figures or logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
 

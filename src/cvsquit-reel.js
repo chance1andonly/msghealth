@@ -1,4 +1,4 @@
-// MsgHealth · cvsquit · CVS stops selling tobacco, 2014. Sources: PBS NewsHour 2014-02-05 and 2014-09-03, MPR/NPR 2014-02-05
+// Clance · cvsquit · CVS stops selling tobacco, 2014. Sources: PBS NewsHour 2014-02-05 and 2014-09-03, MPR/NPR 2014-02-05
 // (announced Feb 5 with an Oct 1 deadline, about 7,600 stores, about $2 billion in annual revenue per the company, stopped by Sept 3;
 // CEO Larry Merlo: tobacco sales "inconsistent with our purpose"). Drawings are our own; no logo or real storefront.
 (() => {

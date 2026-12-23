@@ -1,4 +1,4 @@
-// MsgHealth · bigmac (Wisconsin, 1972 to 2025: one regular, 35,000 Big Macs) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · bigmac (Wisconsin, 1972 to 2025: one regular, 35,000 Big Macs) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   // a double-decker burger centred on (x, y), about 400 wide at s = 1
   const burger = (x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);

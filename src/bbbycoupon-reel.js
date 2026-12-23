@@ -1,4 +1,4 @@
-// MsgHealth · Bed Bath & Beyond coupons: "nearly a billion a year" (NYT via CBS/CNN 2023), CEO Tritton 2020 cut (Fortune 2020), "too severe" Jan 2022 (Fox Business), stopped honoring Apr 2023 (CBS).
+// Clance · Bed Bath & Beyond coupons: "nearly a billion a year" (NYT via CBS/CNN 2023), CEO Tritton 2020 cut (Fortune 2020), "too severe" Jan 2022 (Fox Business), stopped honoring Apr 2023 (CBS).
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const mail = (x, y, s, rot, tag) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-150, -95, 300, 190, 14, D_W); ctx.beginPath(); ctx.moveTo(-150, -95); ctx.lineTo(0, 20); ctx.lineTo(150, -95); ctx.strokeStyle = '#000'; ctx.lineWidth = 6; ctx.stroke(); if (tag) text('20%', 0, 62, 54, 900, '#000', 'center', 0); ctx.restore(); };

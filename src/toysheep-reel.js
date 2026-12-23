@@ -48,9 +48,9 @@ window.TOY = { name: 'toysheep', who: 'Marcus', emph: ['keep', 'fuck', 'msghealt
     actors: [{ id: 'f', who: FARMER, x: -0.9, z: 0, ry: PI / 2, pose: 'slump' }, { id: 'b', who: BUYER, x: 0.8, z: 0, ry: -PI / 2, pose: 'point' }] },
   // L9: back to the room; camera orbits behind, zooms into the page (next scene)
   { at: [9, 0], ...ROOM, cam: { fov: 58, still: true, p: [[0, 0.5, 3.5, 7.2], [0.9, 0.5, 3.5, 6.9], [1.8, 7, 5, 3.5], [2.3, ...behind], [3.15, ...FINAL]], look: [[0, 0, 2.6, 0], [1.8, 0, 2.6, 0.4], [2.3, ...CTR], [3.15, ...CTR]] }, actors: roomCast(13, 'shock', 'hold') },
-  // L10: the other shepherd uses Message Health
+  // L10: the other shepherd uses Clance
   { at: [10, 0], ...FARM, f: [0, -0.4], d: 8.5, h: 3.4, ly: 1.9, stat: [[0.8, 'TEXTS SENT: 1'], [1.8, 'TEXTS SENT: 12'], [3.0, 'TEXTS SENT: 40'], [4.2, 'CLIENTS KEPT: ALL']], tags: [{ a: 'f', text: 'OTHER SHEPHERD', at: 0.5, size: 40 }],
-    actors: [{ id: 'f', who: SHEPB, x: -0.6, z: 0, ry: 0, pose: 'phone' }, { k: 'panel', x: 1.9, z: -1.8, y: 3.0, ry: -0.3, w: 2.6, h: 1.9, pop: 0.6, text: ['MsgHealth', 'Marcus — texted ✓', 'Rick — texted ✓', 'Dre — texted ✓'], col: '#111111' },
+    actors: [{ id: 'f', who: SHEPB, x: -0.6, z: 0, ry: 0, pose: 'phone' }, { k: 'panel', x: 1.9, z: -1.8, y: 3.0, ry: -0.3, w: 2.6, h: 1.9, pop: 0.6, text: ['Clance', 'Marcus — texted ✓', 'Rick — texted ✓', 'Dre — texted ✓'], col: '#111111' },
       ...[[-3.2, 0.2], [-2.2, -1.4], [2.0, -1.6], [-4.6, -1.0]].map(([x, z], i) => ({ who: [K1, K2, DAD, BUYER][i], x, z, ry: 0.2 * (i - 1), pose: 'idle' })), ...flock(5, 5).map((a) => ({ ...a, z: a.z - 1.5 }))] },
   // L11: they all came back, even the man who left
   { at: [11, 0], ...FARM, f: [0, -0.4], d: 8.5, h: 3.4, ly: 1.9, stat: [[0.3, 'SHEEP SOLD: 1'], [1.3, 'SHEEP SOLD: 2'], [2.4, 'SHEEP SOLD: 3']], tags: [{ a: 'b', text: 'THE MAN WHO LEFT', at: 0.8, size: 40 }],

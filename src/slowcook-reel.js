@@ -1,4 +1,4 @@
-// MsgHealth · slowcook · made-up recipe format: slow cooking a diner regular until he's gone. Fiction, stamped MADE UP on screen.
+// Clance · slowcook · made-up recipe format: slow cooking a diner regular until he's gone. Fiction, stamped MADE UP on screen.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);

@@ -96,9 +96,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health spots who's gone quiet, so you're the one who writes back.",
+   "say": "Clance spots who's gone quiet, so you're the one who writes back.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *gone quiet,*",
     "so you're the one",
     "who *writes back.*"

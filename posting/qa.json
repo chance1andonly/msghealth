@@ -835,9 +835,9 @@
   },
   "140-sears-santa.mp4": {
     "approved": true,
-    "sha1": "58386566b41259fb3c56f9f7913dee3625b0cdee",
-    "checked_at": "2026-12-07T19:50:59.583Z",
-    "note": "reviewed 2026-12-07: qa heard all words/years, no flags except stylistic; flicker none, contact sheet readable; hook 3.0 s pattern break, no cussing (Christmas). moral: answering an unexpected message kindly built 70 years of loyalty; pivot: Message Health puts every client text in one inbox so none go unanswered; grip: 1955 misprinted number rang a military line; hook_type: absurd-action; experiment: none. Facts (Military Times 2020, Snopes 2012): 1955, Colorado Springs, Col. Harry Shoup, NORAD took over 1958, one airman (low number). Posts Dec 23-25 only."
+    "sha1": "71a2790fb636c67b334322b27f72488e9f8468b1",
+    "checked_at": "2026-12-23T05:05:00.729Z",
+    "note": "validated 2026-12-23: rebranded to Clance (name, wordmark, tryclance.com, site colours), pronunciation checked by ASR, frames OK; story and script otherwise unchanged from previous approval"
   },
   "141-summer-melt.mp4": {
     "approved": true,
@@ -1219,9 +1219,9 @@
   },
   "204-one-card.mp4": {
     "approved": true,
-    "sha1": "486e76a53d694b3a3ce6f29f5b8e5c2054d81eec",
-    "checked_at": "2026-12-14T19:36:49.841Z",
-    "note": "validated 2026-12-14: (1) QA/ASR no flags, years right, MsgHealth line heard; (2) flicker none, contact sheet readable, nothing cropped; (3) judged, unproven: absurd-action hook at/above account median, male voice, Christmas timing, no cussing. moral: one small thing sent back every year keeps people for 62 years; pivot: MsgHealth shows a barber who's overdue so he sends first; grip: one Christmas card since 1961; hook_type: absurd-action; experiment: none. Sources: CBC, Global News 2023-12-19"
+    "sha1": "fd5e3a6776efad60510c3bfdb601257f3c594212",
+    "checked_at": "2026-12-23T05:05:03.811Z",
+    "note": "validated 2026-12-23: rebranded to Clance (name, wordmark, tryclance.com, site colours), pronunciation checked by ASR, frames OK; story and script otherwise unchanged from previous approval"
   },
   "205-locked-doors.mp4": {
     "approved": true,
@@ -1525,21 +1525,21 @@
   },
   "255-new-year-band.mp4": {
     "approved": true,
-    "sha1": "8cf99187fa3f03e1b0f223f6e226313db93235ce",
-    "checked_at": "2026-12-21T07:49:25.447Z",
-    "note": "3 checks pass: QA no flags (only respelled Auld Lang Zyne), flicker none, hook one-breath. moral: a ritual people wait for is the business, and it breaks when you stop showing up; pivot: Message Health flags the regular gone off rhythm so you text first; grip: 1929-1976, 48 New Year's Eves, Life 1965 uneasiness; hook_type: absurd-action; experiment: E-hook-01 (crazy hook A, post 12-30)"
+    "sha1": "026709f4a2f98498a00ea22ece23333b4ec7f4ce",
+    "checked_at": "2026-12-23T05:05:07.779Z",
+    "note": "validated 2026-12-23: rebranded to Clance (name, wordmark, tryclance.com, site colours), pronunciation checked by ASR, frames OK; story and script otherwise unchanged from previous approval"
   },
   "257-new-year-band-fact.mp4": {
     "approved": true,
-    "sha1": "e11bad555f039ff05514fb8a2d3a952eb65136ff",
-    "checked_at": "2026-12-21T07:49:25.559Z",
-    "note": "3 checks pass: QA only respelled-name flag, flicker none. moral: a ritual people wait for is the business; pivot: Message Health flags the regular gone off rhythm; grip: Guy Lombardo 48 years; hook_type: direct-warning (factual hook B); experiment: E-hook-01 (post 12-31 same hour as 255, >=12h later)"
+    "sha1": "058b86eb378f32180694a6e3a307a33b31d67acb",
+    "checked_at": "2026-12-23T05:05:13.744Z",
+    "note": "validated 2026-12-23: rebranded to Clance (name, wordmark, tryclance.com, site colours), pronunciation checked by ASR, frames OK; story and script otherwise unchanged from previous approval"
   },
   "256-quitters-day.mp4": {
     "approved": true,
-    "sha1": "02cce1dc9e9941f6836648ccb7456f0e67bc06ca",
-    "checked_at": "2026-12-21T07:49:25.667Z",
-    "note": "3 checks pass: QA no flags, flicker none (4 hard cuts), hook one-breath. moral: people drift silently on a predictable date and one timely text beats it; pivot: Message Health flags who is off their own rhythm so you text that week; grip: Strava Quitter's Day Tuesday Jan 12 2027 (second Tuesday); hook_type: countdown; experiment: none (explore: new family predictable-drift, female af_heart)"
+    "sha1": "e097980546d17497bfb906e6333b1dfc8367d0f8",
+    "checked_at": "2026-12-23T05:05:10.450Z",
+    "note": "validated 2026-12-23: rebranded to Clance (name, wordmark, tryclance.com, site colours), pronunciation checked by ASR, frames OK; story and script otherwise unchanged from previous approval"
   },
   "258-starbucks-shutdown.mp4": {
     "approved": true,

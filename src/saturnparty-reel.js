@@ -1,4 +1,4 @@
-// MsgHealth · saturnparty (June 1994: tens of thousands of Saturn owners come to the Spring Hill, Tennessee plant for a three day homecoming; budgets tighten, new designs lag, and GM drops the brand in 2009) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · saturnparty (June 1994: tens of thousands of Saturn owners come to the Spring Hill, Tennessee plant for a three day homecoming; budgets tighten, new designs lag, and GM drops the brand in 2009) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const car = (x, y, s = 1, col = D_W, win = '#000') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); poly([[-110, -75], [-62, -150], [60, -150], [125, -75]], col); fillRR(-175, -90, 350, 70, 32, col); poly([[-84, -84], [-52, -134], [-6, -134], [-6, -84]], win); poly([[10, -84], [10, -134], [50, -134], [90, -84]], win); [-100, 105].forEach((wx) => { circle(wx, -20, 38, '#000'); ring(wx, -20, 38, col, 10); circle(wx, -20, 10, col); }); ctx.restore(); };

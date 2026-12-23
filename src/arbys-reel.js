@@ -1,4 +1,4 @@
-// MsgHealth · arbys · Arby's farewell ad to Jon Stewart, August 2015 (Quartz 2015-08-06; Fast Company 2015-08-06;
+// Clance · arbys · Arby's farewell ad to Jon Stewart, August 2015 (Quartz 2015-08-06; Fast Company 2015-08-06;
 // The Week 2015-08-06; Shorty Awards 8th annual entry). Drawings are our own; no logo, photo or likeness.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);

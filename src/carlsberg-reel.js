@@ -1,4 +1,4 @@
-// MsgHealth · carlsberg · Carlsberg UK "Probably not the best beer in the world", April 2019 (The Drum 2019-04-17;
+// Clance · carlsberg · Carlsberg UK "Probably not the best beer in the world", April 2019 (The Drum 2019-04-17;
 // Express & Star 2019-04-17; City AM 2019-04-17). Drawings are our own; no logo, bottle design or likeness.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);

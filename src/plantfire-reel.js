@@ -1,4 +1,4 @@
-// MsgHealth · plantfire (2000: a ten minute fire at a chip plant; Nokia follows up daily, Ericsson waits) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · plantfire (2000: a ten minute fire at a chip plant; Nokia follows up daily, Ericsson waits) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   // flames standing on (x, y), w wide and h tall; smooth sway so nothing strobes

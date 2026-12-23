@@ -1,7 +1,7 @@
-// MsgHealth · toyexplain · explainer toy-world reel
-window.TOY = { name: 'toyexplain', who: 'MsgHealth', scenes: [
+// Clance · toyexplain · explainer toy-world reel
+window.TOY = { name: 'toyexplain', who: 'Clance', scenes: [
   { set: 'shop', cam: { p: [[0, 0, 3.6, 12], [3, 0, 3.2, 10.5]], look: [[0, 0, 2.4, 0]] }, chairs: [-3, 3],
-    actors: [{ id: 'y', who: 'barber', x: 0, z: 1.2, ry: 0, pose: 'wave' }, { id: 'panel', k: 'panel', x: 0, z: -1.5, y: 4.6, w: 5, h: 1.8, col: '#4f46e5', pop: 0.4, text: ['MsgHealth', 'Brings your clients back'] }],
+    actors: [{ id: 'y', who: 'barber', x: 0, z: 1.2, ry: 0, pose: 'wave' }, { id: 'panel', k: 'panel', x: 0, z: -1.5, y: 4.6, w: 5, h: 1.8, col: '#4f46e5', pop: 0.4, text: ['Clance', 'Brings your clients back'] }],
     big: [{ text: 'WHAT IS MSGHEALTH?', at: 0.5, y: 1240, col: '#f6b800', size: 78, rot: -0.03 }], sfx: [{ at: 0.4, kind: 'pop' }] },
   { set: 'shop', cam: { p: [[0, 0, 3.4, 11], [3, 0, 3.2, 9.5]], look: [[0, 0, 2.6, 0]] }, chairs: [-6, 6],
     actors: [{ id: 'panel', k: 'panel', x: 0, z: -1, y: 4, w: 6, h: 3.4, col: '#4f46e5', pop: 0.3, text: ['Client health', 'Marcus — active ✓', 'Dre — 7 weeks quiet', 'Tasha — 11 weeks quiet'], rows: { 1: '#e6f6ea', 2: '#fff1d6', 3: '#fdecec' } }],

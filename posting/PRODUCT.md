@@ -1,12 +1,12 @@
-# What MsgHealth actually is (use for explainer reels; do not claim more)
-Client-retention and win-back texting app for Atlanta hairstylists and barbers. "Know your customers. Keep your customers."
-Does: client health scoring (who's active vs drifting), churn-risk detection, automatic win-back texts/emails to clients who've gone quiet, booking and appointment management, review requests, loyalty/retention, payments and invoicing, analytics, a shared inbox, automations, and a human rep to contact.
-Explainer arc: score every client -> text the quiet ones -> they reply and book -> you just cut hair. CTA: Comment KEEP and we'll show you who's gone quiet.
-Never promise revenue numbers or results we can't back up.
-
-## Owner-provided facts (2026-11-27; claim only these)
-Support is nationwide (do not lead with Atlanta/local). Pricing: Starter $50/mo, Pro $109/mo (most popular), Enterprise $279/mo, plus pay-per-use wallet (texts $0.04 each). Owner states win-back is included on every plan; NOTE the plan list shows "Retention Autopilot" under Pro, Starter lists health scoring + churn-risk flags + broadcast campaigns + 300 SMS/email reminders/mo, so confirm before claiming automatic win-back on Starter.
-Health score (0-100, every plan): each client is compared with THEIR OWN usual visit rhythm (recency-weighted average of up to last 16 gaps), not a fixed rule like "90 days". Six factors: overdue vs own rhythm (up to -30), recent visit rhythm (-50 to +20), booking trend (-10 to +10), no-shows (-6 each, max -20), client cancellations (-5 each, max -20), reply speed vs their own habit (up to -15). Bands: Healthy 70-100, At risk 40-69, High priority 0-39. Dashboard "Why is this customer at risk?" shows every factor with real numbers. Updates instantly on booking changes and nightly.
-Separate churn-risk score 0-100 (Low/Medium/High/Critical) weighs overdue, 30+ days no contact, tone of texts, score drops, missed appointments; safeguard: texting a client yourself never counts as them being engaged. AI-enhanced score on Pro+ adds text sentiment, star ratings, overdue invoices, spending trend, email opens, campaign replies.
-No customer results/revenue numbers are available; never promise outcomes.
-Offer (owner 2026-11-27): 50% off the first month on Starter, Pro and Enterprise (not pay-per-use). So the first month is $25 / $54.50 / $139.50. Confirm exact terms/expiry before putting a deadline on screen.
+# Clance: product facts (from tryclance.com, read 2026-12-22). Claim only what is here.
+Renamed from MsgHealth (owner 2026-12-22). Website: tryclance.com. Say "Clance". Never say MsgHealth or Message Health in any new reel or caption.
+"Client retention software for service businesses", built for salons and barbershops. Site line: "Every regular has a rhythm. Clance notices when it breaks."
+- Client health score 0-100 from each client's own visit rhythm: 70+ Healthy, 40-69 Slipping, under 40 At risk.
+- At-Risk list ranked by spend and how recently they lapsed; shows who is overdue and why.
+- Win-back texts: AI-drafted for at-risk clients who opted in. Starter: you approve each one. Pro: sends automatically within your rules.
+- Holdout testing: 1 in 10 flagged clients held back at random to measure what outreach caused.
+- Assistant answers questions about bookings and revenue; small tasks after you confirm.
+- Online booking, text and email reminders, unified inbox, invoices and payments (Stripe), review requests, loyalty points, automations, Google calendar sync.
+- CSV import from Square, Vagaro, Fresha, Booksy, GlossGenius and similar.
+- Pricing, month to month, unlimited clients: Starter $50 ($25 first month), 300 texts, 1 login; Pro $109 ($54.50), 1,000 texts, 3 logins; Enterprise $279 ($139.50), 2,500 texts, unlimited logins. Annual saves 20%. Extra texts on Starter/Pro $0.033, up to 1,000/month.
+- Not on the site: API keys / third-party API integrations (do not claim). No customer results: never promise outcomes.

@@ -1,4 +1,4 @@
-// MsgHealth · bookit (1984: Pizza Hut's reading program; company president Arthur Gunther's son had struggled with reading; a monthly goal earned a free personal pan pizza and a button) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · bookit (1984: Pizza Hut's reading program; company president Arthur Gunther's son had struggled with reading; a monthly goal earned a free personal pan pizza and a button) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const pizza = (x, y, r, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); circle(0, 0, r * 1.1, D_G); circle(0, 0, r * 0.98, D_W); circle(0, 0, r * 0.88, D_L);

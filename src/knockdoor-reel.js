@@ -1,4 +1,4 @@
-// MsgHealth · knockdoor · Trader Joe's delivers free to a snowed-in 89-year-old in Pennsylvania (family's Reddit post, Dec 2009, as retold by cxredefined.substack.com and brandworksva.wordpress.com 2015; attributed to the family on screen). Plain drawings, no logos.
+// Clance · knockdoor · Trader Joe's delivers free to a snowed-in 89-year-old in Pennsylvania (family's Reddit post, Dec 2009, as retold by cxredefined.substack.com and brandworksva.wordpress.com 2015; attributed to the family on screen). Plain drawings, no logos.
 (() => {
   const INK = '#000';
   const floor = () => line(120, 1262, 960, 1262, D_W, 6);

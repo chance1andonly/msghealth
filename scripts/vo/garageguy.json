@@ -12,7 +12,7 @@
   {"say": "I had better clippers and a better chair, and I had never texted Marcus once.", "caps": ["I had better clippers", "and a better chair,", "and I had *never texted*", "Marcus *once.*"], "gap": 0.35},
   {"say": "That night I typed, Marcus, you good for Friday?", "caps": ["That night I typed,", "*Marcus, you good*", "*for Friday?*"], "gap": 0.45},
   {"say": "He wrote back, thought you forgot about me.", "caps": ["He wrote back,", "*thought you*", "*forgot about me.*"], "gap": 0.45},
-  {"say": "Message Health flags your late regulars, so you can text them before a guy in a garage does.", "caps": ["*Message Health* flags", "your late regulars,", "so you can *text them*", "before a guy", "in a garage does."], "gap": 0.35},
+  {"say": "Clance flags your late regulars, so you can text them before a guy in a garage does.", "caps": ["*Clance* flags", "your late regulars,", "so you can *text them*", "before a guy", "in a garage does."], "gap": 0.35},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
  ]
 }

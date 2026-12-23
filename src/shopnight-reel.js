@@ -1,4 +1,4 @@
-// MsgHealth · shopnight · David Willis locked in Waterstones Trafalgar Square, 16 Oct 2014 (Irish Times/PA 2014-10-17; NBC News; The Drum). Tweet boxes are redrawn; no logo or likeness.
+// Clance · shopnight · David Willis locked in Waterstones Trafalgar Square, 16 Oct 2014 (Irish Times/PA 2014-10-17; NBC News; The Drum). Tweet boxes are redrawn; no logo or likeness.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const door = (x, y, w, h) => { fillRR(x, y, w, h, 14, D_D); strokeRR(x, y, w, h, 14, D_W, 6); circle(x + w - 45, y + h * 0.55, 18, D_W); };

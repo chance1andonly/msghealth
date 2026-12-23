@@ -1,4 +1,4 @@
-// MsgHealth · twinkie · toy-world reel config for src/toy.js
+// Clance · twinkie · toy-world reel config for src/toy.js
 window.TOY = { name: 'twinkie', who: 'Marcus', scenes: [
   { set: 'street', shops: [{ x: 0, name: 'CORNER STORE', col: '#c84b3a', sign: '#f6b800', w: 12 }],
     cam: { p: [[0, 0, 3.2, 10], [4.4, 0.6, 3.0, 8.8]], look: [[0, 0, 2.2, 0]] },

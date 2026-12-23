@@ -90,16 +90,16 @@
    "gain": 1.0
   },
   {
-   "say": "Message Health flags who's gone quiet, so you can text first.",
+   "say": "Clance flags who's gone quiet, so you can text first.",
    "caps": [
-    "*MsgHealth* flags",
+    "*Clance* flags",
     "who's *gone quiet,*",
     "so you can",
     "text *first.*"
    ],
    "gap": 0.35,
    "gain": 1.0,
-   "show": "MsgHealth flags who's gone quiet, so you can text first."
+   "show": "Clance flags who's gone quiet, so you can text first."
   },
   {
    "say": "Comment KEEP to get a full retention audit.",

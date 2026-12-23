@@ -1,4 +1,4 @@
-// MsgHealth · friendster (2003: Friendster turns down a $30 million Google offer, reaches about 3 million users, pages take 40 seconds to load, users drift to MySpace) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · friendster (2003: Friendster turns down a $30 million Google offer, reaches about 3 million users, pages take 40 seconds to load, users drift to MySpace) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const windowBox = (x, y, w, h, title) => { fillRR(x, y, w, h, 22, D_K); strokeRR(x, y, w, h, 22, D_W, 6); fillRR(x, y, w, 74, 22, D_W); [0, 1, 2].forEach((i) => circle(x + 40 + i * 40, y + 37, 11, '#000')); if (title) text(title, x + w / 2 + 40, y + 40, 34, 900, '#000', 'center', 0.1); };

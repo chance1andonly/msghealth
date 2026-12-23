@@ -68,9 +68,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health flags who's gone quiet, so you know which teacher or machinist to text.",
+   "say": "Clance flags who's gone quiet, so you know which teacher or machinist to text.",
    "caps": [
-    "*MsgHealth* flags",
+    "*Clance* flags",
     "who's *gone quiet,*",
     "so you know which",
     "teacher or *machinist*",

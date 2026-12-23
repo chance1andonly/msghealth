@@ -1,4 +1,4 @@
-// MsgHealth · neglect · Marmite 'End Marmite Neglect' TV ad, 2013 (a spoof rescue unit). Sources: Marketing Week and HuffPost UK (504 ASA complaints,
+// Clance · neglect · Marmite 'End Marmite Neglect' TV ad, 2013 (a spoof rescue unit). Sources: Marketing Week and HuffPost UK (504 ASA complaints,
 // no investigation), Adweek (jars rehomed; 'more than 400 complaints', the low figure is used). Jar and people are our own drawings; no logo or packaging.
 (() => {
   const INK = '#000';

@@ -1,4 +1,4 @@
-// MsgHealth · jacket · Patagonia "Don't Buy This Jacket", full-page New York Times ad, Black Friday 2011-11-25 (patagonia.com story 18615; David Gelles excerpt: gray R2 fleece).
+// Clance · jacket · Patagonia "Don't Buy This Jacket", full-page New York Times ad, Black Friday 2011-11-25 (patagonia.com story 18615; David Gelles excerpt: gray R2 fleece).
 // "Sales up about 30% in the nine months after": IMD case study IMD-7-1735 (2015), timing only, no cause claimed. Newspaper, fleece and charts are illustrations, no logos.
 (() => {
   // a gray zip-up fleece, centred at (x, y)

@@ -1,4 +1,4 @@
-// MsgHealth · 1939 Montgomery Ward holiday giveaway book by copywriter Robert L. May (over 2 million). No character art, plain drawings only.
+// Clance · 1939 Montgomery Ward holiday giveaway book by copywriter Robert L. May (over 2 million). No character art, plain drawings only.
 (() => {
   const card = (s, small, x, y, k, w = 780) => { if (k <= 0) return; xf(x, y, clamp(k), 0, () => { fillRR(x - w / 2, y - 110, w, 220, 26, '#fff'); text(s, x, y - 18, fit(s, 100, w - 80, 900), 900, '#000', 'center', -0.01); text(small, x, y + 64, fit(small, 40, w - 80, 800), 800, '#000', 'center', 0.08); }); };
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, at === a + 0.15 && a < 0.5 ? -0.4 : at, 72, -0.04); };

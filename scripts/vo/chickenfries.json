@@ -71,9 +71,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health texts the clients going quiet, so they hear you miss them.",
+   "say": "Clance texts the clients going quiet, so they hear you miss them.",
    "caps": [
-    "*Message Health* texts",
+    "*Clance* texts",
     "the clients going *quiet,*",
     "so they hear",
     "you *miss them.*"

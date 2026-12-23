@@ -100,9 +100,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health flags who's gone quiet, so you can text him.",
+   "say": "Clance flags who's gone quiet, so you can text him.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "flags who's *gone quiet,*",
     "so you can *text him.*"
    ],

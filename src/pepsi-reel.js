@@ -1,4 +1,4 @@
-// MsgHealth · pepsi (the 1992 "349" bottle cap mix-up) · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
+// Clance · pepsi (the 1992 "349" bottle cap mix-up) · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   // a generic crimped bottle cap with a number printed on it (no logo)
   const cap = (x, y, r, label, rot = 0, bright = true) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot);

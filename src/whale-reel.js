@@ -1,4 +1,4 @@
-// MsgHealth · whale · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
+// Clance · whale · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   // sperm-whale silhouette, belly resting at y, nose on the left, about len wide
   const whale = (cx, y, len, col = '#bcbcbc') => {

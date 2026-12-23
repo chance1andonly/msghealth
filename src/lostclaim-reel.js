@@ -1,4 +1,4 @@
-// MsgHealth · lostclaim · made-up story: an airport carousel circling one unclaimed haircut slot. Fiction, stamped MADE UP on screen.
+// Clance · lostclaim · made-up story: an airport carousel circling one unclaimed haircut slot. Fiction, stamped MADE UP on screen.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);

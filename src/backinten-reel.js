@@ -1,4 +1,4 @@
-// MsgHealth · backinten · made-up story: a "back in ten minutes" sign left up for three years. Fiction, stamped MADE UP.
+// Clance · backinten · made-up story: a "back in ten minutes" sign left up for three years. Fiction, stamped MADE UP.
 (() => {
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);
   const sign = (y, k, s = 1) => withFade(k, () => { fillRR(CX - 330 * s, y, 660 * s, 300 * s, 20, D_W); strokeRR(CX - 330 * s, y, 660 * s, 300 * s, 20, D_W, 5); text('BACK IN', CX, y + 120 * s, 76 * s, 900, '#000', 'center', 0.05); text('10 MINUTES', CX, y + 230 * s, 84 * s, 900, '#000', 'center', 0.05); });

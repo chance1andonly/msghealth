@@ -1,4 +1,4 @@
-// MsgHealth · headless · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
+// Clance · headless · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   // a rooster with no head (clean, cartoon neck end), feet at (x, y). s = scale, w = walk phase
   const bird = (x, y, s = 1, w = 0, rot = 0, head = false) => {

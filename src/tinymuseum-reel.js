@@ -1,4 +1,4 @@
-// MsgHealth · tinymuseum · original fiction: a museum audio tour of small things someone remembered about a regular (labelled made-up; no real museum or person).
+// Clance · tinymuseum · original fiction: a museum audio tour of small things someone remembered about a regular (labelled made-up; no real museum or person).
 (() => {
   const INK = '#000';
   const tag = () => text('MADE UP · A MUSEUM AUDIO TOUR', CX, 250, 28, 800, D_G, 'center', 0.14);

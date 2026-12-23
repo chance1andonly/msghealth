@@ -78,9 +78,9 @@
    "gap": 0.45
   },
   {
-   "say": "Message Health shows you who's slipping, so a text goes out before they're gone.",
+   "say": "Clance shows you who's slipping, so a text goes out before they're gone.",
    "caps": [
-    "MsgHealth shows",
+    "Clance shows",
     "you who's slipping,",
     "so a text goes out",
     "*before they're gone.*"

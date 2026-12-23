@@ -1,4 +1,4 @@
-// MsgHealth · booth4 · diner booth four · 4-step loop story, black/white illustrated (src/doc.js)
+// Clance · booth4 · diner booth four · 4-step loop story, black/white illustrated (src/doc.js)
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   // old man: dMan with a cane and glasses

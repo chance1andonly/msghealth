@@ -75,9 +75,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health texts a barber's lost clients first.",
+   "say": "Clance texts a barber's lost clients first.",
    "caps": [
-    "*Message Health* texts",
+    "*Clance* texts",
     "a barber's *lost*",
     "clients *first.*"
    ],

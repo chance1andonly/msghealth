@@ -1,4 +1,4 @@
-// MsgHealth · centenarian (2010: Tokyo officials check on a 111-year-old and find he died about 30 years earlier; a records check then cannot locate 230,000+ people listed as 100 or older) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, nothing graphic.
+// Clance · centenarian (2010: Tokyo officials check on a 111-year-old and find he died about 30 years earlier; a records check then cannot locate 230,000+ people listed as 100 or older) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, nothing graphic.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const cake = (t, x, y, s, label) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);

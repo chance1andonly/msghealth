@@ -1,4 +1,4 @@
-// MsgHealth · voicemails · made-up story (clearly fiction, stamped MADE UP): a client leaves seven voicemails nobody returns. No real brands.
+// Clance · voicemails · made-up story (clearly fiction, stamped MADE UP): a client leaves seven voicemails nobody returns. No real brands.
 (() => {
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);
   const rowsVm = (t, n, at, gap, tags) => { for (let i = 0; i < 7; i++) { const k = i < n ? dIn(t, at + i * gap) : 0; if (k <= 0) continue; const y = 420 + i * 120; withFade(k, () => { fillRR(110, y, 860, 100, 22, i === 6 ? D_W : 'rgba(255,255,255,0.08)'); strokeRR(110, y, 860, 100, 22, 'rgba(255,255,255,0.3)', 2); const ink = i === 6 ? '#000' : D_W; circle(180, y + 50, 26, ink); text('▶', 182, y + 52, 26, 900, i === 6 ? D_W : '#000', 'center', 0); text('VOICEMAIL ' + (i + 1), 240, y + 40, 34, 800, ink, 'left', 0.05); text(tags[i], 240, y + 78, 26, 700, i === 6 ? '#444' : D_G, 'left', 0.03); text('UNHEARD', 940, y + 58, 24, 800, i === 6 ? '#444' : D_G, 'right', 0.1); }); } };

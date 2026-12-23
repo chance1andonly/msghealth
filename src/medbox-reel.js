@@ -1,4 +1,4 @@
-// MsgHealth · medbox · Toyama okigusuri, "use first, pay later" (Japan Times 2013; Japan Up Close 2015: began 1680s, kakebacho ledger with usage, family health, payment; Toyama Pharmaceutical Association). House, box and ledger art are illustrations.
+// Clance · medbox · Toyama okigusuri, "use first, pay later" (Japan Times 2013; Japan Up Close 2015: began 1680s, kakebacho ledger with usage, family health, payment; Toyama Pharmaceutical Association). House, box and ledger art are illustrations.
 (() => {
   const ground = (y = 1200) => line(0, y, W, y, '#4a4a4a', 8);
   const door = (x, y, s, open = 0) => { fillRR(x - 130 * s, y - 520 * s, 260 * s, 520 * s, 12, '#161616'); strokeRR(x - 130 * s, y - 520 * s, 260 * s, 520 * s, 12, '#fff', 8); fillRR(x - 120 * s, y - 510 * s, 240 * s * (1 - open * 0.8), 500 * s, 8, '#4a4a4a'); circle(x - 90 * s + 180 * s * (1 - open * 0.8), y - 250 * s, 12 * s, '#fff'); };

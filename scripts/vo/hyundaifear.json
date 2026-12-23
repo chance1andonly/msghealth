@@ -92,9 +92,9 @@
    "gain": 1.0
   },
   {
-   "say": "Message Health texts them first, so coming back costs them nothing.",
+   "say": "Clance texts them first, so coming back costs them nothing.",
    "caps": [
-    "*Message Health* texts",
+    "*Clance* texts",
     "them *first,*",
     "so coming back",
     "*costs nothing.*"

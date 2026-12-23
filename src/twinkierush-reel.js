@@ -1,4 +1,4 @@
-// MsgHealth · twinkierush (Nov 2012: Hostess says it is closing, a box of about $5 is relisted, three for $300; one buyer goes to Walgreens, Target and a grocery store) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · twinkierush (Nov 2012: Hostess says it is closing, a box of about $5 is relisted, three for $300; one buyer goes to Walgreens, Target and a grocery store) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   // a plain snack cake box, centre (x, y), scale s
   const box = (x, y, s, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-90, -62, 180, 124, 14, col); strokeRR(-90, -62, 180, 124, 14, '#000', 5); fillRR(-62, -22, 124, 46, 23, '#000'); fillRR(-52, -13, 104, 28, 14, D_G); text('SNACK CAKES', 0, -42, 21, 900, '#000', 'center', 0.04); text('10 PACK', 0, 45, 19, 800, '#000', 'center', 0.08); ctx.restore(); };

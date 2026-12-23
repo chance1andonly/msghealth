@@ -62,9 +62,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health spots him drifting and helps you text first.",
+   "say": "Clance spots him drifting and helps you text first.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "him *drifting*",
     "and helps you",
     "*text first.*"

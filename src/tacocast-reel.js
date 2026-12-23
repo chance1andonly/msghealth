@@ -1,4 +1,4 @@
-// MsgHealth · tacocast · made-up sports commentary about a regular dodging his taco guy. Original fiction, labelled on screen; no real person or brand.
+// Clance · tacocast · made-up sports commentary about a regular dodging his taco guy. Original fiction, labelled on screen; no real person or brand.
 (() => {
   const INK = '#000';
   const live = (t, s = 'MADE-UP SPORTS COVERAGE') => { dHead(s); fillRR(110, 390, 180, 66, 12, '#fff'); if (Math.floor(t * 2) % 2 === 0) circle(145, 423, 13, INK); text('LIVE', 225, 425, 40, 900, INK, 'center', 0.06); };

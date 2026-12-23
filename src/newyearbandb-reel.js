@@ -1,4 +1,4 @@
-// MsgHealth · newyearbandb · true story (Guy Lombardo's Auld Lang Syne, 1929-1976); facts: Canadian Encyclopedia, National Geographic, Wikipedia. Black/white graphics, no footage.
+// Clance · newyearbandb · true story (Guy Lombardo's Auld Lang Syne, 1929-1976); facts: Canadian Encyclopedia, National Geographic, Wikipedia. Black/white graphics, no footage.
 (() => {
   const clock = (t, x, y, r, m) => { ring(x, y, r, D_W, 10); for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2 - Math.PI / 2; line(x + Math.cos(a) * (r - 14), y + Math.sin(a) * (r - 14), x + Math.cos(a) * (r - 40), y + Math.sin(a) * (r - 40), D_G, 6); } const am = (m - 15) / 60 * Math.PI * 2, ah = -Math.PI / 2 + 0.0; line(x, y, x + Math.cos(am) * (r - 50), y + Math.sin(am) * (r - 50), D_W, 9); line(x, y, x + Math.cos(ah) * (r - 120), y + Math.sin(ah) * (r - 120), D_W, 16); circle(x, y, 14, D_W); };
   const note = (x, y, s, col = D_W) => { circle(x, y, 22 * s, col); line(x + 20 * s, y, x + 20 * s, y - 90 * s, col, 7 * s); line(x + 20 * s, y - 90 * s, x + 56 * s, y - 60 * s, col, 7 * s); };

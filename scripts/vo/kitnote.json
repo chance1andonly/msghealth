@@ -98,9 +98,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health spots who's gone quiet, so you can answer first.",
+   "say": "Clance spots who's gone quiet, so you can answer first.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *gone quiet,*",
     "so you can",
     "answer *first.*"

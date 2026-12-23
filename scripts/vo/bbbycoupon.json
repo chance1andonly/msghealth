@@ -71,9 +71,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health shows which regulars are overdue, so you text first.",
+   "say": "Clance shows which regulars are overdue, so you text first.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "shows who's *overdue,*",
     "so you *text first.*"
    ],

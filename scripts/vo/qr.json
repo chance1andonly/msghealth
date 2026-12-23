@@ -75,9 +75,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health lets clients book themselves, any time.",
+   "say": "Clance lets clients book themselves, any time.",
    "caps": [
-    "*MsgHealth* lets clients",
+    "*Clance* lets clients",
     "book *themselves,*",
     "any *time.*"
    ],
@@ -115,9 +115,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.22
   }

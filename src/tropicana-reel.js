@@ -1,4 +1,4 @@
-// MsgHealth · tropicana (2009: Tropicana swaps the orange-and-straw carton for a glass of juice, a redesign reportedly costing $35 million; unit sales fall 20 percent Jan 1 to Feb 22 and the old look comes back) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · tropicana (2009: Tropicana swaps the orange-and-straw carton for a glass of juice, a redesign reportedly costing $35 million; unit sales fall 20 percent Jan 1 to Feb 22 and the old look comes back) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const fruit = (x, y, r) => { circle(x, y, r, D_G); ring(x, y, r, '#000', Math.max(4, r * 0.05)); for (let i = 0; i < 22; i++) circle(x + (hash(i) - 0.5) * r * 1.3, y + (hash(i + 30) - 0.5) * r * 1.3, r * 0.028, D_D); poly([[x, y - r * 0.92], [x + r * 0.55, y - r * 1.25], [x + r * 0.4, y - r * 0.82]], D_D); line(x + r * 0.15, y - r * 0.3, x + r * 0.8, y - r * 1.18, '#000', r * 0.2); line(x + r * 0.15, y - r * 0.3, x + r * 0.8, y - r * 1.18, D_W, r * 0.11); };

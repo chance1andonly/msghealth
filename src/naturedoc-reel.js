@@ -1,4 +1,4 @@
-// MsgHealth · naturedoc · made-up story: a nature-documentary narration of a regular who quietly stops coming. Fiction, stamped MADE UP.
+// Clance · naturedoc · made-up story: a nature-documentary narration of a regular who quietly stops coming. Fiction, stamped MADE UP.
 (() => {
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);
   const cal = (n, k) => { for (let i = 0; i < 28; i++) { const x = 160 + (i % 7) * 120, y = 520 + Math.floor(i / 7) * 120; strokeRR(x - 44, y - 44, 88, 88, 10, i < n ? D_W : D_D, 3); if (i < n && i % 4 === 0) { line(x - 26, y - 26, x + 26, y + 26, D_W, 6); line(x - 26, y + 26, x + 26, y - 26, D_W, 6); } } };

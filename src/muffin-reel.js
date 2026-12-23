@@ -1,4 +1,4 @@
-// MsgHealth · muffin · MADE UP. A cafe auctions off a baker's quiet regulars (auction format). No real people or businesses.
+// Clance · muffin · MADE UP. A cafe auctions off a baker's quiet regulars (auction format). No real people or businesses.
 // Hooks tried: auctioned off for one free muffin (used) / your Friday regular just sold / someone is bidding on your regulars /
 // lot one, a man named Marvin / going once, going twice, gone to the cafe.
 (() => {

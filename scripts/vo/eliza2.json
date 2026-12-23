@@ -43,9 +43,9 @@
    "gap": 0.7
   },
   {
-   "say": "Message Health's chat widget would have just answered. Then dropped it in your inbox.",
+   "say": "Clance's chat widget would have just answered. Then dropped it in your inbox.",
    "caps": [
-    "*MsgHealth's* chat widget",
+    "*Clance's* chat widget",
     "would've just *answered.*",
     "Then dropped it in your *inbox.*"
    ],

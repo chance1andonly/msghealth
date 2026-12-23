@@ -77,16 +77,16 @@
    "gain": 1.0
   },
   {
-   "say": "Message Health flags the regular who's gone off rhythm, so you can text first.",
+   "say": "Clance flags the regular who's gone off rhythm, so you can text first.",
    "caps": [
-    "*MsgHealth* flags",
+    "*Clance* flags",
     "the regular who's",
     "*off rhythm,* so you",
     "can *text first.*"
    ],
    "gap": 0.35,
    "gain": 1.0,
-   "show": "MsgHealth flags the regular who's gone off rhythm, so you can text first."
+   "show": "Clance flags the regular who's gone off rhythm, so you can text first."
   },
   {
    "say": "Be the band your regulars wait for.",

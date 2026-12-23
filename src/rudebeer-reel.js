@@ -1,4 +1,4 @@
-// MsgHealth · rudebeer · E-len-02 short cut (about 26 s). Facts and drawings: src/beerkit.js
+// Clance · rudebeer · E-len-02 short cut (about 26 s). Facts and drawings: src/beerkit.js
 (() => {
   const B = window.BEER;
   const S = [B.hook,

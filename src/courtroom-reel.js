@@ -1,4 +1,4 @@
-// MsgHealth · courtroom · made-up story: courtroom format; a barber is tried for never texting first. Fiction, stamped MADE UP.
+// Clance · courtroom · made-up story: courtroom format; a barber is tried for never texting first. Fiction, stamped MADE UP.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);

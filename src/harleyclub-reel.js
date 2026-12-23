@@ -1,4 +1,4 @@
-// MsgHealth · harleyclub (1983: Harley starts its owners group hoping for about 25,000; the one rule is owning a Harley; about a million members by 2013, Rider magazine) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · harleyclub (1983: Harley starts its owners group hoping for about 25,000; the one rule is owning a Harley; about a million members by 2013, Rider magazine) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   // a plain side-view motorcycle, ground at y, centre x, scale s; spin turns the spokes
   const bike = (x, y, s, spin = 0, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);

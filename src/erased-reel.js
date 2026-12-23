@@ -1,4 +1,4 @@
-// MsgHealth · erased · Amazon remotely deleted unlicensed Kindle copies of 1984, July 2009 (TechCrunch 2009-07-23 with Bezos apology; AP/phys.org and Gizmodo 2009-09-03: refunds, book and notes back or $30).
+// Clance · erased · Amazon remotely deleted unlicensed Kindle copies of 1984, July 2009 (TechCrunch 2009-07-23 with Bezos apology; AP/phys.org and Gizmodo 2009-09-03: refunds, book and notes back or $30).
 // Drawings are our own; no logo, device art or book cover.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);

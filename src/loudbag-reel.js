@@ -1,4 +1,4 @@
-// MsgHealth · loudbag · SunChips compostable bag, 2010. NPR 2010-10-06 and The Week 2010-10-14 (95 dB, Air Force pilot J. Scot Heathman), CNN 2010-10-05 and CBS/AP (five of six flavors, "We need to listen to our consumers"). Drawings are our own; no logo or pack art.
+// Clance · loudbag · SunChips compostable bag, 2010. NPR 2010-10-06 and The Week 2010-10-14 (95 dB, Air Force pilot J. Scot Heathman), CNN 2010-10-05 and CBS/AP (five of six flavors, "We need to listen to our consumers"). Drawings are our own; no logo or pack art.
 (() => {
   const ground = (y = 1220) => line(120, y, 960, y, D_W, 6);
   const bag = (x, y, s, t, shake = 0, col = D_W) => { ctx.save(); ctx.translate(x + Math.sin(t * 40) * shake, y); ctx.scale(s, s); ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(-170, -230); for (let i = 0; i <= 10; i++) ctx.lineTo(-170 + i * 34, -230 - (i % 2) * 26); ctx.lineTo(190, 210); for (let i = 10; i >= 0; i--) ctx.lineTo(-170 + i * 34, 220 + (i % 2) * 26); ctx.closePath(); ctx.fill(); text('CHIPS', 4, 10, 90, 900, '#000', 'center', 0.08); ctx.restore(); };

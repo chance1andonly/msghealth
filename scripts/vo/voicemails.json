@@ -73,9 +73,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health keeps every client message in one shared inbox, so none sit unanswered.",
+   "say": "Clance keeps every client message in one shared inbox, so none sit unanswered.",
    "caps": [
-    "*Message Health* keeps every",
+    "*Clance* keeps every",
     "client message in one",
     "*shared inbox,*",
     "so none sit *unanswered.*"

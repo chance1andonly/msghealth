@@ -77,11 +77,11 @@
    "gap": 0.3
   },
   {
-   "say": "Your business runs on people like that. Message Health shows who's drifting, and texts them.",
+   "say": "Your business runs on people like that. Clance shows who's drifting, and texts them.",
    "caps": [
     "Your business runs on",
     "people like that.",
-    "*Message Health*",
+    "*Clance*",
     "shows who's *drifting*",
     "and *texts them.*"
    ],

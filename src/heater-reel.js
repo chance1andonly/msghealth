@@ -1,4 +1,4 @@
-// MsgHealth · heater (made-up story: the closed sign nobody flipped) · black/white illustrated story reel for src/hist.js (drawings use src/doc.js)
+// Clance · heater (made-up story: the closed sign nobody flipped) · black/white illustrated story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   const GLASS = '#101010';
   const flame = (x, y, s, t, i = 0) => { const f = 1 + 0.18 * Math.sin(t * 13 + i * 2.1), w = Math.sin(t * 9 + i) * 12; ctx.save(); ctx.translate(x, y); ctx.scale(s, s);

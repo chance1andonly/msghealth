@@ -83,13 +83,13 @@
    "gap": 0.34
   },
   {
-   "say": "Now the other shepherd uses Message Health. It texts every customer, so he stays close with all of them.",
+   "say": "Now the other shepherd uses Clance. It texts every customer, so he stays close with all of them.",
    "caps": [
-    "The other shepherd uses *MsgHealth.*",
+    "The other shepherd uses *Clance.*",
     "It texts every customer for him."
    ],
    "gap": 0.34,
-   "show": "Now the other shepherd uses MsgHealth. It texts every customer, so he stays close with all of them."
+   "show": "Now the other shepherd uses Clance. It texts every customer, so he stays close with all of them."
   },
   {
    "say": "And they all came back. Even the man who left. He bought three sheep.",

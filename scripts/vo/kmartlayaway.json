@@ -76,9 +76,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health shows which regulars went quiet, so you text first, before the holiday rush.",
+   "say": "Clance shows which regulars went quiet, so you text first, before the holiday rush.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "shows who *went quiet,*",
     "so you *text first,*",
     "before the *rush.*"

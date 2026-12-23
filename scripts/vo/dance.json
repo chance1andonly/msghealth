@@ -63,9 +63,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health reads the signals first.",
+   "say": "Clance reads the signals first.",
    "caps": [
-    "*MsgHealth* reads",
+    "*Clance* reads",
     "the *signals* first."
    ],
    "gap": 0.4
@@ -103,9 +103,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

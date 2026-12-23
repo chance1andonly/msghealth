@@ -1,4 +1,4 @@
-// MsgHealth · Phillip Kunz's 1974 Christmas card experiment (sources differ: SciAm 578 cards/117 replies, NPR about 600/200+; so about 600 and more than 100, several pages).
+// Clance · Phillip Kunz's 1974 Christmas card experiment (sources differ: SciAm 578 cards/117 replies, NPR about 600/200+; so about 600 and more than 100, several pages).
 // Shared by xmascards (male) and xmascardsf (female voice), E-voice-01.
 (() => {
   const mail = (x, y, s, rot = 0, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); fillRR(-75 * s, -48 * s, 150 * s, 96 * s, 8, col); line(-70 * s, -42 * s, 0, 8 * s, '#000', 5 * s); line(0, 8 * s, 70 * s, -42 * s, '#000', 5 * s); ctx.restore(); };

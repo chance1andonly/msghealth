@@ -1,4 +1,4 @@
-// MsgHealth · fortyone · black/white illustrated original story (made up, labelled) for src/hist.js (drawings use src/doc.js)
+// Clance · fortyone · black/white illustrated original story (made up, labelled) for src/hist.js (drawings use src/doc.js)
 (() => {
   const road = (t, y, speed = 260) => {
     fillRR(-40, y, W + 80, 150, 0, '#232323'); line(-40, y, W + 40, y, D_G, 6, 'butt'); line(-40, y + 150, W + 40, y + 150, D_G, 6, 'butt');

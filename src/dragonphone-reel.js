@@ -1,4 +1,4 @@
-// MsgHealth · dragonphone · Samsung Canada and the dragon doodle, 2012: Shane Bennett asked Samsung Canada on Facebook (May 2012) for a free Galaxy S III
+// Clance · dragonphone · Samsung Canada and the dragon doodle, 2012: Shane Bennett asked Samsung Canada on Facebook (May 2012) for a free Galaxy S III
 // and attached a dragon drawing; Samsung declined, called the drawing epic and sent back a kangaroo on a unicycle; he posted the exchange online; in late
 // August 2012 Samsung sent him a Galaxy S III customised with his dragon. Sources: KSL 2012-08-30, TechCrunch 2012-08-28, Engadget 2012-08-29, PR Daily 2012-05-30.
 // The dragon and kangaroo below are our own doodles (labelled on screen), not copies of the originals. No logos.

@@ -98,9 +98,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health finds who's gone quiet, and texts them for you.",
+   "say": "Clance finds who's gone quiet, and texts them for you.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "finds who's gone quiet",
     "and *texts them* for you."
    ],

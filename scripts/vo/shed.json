@@ -63,9 +63,9 @@
    "gap": 0.65
   },
   {
-   "say": "Message Health asks for you.",
+   "say": "Clance asks for you.",
    "caps": [
-    "*MsgHealth* asks",
+    "*Clance* asks",
     "*for you.*"
    ],
    "gap": 0.4
@@ -96,9 +96,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.22
   }

@@ -75,9 +75,9 @@
    "gain": 1.0
   },
   {
-   "say": "Message Health spots the quiet ones, so somebody notices.",
+   "say": "Clance spots the quiet ones, so somebody notices.",
    "caps": [
-    "*Message Health* spots",
+    "*Clance* spots",
     "the *quiet ones,*",
     "so somebody *notices.*"
    ],

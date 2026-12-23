@@ -1,4 +1,4 @@
-// MsgHealth · harrahs · Harrah's Entertainment data mining: 26% of gamblers brought in 82% of revenue (Loveman, HBR "Diamonds in the Data Mine" 2003; CRM Magazine 2004);
+// Clance · harrahs · Harrah's Entertainment data mining: 26% of gamblers brought in 82% of revenue (Loveman, HBR "Diamonds in the Data Mine" 2003; CRM Magazine 2004);
 // best customers were former teachers, doctors, bankers, machinists, slot players after work (HBR, CRM); a quiet regular got a letter or phone call, and $60 of chips often beat a free room, two steak meals and $30 of chips (HBR). Slot machine, letter and chips are illustrations, no logos.
 (() => {
   const slot = (t, x, y, s, spin) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-260, -330, 520, 660, 40, '#d8d8d8'); fillRR(-225, -295, 450, 330, 24, '#161616');

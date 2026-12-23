@@ -1,4 +1,4 @@
-// MsgHealth · Sprint drops about 1,000 customers, July 2007 (NPR 2007-07-11, NBC, InformationWeek, Consumerist: about 1,000, calls 40 to 50x average per NBC and InformationWeek, 53 million customers per NPR and NBC).
+// Clance · Sprint drops about 1,000 customers, July 2007 (NPR 2007-07-11, NBC, InformationWeek, Consumerist: about 1,000, calls 40 to 50x average per NBC and InformationWeek, 53 million customers per NPR and NBC).
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const env = (x, y, s, rot, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-120, -80, 240, 160, 12, col); ctx.beginPath(); ctx.moveTo(-120, -80); ctx.lineTo(0, 15); ctx.lineTo(120, -80); ctx.strokeStyle = '#000'; ctx.lineWidth = 6; ctx.stroke(); ctx.restore(); };

@@ -1,4 +1,4 @@
-// MsgHealth · sleepover · IKEA Essex, late 2011: 100 members of a fan group (nearly 100,000) slept in the store, with manicures,
+// Clance · sleepover · IKEA Essex, late 2011: 100 members of a fan group (nearly 100,000) slept in the store, with manicures,
 // massages and a reality TV star reading Goldilocks (Marketeer 2011-12-27; Trend Hunter 2012-01-03; Muckle Media 2013; Davidson Branding 2020).
 // Drawings are our own; no logo, photo or likeness.
 (() => {

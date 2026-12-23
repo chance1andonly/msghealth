@@ -1,4 +1,4 @@
-// MsgHealth · meux · black/white illustrated true story for src/hist.js (drawings use src/doc.js)
+// Clance · meux · black/white illustrated true story for src/hist.js (drawings use src/doc.js)
 (() => {
   // wooden vat standing on (x, base). slip = how far the second hoop has dropped (0..1), shake in px
   const vat = (x, base, w, h, o = {}) => {

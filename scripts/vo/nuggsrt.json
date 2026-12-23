@@ -88,11 +88,11 @@
    "gain": 1.45
   },
   {
-   "say": "Your quiet clients do not need eighteen million shares. Message Health sends the one text.",
+   "say": "Your quiet clients do not need eighteen million shares. Clance sends the one text.",
    "caps": [
     "Your *quiet clients*",
     "do not need *18 million*",
-    "shares. *Message Health*",
+    "shares. *Clance*",
     "sends the *one text.*"
    ],
    "gap": 0.4,

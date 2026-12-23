@@ -56,9 +56,9 @@
    "speed": 1.08
   },
   {
-   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "say": "Clance flags who's overdue for their usual visit, so you can text them first.",
    "caps": [
-    "*MsgHealth*",
+    "*Clance*",
     "flags who's *overdue*",
     "for their usual visit,",
     "so you can",

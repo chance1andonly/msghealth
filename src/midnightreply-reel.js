@@ -1,4 +1,4 @@
-// MsgHealth · midnightreply · made-up story: a bakery owner answers a 2 a.m. cake text in one minute; nine others reply next morning; the client's office orders eleven cakes. Fiction, stamped MADE UP on screen.
+// Clance · midnightreply · made-up story: a bakery owner answers a 2 a.m. cake text in one minute; nine others reply next morning; the client's office orders eleven cakes. Fiction, stamped MADE UP on screen.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);

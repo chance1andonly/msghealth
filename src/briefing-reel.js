@@ -1,4 +1,4 @@
-// MsgHealth · briefing · original fiction: an in-flight style safety briefing about a regular who stopped booking (labelled made-up; no airline).
+// Clance · briefing · original fiction: an in-flight style safety briefing about a regular who stopped booking (labelled made-up; no airline).
 (() => {
   const INK = '#000';
   const white = (y, h) => fillRR(110, y, 860, h, 30, '#fff');

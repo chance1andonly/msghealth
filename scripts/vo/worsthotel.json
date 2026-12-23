@@ -11,7 +11,7 @@
   {"say": "Guests couldn't feel tricked, because they heard the bad news first.", "caps": ["Guests couldn't", "feel tricked,", "because they heard", "the *bad news first.*"], "gap": 0.5, "gain": 1.45},
   {"say": "So when you're running twenty minutes behind, tell him before he finds out.", "caps": ["So when you're running", "*20 minutes behind,*", "tell him before", "he *finds out.*"], "gap": 0.4, "gain": 1.45},
   {"say": "Running behind, my fault. Want to wait, or move to Thursday?", "caps": ["Running behind,", "my fault.", "Want to wait,", "or move to *Thursday?*"], "gap": 0.45, "gain": 1.45},
-  {"say": "Message Health spots who's gone quiet, so you can text them first.", "caps": ["*MsgHealth* spots", "who's *gone quiet,*", "so you can", "text them *first.*"], "show": "MsgHealth spots who's gone quiet, so you can text them first.", "gap": 0.35, "gain": 1.45},
+  {"say": "Clance spots who's gone quiet, so you can text them first.", "caps": ["*Clance* spots", "who's *gone quiet,*", "so you can", "text them *first.*"], "show": "Clance spots who's gone quiet, so you can text them first.", "gap": 0.35, "gain": 1.45},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2, "gain": 1.45}
  ]
 }

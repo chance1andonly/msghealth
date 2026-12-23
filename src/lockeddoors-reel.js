@@ -1,4 +1,4 @@
-// MsgHealth · lockeddoors · Starbucks closed its US stores for barista retraining, 26 Feb 2008 (NBC, ABC, NPR; door note and $6M from Howard Schultz, "Onward", excerpted by NPR). Plain drawings, no logos.
+// Clance · lockeddoors · Starbucks closed its US stores for barista retraining, 26 Feb 2008 (NBC, ABC, NPR; door note and $6M from Howard Schultz, "Onward", excerpted by NPR). Plain drawings, no logos.
 (() => {
   const INK = '#000';
   const floor = () => line(120, 1262, 960, 1262, D_W, 6);

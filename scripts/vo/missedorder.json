@@ -11,7 +11,7 @@
   {"say": "So they called nine one one, and found he was inside, calling for help.", "caps": ["So they", "*called 911,*", "and found he", "was inside,", "calling for *help.*"], "gap": 0.45, "gain": 1.45},
   {"say": "He got to a hospital because a pizza shop noticed a missing order.", "caps": ["He got to", "a hospital", "because a pizza", "shop *noticed*", "a missing order."], "gap": 0.45, "gain": 1.45},
   {"say": "So which of your regulars is overdue right now?", "caps": ["So which of", "your regulars", "is *overdue*", "right now?"], "gap": 0.35, "gain": 1.45},
-  {"say": "Message Health checks each one against their own rhythm.", "show": "MsgHealth checks each one against their own rhythm.", "caps": ["*MsgHealth* checks", "each one against", "their *own rhythm.*"], "gap": 0.35, "gain": 1.45},
+  {"say": "Clance checks each one against their own rhythm.", "show": "Clance checks each one against their own rhythm.", "caps": ["*Clance* checks", "each one against", "their *own rhythm.*"], "gap": 0.35, "gain": 1.45},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2, "gain": 1.45}
  ]
 }

@@ -7,7 +7,8 @@
 
 const W = 1080, H = 1920, CX = 540, FONT = 'Inter';
 const C = BRAND.colors;
-let ctx = null, MAIN = null, LOGO = null, HAND = null;
+let ctx = null, MAIN = null, LOGO = null, HAND = null, WORDMARK = null;
+const wordmark = (cx, cy, w) => { if (!WORDMARK) return; const h = w * WORDMARK.height / WORDMARK.width; ctx.drawImage(WORDMARK, cx - w / 2, cy - h / 2, w, h); };
 
 // ── maths ────────────────────────────────────────────────────────────────────
 const clamp = (v, a = 0, c = 1) => Math.max(a, Math.min(c, v));
@@ -139,11 +140,7 @@ function bubble(x, y, maxW, lines, out, a = 1) {
   return h;
 }
 function logoLockup(x, y, size, a = 1) {
-  ctx.save(); ctx.globalAlpha *= a;
-  const ww = tw(BRAND.name, size, 800, -0.035), ls = size * 1.35, gap = size * 0.28, full = ls + gap + ww, x0 = x - full / 2;
-  if (LOGO) ctx.drawImage(LOGO, x0, y - ls / 2, ls, ls);
-  text(BRAND.name, x0 + ls + gap, y + size * 0.04, size, 800, '#fff', 'left', -0.035);
-  ctx.restore();
+  ctx.save(); ctx.globalAlpha *= a; wordmark(x, y, size * 4.6); ctx.restore();
 }
 // A phone: frame at (x, y), w × h, screen drawn by fn() in screen-local coordinates (0,0 = top-left of the screen).
 function phone(x, y, w, h, bg, fn) {
@@ -190,8 +187,8 @@ function drawCaption(caps, t, hide) {
 function endCard(t, at, tapAt, urlAt) { // black and white end card (no purple)
   const k = ease.quint(seg(t, at, at + 0.4));
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, 1080, 1920);
-  xf(CX, 800, 1 + 0.2 * (1 - k), 0, () => { ctx.save(); ctx.globalAlpha = k; text('MsgHealth', CX, 800, 120, 800, '#ffffff', 'center', 0.01); text('Know your customers. Keep your customers.', CX, 900, 34, 500, 'rgba(255,255,255,0.8)', 'center'); ctx.restore(); });
-  withFade(seg(t, urlAt, urlAt + 0.3), () => text('MSGHEALTH.NET', CX, 1010, 30, 800, '#ffffff', 'center', 0.18));
+  xf(CX, 800, 1 + 0.2 * (1 - k), 0, () => { ctx.save(); ctx.globalAlpha = k; wordmark(CX, 790, 560); text(BRAND.tagline, CX, 920, 34, 500, 'rgba(255,255,255,0.8)', 'center'); ctx.restore(); });
+  withFade(seg(t, urlAt, urlAt + 0.3), () => text('TRYCLANCE.COM', CX, 1010, 30, 800, '#ffffff', 'center', 0.18));
 }
 
 // ── boot: renderFrame, ready, text audit hook and the browser player ─────────
@@ -226,7 +223,7 @@ function boot(cfg, voDir) {
     MAIN = document.getElementById('c').getContext('2d'); ctx = MAIN;
     await Promise.all(['500', '600', '700', '800'].map((w) => document.fonts.load(`${w} 40px ${FONT}`)));
     const load = (src) => new Promise((res) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
-    LOGO = await load(BRAND.logoFile); HAND = await load('assets/img/hand-tap.png');
+    LOGO = await load(BRAND.logoFile); WORDMARK = await load('assets/clance-wordmark.png'); HAND = await load('assets/img/hand-tap.png');
     if (cfg.preload) await cfg.preload();
     if (location.search.includes('render')) document.body.classList.add('render');
     window.renderFrame(0);

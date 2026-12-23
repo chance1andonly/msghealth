@@ -1,4 +1,4 @@
-// MsgHealth · knocker (East London, 1930s: Mary Smith woke dock workers by shooting dried peas at their windows, sixpence a week) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only.
+// Clance · knocker (East London, 1930s: Mary Smith woke dock workers by shooting dried peas at their windows, sixpence a week) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only.
 (() => {
   // a woman in a hat and long skirt holding a pea tube to her mouth; feet at (x, y). Returns nothing; the tube tip is at mouth(x, y, s) + (240, -150) * s
   const woman = (x, y, s = 1, o = {}) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const col = o.col || D_W;

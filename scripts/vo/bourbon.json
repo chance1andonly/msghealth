@@ -79,9 +79,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health flags who's gone quiet, so your book never gets watered down.",
+   "say": "Clance flags who's gone quiet, so your book never gets watered down.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "flags who's *gone quiet,*",
     "so your book never",
     "gets *watered down.*"

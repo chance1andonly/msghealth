@@ -1,4 +1,4 @@
-// MsgHealth · penney (J.C. Penney drops coupons, 2012-2013) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · penney (J.C. Penney drops coupons, 2012-2013) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const store = (x, y, s = 1, lit = true) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
     fillRR(-400, -520, 800, 520, 14, '#2a2a2a'); fillRR(-430, -560, 860, 60, 10, D_G); fillRR(-340, -465, 680, 130, 16, '#fff'); text('J.C. PENNEY', 0, -398, 82, 900, '#000', 'center', 0.03);

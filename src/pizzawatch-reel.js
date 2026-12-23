@@ -1,4 +1,4 @@
-// MsgHealth · pizzawatch · Salem, Oregon pizza regular welfare check, May 2016 (KGW/Statesman Journal, CBC As It Happens, Snopes).
+// Clance · pizzawatch · Salem, Oregon pizza regular welfare check, May 2016 (KGW/Statesman Journal, CBC As It Happens, Snopes).
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const door = (x, y, w, h, rot = 0) => { ctx.save(); ctx.translate(x, y + h); ctx.rotate(rot); fillRR(0, -h, w, h, 14, D_D); strokeRR(0, -h, w, h, 14, D_W, 6); circle(w - 45, -h * 0.45, 18, D_W); ctx.restore(); };

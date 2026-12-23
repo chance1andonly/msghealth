@@ -1,4 +1,4 @@
-// MsgHealth · waitress (Chagrin Falls, Ohio, 1992: a diner regular rewrites his will for the waitress who kept in touch) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · waitress (Chagrin Falls, Ohio, 1992: a diner regular rewrites his will for the waitress who kept in touch) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   // old man: dMan with a cane and glasses

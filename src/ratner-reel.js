@@ -1,4 +1,4 @@
-// MsgHealth · ratner · Gerald Ratner, Institute of Directors speech, Royal Albert Hall, 23 April 1991 (Wikipedia, Today I Found Out, The Hustle): sherry set GBP 4.95 "total crap",
+// Clance · ratner · Gerald Ratner, Institute of Directors speech, Royal Albert Hall, 23 April 1991 (Wikipedia, Today I Found Out, The Hustle): sherry set GBP 4.95 "total crap",
 // earrings cheaper than a prawn sandwich "will probably last longer", group value fell by around GBP 500 million, customers stayed away (Wikipedia). Stage, decanter and sandwich are illustrations, no logos.
 (() => {
   const decanter = (x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); poly([[-40, -170], [40, -170], [50, -80], [130, 100], [-130, 100], [-50, -80]], '#fff'); fillRR(-30, -200, 60, 40, 10, '#d8d8d8'); fillRR(-170, 100, 340, 24, 8, '#8c8c8c'); for (let i = 0; i < 3; i++) { poly([[-165 + i * 120, 70], [-115 + i * 120, 70], [-130 + i * 120, 20], [-150 + i * 120, 20]], '#d8d8d8'); } ctx.restore(); };

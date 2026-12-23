@@ -1,4 +1,4 @@
-// MsgHealth · Borders hands Amazon its online store, 2001 (CNN Money 2001-04-11, Publishers Weekly 2001-04-16: Amazon runs inventory, fulfillment, customer service; CEO quote from PW; Adweek/Computerworld 2011: bankrupt 2011).
+// Clance · Borders hands Amazon its online store, 2001 (CNN Money 2001-04-11, Publishers Weekly 2001-04-16: Amazon runs inventory, fulfillment, customer service; CEO quote from PW; Adweek/Computerworld 2011: bankrupt 2011).
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const win = (x, y, w, hh, label, col = D_W) => { fillRR(x, y, w, hh, 16, col); fillRR(x, y, w, 70, 16, D_D); circle(x + 34, y + 35, 9, D_W); circle(x + 64, y + 35, 9, D_W); text(label, x + w / 2, y + hh / 2 + 40, 56, 900, '#000', 'center', 0.04); };

@@ -1,4 +1,4 @@
-// MsgHealth · drycleaner · original fiction (the woman, the cleaner and the comment are made up; labelled on screen). Reply-to-a-comment format.
+// Clance · drycleaner · original fiction (the woman, the cleaner and the comment are made up; labelled on screen). Reply-to-a-comment format.
 (() => {
   const ground = (y = 1240) => line(120, y, 960, y, D_W, 6);
   const tag = () => text('MADE-UP COMMENT, MADE-UP STORY', CX, 230, 28, 800, D_G, 'center', 0.12);

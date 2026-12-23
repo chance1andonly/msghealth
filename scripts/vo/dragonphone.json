@@ -13,7 +13,7 @@
   {"say": "Later a box showed up with a new phone, and his dragon was on it.", "caps": ["Later a box showed up", "with a new phone,", "and *his dragon*", "was *on it.*"], "gap": 0.4},
   {"say": "A form reply would have ended it right there.", "caps": ["A *form reply*", "would have ended it", "right there."], "gap": 0.25},
   {"say": "So when a client sends you something weird at midnight, write back like a person.", "caps": ["So when a client", "sends you something", "*weird* at midnight,", "write back", "like a *person.*"], "gap": 0.3},
-  {"say": "Message Health spots who's gone quiet, and helps you text them first.", "caps": ["*MsgHealth* spots", "who's *gone quiet,*", "and helps you", "*text them first.*"], "gap": 0.3},
+  {"say": "Clance spots who's gone quiet, and helps you text them first.", "caps": ["*Clance* spots", "who's *gone quiet,*", "and helps you", "*text them first.*"], "gap": 0.3},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
  ]
 }

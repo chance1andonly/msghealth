@@ -1,4 +1,4 @@
-// MsgHealth · jetsorry · JetBlue's Valentine's Day 2007 meltdown and Customer Bill of Rights (HBS Working Knowledge 2008, NPR 2007-02-20, NBC News, CBS News 2007-02-21). True story, own drawings.
+// Clance · jetsorry · JetBlue's Valentine's Day 2007 meltdown and Customer Bill of Rights (HBS Working Knowledge 2008, NPR 2007-02-20, NBC News, CBS News 2007-02-21). True story, own drawings.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const plane = (x, y, s, col = D_W, win = true) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-340, -60, 680, 120, 60, col); poly([[220, -50], [330, -170], [370, -170], [330, -40]], col); poly([[-60, 40], [60, 40], [-120, 170], [-170, 170]], D_G); if (win) for (let i = 0; i < 9; i++) circle(-250 + i * 52, -10, 12, '#000'); ctx.restore(); };

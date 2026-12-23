@@ -86,9 +86,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health texts your quiet clients first, so sorry never waits six hours.",
+   "say": "Clance texts your quiet clients first, so sorry never waits six hours.",
    "caps": [
-    "*Message Health* texts",
+    "*Clance* texts",
     "your *quiet clients* first,",
     "so *sorry* never waits",
     "*six hours.*"

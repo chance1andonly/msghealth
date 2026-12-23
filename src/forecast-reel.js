@@ -1,4 +1,4 @@
-// MsgHealth · forecast · made-up "ghosting forecast" broadcast. Original fiction, labelled on screen; no real person, station or brand.
+// Clance · forecast · made-up "ghosting forecast" broadcast. Original fiction, labelled on screen; no real person, station or brand.
 (() => {
   const INK = '#000';
   const head = (t, s = 'MADE-UP FORECAST') => { dHead(s); fillRR(110, 390, 180, 66, 12, '#fff'); if (Math.floor(t * 2) % 2 === 0) circle(145, 423, 13, INK); text('LIVE', 225, 425, 40, 900, INK, 'center', 0.06); };

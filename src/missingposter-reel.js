@@ -1,4 +1,4 @@
-// MsgHealth · missingposter · original fiction, stylist POV: a late regular tapes up her own missing poster · black/white illustrated
+// Clance · missingposter · original fiction, stylist POV: a late regular tapes up her own missing poster · black/white illustrated
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const chair = (x, y) => { fillRR(x - 190, y - 600, 90, 340, 30, D_G); fillRR(x - 190, y - 300, 400, 90, 34, D_G); line(x, y - 210, x, y - 40, D_D, 52); fillRR(x - 140, y - 46, 280, 46, 18, D_D); line(x + 180, y - 280, x + 260, y - 190, D_D, 26); };

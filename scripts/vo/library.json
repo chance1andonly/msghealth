@@ -101,9 +101,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health sees who's gone quiet, and reaches out first.",
+   "say": "Clance sees who's gone quiet, and reaches out first.",
    "caps": [
-    "*Message Health* sees",
+    "*Clance* sees",
     "who's *gone quiet*",
     "and *reaches out first.*"
    ],

@@ -1,4 +1,4 @@
-// MsgHealth · rudebeerlong · E-len-02 long cut (about 57 s), same hook and story as rudebeer. Facts and drawings: src/beerkit.js
+// Clance · rudebeerlong · E-len-02 long cut (about 57 s), same hook and story as rudebeer. Facts and drawings: src/beerkit.js
 (() => {
   const B = window.BEER;
   const art = (draw, sfx) => ({ type: 'art', sfx: sfx || [], draw });

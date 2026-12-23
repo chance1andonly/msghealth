@@ -108,9 +108,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health spots who's gone quiet, so you know who to check on.",
+   "say": "Clance spots who's gone quiet, so you know who to check on.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *gone quiet,*",
     "so you know",
     "who to *check on.*"

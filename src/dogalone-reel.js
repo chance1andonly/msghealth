@@ -1,4 +1,4 @@
-// MsgHealth · dogalone · original fiction, first person: a client's dog arrives for the haircut alone · black/white illustrated
+// Clance · dogalone · original fiction, first person: a client's dog arrives for the haircut alone · black/white illustrated
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   // dog, paws at (x, y), s = scale, faces right unless flip

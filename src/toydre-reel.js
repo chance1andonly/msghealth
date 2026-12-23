@@ -1,4 +1,4 @@
-// MsgHealth · toydre · toy-world reel config for src/toy.js
+// Clance · toydre · toy-world reel config for src/toy.js
 window.TOY = { name: 'toydre', who: 'Dre', scenes: [
   { set: 'shop', cam: { p: [[0, 0, 3.8, 15], [5.5, 0, 3.2, 12.6]], look: [[0, 0, 2.3, 0]] }, chairs: [-3.2, 3.2],
     actors: [{ id: 'y', who: 'stylist', x: 3.2, z: 0.6, ry: 0, pose: 'sleep', sitY: 0 }],

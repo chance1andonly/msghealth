@@ -10,4 +10,4 @@ Source reel: 1:54, ~46k-follower account, black/white glowing infographic, 3,103
 - Caption low, 3-4 words, one highlighted word; chapter progress bar along the bottom with step markers.
 - Ends with a tool plug (soft CTA). Narration is conversational, second-person, every line sets up the next.
 ## How we use it
-Every story reel is built as: STAKES (first 3 s: person + what they lose + deadline) -> BIG QUESTION (one line) -> escalate -> HEAD FAKE (expected outcome A, real outcome B, usually the product-shaped twist) -> RE-HOOK (open a second question before the pivot, or end on a line that restarts the loop) -> Message Health pivot -> CTA. Tag: hook_type per GROWTH.md, "experiment":"E-loop-01" (loop-structured vs plain story).
+Every story reel is built as: STAKES (first 3 s: person + what they lose + deadline) -> BIG QUESTION (one line) -> escalate -> HEAD FAKE (expected outcome A, real outcome B, usually the product-shaped twist) -> RE-HOOK (open a second question before the pivot, or end on a line that restarts the loop) -> Clance pivot -> CTA. Tag: hook_type per GROWTH.md, "experiment":"E-loop-01" (loop-structured vs plain story).

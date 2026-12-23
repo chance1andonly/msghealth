@@ -1,4 +1,4 @@
-// MsgHealth · buckleys · Buckley's Mixture "bad taste" advertising. Sources: buckleys.ca "Brief history of bad taste" (sales sliding from the 1960s; 1986 transit
+// Clance · buckleys · Buckley's Mixture "bad taste" advertising. Sources: buckleys.ca "Brief history of bad taste" (sales sliding from the 1960s; 1986 transit
 // ads featuring Frank Buckley; "nightmares that someone gives me a taste of my own medicine"; company-reported market share gain), strategyonline.ca (Frank Buckley
 // as spokesperson; tagline from 1987). Drawings are our own generic bottle, spoon and posters; no real label, logo or ad is reproduced.
 (() => {

@@ -70,16 +70,16 @@
    "speed": 1.12
   },
   {
-   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "say": "Clance flags who's overdue for their usual visit, so you can text them first.",
    "caps": [
-    "*MsgHealth*",
+    "*Clance*",
     "flags who's *overdue*",
     "for their usual visit,",
     "so you can",
     "*text them first.*"
    ],
    "gap": 0.35,
-   "show": "MsgHealth flags who's overdue for their usual visit, so you can text them first."
+   "show": "Clance flags who's overdue for their usual visit, so you can text them first."
   },
   {
    "say": "Comment KEEP to get a full retention audit.",

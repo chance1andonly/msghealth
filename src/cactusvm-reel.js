@@ -1,4 +1,4 @@
-// MsgHealth · cactusvm · made-up story: a cactus leaves its owner a voicemail. Fiction, stamped MADE UP on screen.
+// Clance · cactusvm · made-up story: a cactus leaves its owner a voicemail. Fiction, stamped MADE UP on screen.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const door = (x, y, w, h) => { fillRR(x, y, w, h, 14, D_D); strokeRR(x, y, w, h, 14, D_W, 6); circle(x + w - 45, y + h * 0.55, 18, D_W); };

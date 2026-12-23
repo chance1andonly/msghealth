@@ -1,4 +1,4 @@
-// MsgHealth · daytwentyone · original fiction (countdown of a regular who stopped booking), labelled made-up; no real person, brand or footage.
+// Clance · daytwentyone · original fiction (countdown of a regular who stopped booking), labelled made-up; no real person, brand or footage.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const tag = (s) => text(s, CX, 250, 28, 800, D_G, 'center', 0.14);

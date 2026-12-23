@@ -1,4 +1,4 @@
-// MsgHealth · ohio · original fiction, first person: faked a move to avoid a man (reveal: the barber) · black/white illustrated
+// Clance · ohio · original fiction, first person: faked a move to avoid a man (reveal: the barber) · black/white illustrated
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const hat = (x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-90, -80, 180, 90, 44, D_W); fillRR(10, -6, 150, 26, 13, D_W); text('OHIO', 0, -34, 52, 900, '#000', 'center', 0.04); ctx.restore(); };

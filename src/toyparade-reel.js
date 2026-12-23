@@ -15,6 +15,6 @@ window.TOY = { name: 'toyparade', who: 'Dre', scenes: [
     actors: [{ id: 'y', who: 'stylist', x: 0, z: 1, ry: 0, pose: [[0, 'phone'], [2.5, 'wave']] }],
     big: [{ text: 'WEEK THREE', at: 1.2, y: 520, col: '#2f6bff', fg: '#fff', size: 110, rot: -0.03 }], sfx: [{ at: 1.2, kind: 'pop' }] },
   { set: 'shop', cam: { p: [[0, 0, 3.4, 11], [3.5, 0, 3.2, 9.5]], look: [[0, 0, 2.4, 0]] }, chairs: [-4, 4],
-    actors: [{ id: 'panel', k: 'panel', x: 0, z: -1, y: 4.4, w: 5.2, h: 3, col: '#4f46e5', pop: 0.5, text: ['MsgHealth', 'Dre — 7 weeks quiet', 'Text sent ✓', 'Booked: Thu 4pm ✓'], rows: { 1: '#fdecec', 2: '#e6f6ea', 3: '#e6f6ea' } }, { id: 'y', who: 'stylist', x: -3.5, z: 1.5, ry: 0.4, pose: 'point' }],
+    actors: [{ id: 'panel', k: 'panel', x: 0, z: -1, y: 4.4, w: 5.2, h: 3, col: '#4f46e5', pop: 0.5, text: ['Clance', 'Dre — 7 weeks quiet', 'Text sent ✓', 'Booked: Thu 4pm ✓'], rows: { 1: '#fdecec', 2: '#e6f6ea', 3: '#e6f6ea' } }, { id: 'y', who: 'stylist', x: -3.5, z: 1.5, ry: 0.4, pose: 'point' }],
     big: [{ text: 'NO PARADE NEEDED', at: 2.8, y: 1240, col: '#f6b800', size: 84, rot: 0.02 }], sfx: [{ at: 0.5, kind: 'ding' }, { at: 2.8, kind: 'pop' }] }
 ] };

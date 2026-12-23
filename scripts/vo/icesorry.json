@@ -9,7 +9,7 @@
   {"say": "In twenty sixteen they had to make it seventy.", "caps": ["In 2016", "they had to", "make it *seventy.*"], "gap": 0.4},
   {"say": "So the bosses and the staff stood outside, and bowed to the whole country.", "caps": ["So the bosses", "and the staff", "stood outside,", "and *bowed*", "to the whole", "country."], "gap": 0.5},
   {"say": "Now think about your last price raise. Did your regulars hear it from you, or from the register?", "caps": ["Now think about", "your last", "*price raise.*", "Did your regulars", "hear it from *you,*", "or from the", "*register?*"], "gap": 0.45},
-  {"say": "Tell them first. Message Health flags anyone who drifts after.", "show": "Tell them first. MsgHealth flags anyone who drifts after.", "caps": ["Tell them *first.*", "*MsgHealth* flags", "anyone who", "*drifts* after."], "gap": 0.35},
+  {"say": "Tell them first. Clance flags anyone who drifts after.", "show": "Tell them first. Clance flags anyone who drifts after.", "caps": ["Tell them *first.*", "*Clance* flags", "anyone who", "*drifts* after."], "gap": 0.35},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
  ]
 }

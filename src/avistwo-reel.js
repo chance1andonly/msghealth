@@ -1,4 +1,4 @@
-// MsgHealth · avistwo · Avis "We try harder", 1962 (Star Tribune/Slate 2013-09-10; TIME 1964-07-24; WARC case study). Plain drawings only, no logos or livery.
+// Clance · avistwo · Avis "We try harder", 1962 (Star Tribune/Slate 2013-09-10; TIME 1964-07-24; WARC case study). Plain drawings only, no logos or livery.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const door = (x, y, w, h) => { fillRR(x, y, w, h, 14, D_D); strokeRR(x, y, w, h, 14, D_W, 6); circle(x + w - 45, y + h * 0.55, 18, D_W); };

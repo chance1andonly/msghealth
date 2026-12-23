@@ -1,4 +1,4 @@
-// MsgHealth · aolcall (June 2006: Vincent Ferrari records a 21 minute call to cancel AOL) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · aolcall (June 2006: Vincent Ferrari records a 21 minute call to cancel AOL) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const headset = (x, y, h) => { const u = h / 100; ctx.beginPath(); ctx.arc(x, y - 87 * u, 16 * u, Math.PI, Math.PI * 2); ctx.strokeStyle = '#555'; ctx.lineWidth = 4.5 * u; ctx.stroke(); fillRR(x - 20 * u, y - 91 * u, 8 * u, 14 * u, 3 * u, '#555'); fillRR(x + 12 * u, y - 91 * u, 8 * u, 14 * u, 3 * u, '#555'); line(x - 16 * u, y - 80 * u, x - 4 * u, y - 76 * u, '#555', 3 * u); };

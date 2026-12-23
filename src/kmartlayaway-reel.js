@@ -1,4 +1,4 @@
-// MsgHealth · Kmart layaway angels, Dec 2011 (AP via Spokesman-Review Dec 16 2011, NPR Dec 16 2011, Consumerist Dec 7 2011): Omaha nurse Dona Bremser $70 balance on nearly $200 of toys for her 4-year-old; Indianapolis donor "remember Ben".
+// Clance · Kmart layaway angels, Dec 2011 (AP via Spokesman-Review Dec 16 2011, NPR Dec 16 2011, Consumerist Dec 7 2011): Omaha nurse Dona Bremser $70 balance on nearly $200 of toys for her 4-year-old; Indianapolis donor "remember Ben".
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const gift = (x, y, s, rot = 0, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-90, -70, 180, 140, 10, col); fillRR(-10, -70, 20, 140, 0, '#000'); fillRR(-90, -10, 180, 20, 0, '#000'); line(0, -70, -45, -110, col, 12); line(0, -70, 45, -110, col, 12); ctx.restore(); };

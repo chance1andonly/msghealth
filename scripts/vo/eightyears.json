@@ -85,9 +85,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health spots the drop-off and texts them first, while they're still yours.",
+   "say": "Clance spots the drop-off and texts them first, while they're still yours.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "spots the drop-off",
     "and texts them *first.*"
    ],

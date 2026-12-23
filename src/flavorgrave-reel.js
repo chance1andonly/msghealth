@@ -1,4 +1,4 @@
-// MsgHealth · flavorgrave · the ice cream "flavor graveyard" in Waterbury, Vermont (opened 1997 with four graves, 30+ now; NPR, Mental Floss, Atlas Obscura, company site). Illustrations are generic: no logo, no copied epitaph.
+// Clance · flavorgrave · the ice cream "flavor graveyard" in Waterbury, Vermont (opened 1997 with four graves, 30+ now; NPR, Mental Floss, Atlas Obscura, company site). Illustrations are generic: no logo, no copied epitaph.
 (() => {
   const INK = '#000';
   const ground = (y = 1100) => line(0, y, W, y, D_W, 6);

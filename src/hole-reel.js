@@ -1,4 +1,4 @@
-// MsgHealth · hole (Winston-Salem, July 1937: Vernon Rudolph sells doughnuts to grocers; passersby smell them and ask to buy them hot; he cuts a hole in the wall) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · hole (Winston-Salem, July 1937: Vernon Rudolph sells doughnuts to grocers; passersby smell them and ask to buy them hot; he cuts a hole in the wall) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const brick = (x, y, w, h) => { fillRR(x, y, w, h, 6, '#2c2c2c'); for (let r = 0; r * 56 < h; r++) { const yy = y + r * 56; line(x, yy, x + w, yy, '#555', 4, 'butt'); for (let xx = x + (r % 2 ? 55 : 110); xx < x + w; xx += 110) line(xx, yy, xx, Math.min(yy + 56, y + h), '#555', 4, 'butt'); } strokeRR(x, y, w, h, 6, D_G, 5); };

@@ -1,4 +1,4 @@
-// MsgHealth · basket (New England, 2014: Market Basket fires Arthur T. Demoulas, workers and shoppers revolt, he buys it back) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · basket (New England, 2014: Market Basket fires Arthur T. Demoulas, workers and shoppers revolt, he buys it back) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const cart = (x, y, s = 1, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); line(-190, -330, -140, -320, D_W, 18); poly([[-140, -320], [180, -320], [130, -130], [-95, -130]], D_L); for (let i = 0; i < 5; i++) line(-105 + i * 62, -312, -75 + i * 48, -140, '#222', 8); line(-125, -226, 152, -226, '#222', 8); line(-95, -130, -110, -60, D_W, 18); line(-110, -60, 150, -60, D_W, 18); circle(-80, -28, 30, D_W); circle(120, -28, 30, D_W); ctx.restore(); };

@@ -78,16 +78,16 @@
    "gain": 1.0
   },
   {
-   "say": "Message Health flags who's gone off their own rhythm, so you can text that week.",
+   "say": "Clance flags who's gone off their own rhythm, so you can text that week.",
    "caps": [
-    "*MsgHealth* flags who's",
+    "*Clance* flags who's",
     "gone *off their own*",
     "*rhythm,* so you can",
     "text *that week.*"
    ],
    "gap": 0.35,
    "gain": 1.0,
-   "show": "MsgHealth flags who's gone off their own rhythm, so you can text that week."
+   "show": "Clance flags who's gone off their own rhythm, so you can text that week."
   },
   {
    "say": "Text them before their own Quitter's Day.",

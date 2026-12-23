@@ -58,9 +58,9 @@
    "gap": 0.26
   },
   {
-   "say": "Message Health shows which clients are drifting, before they are gone.",
+   "say": "Clance shows which clients are drifting, before they are gone.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "shows which *clients*",
     "are *drifting,*",
     "before they're *gone.*"

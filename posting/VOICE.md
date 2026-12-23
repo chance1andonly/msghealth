@@ -1,4 +1,4 @@
-# How MsgHealth reels should sound
+# How Clance reels should sound
 
 The viewer is one barber or stylist in Atlanta scrolling at 11pm. The voice should sound like a person who cuts hair (or knows the business) telling them something they just found out, not like a brand reading a script. If a line could appear in any LinkedIn post, cut it.
 

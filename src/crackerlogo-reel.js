@@ -1,4 +1,4 @@
-// MsgHealth · crackerlogo · Cracker Barrel dropped its Old Timer logo Aug 19 2025, reversed Aug 26 (CBS, AOL/Wall Street Journal, Fortune/AP). Our own drawings: no logo artwork.
+// Clance · crackerlogo · Cracker Barrel dropped its Old Timer logo Aug 19 2025, reversed Aug 26 (CBS, AOL/Wall Street Journal, Fortune/AP). Our own drawings: no logo artwork.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const note = (y, lines, k, size = 58) => withFade(k, () => { fillRR(150, y, 780, 90 + lines.length * 90, 16, D_W); lines.forEach((l, i) => text(l, CX, y + 90 + i * 90, size, 800, '#000', 'center', 0)); });

@@ -1,4 +1,4 @@
-// MsgHealth · whiskers (October 1860: Grace Bedell, 11, writes Lincoln that whiskers would improve his thin face; he replies, grows a beard, and in February 1861 asks for her at the Westfield, N.Y. train stop) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only.
+// Clance · whiskers (October 1860: Grace Bedell, 11, writes Lincoln that whiskers would improve his thin face; he replies, grows a beard, and in February 1861 asks for her at the Westfield, N.Y. train stop) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   // a plain tall-hat portrait, centre of the face at (x, y); b = beard 0..1, dash = preview outline

@@ -70,9 +70,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health puts every text and email in one inbox.",
+   "say": "Clance puts every text and email in one inbox.",
    "caps": [
-    "*MsgHealth* puts every *text*",
+    "*Clance* puts every *text*",
     "and *email* in *one inbox.*"
    ],
    "gap": 0.4
@@ -102,9 +102,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

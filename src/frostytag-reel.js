@@ -1,4 +1,4 @@
-// MsgHealth · frostytag (Wendy's $3 Frosty Key Tag, 2027: free Jr. Frosty with any purchase through Dec 31 2027) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos. Sources: wendys.com Frosty Key Tags blog (2026 edition, same terms), Living On The Cheap 2026-11-17 (2027 tag).
+// Clance · frostytag (Wendy's $3 Frosty Key Tag, 2027: free Jr. Frosty with any purchase through Dec 31 2027) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos. Sources: wendys.com Frosty Key Tags blog (2026 edition, same terms), Living On The Cheap 2026-11-17 (2027 tag).
 (() => {
   const floor = (y = 1220) => line(60, y, 1020, y, D_D, 8);
   const cup = (x, y, s = 1, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); poly([[-130, -170], [130, -170], [95, 170], [-95, 170]], col); fillRR(-145, -195, 290, 36, 14, D_L); circle(-60, -205, 55, D_G); circle(15, -230, 72, D_G); circle(70, -200, 48, D_G); poly([[15, -330], [-22, -270], [52, -270]], D_G); ctx.restore(); };

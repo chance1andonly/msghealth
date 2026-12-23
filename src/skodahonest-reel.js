@@ -1,4 +1,4 @@
-// MsgHealth · skodahonest · True story: Skoda's 2000 Fabia "It's a Skoda. Honest." ads joked about the brand's reputation (Campaign Adwatch, IPA case study, Wikipedia). 60% to 42% rejection is the IPA case study only, voiced as "the industry's own case study". Own drawings.
+// Clance · skodahonest · True story: Skoda's 2000 Fabia "It's a Skoda. Honest." ads joked about the brand's reputation (Campaign Adwatch, IPA case study, Wikipedia). 60% to 42% rejection is the IPA case study only, voiced as "the industry's own case study". Own drawings.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const tire = (x, y, r) => { circle(x, y, r, D_W); circle(x, y, r * 0.55, '#000'); circle(x, y, r * 0.18, D_W); };

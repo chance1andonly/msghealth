@@ -84,9 +84,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health finds the regulars going quiet, and writes that text for you.",
+   "say": "Clance finds the regulars going quiet, and writes that text for you.",
    "caps": [
-    "*Message Health* finds",
+    "*Clance* finds",
     "the regulars going *quiet,*",
     "and writes that",
     "*text* for you."

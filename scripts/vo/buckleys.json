@@ -11,7 +11,7 @@
   {"say": "The company says its share of the market climbed.", "caps": ["The company says", "its share of the market", "*climbed.*"], "gap": 0.45},
   {"say": "So what would your clients say tastes awful about your shop?", "caps": ["So what would", "your clients say", "*tastes awful*", "about your shop?"], "gap": 0.35},
   {"say": "The ones who left probably never told you.", "caps": ["The ones who left", "probably *never*", "*told you.*"], "gap": 0.35},
-  {"say": "Message Health spots who's gone quiet, and helps you text them first.", "show": "MsgHealth spots who's gone quiet, and helps you text them first.", "caps": ["*MsgHealth* spots", "who's *gone quiet,*", "and helps you", "*text them first.*"], "gap": 0.3},
+  {"say": "Clance spots who's gone quiet, and helps you text them first.", "show": "Clance spots who's gone quiet, and helps you text them first.", "caps": ["*Clance* spots", "who's *gone quiet,*", "and helps you", "*text them first.*"], "gap": 0.3},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
  ]
 }

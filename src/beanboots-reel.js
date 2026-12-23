@@ -1,4 +1,4 @@
-// MsgHealth · beanboots (around 1912, Maine: 90 of L.L. Bean's first 100 pairs come back with the stitching torn through the rubber; he refunds them, borrows from family and rebuilds the boot with triple stitching) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · beanboots (around 1912, Maine: 90 of L.L. Bean's first 100 pairs come back with the stitching torn through the rubber; he refunds them, borrows from family and rebuilds the boot with triple stitching) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   // a lace-up boot, sole on y = 0, toe to the right, about 420 wide at s = 1; gap pulls the rubber bottom away

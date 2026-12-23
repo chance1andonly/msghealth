@@ -12,9 +12,9 @@
    "gap": 0.4
   },
   {
-   "say": "MsgHealth shows who's gone quiet, and how long it's been.",
+   "say": "Clance shows who's gone quiet, and how long it's been.",
    "caps": [
-    "MsgHealth shows who's *gone quiet*",
+    "Clance shows who's *gone quiet*",
     "and *how long.*"
    ],
    "gap": 0.4

@@ -1,4 +1,4 @@
-// MsgHealth · burnedpie · original fiction (diner that burned 40 pies and texted first), labelled made-up; no real person, brand or footage.
+// Clance · burnedpie · original fiction (diner that burned 40 pies and texted first), labelled made-up; no real person, brand or footage.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const tag = (s) => text(s, CX, 250, 28, 800, D_G, 'center', 0.14);

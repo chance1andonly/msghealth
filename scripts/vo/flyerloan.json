@@ -61,9 +61,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health shows who's overdue, so your frequent flyers keep flying.",
+   "say": "Clance shows who's overdue, so your frequent flyers keep flying.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "shows who's *overdue,*",
     "so your *frequent flyers*",
     "keep flying."

@@ -64,9 +64,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health gives quiet clients a reason to drive back.",
+   "say": "Clance gives quiet clients a reason to drive back.",
    "caps": [
-    "*Message Health* gives",
+    "*Clance* gives",
     "quiet clients a",
     "*reason* to",
     "*drive back.*"

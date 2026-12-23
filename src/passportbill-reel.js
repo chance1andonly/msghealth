@@ -1,4 +1,4 @@
-// MsgHealth · passportbill · Microsoft's unpaid $35 passport.com fee, Dec 24 1999; Michael Chaney paid it (CNET via LinuxToday 1999-12-27, Reuters 1999-12-29, Computerworld 2000). True story.
+// Clance · passportbill · Microsoft's unpaid $35 passport.com fee, Dec 24 1999; Michael Chaney paid it (CNET via LinuxToday 1999-12-27, Reuters 1999-12-29, Computerworld 2000). True story.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const S = [

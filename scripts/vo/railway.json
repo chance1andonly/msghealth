@@ -69,9 +69,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health keeps one booking calendar, synced with Google Calendar.",
+   "say": "Clance keeps one booking calendar, synced with Google Calendar.",
    "caps": [
-    "*MsgHealth* keeps *one calendar,*",
+    "*Clance* keeps *one calendar,*",
     "synced with *Google Calendar.*"
    ],
    "gap": 0.4
@@ -101,9 +101,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

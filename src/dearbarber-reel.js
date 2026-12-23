@@ -1,4 +1,4 @@
-// MsgHealth · dearbarber · labelled fiction, barber POV: a client mails a breakup letter · black/white illustrated
+// Clance · dearbarber · labelled fiction, barber POV: a client mails a breakup letter · black/white illustrated
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   // dog, paws at (x, y), s = scale, faces right unless flip

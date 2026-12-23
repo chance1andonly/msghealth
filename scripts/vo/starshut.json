@@ -74,9 +74,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health scores every regular, and texts the ones drifting, before the chair goes empty.",
+   "say": "Clance scores every regular, and texts the ones drifting, before the chair goes empty.",
    "caps": [
-    "*Message Health* scores every regular,",
+    "*Clance* scores every regular,",
     "and texts the ones *drifting,*",
     "before the chair",
     "goes *empty.*"

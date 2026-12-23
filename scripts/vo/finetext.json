@@ -88,11 +88,11 @@
    "gap": 0.3
   },
   {
-   "say": "Your quiet regulars have names. Message Health shows who's gone quiet, and texts them.",
+   "say": "Your quiet regulars have names. Clance shows who's gone quiet, and texts them.",
    "caps": [
     "Your quiet regulars",
     "have *names.*",
-    "*Message Health*",
+    "*Clance*",
     "shows who's *quiet*",
     "and *texts them.*"
    ],

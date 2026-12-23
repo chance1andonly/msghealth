@@ -1,4 +1,4 @@
-// MsgHealth · chewy (June 2022: a woman tries to return an unopened bag of dog food after her dog dies; refund, donate it, then flowers) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · chewy (June 2022: a woman tries to return an unopened bag of dog food after her dog dies; refund, donate it, then flowers) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const paw = (x, y, s, col) => { ellipse(x, y + 14 * s, 34 * s, 28 * s, col); [[-40, -22], [-14, -42], [16, -42], [42, -22]].forEach(([dx, dy]) => circle(x + dx * s, y + dy * s, 14 * s, col)); };

@@ -1,4 +1,4 @@
-// MsgHealth · voyager (July to August 2023: a command points Voyager 2's antenna 2 degrees off; NASA reaches out from Australia instead of waiting for October) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · voyager (July to August 2023: a command points Voyager 2's antenna 2 degrees off; NASA reaches out from Australia instead of waiting for October) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const stars = (t, n = 70) => { for (let i = 0; i < n; i++) circle(30 + hash(i) * 1020, 250 + hash(i + 80) * 1130, 1.5 + hash(i + 7) * 3, `rgba(255,255,255,${0.2 + 0.4 * Math.abs(Math.sin(t * 0.9 + i))})`); };

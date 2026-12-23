@@ -51,9 +51,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health's chat widget answers them on your site.",
+   "say": "Clance's chat widget answers them on your site.",
    "caps": [
-    "*MsgHealth's* chat widget",
+    "*Clance's* chat widget",
     "answers them *on your site.*"
    ],
    "gap": 0.3
@@ -82,9 +82,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

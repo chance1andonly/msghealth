@@ -1,4 +1,4 @@
-// MsgHealth · freebeef · Les Schwab Tire Centers' February "Free Beef" promotion. Sources: Perishable News (Feb 2011: every February for 48 years; two or four new passenger
+// Clance · freebeef · Les Schwab Tire Centers' February "Free Beef" promotion. Sources: Perishable News (Feb 2011: every February for 48 years; two or four new passenger
 // or light truck tires; party packs of summer sausage and jerky or frozen steaks and hamburgers; more than 100,000 lb expected), FenderBender (ranching customers),
 // Wikipedia (from 1964 to 2011). Drawings are our own generic tire, steak and calendar; no logo or ad is reproduced.
 (() => {

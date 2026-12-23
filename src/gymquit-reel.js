@@ -1,4 +1,4 @@
-// MsgHealth · DellaVigna & Malmendier, American Economic Review 2006: 7,752 members, 3 New England clubs; $70+/month, 4.3 visits, $17+ per visit vs $10; 2.31 months from last visit to cancel.
+// Clance · DellaVigna & Malmendier, American Economic Review 2006: 7,752 members, 3 New England clubs; $70+/month, 4.3 visits, $17+ per visit vs $10; 2.31 months from last visit to cancel.
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 72, -0.04); };
   const bar = (x, y, s, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-300, -14, 600, 28, 12, D_G); [-1, 1].forEach((d) => { fillRR(d * 215 - 34, -130, 68, 260, 20, D_W); fillRR(d * 285 - 26, -95, 52, 190, 18, D_L); }); ctx.restore(); };

@@ -1,4 +1,4 @@
-// MsgHealth · regular (Salem, Oregon, 2016: pizza shop staff notice a regular has not ordered for 11 days and send someone to check) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · regular (Salem, Oregon, 2016: pizza shop staff notice a regular has not ordered for 11 days and send someone to check) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   // a whole pizza, radius r

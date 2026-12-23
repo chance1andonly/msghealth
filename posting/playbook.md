@@ -1,3 +1,5 @@
+> BRAND: the product is now Clance (tryclance.com). Read posting/BRAND.md and posting/PRODUCT.md first.
+
 # Niche playbook (the batch task rewrites this from posting/research.json and posting/stats.json)
 
 Updated 2026-11-23 am (research.json 2026-11-22, stats.json 2026-11-23, 65 reels, per_day 6). Judged from titles, captions and numbers only; I did not watch the videos.
@@ -70,7 +72,7 @@ Reference reel: src/toydre-reel.js. Set sky/grass per shot for snow (sky #c9d3dd
 
 ## Toy-world reel format (viral AND explainer; this is the house style)
 Reference look: the user's chase4 video: 3D toy world, one big white outlined WORD at a time in the middle of the screen, pink tilted name tags with a leader line, white counters at the top ("TEXTS SENT: 0"), a cut every 2-3 seconds, slow camera push. Engine: src/toy.js (word captions, tags, stats, chat UI, the Comment KEEP chip all built in).
-Length 50-75 s. The Comment KEEP chip shows the whole video; KEEP is also spoken mid-story and at the end card. Say "Message Health" in the voice text (field "say"), show "MsgHealth" on screen (field "show"). "Dre" is spoken "Dray".
+Length 50-75 s. The Comment KEEP chip shows the whole video; KEEP is also spoken mid-story and at the end card. Say "Clance" in the voice text (field "say"), show "Clance" on screen (field "show"). "Dre" is spoken "Dray".
 Shots are placed with at: [lineIndex, offsetSeconds] and a focus point f:[x,z] (d distance, h height, ly look height). Never move a character with a path while it is sitting or lying (it slides): only walk/run poses travel. Keep 1-2 people 6-9 units from the camera, house names short (sign width 6).
 Props: door (falls), house/hospital buildings, bed, bowl of soup with bones, helicopter, truck, goat, car with siren, floating app panel, chat UI with BOOKED card. Poses: idle walk run sit phone wave shock point cut kick punch swing faint choke chokesit cheer cry slump hold.
 Rendering: never run other heavy jobs while a reel renders (it makes the 3D floor glitch). After every render run python3 scripts/flicker.py on the mp4 and look at frames (python3 scripts/still.mjs / scripts/sheet.py) before approving.
@@ -359,12 +361,12 @@ SCALE: own-the-flaw (179 340 views / 0.456 retention vs median 124 / 0.286), one
 - Changed: no strategy change. No holiday in the next 10 days lacks a reel (Hanukkah 73 is queued). Built 3 illustrated true stories, one per family: 76 Big Mac regular (loyalty math), 77 JCPenney coupons (silent churn), 78 library book 100 years late (win-back).
 - Order set: 70 (11-28 only), 71 (11-29/30), 76, 77, 78. Posting runs: re-validate 70 before it posts on 11-28.
 - Supply: schedule.json runs 7 slots a day; a batch run adds 3. After 76-78 the evergreen stock is thin (56 still needs restyling), so 11-28 will run short unless more batches run or per_day drops to 5.
-- 73 tier list audio (posting run could not check it): whisper-base.en on the queued file hears Message Health and "Retain"; Booksy heard right on line 1 and as "Book C" on line 5, Vagaro as "Varrago". Not re-approved or reordered here; it expires 11-28.
+- 73 tier list audio (posting run could not check it): whisper-base.en on the queued file hears Clance and "Retain"; Booksy heard right on line 1 and as "Book C" on line 5, Vagaro as "Varrago". Not re-approved or reordered here; it expires 11-28.
 - Facts, 76: Guinness record page and news (35,000 on 2025-03-15, freezer stash, proposal at McDonald's), Wikipedia (1972-05-17), Chowhound, Tasting Table (up to nine a day, now two). Sources differ on parking lot vs inside, so the voice says "at McDonald's". 77: SEC FY2012 release (sales $17.26B to $12.98B, loss $985M), AP, Fortune, NPR, AppleInsider and Retail Dive (May 2013 "come back" ad); the 590-sales figure is single-source, left out. 78: SFPL release, SF Examiner, ABC, CBS/AP, SFist (Forty Minutes Late, about 1917, returned January 2017 by Webb Johnson, 699,563 items, over 5,000 patrons restored); fine amount conflicts ($10 cap vs about $2,200), left out.
 - Not done: held reels 13-39 not re-rendered (3-reel cap used by new ones).
 ### 2026-11-27 (14:10 ET posting run, stats 19:22 UTC)
 - Found: 86 reels analyzed; top 3 unchanged (1,709 / 1,291 / 794). No strategy change.
-- Restyled 59 heater from text slams to illustrated scenes (video only, approved audio muxed back bit for bit), captions resynced to the voice and show MsgHealth. Chosen for the 14:00 slot.
+- Restyled 59 heater from text slams to illustrated scenes (video only, approved audio muxed back bit for bit), captions resynced to the voice and show Clance. Chosen for the 14:00 slot.
 - 73 tier list not validated: no pronunciation check is on record, and the usual speech models could not be fetched in this run (huggingface.co refused). It expires after 11-27 unless someone verifies the audio (owner can listen) and approves it today.
 ### 2026-11-27 (03:20 ET batch run, stats 07:21 UTC)
 - Found: 83 reels analyzed. Top 3 unchanged (1,709 / 1,291 / 794); 15th best is 150 and nothing posted after 11-17 is in the top 15. Follows are not in stats.json. Per day: 3 = median 129 (n=7), 5 = 93 (n=23), 6 = 127 (n=9); optimizer holding. No black/white F2 reel has reached 48h yet. research.json is from 11-26 15:43 UTC (you: median 122 over 23 reels).
@@ -377,7 +379,7 @@ SCALE: own-the-flaw (179 340 views / 0.456 retention vs median 124 / 0.286), one
 - wafflehouse and eightyears drafts are still waiting for the owner's review; not queued.
 ### 2026-11-26 (18:08 ET run, stats 23:13 UTC)
 - Found: 82 reels analyzed; top 3 unchanged (1,709 / 1,291 / 794). Slots unchanged (7 a day). No strategy change.
-- Restyled 58 fortyone from text slams to illustrated scenes (video only, approved audio muxed back bit for bit), captions synced to the voice and show MsgHealth. It goes next for the 20:00 slot; 69-71 are date-locked until 11-27/28/29.
+- Restyled 58 fortyone from text slams to illustrated scenes (video only, approved audio muxed back bit for bit), captions synced to the voice and show Clance. It goes next for the 20:00 slot; 69-71 are date-locked until 11-27/28/29.
 - Still to restyle before posting: 59 heater (text slams), 56 stamps (old gold look).
 ### 2026-11-26 (16:08 ET posting run, stats 21:14 UTC)
 - Found: 81 reels analyzed; top 3 unchanged (1,709 / 1,291 / 794). No strategy change.
@@ -391,11 +393,11 @@ SCALE: own-the-flaw (179 340 views / 0.456 retention vs median 124 / 0.286), one
 - Queue: 56 stamps (old gold look), 58 and 59 (text slams) still need restyling; 63 thanksgiving expires after 11-27.
 ### 2026-11-26 (14:08 ET posting run, stats 19:14 UTC)
 - DUPLICATE: 62 meux went out twice. Logged post 18113354720207155 (19:20 UTC). A second `due` run (45882867961, not dispatched by this session) had checked out the older commit and published it again at 19:21 UTC, media id 18066957329795339; its log push was rejected, so it is not in log.json. Owner has to delete it in the app. Workflow now checks out the branch head and rebases before pushing. Dispatch `due` once per slot, and check for a queued or running run first.
-- Re-rendered 62 meux before posting: the text-slam version opened on a nearly blank frame, so lines 0-6 are now illustrated art scenes, captions resynced to the speech pauses and show MsgHealth. Video only, approved audio muxed back bit for bit. Top 3 unchanged, 80 reels analyzed; no strategy change.
+- Re-rendered 62 meux before posting: the text-slam version opened on a nearly blank frame, so lines 0-6 are now illustrated art scenes, captions resynced to the speech pauses and show Clance. Video only, approved audio muxed back bit for bit. Top 3 unchanged, 80 reels analyzed; no strategy change.
 - Still queued as text-slam reels (59 heater, 58 fortyone) or in the old gold look (56 stamps): illustrate or restyle before posting.
 - Schedule is 7 a day in schedule.json (optimizer), while the posting task text still says 5 (8, 11, 14, 17, 20).
 ### 2026-11-26 (12:08 ET posting run, stats 17:13 UTC)
-- Fixed 68 meat shower: caption now matches the voice ("slapping down"), shows MsgHealth, stamps moved off the big meat chunk. Video-only re-render, approved audio muxed back bit for bit. No strategy change: top 3 unchanged, 80 reels analyzed.
+- Fixed 68 meat shower: caption now matches the voice ("slapping down"), shows Clance, stamps moved off the big meat chunk. Video-only re-render, approved audio muxed back bit for bit. No strategy change: top 3 unchanged, 80 reels analyzed.
 - Whisper still not downloadable here (huggingface.co 403), and without it or the Kokoro files a script change cannot be re-voiced or re-checked in this environment.
 ### 2026-11-26 (10:11 ET posting run)
 - Fixed and posted 66 marathon: the thermometer bulb covered 90°F and the gold medal covered the runner's head. Check 1-per-second grids, not only one still per line. Video-only fix: render, then mux the new video with the old approved audio (`-map 0:v -map 1:a -c copy`).

@@ -76,13 +76,13 @@
    "gap": 0.34
   },
   {
-   "say": "So now I use Message Health. It spots who's gone quiet, and texts them for me, before they forget.",
+   "say": "So now I use Clance. It spots who's gone quiet, and texts them for me, before they forget.",
    "caps": [
-    "So now I use *MsgHealth.*",
+    "So now I use *Clance.*",
     "It texts them *before they forget.*"
    ],
    "gap": 0.34,
-   "show": "So now I use MsgHealth. It spots who's gone quiet, and texts them for me, before they forget."
+   "show": "So now I use Clance. It spots who's gone quiet, and texts them for me, before they forget."
   },
   {
    "say": "No door. No grandma. No soup. Just a text.",

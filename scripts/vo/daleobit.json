@@ -70,9 +70,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health shows you who is going quiet, and sends the first text.",
+   "say": "Clance shows you who is going quiet, and sends the first text.",
    "caps": [
-    "*Message Health* shows",
+    "*Clance* shows",
     "who is going *quiet,*",
     "and sends the *first text.*"
    ],

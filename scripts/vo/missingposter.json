@@ -11,7 +11,7 @@
   {"say": "So I printed one of my own. Found, one open chair, Friday at three.", "caps": ["So I printed one of my own.", "*Found:* one open chair,", "*Friday at three.*"], "gap": 0.45, "gain": 1.45},
   {"say": "I sent her a picture of it and held my breath.", "caps": ["I sent her", "a picture of it", "and *held my breath.*"], "gap": 0.45, "gain": 1.45},
   {"say": "She wrote back, took you long enough.", "caps": ["She wrote back,", "*took you*", "*long enough.*"], "gap": 0.45, "gain": 1.45},
-  {"say": "Message Health flags your late regulars, so you can text them before the posters go up.", "caps": ["*Message Health* flags", "your late regulars,", "so you can *text them*", "before the posters", "go up."], "gap": 0.35, "gain": 1.45},
+  {"say": "Clance flags your late regulars, so you can text them before the posters go up.", "caps": ["*Clance* flags", "your late regulars,", "so you can *text them*", "before the posters", "go up."], "gap": 0.35, "gain": 1.45},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2, "gain": 1.45}
  ]
 }

@@ -87,9 +87,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health spots who's gone quiet. Text them by name, before they delete yours.",
+   "say": "Clance spots who's gone quiet. Text them by name, before they delete yours.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *gone quiet.*",
     "Text them",
     "*by name,*",
@@ -97,7 +97,7 @@
     "*delete yours.*"
    ],
    "gap": 0.3,
-   "show": "MsgHealth spots who's gone quiet. Text them by name, before they delete yours."
+   "show": "Clance spots who's gone quiet. Text them by name, before they delete yours."
   },
   {
    "say": "Comment KEEP to get a full retention audit.",

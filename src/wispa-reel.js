@@ -1,4 +1,4 @@
-// MsgHealth · wispa · history-hook reel config for src/hist.js (people reel)
+// Clance · wispa · history-hook reel config for src/hist.js (people reel)
 window.REEL = {"name": "wispa", "who": "Marcus", "scenes": [
  {"type": "cast", "set": "street", "eyebrow": "CADBURY · 2003", "chip": "WISPA DISCONTINUED", "chipAt": 0.6, "cast": [{"x": 540, "h": 620, "seed": 5, "from": "left", "o": {"arm": "phone"}, "say": ["Bring back Wispa."]}], "label": "Four years later", "sub": "still asking online"},
  {"type": "cast", "set": "street", "eyebrow": "FACEBOOK · AUGUST 2007", "chip": "NEARLY 14,000 MEMBERS", "chipAt": 0.8, "cast": [{"x": 200, "h": 470, "seed": 11, "from": "left", "o": {"arm": "phone"}}, {"x": 540, "h": 520, "seed": 7, "from": "up", "say": ["Join the group."]}, {"x": 880, "h": 470, "seed": 14, "from": "right", "o": {"arm": "phone", "dir": -1}}]},

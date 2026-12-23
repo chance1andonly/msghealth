@@ -11,7 +11,7 @@
   {"say": "And they pulled it early, weeks before their own deadline.", "caps": ["And they", "*pulled it early,*", "weeks before", "their own deadline."], "gap": 0.5},
   {"say": "So what money would you turn down, for a client's own good?", "caps": ["So what money", "would you *turn down,*", "for a client's", "*own good?*"], "gap": 0.35},
   {"say": "Maybe it's another round of bleach their hair can't take.", "caps": ["Maybe it's", "another round", "of *bleach*", "their hair *can't take.*"], "gap": 0.45},
-  {"say": "Message Health spots who's gone quiet, and helps you text them first.", "caps": ["*MsgHealth* spots", "who's *gone quiet,*", "and helps you", "*text them first.*"], "gap": 0.3, "show": "MsgHealth spots who's gone quiet, and helps you text them first."},
+  {"say": "Clance spots who's gone quiet, and helps you text them first.", "caps": ["*Clance* spots", "who's *gone quiet,*", "and helps you", "*text them first.*"], "gap": 0.3, "show": "Clance spots who's gone quiet, and helps you text them first."},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2}
  ]
 }

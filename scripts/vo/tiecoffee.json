@@ -96,9 +96,9 @@
    "gain": 1.35
   },
   {
-   "say": "Message Health spots who's gone quiet, so you can say hi first. Tie or no tie.",
+   "say": "Clance spots who's gone quiet, so you can say hi first. Tie or no tie.",
    "caps": [
-    "*MsgHealth* spots",
+    "*Clance* spots",
     "who's *gone quiet,*",
     "so you can",
     "say *hi* first.",
@@ -107,7 +107,7 @@
    ],
    "gap": 0.3,
    "gain": 1.35,
-   "show": "MsgHealth spots who's gone quiet, so you can say hi first. Tie or no tie."
+   "show": "Clance spots who's gone quiet, so you can say hi first. Tie or no tie."
   },
   {
    "say": "Comment KEEP to get a full retention audit.",

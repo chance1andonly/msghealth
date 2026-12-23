@@ -1,4 +1,4 @@
-// MsgHealth · countdown of a client drifting away (clearly hypothetical second person).
+// Clance · countdown of a client drifting away (clearly hypothetical second person).
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 72, -0.04); };
   const week = (n, t, a) => { const k = pop(t, a + 0.02, 0.3); if (k > 0) xf(CX, 460, clamp(k), 0, () => { text('WEEK', CX, 400, 50, 800, D_G, 'center', 0.3); text(String(n), CX, 510, 170, 900, D_W, 'center', -0.04); }); for (let i = 0; i < 12; i++) fillRR(110 + i * 72, 610, 60, 14, 7, i < n ? D_W : 'rgba(255,255,255,0.18)'); };

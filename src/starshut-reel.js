@@ -1,4 +1,4 @@
-// MsgHealth · starshut · true story: Starbucks closed all US stores for 3.5 hours on Feb 26 2008 to retrain baristas on espresso. Facts: NPR (Feb 27 2008), ABC News (Feb 26 2008); store count is NPR's "7,000 branches". Black/white graphics, no footage.
+// Clance · starshut · true story: Starbucks closed all US stores for 3.5 hours on Feb 26 2008 to retrain baristas on espresso. Facts: NPR (Feb 27 2008), ABC News (Feb 26 2008); store count is NPR's "7,000 branches". Black/white graphics, no footage.
 (() => {
   const cup = (x, y, s, t) => { fillRR(x - 80 * s, y - 100 * s, 160 * s, 190 * s, 22 * s, D_W); ring(x + 96 * s, y - 10 * s, 40 * s, D_W, 14 * s); for (let i = 0; i < 3; i++) { const k = (t * 0.6 + i / 3) % 1; line(x - 40 * s + i * 40 * s, y - 120 * s - k * 90 * s, x - 40 * s + i * 40 * s + Math.sin(k * 6) * 10 * s, y - 150 * s - k * 90 * s, `rgba(255,255,255,${0.7 * (1 - k)})`, 8 * s); } };
   const S = [

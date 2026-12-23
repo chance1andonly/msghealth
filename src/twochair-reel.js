@@ -1,4 +1,4 @@
-// MsgHealth · twochair · made-up story: a barber double-books two men into one chair, texts the second first with a free cut; he books three months ahead. Fiction, stamped MADE UP.
+// Clance · twochair · made-up story: a barber double-books two men into one chair, texts the second first with a free cut; he books three months ahead. Fiction, stamped MADE UP.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);

@@ -1,4 +1,4 @@
-// MsgHealth · princessmail · Princess Auto (Winnipeg retailer) win-back direct mail, Canada Post case study "Crowning achievement" (published 2023-05-25):
+// Clance · princessmail · Princess Auto (Winnipeg retailer) win-back direct mail, Canada Post case study "Crowning achievement" (published 2023-05-25):
 // at-risk = nine months without a purchase, up to three mail pieces two weeks apart, third "we miss you" with a coupon, nearly 12,000 customers in the first quarter,
 // 27.6% returned to purchase, more than $27 million in sales attributed (self-reported vendor figures, no control group; the script says "Canada Post says"). Calendar, envelopes and counters are illustrations, no logos.
 (() => {

@@ -1,4 +1,4 @@
-// MsgHealth · housekey · made-up story (clearly fiction, stamped MADE UP): a barber texts a lapsed client "I have your key" after 11 months. No real brands.
+// Clance · housekey · made-up story (clearly fiction, stamped MADE UP): a barber texts a lapsed client "I have your key" after 11 months. No real brands.
 (() => {
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);
   const key = (x, y, s, rot = 0, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ring(-120 * s, 0, 46 * s, col, 20 * s); line(-74 * s, 0, 170 * s, 0, col, 20 * s); [[90, 34], [130, 50], [160, 30]].forEach(([px, h]) => line(px * s, 0, px * s, h * s, col, 18 * s)); ctx.restore(); };

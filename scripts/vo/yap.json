@@ -76,9 +76,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health tracks every payment.",
+   "say": "Clance tracks every payment.",
    "caps": [
-    "*MsgHealth* tracks",
+    "*Clance* tracks",
     "*every payment.*"
    ],
    "gap": 0.4
@@ -108,9 +108,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

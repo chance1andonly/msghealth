@@ -94,9 +94,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health puts that sign in their pocket, one text, sent first.",
+   "say": "Clance puts that sign in their pocket, one text, sent first.",
    "caps": [
-    "*Message Health* puts",
+    "*Clance* puts",
     "that sign in their pocket.",
     "One *text,* sent *first.*"
    ],

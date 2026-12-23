@@ -88,9 +88,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health helps you send that text, so saying sorry takes seconds.",
+   "say": "Clance helps you send that text, so saying sorry takes seconds.",
    "caps": [
-    "*Message Health* helps",
+    "*Clance* helps",
     "you send that *text,*",
     "so saying sorry",
     "takes *seconds.*"

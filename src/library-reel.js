@@ -1,4 +1,4 @@
-// MsgHealth · library (San Francisco, 2017: a book comes back 100 years late) · black/white story reel for src/hist.js (drawings use src/doc.js)
+// Clance · library (San Francisco, 2017: a book comes back 100 years late) · black/white story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   // closed book, centred, about 440 x 600 at s = 1
   const book = (x, y, s, rot = 0, fn) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);

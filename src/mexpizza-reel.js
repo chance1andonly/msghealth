@@ -1,4 +1,4 @@
-// MsgHealth · mexpizza · history-hook reel config for src/hist.js (graphics reel)
+// Clance · mexpizza · history-hook reel config for src/hist.js (graphics reel)
 window.REEL = {"name": "mexpizza", "who": "Marcus", "scenes": [
  {"type": "stat", "top": "MORE THAN", "eyebrow": "CHANGE.ORG PETITION", "to": 170000, "suffix": "+", "unit": "SIGNATURES", "sub": "for a pizza already off the menu", "chip": "TACO BELL'S MEXICAN PIZZA"},
  {"type": "quote", "eyebrow": "NOVEMBER 5, 2020", "big": ["MEXICAN PIZZA", "OFF THE MENU"], "size": 84, "hl": true, "sub": "to simplify the menu"},

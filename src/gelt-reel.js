@@ -1,4 +1,4 @@
-// MsgHealth · gelt (Hanukkah gelt began as a thank-you to teachers) · black/white story reel for src/hist.js (drawings use src/doc.js). Respectful: no swearing.
+// Clance · gelt (Hanukkah gelt began as a thank-you to teachers) · black/white story reel for src/hist.js (drawings use src/doc.js). Respectful: no swearing.
 (() => {
   const coin = (x, y, r, tone = D_L, a = 1) => { ctx.save(); ctx.globalAlpha *= a; circle(x, y, r, tone); ring(x, y, r * 0.74, '#000', Math.max(3, r * 0.07)); const s = r * 0.42; [1, -1].forEach((d) => { ctx.beginPath(); ctx.moveTo(x, y - d * s); ctx.lineTo(x + s * 0.87, y + d * s * 0.5); ctx.lineTo(x - s * 0.87, y + d * s * 0.5); ctx.closePath(); ctx.strokeStyle = 'rgba(0,0,0,0.6)'; ctx.lineWidth = Math.max(3, r * 0.06); ctx.stroke(); }); ctx.restore(); };
   const flame = (x, y, t, i) => { ellipse(x, y - 26 + Math.sin(t * 9 + i * 2) * 3, 11, 24, D_W); circle(x, y - 26, 38, 'rgba(255,255,255,0.12)'); };

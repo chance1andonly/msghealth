@@ -1,4 +1,4 @@
-// MsgHealth · soupsplit · original fiction (Walt, Rosa and the soup are made up; labelled on screen). Split-screen format.
+// Clance · soupsplit · original fiction (Walt, Rosa and the soup are made up; labelled on screen). Split-screen format.
 (() => {
   const INK = '#000';
   const card = (y, h) => fillRR(110, y, 860, h, 30, '#fff');

@@ -1,4 +1,4 @@
-// MsgHealth · unfriend (Jan 2009: Burger King's Whopper Sacrifice, unfriend 10 people for a free Whopper; about 233,000 friendships dropped by about 82,000 people; the app told people they had been dropped and Facebook stepped in) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · unfriend (Jan 2009: Burger King's Whopper Sacrifice, unfriend 10 people for a free Whopper; about 233,000 friendships dropped by about 82,000 people; the app told people they had been dropped and Facebook stepped in) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const burger = (x, y, s = 1, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
     ctx.beginPath(); ctx.ellipse(0, -34, 120, 74, 0, Math.PI, 0); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = '#000'; ctx.lineWidth = 6; ctx.stroke();

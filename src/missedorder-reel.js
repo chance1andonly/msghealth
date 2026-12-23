@@ -1,4 +1,4 @@
-// MsgHealth · missedorder (May 2016, Salem, Oregon: Domino's staff called 911 after regular Kirk Alexander had not ordered for 11 days). Drawings are our own; no logo, mascot or footage.
+// Clance · missedorder (May 2016, Salem, Oregon: Domino's staff called 911 after regular Kirk Alexander had not ordered for 11 days). Drawings are our own; no logo, mascot or footage.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const box = (x, y, s, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-260, -60, 520, 140, 14, col); fillRR(-280, -92, 560, 44, 10, D_L); line(-90, 12, 90, 12, D_D, 10); ctx.restore(); };

@@ -1,4 +1,4 @@
-// MsgHealth · tirereturn · Nordstrom tire return, Fairbanks. Sources: Alaska Airlines Magazine 2015-10-05 (clerk Craig Trounce, 16, called a
+// Clance · tirereturn · Nordstrom tire return, Fairbanks. Sources: Alaska Airlines Magazine 2015-10-05 (clerk Craig Trounce, 16, called a
 // tire dealer, $25 from the till), Nordstrom press release for The Nordy Pod (says it happened; Northern Commercial sold tires; Nordstrom never did).
 // Snopes doubts the story, so it is attributed to the company. Drawings are our own; no logo or real storefront.
 (() => {

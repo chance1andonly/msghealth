@@ -1,4 +1,4 @@
-// MsgHealth · toycfa · Chick-fil-A Birmingham snow 2014 · toy-world reel config for src/toy.js
+// Clance · toycfa · Chick-fil-A Birmingham snow 2014 · toy-world reel config for src/toy.js
 window.TOY = { name: 'toycfa', who: 'Jay', scenes: [
   { set: 'road', sky: '#c9d3dd', grass: '#eef3f8', trees: 3, roadZ: 6, cam: { p: [[0, 0, 3.8, 17], [4.0, 0, 3.4, 15.5]], look: [[0, 0, 1.6, 6]] },
     actors: [{ id: 'a', k: 'car', col: '#3a7fd9', x: -4.8, z: 6.2, ry: 1.57 }, { id: 'b', k: 'car', col: '#d9453a', x: 0, z: 6.2, ry: 1.57 }, { id: 'c', k: 'car', col: '#f6b800', x: 4.8, z: 6.2, ry: 1.57 }],

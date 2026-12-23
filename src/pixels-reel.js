@@ -1,4 +1,4 @@
-// MsgHealth · pixels (Million Dollar Homepage, Cyber Monday) · black/white story reel for src/hist.js (drawings use src/doc.js)
+// Clance · pixels (Million Dollar Homepage, Cyber Monday) · black/white story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   const SH = ['#ffffff', '#d0d0d0', '#a0a0a0', '#6e6e6e', '#454545'];
   const win = (x, y, w, h) => { fillRR(x, y, w, h, 22, '#111'); strokeRR(x, y, w, h, 22, D_W, 6); fillRR(x, y, w, 62, 22, D_L); [0, 1, 2].forEach((i) => circle(x + 40 + i * 40, y + 31, 11, '#000')); };

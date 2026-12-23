@@ -1,4 +1,4 @@
-window.TOY = { name: 'toyinbox', who: 'MsgHealth', scenes: [
+window.TOY = { name: 'toyinbox', who: 'Clance', scenes: [
   { set: 'shop', cam: { p: [[0, 0, 3.6, 12], [3, 0, 3.2, 10.5]], look: [[0, 0, 2.4, 0]] }, chairs: [-3, 3],
     actors: [{ id: 'y', who: 'barber', x: 0, z: 1.2, ry: 0, pose: 'idle' }],
     big: [{ text: 'NOBODY TEXTED THEM', at: 0.6, y: 520, col: '#f6b800', size: 72, rot: -0.03 }], sfx: [{ at: 0.5, kind: 'pop' }] },

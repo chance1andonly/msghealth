@@ -1,4 +1,4 @@
-// MsgHealth · crownpilot · Nabisco dropped the Crown Pilot chowder cracker in 1996; thousands of calls and letters; return announced Feb 1997 (CSMonitor 1996-09-12 and 1997-02-20; 1792 recipe: Wikipedia and CSMonitor's "204 years").
+// Clance · crownpilot · Nabisco dropped the Crown Pilot chowder cracker in 1996; thousands of calls and letters; return announced Feb 1997 (CSMonitor 1996-09-12 and 1997-02-20; 1792 recipe: Wikipedia and CSMonitor's "204 years").
 (() => {
   const INK = '#000';
   const white = (y, h) => fillRR(110, y, 860, h, 30, '#fff');

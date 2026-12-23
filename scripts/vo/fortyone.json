@@ -68,9 +68,9 @@
    "speed": 1.0
   },
   {
-   "say": "Message Health shows you who they are, and sends the text you never got around to.",
+   "say": "Clance shows you who they are, and sends the text you never got around to.",
    "caps": [
-    "MsgHealth shows you who,",
+    "Clance shows you who,",
     "and *sends the text*",
     "you never got around to."
    ],

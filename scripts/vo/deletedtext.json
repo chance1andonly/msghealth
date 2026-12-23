@@ -79,9 +79,9 @@
    "gap": 0.22
   },
   {
-   "say": "Message Health flags who's gone quiet, so that text doesn't get deleted.",
+   "say": "Clance flags who's gone quiet, so that text doesn't get deleted.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "flags who's *gone quiet,*",
     "so that text doesn't",
     "get *deleted.*"

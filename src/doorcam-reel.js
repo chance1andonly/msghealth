@@ -1,4 +1,4 @@
-// MsgHealth · doorcam · made-up story: a door camera shows one man outside the shop for eleven Saturdays. Fiction, stamped MADE UP on screen.
+// Clance · doorcam · made-up story: a door camera shows one man outside the shop for eleven Saturdays. Fiction, stamped MADE UP on screen.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);

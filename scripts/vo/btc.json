@@ -75,9 +75,9 @@
    "gap": 0.5
   },
   {
-   "say": "With Message Health, you send an invoice in seconds.",
+   "say": "With Clance, you send an invoice in seconds.",
    "caps": [
-    "With *MsgHealth,*",
+    "With *Clance,*",
     "you send an *invoice*",
     "in *seconds.*"
    ],
@@ -109,9 +109,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

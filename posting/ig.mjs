@@ -1,4 +1,4 @@
-// Instagram auto-poster for MsgHealth reels. Runs in GitHub Actions (.github/workflows/instagram-autopost.yml).
+// Instagram auto-poster for Clance reels. Runs in GitHub Actions (.github/workflows/instagram-autopost.yml).
 // Uses the official Instagram API with Instagram Login (graph.instagram.com). No dependencies: Node 20+.
 //
 //   node posting/ig.mjs check            test the token and show the account and its publishing limit

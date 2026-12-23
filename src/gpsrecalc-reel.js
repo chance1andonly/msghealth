@@ -1,4 +1,4 @@
-// MsgHealth · gpsrecalc · made-up story: a GPS that keeps recalculating a client's route away from the shop. Fiction, stamped MADE UP.
+// Clance · gpsrecalc · made-up story: a GPS that keeps recalculating a client's route away from the shop. Fiction, stamped MADE UP.
 (() => {
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);
   const road = (y0, y1) => { line(300, y0, 300, y1, D_G, 8); line(780, y0, 780, y1, D_G, 8); for (let i = 0; i < 7; i++) line(CX, y0 + i * 110, CX, y0 + i * 110 + 50, D_D, 8); };

@@ -1,4 +1,4 @@
-// MsgHealth · crookedline · made-up story: a barber spots a 2 mm crooked fade nobody noticed, texts the client first with a free touch-up; the client books every month. Fiction, stamped MADE UP on screen.
+// Clance · crookedline · made-up story: a barber spots a 2 mm crooked fade nobody noticed, texts the client first with a free touch-up; the client books every month. Fiction, stamped MADE UP on screen.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);

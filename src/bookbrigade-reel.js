@@ -1,4 +1,4 @@
-// MsgHealth · Serendipity Books, Chelsea, Michigan, April 2025 (CBS/AP, NBC, CBC: about 300 people, 9,100 books, one block, under two hours, mostly in alphabetical order, volunteers aged about 6 to 91).
+// Clance · Serendipity Books, Chelsea, Michigan, April 2025 (CBS/AP, NBC, CBC: about 300 people, 9,100 books, one block, under two hours, mostly in alphabetical order, volunteers aged about 6 to 91).
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const book = (x, y, s = 1, rot = 0, col = '#fff') => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); fillRR(-34, -22, 68, 44, 6, col); fillRR(-34, -22, 14, 44, 4, '#8c8c8c'); line(-12, -8, 24, -8, '#000', 4); line(-12, 6, 16, 6, '#000', 4); ctx.restore(); };

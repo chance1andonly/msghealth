@@ -1,4 +1,4 @@
-// MsgHealth · michelintire · True story: Michelin's first guide, 1900, about 35,000 free copies to sell more tires; copies found propping up a workbench; charged 7 francs (Wikipedia Guide Michelin, Belles and Gals). Own drawings.
+// Clance · michelintire · True story: Michelin's first guide, 1900, about 35,000 free copies to sell more tires; copies found propping up a workbench; charged 7 francs (Wikipedia Guide Michelin, Belles and Gals). Own drawings.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const tire = (x, y, r, rot = 0) => { circle(x, y, r, D_W); circle(x, y, r * 0.62, '#000'); circle(x, y, r * 0.2, D_W); for (let i = 0; i < 8; i++) { const a = rot + i * Math.PI / 4; line(x + Math.cos(a) * r * 0.25, y + Math.sin(a) * r * 0.25, x + Math.cos(a) * r * 0.6, y + Math.sin(a) * r * 0.6, D_W, 6); } };

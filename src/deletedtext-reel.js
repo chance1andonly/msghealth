@@ -1,4 +1,4 @@
-// MsgHealth · Liu, Rim, Min & Min, "The Surprise of Reaching Out" (J. Personality and Social Psychology, 2022; APA release and ScienceDaily: 5,900+ participants, senders underestimated appreciation in every experiment, more so when surprising). On-screen texts are illustrations, not study wording.
+// Clance · Liu, Rim, Min & Min, "The Surprise of Reaching Out" (J. Personality and Social Psychology, 2022; APA release and ScienceDaily: 5,900+ participants, senders underestimated appreciation in every experiment, more so when surprising). On-screen texts are illustrations, not study wording.
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const phone = (x, y, w, h) => { fillRR(x - w / 2, y - h / 2, w, h, 60, '#161616'); strokeRR(x - w / 2, y - h / 2, w, h, 60, '#fff', 7); fillRR(x - 70, y - h / 2 + 22, 140, 24, 12, '#4a4a4a'); };

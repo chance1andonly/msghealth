@@ -1,4 +1,4 @@
-// MsgHealth · Hachiko (owner Ueno died May 1925; waited at Shibuya until March 1935; 1932 newspaper story; statue 1934 while alive).
+// Clance · Hachiko (owner Ueno died May 1925; waited at Shibuya until March 1935; 1932 newspaper story; statue 1934 while alive).
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 72, -0.04); };
   // a sitting dog, paws at (x, y), size s

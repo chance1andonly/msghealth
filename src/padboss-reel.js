@@ -1,4 +1,4 @@
-// MsgHealth · padboss · Bodyform's video reply to Richard Neill, October 2012 (The Drum 2012-10-16; Marketing Week; The Register
+// Clance · padboss · Bodyform's video reply to Richard Neill, October 2012 (The Drum 2012-10-16; Marketing Week; The Register
 // 2012-10-24; HuffPost UK). Drawings are our own; no logo or likeness. Hooks tried: invented a boss to apologize to one man (used) /
 // apologized with a fake CEO / a man accused a pad company of lying / one rant got a fake CEO / a pad company confessed to a man.
 (() => {

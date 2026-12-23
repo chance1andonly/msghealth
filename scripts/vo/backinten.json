@@ -62,9 +62,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health texts the clients who go quiet: we're back, your chair is open.",
+   "say": "Clance texts the clients who go quiet: we're back, your chair is open.",
    "caps": [
-    "*Message Health* texts",
+    "*Clance* texts",
     "the clients who go quiet:",
     "*we're back,*",
     "your chair is *open.*"

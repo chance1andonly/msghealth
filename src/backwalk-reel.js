@@ -1,4 +1,4 @@
-// MsgHealth · backwalk · made-up story: a client ghosts for 14 months; the barber's one no-questions text from month 3 is still on his phone; he walks back in. Fiction, stamped MADE UP.
+// Clance · backwalk · made-up story: a client ghosts for 14 months; the barber's one no-questions text from month 3 is still on his phone; he walks back in. Fiction, stamped MADE UP.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const made = () => text('MADE UP', CX, 250, 30, 800, D_G, 'center', 0.2);

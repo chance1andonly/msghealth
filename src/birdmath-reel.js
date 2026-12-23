@@ -1,4 +1,4 @@
-// MsgHealth · birdmath · Smart USA's reply to a bird-dropping joke, June 2012. Sources: autoblog.com (2012-06-21), jalopnik.com/5920226,
+// Clance · birdmath · Smart USA's reply to a bird-dropping joke, June 2012. Sources: autoblog.com (2012-06-21), jalopnik.com/5920226,
 // webpronews.com (tweet and reply wording, timestamps 17 and 19 June, "Outsmarted"), Bloomberg 2013 teaser (4.5 million). Turkey and emu figures are
 // single-source and left out. The car, bird and message cards are our own generic drawings; no real logo, car design or app screen is reproduced.
 (() => {

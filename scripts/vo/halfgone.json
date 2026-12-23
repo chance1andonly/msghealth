@@ -85,9 +85,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health finds those clients and texts them before they become part of the half you lost.",
+   "say": "Clance finds those clients and texts them before they become part of the half you lost.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "finds those clients",
     "and texts them before",
     "they're *part of the half.*"

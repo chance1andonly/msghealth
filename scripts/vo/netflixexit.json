@@ -57,9 +57,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health shows who is drifting before they go.",
+   "say": "Clance shows who is drifting before they go.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "shows who's *drifting*",
     "before they *go.*"
    ],

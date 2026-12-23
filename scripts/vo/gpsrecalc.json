@@ -66,9 +66,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health texts every client who drifts: turn around, your chair is open. No more recalculating.",
+   "say": "Clance texts every client who drifts: turn around, your chair is open. No more recalculating.",
    "caps": [
-    "*Message Health* texts",
+    "*Clance* texts",
     "every client who drifts:",
     "*turn around,*",
     "your chair is *open.*",

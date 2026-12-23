@@ -1,4 +1,4 @@
-// MsgHealth · legospill (13 Feb 1997: a rogue wave off Land's End tips the cargo ship Tokio Express, 62 containers go overboard, one holding nearly 5 million toy pieces; they still wash up) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos, plain blocks.
+// Clance · legospill (13 Feb 1997: a rogue wave off Land's End tips the cargo ship Tokio Express, 62 containers go overboard, one holding nearly 5 million toy pieces; they still wash up) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos, plain blocks.
 (() => {
   // a rolling sea surface from y down to bottom; ph scrolls it
   const sea = (t, y, amp = 22, col = D_D, ph = 0, bottom = 1240) => { const pts = [[0, bottom]]; for (let x = 0; x <= W; x += 24) pts.push([x, y + Math.sin(x / 95 + t * 2.1 + ph) * amp]); pts.push([W, bottom]); poly(pts, col); ctx.beginPath(); for (let x = 0; x <= W; x += 24) { const py = y + Math.sin(x / 95 + t * 2.1 + ph) * amp; x ? ctx.lineTo(x, py) : ctx.moveTo(x, py); } ctx.strokeStyle = D_W; ctx.lineWidth = 6; ctx.stroke(); };

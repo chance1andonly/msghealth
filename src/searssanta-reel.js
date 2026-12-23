@@ -1,4 +1,4 @@
-// MsgHealth · Sears ad misprint, Dec 1955, Col. Harry Shoup answers the CONAD hotline (Military Times 2020, Snopes 2012: 1955, Colorado Springs, misprinted number, child asks if this is Santa, Shoup plays along, NORAD took over in 1958; "an airman" = lower number).
+// Clance · Sears ad misprint, Dec 1955, Col. Harry Shoup answers the CONAD hotline (Military Times 2020, Snopes 2012: 1955, Colorado Springs, misprinted number, child asks if this is Santa, Shoup plays along, NORAD took over in 1958; "an airman" = lower number).
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const desk = (x, y, s, ring = 0) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-170, -40, 340, 130, 30, D_W); fillRR(-120, -10, 240, 60, 14, '#000'); ctx.save(); ctx.translate(0, -70 - ring * 8); ctx.rotate(ring * 0.04); fillRR(-190, -34, 380, 56, 28, D_L); fillRR(-200, -60, 70, 90, 20, D_L); fillRR(130, -60, 70, 90, 20, D_L); ctx.restore(); ctx.restore(); };

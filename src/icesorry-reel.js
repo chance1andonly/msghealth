@@ -1,4 +1,4 @@
-// MsgHealth · icesorry (April 2016, Japan: Akagi Nyugyo raised Garigari-kun from 60 to 70 yen, the first rise in 25 years, with a TV ad in which executives and about 100 staff bow). Drawings are our own; no logo, mascot or footage.
+// Clance · icesorry (April 2016, Japan: Akagi Nyugyo raised Garigari-kun from 60 to 70 yen, the first rise in 25 years, with a TV ad in which executives and about 100 staff bow). Drawings are our own; no logo, mascot or footage.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const pop2 = (x, y, s, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); fillRR(-34, 190, 68, 190, 30, D_G); fillRR(-150, -270, 300, 480, 110, col); line(-80, -170, -80, 90, D_L, 26); line(20, -190, 20, 110, D_L, 26); ctx.restore(); };

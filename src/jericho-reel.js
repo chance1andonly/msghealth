@@ -1,4 +1,4 @@
-// MsgHealth · jericho (2007: CBS cancels Jericho after viewers slip from about 10.5 to 8.1 million; fans ship nearly 40,000 pounds of peanuts; seven more episodes, then cancelled again in March 2008) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · jericho (2007: CBS cancels Jericho after viewers slip from about 10.5 to 8.1 million; fans ship nearly 40,000 pounds of peanuts; seven more episodes, then cancelled again in March 2008) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const nut = (x, y, s = 1, rot = 0, col = D_L) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); circle(-24, 0, 30, col); circle(24, 0, 34, col); fillRR(-26, -18, 52, 36, 10, col); line(-34, -10, -16, 10, D_D, 4); line(-16, -12, -34, 8, D_D, 4); line(16, -14, 36, 12, D_D, 4); line(36, -14, 16, 12, D_D, 4); line(0, -14, 0, 14, D_D, 4); ctx.restore(); };

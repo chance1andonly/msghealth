@@ -1,4 +1,4 @@
-// MsgHealth · schlitz (Milwaukee, 1976: America's number two beer, flakes, a 10 million can recall) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · schlitz (Milwaukee, 1976: America's number two beer, flakes, a 10 million can recall) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   // a beer can centred on (x, y), about 150 x 260 at s = 1
   const can = (x, y, s = 1, rot = 0, label = '') => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);

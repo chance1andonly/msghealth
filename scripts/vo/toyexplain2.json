@@ -12,13 +12,13 @@
    "gap": 0.34
   },
   {
-   "say": "Meet Message Health. It's an app for barbers and stylists that brings your clients back.",
+   "say": "Meet Clance. It's an app for barbers and stylists that brings your clients back.",
    "caps": [
-    "Meet *MsgHealth.*",
+    "Meet *Clance.*",
     "It brings your clients back."
    ],
    "gap": 0.34,
-   "show": "Meet MsgHealth. It's an app for barbers and stylists that brings your clients back."
+   "show": "Meet Clance. It's an app for barbers and stylists that brings your clients back."
   },
   {
    "say": "Step one. It scores every client in your book. Active. Drifting. Or gone quiet.",

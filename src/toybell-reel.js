@@ -1,4 +1,4 @@
-// MsgHealth · toybell · Blue Bell 2015 return · toy-world reel config for src/toy.js
+// Clance · toybell · Blue Bell 2015 return · toy-world reel config for src/toy.js
 window.TOY = { name: 'toybell', who: 'Jay', scenes: [
   { set: 'street', sky: '#f2a86e', trees: 4, cam: { p: [[0, 0, 3.6, 17], [4.6, 0, 3.2, 15]], look: [[0, 0, 2.2, 0]] },
     shops: [{ x: 0, name: 'TEXAS GROCERY', w: 14, col: '#c94a3a', signBg: '#fff4d6' }],

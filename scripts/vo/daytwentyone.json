@@ -90,16 +90,16 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health flags each client the day they pass their own rhythm.",
+   "say": "Clance flags each client the day they pass their own rhythm.",
    "caps": [
-    "*MsgHealth* flags",
+    "*Clance* flags",
     "each client the day",
     "they pass",
     "their *own rhythm.*"
    ],
    "gap": 0.35,
    "gain": 1.45,
-   "show": "MsgHealth flags each client the day they pass their own rhythm."
+   "show": "Clance flags each client the day they pass their own rhythm."
   },
   {
    "say": "Comment KEEP to get a full retention audit.",

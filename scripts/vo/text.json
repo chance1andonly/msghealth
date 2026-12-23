@@ -27,10 +27,10 @@
    "gap": 0.55
   },
   {
-   "say": "You'll never see it coming. Message Health will.",
+   "say": "You'll never see it coming. Clance will.",
    "caps": [
     "You'll never *see it coming.*",
-    "*MsgHealth* will."
+    "*Clance* will."
    ],
    "gap": 0.45
   },
@@ -68,9 +68,9 @@
    "gap": 0.4
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.25
   }

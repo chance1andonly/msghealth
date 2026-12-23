@@ -1,4 +1,4 @@
-// MsgHealth · mailmom · Japan Post's "Mimamori" (watch over) visit service. Sources: post.japanpost.jp/life/mimamori (2,500 yen a month tax included; monthly visit of
+// Clance · mailmom · Japan Post's "Mimamori" (watch over) visit service. Sources: post.japanpost.jp/life/mimamori (2,500 yen a month tax included; monthly visit of
 // about 30 minutes by post office staff; notes complexion, conversation, state of the home; photo report to family), japanpost.jp sustainability page (since 2017).
 // Drawings are our own; no Japan Post mark is reproduced.
 (() => {

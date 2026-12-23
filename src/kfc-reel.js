@@ -1,4 +1,4 @@
-// MsgHealth · kfc (Britain, February 2018: the chicken ran out) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · kfc (Britain, February 2018: the chicken ran out) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   const bucket = (x, y, s) => { poly([[x - 220 * s, y - 230 * s], [x + 220 * s, y - 230 * s], [x + 160 * s, y + 250 * s], [x - 160 * s, y + 250 * s]], D_L); ellipse(x, y + 250 * s, 160 * s, 30 * s, D_L); ellipse(x, y - 230 * s, 232 * s, 52 * s, D_W); ellipse(x, y - 230 * s, 200 * s, 38 * s, '#000'); };
   const truck = (x, y, rot) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); fillRR(-250, -210, 340, 190, 16, D_L); fillRR(100, -150, 150, 130, 22, D_G); fillRR(150, -130, 75, 55, 8, '#000'); [-160, 10, 170].forEach((d) => { circle(d, 0, 48, '#000'); ring(d, 0, 40, D_W, 10); }); text('DELIVERY', -80, -112, 52, 900, '#000', 'center', 0.06); ctx.restore(); };

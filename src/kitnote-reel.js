@@ -1,4 +1,4 @@
-// MsgHealth · kitnote · Kit Kat theft apology note, Kansas State 2016 (CBS/AP, 6abc). Our own drawings: no logo, no wrapper artwork.
+// Clance · kitnote · Kit Kat theft apology note, Kansas State 2016 (CBS/AP, 6abc). Our own drawings: no logo, no wrapper artwork.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);
   const car = (x, y, s, col, open) => { fillRR(x - 200 * s, y - 80 * s, 400 * s, 100 * s, 36 * s, col); poly([[x - 120 * s, y - 80 * s], [x - 70 * s, y - 180 * s], [x + 80 * s, y - 180 * s], [x + 140 * s, y - 80 * s]], col); poly([[x - 90 * s, y - 90 * s], [x - 56 * s, y - 160 * s], [x + 70 * s, y - 160 * s], [x + 110 * s, y - 90 * s]], D_K); for (const dx of [-115, 115]) { circle(x + dx * s, y + 25 * s, 52 * s, D_K); circle(x + dx * s, y + 25 * s, 40 * s, D_D); circle(x + dx * s, y + 25 * s, 18 * s, D_W); } if (open) poly([[x - 40 * s, y - 70 * s], [x - 150 * s, y - 40 * s], [x - 150 * s, y + 30 * s], [x - 40 * s, y + 0 * s]], D_W); };

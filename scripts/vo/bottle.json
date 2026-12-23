@@ -51,9 +51,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health sends one message to everyone who should get it.",
+   "say": "Clance sends one message to everyone who should get it.",
    "caps": [
-    "*MsgHealth* sends one message",
+    "*Clance* sends one message",
     "to everyone who *should get it.*"
    ],
    "gap": 0.3
@@ -82,9 +82,9 @@
    "gap": 0.35
   },
   {
-   "say": "Message Health dot net.",
+   "say": "Clance dot net.",
    "caps": [
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.3
   }

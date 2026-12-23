@@ -75,9 +75,9 @@
    "gap": 0.34
   },
   {
-   "say": "Message Health flags who's overdue for their usual visit, so you can text them first.",
+   "say": "Clance flags who's overdue for their usual visit, so you can text them first.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "flags who's *overdue*",
     "for their usual visit,",
     "so you can",

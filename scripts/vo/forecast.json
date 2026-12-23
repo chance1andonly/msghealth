@@ -64,9 +64,9 @@
    "gap": 0.4
   },
   {
-   "say": "Barbers, Message Health learns each client's usual rhythm, so you can text the late ones.",
+   "say": "Barbers, Clance learns each client's usual rhythm, so you can text the late ones.",
    "caps": [
-    "Barbers, *MsgHealth*",
+    "Barbers, *Clance*",
     "learns each client's",
     "*usual rhythm,*",
     "so you can",

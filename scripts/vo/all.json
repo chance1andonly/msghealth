@@ -21,9 +21,9 @@
    "gap": 0.5
   },
   {
-   "say": "Message Health puts it all in one place.",
+   "say": "Clance puts it all in one place.",
    "caps": [
-    "*MsgHealth* puts it all",
+    "*Clance* puts it all",
     "in *one place.*"
    ],
    "gap": 0.4
@@ -71,10 +71,10 @@
    "gap": 0.4
   },
   {
-   "say": "Try it at Message Health dot net.",
+   "say": "Try it at Clance dot net.",
    "caps": [
     "Try it at",
-    "*msghealth.net*"
+    "*tryclance.com*"
    ],
    "gap": 0.25
   }

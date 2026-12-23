@@ -87,9 +87,9 @@
    "gain": 1.45
   },
   {
-   "say": "Message Health flags who is overdue, so no barber faces trial for silence.",
+   "say": "Clance flags who is overdue, so no barber faces trial for silence.",
    "caps": [
-    "*Message Health* flags",
+    "*Clance* flags",
     "who is *overdue,*",
     "so no barber faces",
     "*trial for silence.*"

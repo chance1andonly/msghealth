@@ -37,7 +37,7 @@ def syl(s):
     # digits in captions are spoken as words: count them, or number chunks get no time and the captions run early
     s = re.sub(r'(?<![\d,])(1[0-9]{3}|20[0-9]{2})(?![\d,]\d)(?!\d)', lambda m: year_words(int(m.group(1))), s)
     s = re.sub(r'\d[\d,]*', lambda m: ' ' + num_words(int(m.group(0).replace(',', ''))) + ' ', s)
-    for a, b in {'msghealth.net': 'mes sage health dot net', 'msghealth': 'mes sage health', 'fifty-one': 'fif ty one'}.items(): s = s.replace(a, b)
+    for a, b in {'tryclance.com': 'try clance dot com', 'msghealth.net': 'try clance dot com', 'msghealth': 'mes sage health', 'fifty-one': 'fif ty one'}.items(): s = s.replace(a, b)
     n = 0
     for w in re.findall(r"[a-z']+", s):
         g = len(re.findall(r'[aeiouy]+', w))

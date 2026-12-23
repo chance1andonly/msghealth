@@ -1,4 +1,4 @@
-// MsgHealth · erfurt · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
+// Clance · erfurt · black/white documentary story reel for src/hist.js (drawings use src/doc.js)
 (() => {
   // cross-section of the hall: upper floor, lower floor, cesspit. u/l = how far each floor has collapsed (time since break).
   const hall = (t, u, l) => {

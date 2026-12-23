@@ -1,4 +1,4 @@
-// MsgHealth · worsthotel · Hans Brinker Budget Hotel, Amsterdam, "worst hotel in the world" ads by KesselsKramer (Worldcrunch 2012; ANI/Oneindia 2009;
+// Clance · worsthotel · Hans Brinker Budget Hotel, Amsterdam, "worst hotel in the world" ads by KesselsKramer (Worldcrunch 2012; ANI/Oneindia 2009;
 // occupancy "maximum on a weekly basis": B&T and Travel Weekly 2018). Drawings are our own; no logo, poster or photo of the hotel.
 (() => {
   const ground = (y = 1200) => line(120, y, 960, y, D_W, 6);

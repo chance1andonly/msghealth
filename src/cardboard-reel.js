@@ -1,4 +1,4 @@
-// MsgHealth · cardboard · Domino's 2009 "Pizza Turnaround" (TIME, Inc., NBC/AP, AOL: ads aired customers' "cardboard" complaints, CEO on camera, new recipe, US same-store sales +14.3% early 2010). Pizza, TV and shop art are illustrations, no logos.
+// Clance · cardboard · Domino's 2009 "Pizza Turnaround" (TIME, Inc., NBC/AP, AOL: ads aired customers' "cardboard" complaints, CEO on camera, new recipe, US same-store sales +14.3% early 2010). Pizza, TV and shop art are illustrations, no logos.
 (() => {
   // a slice, point down; k 0 = pizza, 1 = corrugated cardboard
   const slice = (x, y, s, k = 0, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);

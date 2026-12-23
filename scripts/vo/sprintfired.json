@@ -44,9 +44,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health scores every client against their own rhythm, then texts the quiet ones.",
+   "say": "Clance scores every client against their own rhythm, then texts the quiet ones.",
    "caps": [
-    "*Message Health*",
+    "*Clance*",
     "scores every *client*",
     "against *their own*",
     "*rhythm,* then",

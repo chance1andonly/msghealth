@@ -1,4 +1,4 @@
-// MsgHealth · gorilla (Pennsylvania, 1966: school kids trade 5.4 million trading stamps for two gorillas) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
+// Clance · gorilla (Pennsylvania, 1966: school kids trade 5.4 million trading stamps for two gorillas) · black/white story reel for src/hist.js (drawings use src/doc.js). Plain drawings only, no logos.
 (() => {
   // a gorilla standing on its knuckles, feet at (x, y), about 380 wide at s = 1
   const gorilla = (x, y, s = 1, dir = 1, beat = 0) => { ctx.save(); ctx.translate(x, y); ctx.scale(s * dir, s);

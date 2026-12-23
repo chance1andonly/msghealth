@@ -1,4 +1,4 @@
-// MsgHealth · pizzaghost · wild format: reply to a comment (no real user or business) · black/white illustrated
+// Clance · pizzaghost · wild format: reply to a comment (no real user or business) · black/white illustrated
 (() => {
   const ground = (y = 1220) => line(0, y, W, y, D_D, 8);
   const ghost = (x, y, s, col = D_W) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); circle(0, -250, 110, col); fillRR(-110, -250, 220, 200, 0, col); for (let i = 0; i < 4; i++) circle(-82 + i * 55, -52, 29, col); circle(-38, -270, 18, '#000'); circle(38, -270, 18, '#000'); ellipse(0, -215, 22, 30, '#000'); ctx.restore(); };

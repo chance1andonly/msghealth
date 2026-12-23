@@ -1,4 +1,4 @@
-// MsgHealth · kfcxmas · Japan's Christmas fried chicken: 1974 "Kentucky for Christmas" campaign, about 3.6M families (BBC via SCMP), order ahead (Smithsonian, AP/Fortune). Generic bucket and figures: no logo, stripes or mascot.
+// Clance · kfcxmas · Japan's Christmas fried chicken: 1974 "Kentucky for Christmas" campaign, about 3.6M families (BBC via SCMP), order ahead (Smithsonian, AP/Fortune). Generic bucket and figures: no logo, stripes or mascot.
 (() => {
   const INK = '#000';
   const ground = (y = 1100) => line(0, y, W, y, D_W, 6);

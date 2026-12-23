@@ -1,4 +1,4 @@
-// MsgHealth · original fiction: two bagel-shop workers argue about a missing regular. Split screen; the speaking half lights up.
+// Clance · original fiction: two bagel-shop workers argue about a missing regular. Split screen; the speaking half lights up.
 (() => {
   const bagel = (x, y, r, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); circle(0, 0, r, '#fff'); circle(0, 0, r * 0.82, '#d8d8d8'); circle(0, 0, r * 0.32, '#000'); for (let i = 0; i < 14; i++) { const an = i / 14 * Math.PI * 2 + hash(i); fillRR(Math.cos(an) * r * 0.6 - 7, Math.sin(an) * r * 0.6 - 4, 14, 8, 4, '#4a4a4a'); } ctx.restore(); };
   // one half of the split: side 0 = left (him), 1 = right (her)

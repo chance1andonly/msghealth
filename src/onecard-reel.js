@@ -1,4 +1,4 @@
-// MsgHealth · onecard · Christmas: Gary Gallant and Lee VanBuskirk of New Brunswick have swapped one card since 1961 (CBC; Global News, 19 Dec 2023). Plain drawings.
+// Clance · onecard · Christmas: Gary Gallant and Lee VanBuskirk of New Brunswick have swapped one card since 1961 (CBC; Global News, 19 Dec 2023). Plain drawings.
 (() => {
   const INK = '#000';
   const floor = () => line(120, 1262, 960, 1262, D_W, 6);

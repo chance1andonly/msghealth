@@ -1,4 +1,4 @@
-// MsgHealth · noname · Share a Coke, Australia 2011: names replaced the logo on one side; young adult consumption up 7% (coca-colacompany.com, Packaging News, Wikipedia citing Ogilvy).
+// Clance · noname · Share a Coke, Australia 2011: names replaced the logo on one side; young adult consumption up 7% (coca-colacompany.com, Packaging News, Wikipedia citing Ogilvy).
 (() => {
   const INK = '#000';
   const white = (y, h) => fillRR(110, y, 860, h, 30, '#fff');

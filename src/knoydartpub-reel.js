@@ -1,4 +1,4 @@
-// MsgHealth · Old Forge pub, Inverie, Knoydart (RNZ/BBC, Time Out 2022-04-04, Press and Journal, Scotsman, STV: about 100 residents, offers over 425,000 pounds, more than 320,000 pounds raised by locals, 18 miles on foot or 7 by boat, reopened Easter 2022).
+// Clance · Old Forge pub, Inverie, Knoydart (RNZ/BBC, Time Out 2022-04-04, Press and Journal, Scotsman, STV: about 100 residents, offers over 425,000 pounds, more than 320,000 pounds raised by locals, 18 miles on foot or 7 by boat, reopened Easter 2022).
 (() => {
   const stamp = (t, a, list) => { let cur = list[0], at = a + 0.15; list.slice(1).forEach(([s, w]) => { if (t > w - 0.1) { cur = [s]; at = w - 0.1; } }); dStamp(cur[0], CX, 1320, t, a < 0.5 && cur === list[0] ? -0.4 : at, 68, -0.04); };
   const peak = (x, y, w, hh, col) => { ctx.beginPath(); ctx.moveTo(x - w / 2, y); ctx.lineTo(x, y - hh); ctx.lineTo(x + w / 2, y); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); };

@@ -68,9 +68,9 @@
    "gap": 0.3
   },
   {
-   "say": "Message Health flags who's gone quiet, so you can text them before they just stay gone.",
+   "say": "Clance flags who's gone quiet, so you can text them before they just stay gone.",
    "caps": [
-    "*MsgHealth* flags",
+    "*Clance* flags",
     "who's *gone quiet,*",
     "so you can *text*",
     "before they",

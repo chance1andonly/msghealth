@@ -11,7 +11,7 @@
   {"say": "At baggage claim, wrapped presents started sliding down the belt.", "caps": ["At baggage claim,", "*wrapped presents*", "started sliding", "down the belt."], "gap": 0.4, "gain": 1.45},
   {"say": "And yes, somebody got the socks.", "caps": ["And yes,", "somebody got", "*the socks.*"], "gap": 0.5, "gain": 1.45},
   {"say": "Your clients tell you things too. How many do you actually remember?", "caps": ["Your clients tell you", "things too.", "How many do you", "*actually remember?*"], "gap": 0.45, "gain": 1.45},
-  {"say": "Message Health shows who has gone quiet, so you can text them first.", "caps": ["*Message Health* shows", "who has *gone quiet,*", "so you can", "*text them first.*"], "gap": 0.35, "gain": 1.45},
+  {"say": "Clance shows who has gone quiet, so you can text them first.", "caps": ["*Clance* shows", "who has *gone quiet,*", "so you can", "*text them first.*"], "gap": 0.35, "gain": 1.45},
   {"say": "Comment KEEP to get a full retention audit.", "caps": ["Comment *KEEP* to get a", "full *retention audit.*"], "gap": 0.2, "gain": 1.45}
  ]
 }
