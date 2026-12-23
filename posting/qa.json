@@ -1598,8 +1598,8 @@
   "267-space-cookie.mp4": {
     "approved": true,
     "sha1": "8157ec08a7b13286f55e680c8a7587980358888a",
-    "checked_at": "2026-12-23T07:36:29.267Z",
-    "note": "QA: no flags, Clance heard correctly; flicker: none; contact sheet: captions fit, Clance branding only; prediction: one-breath absurd-action hook. Facts: Hilton release 2020-01-23 and FAQ, space.com. moral: a small warm habit is a reason to come back; pivot: your shop has a warm cookie, Clance notices who stopped coming; grip: cookie dough in space, 2 hour bake; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-23T14:16:51.071Z",
+    "note": "validated 2026-12-23 09:18 ET: pronunciation OK (ASR matches; 'doe' = dough homophone), frames OK (Clance only, nothing cropped), analytics: male absurd-action true story, reason-to-come-back family retention .353 median 134 views, above recent reels (~111-137); differs in topic from last two posts (Dale, Sears Santa); caption trimmed to 3 hashtags"
   },
   "268-chat-checkout.mp4": {
     "approved": true,
