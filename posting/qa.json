@@ -1604,8 +1604,8 @@
   "268-chat-checkout.mp4": {
     "approved": true,
     "sha1": "e30936e2f1504cc3f0cd8b8b75b14eb20cac43fb",
-    "checked_at": "2026-12-23T07:36:29.377Z",
-    "note": "QA: no flags, Clance heard correctly; flicker: none; contact sheet: captions fit, Clance branding only; prediction: one-breath absurd-action hook. Facts: DutchNews 2021-09-28 and The New Daily 2021-10-12 (plans for 200). moral: people come back where someone notices them; pivot: you are the chat lane, Clance notices when a rhythm breaks; grip: checkout slow on purpose; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-23T16:19:24.497Z",
+    "note": "validated 2026-12-23 11:20 ET: pronunciation OK (ASR re-run matches script, Clance correct), frames OK (contact sheet incl. end card, Clance only, nothing cropped), analytics (stats 16:14 UTC): absurd-action true story with concrete hook, the leading high-volume hook type (median 127 views); differs from last two posts (space cookie, Sears Santa)"
   },
   "269-gary-recall.mp4": {
     "approved": true,
