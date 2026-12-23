@@ -1610,7 +1610,7 @@
   "269-gary-recall.mp4": {
     "approved": true,
     "sha1": "75e96db69c73ec8f2c005e8b3762e6cb9fe63ec5",
-    "checked_at": "2026-12-23T07:36:29.480Z",
-    "note": "QA: no flags, Clance heard correctly; flicker: none; contact sheet: captions fit, Clance branding only; prediction: one-breath absurd-action hook. Original fiction, labelled made-up. moral: regulars leave without complaining and one message could bring them back; pivot: if you cut hair you have a Gary; grip: a regular stopped working; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-23T16:23:57.729Z",
+    "note": "validated 2026-12-23 11:27 ET: pronunciation OK (ASR matches script, Clance correct), frames OK (Clance only, labelled made-up, nothing cropped), analytics: concrete absurd-action hook, female recall-notice format unlike the last two posts (chat checkout, space cookie)"
   }
 }
