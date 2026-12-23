@@ -835,9 +835,9 @@
   },
   "140-sears-santa.mp4": {
     "approved": true,
-    "sha1": "8a695185fbdfba6f645c30d7146b00a7b16617c8",
-    "checked_at": "2026-12-23T06:31:48.293Z",
-    "note": "validated 2026-12-23: slower voice and longer pauses (owner), ASR no flags, Clance branding"
+    "sha1": "f060d1b0887bcc5713b495e605c9046eced921b4",
+    "checked_at": "2026-12-23T12:19:54.237Z",
+    "note": "validated 2026-12-23 7:20am ET: pronunciation OK (ASR), frames OK after fixing overflowing speech bubble and figure overlapping phone, analytics: time-sensitive Christmas story, absurd-action hook, answer-the-message family 130 median vs 125 account"
   },
   "141-summer-melt.mp4": {
     "approved": true,
