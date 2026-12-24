@@ -1658,7 +1658,7 @@
   "277-patch-notes.mp4": {
     "approved": true,
     "sha1": "5e7a435f718f87c2ebfb57031674759af6c22147",
-    "checked_at": "2026-12-24T08:11:11.077Z",
-    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
+    "checked_at": "2026-12-24T15:19:57.016Z",
+    "note": "validated 2026-12-24 10:21 ET: pronunciation OK (whisper ASR matches all 11 lines, no flags), frames OK (spot frames, paper style, Clance only), analytics (stats 15:18 UTC): absurd-action hook like the leaders, 35s, female voice, new patch-notes format after two story reels, silent-churn differs from the last two posts"
   }
 }
