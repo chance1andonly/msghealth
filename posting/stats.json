@@ -522,14 +522,14 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 14,
+        "reels": 13,
         "median_views": 135,
         "median_share_rate": 0,
         "median_retention": 0.247
       },
       {
         "value": "30-45",
-        "reels": 147,
+        "reels": 146,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.283
@@ -738,13 +738,13 @@
     ]
   },
   "account_28d": {
-    "reach": 20507,
+    "reach": 20760,
     "profile_views": 35
   },
-  "updated": "2026-12-24T16:31:16.438Z",
+  "updated": "2026-12-24T19:25:16.004Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 185,
+  "reels_analyzed": 183,
   "by_hour": [
     {
       "hour": 18,
@@ -777,23 +777,23 @@
       "median_score": 127
     },
     {
-      "hour": 8,
-      "reels": 9,
-      "median_score": 126
-    },
-    {
       "hour": 10,
       "reels": 22,
       "median_score": 125
     },
     {
       "hour": 20,
-      "reels": 11,
+      "reels": 10,
       "median_score": 124
     },
     {
       "hour": 7,
       "reels": 18,
+      "median_score": 122
+    },
+    {
+      "hour": 8,
+      "reels": 8,
       "median_score": 122
     },
     {
@@ -819,8 +819,8 @@
   ],
   "per_day_scores": {
     "7": {
-      "reels": 4,
-      "median_score": 144
+      "reels": 2,
+      "median_score": 146
     },
     "8": {
       "reels": 20,
@@ -2481,24 +2481,6 @@
       "dur": 49.6,
       "views": 743,
       "retention": 0.375,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "70-small-business-funeral",
-      "posted": "2026-11-28T13:21:10+0000",
-      "dur": 49.2,
-      "views": 144,
-      "retention": 0.258,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "78-library-100-years",
-      "posted": "2026-11-28T01:15:05+0000",
-      "dur": 41.9,
-      "views": 69,
-      "retention": 0.234,
       "share_rate": 0,
       "save_rate": 0
     }
