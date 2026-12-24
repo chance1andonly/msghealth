@@ -1,0 +1,110 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A ski resort paid to advertise its worst review.",
+   "caps": [
+    "A ski resort paid",
+    "to advertise its",
+    "^worst review."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "One star, from a guy named Greg. Too advanced, and not any fun.",
+   "caps": [
+    "~One star,",
+    "from a guy named Greg.",
+    "~Too advanced,",
+    "~and not any fun."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Most businesses would've buried that.",
+   "caps": [
+    "Most businesses",
+    "would've",
+    "^buried that."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Snowbird, in Utah, put it right in their magazine ads.",
+   "caps": [
+    "^Snowbird,",
+    "in Utah, put it",
+    "right in their",
+    "magazine ads."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Their regulars come back every year for exactly that.",
+   "caps": [
+    "Their regulars",
+    "come back",
+    "every year for",
+    "^exactly that."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Somebody loves you for the thing a stranger hated.",
+   "caps": [
+    "Somebody loves you",
+    "for the thing",
+    "a stranger hated."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So what's hiding in your worst review?",
+   "caps": [
+    "So what's hiding",
+    "in your",
+    "^worst review?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "show": "Comment KEEP to get a full retention audit.",
+   "gain": 1.45
+  }
+ ]
+}

@@ -1666,5 +1666,23 @@
     "sha1": "466d58e7cd01e12d7073ee4bc58d6612dbf12e72",
     "checked_at": "2026-12-24T18:24:23.520Z",
     "note": "validated 2026-12-24 13:25 ET: pronunciation OK (ASR), frames OK, analytics: absurd-action hook, female voice, reason-to-come-back story ~36s, the best-retention family in the 12-24 review. moral: one text in time keeps a regular; grip: six years of Fridays. Made up and said so."
+  },
+  "279-one-star.mp4": {
+    "approved": true,
+    "sha1": "5f0e687332656ec81595c58bb219344213854d5c",
+    "checked_at": "2026-12-24T19:38:17.330Z",
+    "note": "moral: the loyal regulars are the business and love you for your quirk; pivot: Clance notices when one of them goes quiet and drafts the text; grip: one-star 'Too advanced' printed in the resort's own ads; hook_type: absurd-action; experiment: none"
+  },
+  "280-arrivals-board.mp4": {
+    "approved": true,
+    "sha1": "da0662aa288ef80731b65ad15c541f97b120c21c",
+    "checked_at": "2026-12-24T19:38:17.436Z",
+    "note": "moral: regulars drift away silently and one text brings them back; pivot: Clance notices a broken rhythm and drafts the text; grip: two o'clock delayed nine weeks (fiction, said in script); hook_type: absurd-action; experiment: none"
+  },
+  "281-bellboy.mp4": {
+    "approved": true,
+    "sha1": "f7c83758b52bb4952b475fa830dc844071baccfe",
+    "checked_at": "2026-12-24T19:38:17.559Z",
+    "note": "moral: a loyal regular is worth far more than one visit; pivot: Clance ranks at-risk clients by spend; grip: $2,000 rule, $200,000 guest; hook_type: absurd-action; experiment: none"
   }
 }

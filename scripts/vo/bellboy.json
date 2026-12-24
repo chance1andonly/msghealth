@@ -1,0 +1,108 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "At this hotel, the bellboy can spend two grand on you.",
+   "caps": [
+    "At this hotel,",
+    "the bellboy",
+    "can spend",
+    "^two grand",
+    "on you."
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "The Ritz-Carlton gave every employee that power, to fix your problem.",
+   "caps": [
+    "The Ritz-Carlton",
+    "gave every",
+    "employee that power,",
+    "to fix",
+    "your problem."
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "Sounds like a great way to go broke.",
+   "caps": [
+    "Sounds like",
+    "a great way",
+    "to go",
+    "^broke."
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "But their boss figured a loyal guest was worth two hundred thousand dollars.",
+   "caps": [
+    "But their boss",
+    "figured",
+    "a loyal guest",
+    "was worth",
+    "^$200,000."
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "And he says nobody ever spent the two thousand.",
+   "caps": [
+    "And he says",
+    "^nobody",
+    "ever spent",
+    "the two thousand."
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "It was breakfast, a food basket, or some cookies.",
+   "caps": [
+    "It was",
+    "~breakfast,",
+    "~a food basket,",
+    "~or some cookies."
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "Clance shows which big spenders are slipping, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "shows which",
+    "big spenders",
+    "are slipping,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "So what would you spend to keep yours?",
+   "caps": [
+    "So what would",
+    "you spend",
+    "^to keep yours?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

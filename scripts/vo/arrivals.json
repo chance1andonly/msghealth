@@ -1,0 +1,124 @@
+{
+ "voice": "af_sarah",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "Your two o'clock has been delayed nine weeks.",
+   "caps": [
+    "Your two o'clock",
+    "~has been delayed",
+    "^nine weeks."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "In this made-up barbershop, every regular is on the arrivals board.",
+   "caps": [
+    "In this made-up",
+    "barbershop,",
+    "every regular is on",
+    "~the arrivals board."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Dave came monthly for five years, and then nothing.",
+   "caps": [
+    "Dave came monthly",
+    "for five years,",
+    "and then",
+    "^nothing."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "With no cancellation and no complaint, Dave just stopped landing.",
+   "caps": [
+    "With no cancellation",
+    "and no complaint,",
+    "Dave just",
+    "stopped landing."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So the barber texted him. Dave, your chair's still here.",
+   "caps": [
+    "So the barber",
+    "texted him.",
+    "~Dave, your chair's",
+    "~still here."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Turns out, he'd switched to nights and figured they were closed.",
+   "caps": [
+    "Turns out,",
+    "he'd switched",
+    "to nights",
+    "and figured",
+    "they were closed."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Now he's due Monday, first thing.",
+   "caps": [
+    "Now he's due",
+    "~Monday,",
+    "first thing."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So who's delayed on your board?",
+   "caps": [
+    "So who's",
+    "^delayed",
+    "on your board?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "show": "Comment KEEP to get a full retention audit.",
+   "gain": 1.45
+  }
+ ]
+}

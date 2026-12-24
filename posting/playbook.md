@@ -932,3 +932,18 @@ SCALE: reason-to-come-back and own-the-flaw stay the exploit slots (275); nothin
 - 2026-12-24 9am posting run (stats 14:16 UTC): held 276 street-dog before posting. It retells the Eleven Madison Park hot dog already posted as 144-four-star-dog on 12-08 (137 views). Check posting/log.json before building a "true" story.
 
 - 2026-12-24 1pm posting run (stats 16:31 UTC): queue held only date-locked 255/256/257, so built 278 corner-roll (made up and labelled, female af_heart, absurd-action, reason-to-come-back, paper style, ~36s). Story bank add (never repeat): bakery corner cinnamon roll. "Marge" before a comma at line start was heard as "march"; put the name after the words.
+
+## Daily review 2026-12-24, afternoon batch (stats 19:25 UTC, 183 reels, GROWTH section 7)
+- Top 3 share_rate (50+ views): 235-luka-ninja 0.81% (137 views, one share), 198-soup-split 0.12% (935), 263-friday-cup 0% (106). Top save_rate: 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 196-marmite-rescue 0.74% (156).
+- Top 3 retention (50+ views): 243-crooked-line 0.919 (213), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178).
+- Bottom 3 retention (50+ views): 186-buckleys-awful 0.107 (68), 202-crown-pilot 0.121 (88), 263-friday-cup 0.125 (106).
+- Tags (3+ reels, median views / retention): family reason-to-come-back 134 / 0.338 and own-the-flaw 124 / 0.335 (winners); loyalty-thank-you 117 / 0.198, loyalty-math 121 / 0.213, win-back 121 / 0.214 (losers). hook absurd-action 127 / 0.285; losers secret-reveal 114 / 0.213, accusation 109 / 0.239. voice female 125 / 0.281 vs male 122 / 0.282. format countdown 137 / 0.32, story 127 / 0.288, pov 114 / 0.213. length under30 124 / 0.321, 30-45 0.283, 45-60 0.247. Account median 125 views, 0.284 retention. Nothing with 3+ reels clears 1.5x.
+- Account 28d: reach 20,760, profile views 35. Follows data missing, so posting days cannot be tied to follows. IG research not run (no IG_TOKEN here).
+- Experiments: E-hook-01 live (255 crazy hook posts 12-30, 257 factual hook posts 12-31). E-len-01 (3 reels, 0.334) still owes a fresh 55 s cut; under30 retention already leads.
+- Built: 279 one-star (exploit: own-the-flaw, female af_heart, true), 280 arrivals-board (wild: arrivals-board format, silent-churn, female af_sarah, made up and labelled), 281 bellboy (explore: make-it-right, male am_michael, true).
+- Facts, 279: Fox 13 2017-09-20, Wasatch Magazine 2017-11-21, Unofficial Networks 2017-09-21 (one-star "Too advanced ... Not fun!" from Greg in L.A., print ads, "for our core guest it's why they come back year after year"). "Paid to advertise" rests on these being magazine ads. 281: Knowledge at Wharton 2019-05-02 (Schulze: up to $2,000, repeat customer worth about $200,000, "Nobody ever spent $2,000", breakfast, food basket, cookies); customersthatstick.com 2012 (up to $2,000 per incident without a manager; says $250,000, so the lower $200,000 is used).
+- Story bank add (never repeat): Snowbird one-star ads 2017; Ritz-Carlton $2,000 rule; barbershop arrivals board (made up).
+- Holidays: Christmas and New Year built; next MLK 2027-01-18 (build from 01-08).
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
+START: arrivals-board format (280); make-it-right family (281).
+SCALE: reason-to-come-back and own-the-flaw stay the exploit slots (279); nothing clears 1.5x.
