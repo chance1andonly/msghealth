@@ -1628,8 +1628,8 @@
   "272-gift-drawer.mp4": {
     "approved": true,
     "sha1": "40d41977b6d5e779d03ba68b60505ab62331094c",
-    "checked_at": "2026-12-23T19:40:59.634Z",
-    "note": "checks: (1) qa.py ASR matches, Clance heard, no flags; (2) flicker none, contact sheet checked, Clance only; (3) explore family with a timely post-Christmas hook; reach of impossible-number hooks is average so this is the explore slot. moral: a first visit is not a regular until they come back; pivot: Clance notices when a regular goes quiet; grip: 20 billion dollars unused, 43% of adults, 244 dollars (Bankrate 2024); hook_type: impossible-number; experiment: none"
+    "checked_at": "2026-12-24T00:17:50.930Z",
+    "note": "validated 2026-12-23 19:20 ET: pronunciation OK (qa.py ASR matches all 10 lines, no flags), frames OK (contact sheet, Clance only), analytics: only unlocked reel (204/255-257 date-locked); concrete money hook with a post-Christmas gift-card topic, male voice and 39s near account median, different topic and style from tech-support and cracker-jack"
   },
   "273-tech-support.mp4": {
     "approved": true,
