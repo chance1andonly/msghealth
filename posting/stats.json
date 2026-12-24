@@ -3,10 +3,10 @@
     "hook_type": [
       {
         "value": "absurd-action",
-        "reels": 98,
+        "reels": 100,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.285
+        "median_retention": 0.284
       },
       {
         "value": "before-after",
@@ -159,7 +159,7 @@
       },
       {
         "value": "guilt-free-return",
-        "reels": 2,
+        "reels": 3,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.331
@@ -246,7 +246,7 @@
         "reels": 1,
         "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0.285
+        "median_retention": 0
       },
       {
         "value": "loyalty-thank-you",
@@ -284,18 +284,18 @@
         "median_retention": 0.288
       },
       {
-        "value": "missed-signal",
-        "reels": 9,
-        "median_views": 111,
-        "median_share_rate": 0,
-        "median_retention": 0.285
-      },
-      {
         "value": "poached-regular",
         "reels": 1,
         "median_views": 111,
         "median_share_rate": 0,
         "median_retention": 0.164
+      },
+      {
+        "value": "missed-signal",
+        "reels": 10,
+        "median_views": 108,
+        "median_share_rate": 0,
+        "median_retention": 0.28
       },
       {
         "value": "regular-value",
@@ -329,17 +329,17 @@
     "voice": [
       {
         "value": "female",
-        "reels": 63,
-        "median_views": 125,
+        "reels": 64,
+        "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.278
       },
       {
         "value": "male",
-        "reels": 80,
+        "reels": 81,
         "median_views": 122,
         "median_share_rate": 0,
-        "median_retention": 0.282
+        "median_retention": 0.281
       },
       {
         "value": "mixed",
@@ -394,7 +394,7 @@
       },
       {
         "value": "story",
-        "reels": 108,
+        "reels": 109,
         "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.287
@@ -446,7 +446,7 @@
         "reels": 6,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.258
+        "median_retention": 0.242
       },
       {
         "value": "forecast",
@@ -498,6 +498,13 @@
         "median_retention": 0.216
       },
       {
+        "value": "obituary",
+        "reels": 1,
+        "median_views": 75,
+        "median_share_rate": 0,
+        "median_retention": 0.256
+      },
+      {
         "value": "voicemail",
         "reels": 2,
         "median_views": 25,
@@ -522,17 +529,17 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 13,
+        "reels": 12,
         "median_views": 127,
         "median_share_rate": 0,
-        "median_retention": 0.238
+        "median_retention": 0.226
       },
       {
         "value": "30-45",
-        "reels": 146,
+        "reels": 148,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.283
+        "median_retention": 0.281
       },
       {
         "value": "under30",
@@ -580,10 +587,10 @@
       },
       {
         "value": "none",
-        "reels": 116,
+        "reels": 118,
         "median_views": 121,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.278
       },
       {
         "value": "E-len-01",
@@ -605,6 +612,16 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "266-dale-obituary",
+        "share_rate": 0,
+        "views": 75
+      },
+      {
+        "file": "265-hyundai-fear",
+        "share_rate": 0,
+        "views": 121
       },
       {
         "file": "264-wall-drug",
@@ -635,16 +652,6 @@
         "file": "259-house-key",
         "share_rate": 0,
         "views": 3
-      },
-      {
-        "file": "258-starbucks-shutdown",
-        "share_rate": 0,
-        "views": 4
-      },
-      {
-        "file": "254-salted-cake",
-        "share_rate": 0,
-        "views": 114
       }
     ],
     "by_retention": [
@@ -738,13 +745,13 @@
     ]
   },
   "account_28d": {
-    "reach": 20867,
+    "reach": 21096,
     "profile_views": 36
   },
-  "updated": "2026-12-24T21:15:51.537Z",
+  "updated": "2026-12-24T23:19:23.555Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 183,
+  "reels_analyzed": 184,
   "by_hour": [
     {
       "hour": 18,
@@ -772,14 +779,14 @@
       "median_score": 127
     },
     {
-      "hour": 17,
-      "reels": 23,
-      "median_score": 127
-    },
-    {
       "hour": 10,
       "reels": 21,
       "median_score": 125
+    },
+    {
+      "hour": 17,
+      "reels": 24,
+      "median_score": 124
     },
     {
       "hour": 20,
@@ -797,31 +804,27 @@
       "median_score": 122
     },
     {
+      "hour": 16,
+      "reels": 3,
+      "median_score": 121
+    },
+    {
       "hour": 9,
       "reels": 16,
       "median_score": 118
     },
     {
       "hour": 12,
-      "reels": 10,
+      "reels": 9,
       "median_score": 118
     },
     {
       "hour": 19,
       "reels": 16,
       "median_score": 118
-    },
-    {
-      "hour": 16,
-      "reels": 2,
-      "median_score": 21
     }
   ],
   "per_day_scores": {
-    "7": {
-      "reels": 1,
-      "median_score": 146
-    },
     "8": {
       "reels": 20,
       "median_score": 141
@@ -831,12 +834,30 @@
       "median_score": 119
     },
     "10": {
-      "reels": 148,
-      "median_score": 124
+      "reels": 150,
+      "median_score": 122
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "266-dale-obituary",
+      "posted": "2026-12-22T22:17:09+0000",
+      "dur": 32,
+      "views": 75,
+      "retention": 0.256,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "265-hyundai-fear",
+      "posted": "2026-12-22T21:21:36+0000",
+      "dur": 39.2,
+      "views": 121,
+      "retention": 0.232,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "264-wall-drug",
       "posted": "2026-12-22T20:15:44+0000",
@@ -1805,7 +1826,7 @@
       "posted": "2026-12-09T15:13:26+0000",
       "dur": 28.7,
       "views": 118,
-      "retention": 0.285,
+      "retention": null,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -2472,15 +2493,6 @@
       "dur": 47.9,
       "views": 111,
       "retention": 0.201,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "80-hoover-flights",
-      "posted": "2026-11-28T17:23:38+0000",
-      "dur": 51,
-      "views": 146,
-      "retention": 0.247,
       "share_rate": 0,
       "save_rate": 0
     }
