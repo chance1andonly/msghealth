@@ -912,3 +912,19 @@ SCALE: reason-to-come-back stays the exploit slot (271); nothing clears 1.5x.
 
 ### 2026-12-23 (20:08 ET posting run, stats 2026-12-24 01:19 UTC)
 - Only date-locked 204/255/256/257 were queued with 8 of 10 posted, so built 274 "tomatoes" (made up and labelled, female af_heart, absurd-action, reason-to-come-back, ~35s). Story bank add (never repeat): client who drives past nine salons.
+
+## Daily review 2026-12-24, night batch (stats 07:24 UTC, 185 reels, GROWTH section 7)
+- Top 3 share_rate (50+ views): 235-luka-ninja 0.81% (137 views, one share), 198-soup-split 0.12% (935), 254-salted-cake 0% (114). Top save_rate: 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 196-marmite-rescue 0.74% (156).
+- Top 3 retention (50+ views): 243-crooked-line 0.919 (213), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178).
+- Bottom 3 retention (50+ views): 186-buckleys-awful 0.107 (68), 76-big-mac-regular 0.119 (112), 202-crown-pilot 0.121 (88).
+- Tags (3+ reels, median views / retention): family reason-to-come-back 114 / 0.338 (best retention), own-the-flaw 124 / 0.335, loyal-regular 124 / 0.298; losers loyalty-thank-you 117 / 0.198, loyalty-math 121 / 0.213, win-back 121 / 0.214. hook absurd-action 126 / 0.285 (winner by volume); losers secret-reveal 114 / 0.213, accusation 109 / 0.239. voice female 125 / 0.281 vs male 122 / 0.283. format story 127 / 0.288, countdown 137 / 0.32; losers pov 0.213. length under30 0.321, 30-45 0.283, 45-60 0.252. Account median 126 views, 0.284 retention. Nothing with 3+ reels clears 1.5x.
+- Account 28d: reach 20,920, profile views 35. Follows data missing, so posting days cannot be tied to follows. IG research not run (no IG_TOKEN here).
+- Experiments: E-hook-01 live (255 crazy hook posts 12-30, 257 factual hook posts 12-31). E-len-01 (3 reels, 0.334 retention) still owes a fresh 55 s cut.
+- Built: 275 diner-seven (exploit: reason-to-come-back, female af_heart, made up and labelled), 276 street-dog (explore: overheard-delight, male am_michael, true), 277 patch-notes (wild: patch-notes format, silent-churn, female af_sarah, made up and labelled). Order 204 (Christmas), 276, 274, 277, 275.
+- Facts, 276: NBC Bay Area/CNBC 2022-11-22 (2010 lunch rush, $2 hot dog, "No one had ever reacted to anything I served them better"), Commoncog case study quoting Unreasonable Hospitality (tourists had never eaten a street hot dog, he ran out to a cart, chef plated it; best restaurant in the world 2017), TED 2022 description. Script says "years later" and does not claim the hot dog caused the ranking.
+- Dropped: Japan bottle keep (expiry period found in one source only); S&H Green Stamps (already built as gorilla).
+- Story bank add (never repeat): Eleven Madison Park hot dog 2010; diner crossword seven down (made up); barbershop patch notes (made up).
+- Holidays: Christmas and New Year built; next MLK 2027-01-18 (build from 01-08).
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
+START: patch-notes format (277); overheard-delight family (276).
+SCALE: reason-to-come-back and own-the-flaw stay the exploit slots (275); nothing clears 1.5x.

@@ -1,0 +1,142 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "A four star restaurant served a two dollar hot dog.",
+   "caps": [
+    "A *four-star* restaurant",
+    "served a",
+    "*$2 hot dog.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "New York, twenty ten, in the middle of a busy lunch.",
+   "caps": [
+    "New York, *2010,*",
+    "in the middle of",
+    "a busy lunch."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Will Gwidara, who ran the room, overheard some tourists.",
+   "caps": [
+    "*Will Guidara,*",
+    "who ran the room,",
+    "overheard some tourists."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45,
+   "show": "Will Guidara, who ran the room, overheard some tourists."
+  },
+  {
+   "say": "They'd eaten all over town, but never tried a street hot dog.",
+   "caps": [
+    "They'd eaten",
+    "all over town,",
+    "but never tried",
+    "a *street hot dog.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So he ran outside, bought one from a cart, and had the chef plate it.",
+   "caps": [
+    "So he *ran outside,*",
+    "bought one from a cart,",
+    "and had the chef",
+    "*plate it.*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He says nothing he ever served got a bigger reaction.",
+   "caps": [
+    "He says *nothing*",
+    "he ever served got",
+    "a bigger reaction."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Years later, that place was named the best restaurant in the world.",
+   "caps": [
+    "Years later,",
+    "that place was named",
+    "the *best restaurant*",
+    "in the world."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "All he did at that table was listen.",
+   "caps": [
+    "All he did",
+    "at that table",
+    "was *listen.*"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Your regulars talk too, and then some go quiet.",
+   "caps": [
+    "Your *regulars*",
+    "talk too,",
+    "and then some go quiet."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance sees who is drifting, and drafts the text.",
+   "caps": [
+    "*Clance* sees",
+    "who is *drifting,*",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So what's your two dollar hot dog?",
+   "caps": [
+    "So what's your",
+    "*$2 hot dog?*"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "Comment *KEEP* to get a",
+    "full *retention audit.*"
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
