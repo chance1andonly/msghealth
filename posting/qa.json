@@ -1646,8 +1646,8 @@
   "275-diner-seven.mp4": {
     "approved": true,
     "sha1": "075ad0e016851e397cee9d0de0475dbd19709b38",
-    "checked_at": "2026-12-24T08:11:13.321Z",
-    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
+    "checked_at": "2026-12-24T15:28:41.048Z",
+    "note": "validated 2026-12-24 10:33 ET: pronunciation OK (whisper ASR matches all 11 lines, no flags), frames OK (spot frames, paper style, Clance only), analytics (stats 15:18 UTC): absurd-action hook like the leaders, 35s, reason-to-come-back family (retention 0.34, above the 0.28 median), diner topic differs from the last two posts"
   },
   "276-street-dog.mp4": {
     "approved": true,
