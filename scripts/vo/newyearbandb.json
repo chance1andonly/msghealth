@@ -6,10 +6,11 @@
   {
    "say": "Guy Lombardo played Auld Lang Zyne every New Year's Eve for forty-eight years.",
    "caps": [
-    "*Guy Lombardo* played",
-    "*Auld Lang Syne*",
+    "^Guy Lombardo",
+    "played Auld Lang Syne",
     "every New Year's Eve",
-    "for *48 years.*"
+    "for",
+    "~48 years."
    ],
    "gap": 0.35,
    "gain": 1.0
@@ -17,9 +18,11 @@
   {
    "say": "He and his Royal Canadians started it at midnight, nineteen twenty-nine.",
    "caps": [
-    "He & his *Royal Canadians*",
-    "started it at midnight,",
-    "*1929.*"
+    "He and his",
+    "Royal Canadians",
+    "started it",
+    "at midnight,",
+    "^1929."
    ],
    "gap": 0.35,
    "gain": 1.0
@@ -27,10 +30,11 @@
   {
    "say": "At midnight, they played Auld Lang Zyne. Every year until nineteen seventy-six.",
    "caps": [
-    "At midnight, they",
-    "played *Auld Lang Syne.*",
+    "At midnight,",
+    "they played",
+    "Auld Lang Syne.",
     "Every year until",
-    "*1976.*"
+    "^1976."
    ],
    "gap": 0.35,
    "gain": 1.0
@@ -38,8 +42,9 @@
   {
    "say": "Radio first, then television, without a miss.",
    "caps": [
-    "*Radio,* then TV,",
-    "without a *miss.*"
+    "Radio first,",
+    "then television,",
+    "^without a miss."
    ],
    "gap": 0.35,
    "gain": 1.0
@@ -47,10 +52,13 @@
   {
    "say": "In nineteen sixty-five, Life magazine said a deep uneasiness would run through America if he skipped it.",
    "caps": [
-    "In *1965,* Life magazine",
-    "said a deep *uneasiness*",
+    "~In 1965,",
+    "~Life magazine",
+    "said a",
+    "~deep uneasiness",
     "would run through",
-    "America if he *skipped.*"
+    "America",
+    "if he skipped it."
    ],
    "gap": 0.35,
    "gain": 1.0
@@ -58,9 +66,10 @@
   {
    "say": "One song, one minute, and never a miss.",
    "caps": [
-    "*One song,*",
+    "One song,",
     "one minute,",
-    "and *never a miss.*"
+    "and",
+    "^never a miss."
    ],
    "gap": 0.35,
    "gain": 1.0
@@ -69,9 +78,9 @@
    "say": "A regular's haircut runs on a rhythm, until one week it breaks.",
    "caps": [
     "A regular's haircut",
-    "runs on a *rhythm,*",
+    "runs on a rhythm,",
     "until one week",
-    "it *breaks.*"
+    "^it breaks."
    ],
    "gap": 0.35,
    "gain": 1.0
@@ -79,10 +88,10 @@
   {
    "say": "Clance flags the regular who's gone off rhythm, so you can text first.",
    "caps": [
-    "*Clance* flags",
-    "the regular who's",
-    "*off rhythm,* so you",
-    "can *text first.*"
+    "~Clance",
+    "flags the regular",
+    "who's gone off rhythm,",
+    "so you can text first."
    ],
    "gap": 0.35,
    "gain": 1.0,
@@ -91,9 +100,9 @@
   {
    "say": "Be the band your regulars wait for.",
    "caps": [
-    "Be the *band*",
+    "Be the band",
     "your regulars",
-    "*wait for.*"
+    "^wait for."
    ],
    "gap": 0.35,
    "gain": 1.0
@@ -101,8 +110,8 @@
   {
    "say": "Comment KEEP to get a full retention audit.",
    "caps": [
-    "Comment *KEEP* to get a",
-    "full *retention audit.*"
+    "~Comment KEEP to get",
+    "~a full retention audit."
    ],
    "gap": 0.2,
    "gain": 1.0

@@ -6,9 +6,9 @@
   {
    "say": "This diner is holding a crossword hostage.",
    "caps": [
-    "*This diner* is",
-    "holding a",
-    "*crossword hostage.*"
+    "This diner is",
+    "holding a crossword",
+    "^hostage."
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -17,9 +17,10 @@
   {
    "say": "Seven down has been blank for six weeks.",
    "caps": [
-    "*Seven down* has",
-    "been blank",
-    "for *six weeks.*"
+    "Seven down",
+    "has been blank",
+    "for",
+    "^six weeks."
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -28,10 +29,11 @@
   {
    "say": "It belongs to Walt, who does it with his waitress on Tuesdays.",
    "caps": [
-    "It belongs to *Walt,*",
-    "who does it",
-    "with his waitress",
-    "on *Tuesdays.*"
+    "It belongs to",
+    "^Walt,",
+    "who does it with",
+    "his waitress",
+    "on Tuesdays."
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -41,7 +43,7 @@
    "say": "One Tuesday, Walt didn't show, and then he missed another.",
    "caps": [
     "One Tuesday,",
-    "Walt *didn't show,*",
+    "Walt didn't show,",
     "and then",
     "he missed another."
    ],
@@ -52,9 +54,10 @@
   {
    "say": "It was easy to finish it for him. Instead, she texted.",
    "caps": [
-    "It was easy to",
-    "finish it for him.",
-    "Instead, *she texted.*"
+    "It was easy",
+    "to finish it for him.",
+    "Instead,",
+    "^she texted."
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -63,8 +66,9 @@
   {
    "say": "Walt, seven down is still yours.",
    "caps": [
-    "Walt, *seven down*",
-    "is still *yours.*"
+    "~Walt,",
+    "~seven down is",
+    "~still yours."
    ],
    "gap": 0.45,
    "speed": 1.08,
@@ -74,7 +78,7 @@
    "say": "He was in that Friday, holding a pen.",
    "caps": [
     "He was in",
-    "that *Friday,*",
+    "that Friday,",
     "holding a pen."
    ],
    "gap": 0.45,
@@ -84,7 +88,7 @@
   {
    "say": "I made Walt up, but you probably know one.",
    "caps": [
-    "I *made Walt up,*",
+    "I made Walt up,",
     "but you probably",
     "know one."
    ],
@@ -95,8 +99,9 @@
   {
    "say": "Clance notices when a regular goes quiet, and drafts the text.",
    "caps": [
-    "*Clance* notices when",
-    "a regular *goes quiet,*",
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
     "and drafts the text."
    ],
    "gap": 0.35,
@@ -107,7 +112,7 @@
    "say": "So who is your seven down?",
    "caps": [
     "So who is your",
-    "*seven down?*"
+    "^seven down?"
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -116,8 +121,8 @@
   {
    "say": "Comment, KEEP, to get a full retention audit.",
    "caps": [
-    "Comment *KEEP* to get a",
-    "full *retention audit.*"
+    "~Comment KEEP to get",
+    "~a full retention audit."
    ],
    "gap": 0.2,
    "speed": 1.0,

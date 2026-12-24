@@ -1525,21 +1525,21 @@
   },
   "255-new-year-band.mp4": {
     "approved": true,
-    "sha1": "124f9b05d189340af1ce2842f27a14cce59412d2",
-    "checked_at": "2026-12-23T06:43:03.647Z",
-    "note": "validated 2026-12-23: slower pace (owner), Clance branding, ASR checked (quittersday line 3 flag is the same as in the earlier approved cut)"
+    "sha1": "b54ea04e01243b1fa8df8b9a1fc8ec4236fa2767",
+    "checked_at": "2026-12-24T08:11:16.608Z",
+    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
   },
   "257-new-year-band-fact.mp4": {
     "approved": true,
-    "sha1": "b8af5f0d1bcce287052df6a07dbe797814e45982",
-    "checked_at": "2026-12-23T06:43:09.487Z",
-    "note": "validated 2026-12-23: slower pace (owner), Clance branding, ASR checked (quittersday line 3 flag is the same as in the earlier approved cut)"
+    "sha1": "6bb088216f9e0cc9ab36454f71664252ace45fb7",
+    "checked_at": "2026-12-24T08:11:19.756Z",
+    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
   },
   "256-quitters-day.mp4": {
     "approved": true,
-    "sha1": "9753c46c2cc5bdbea9b917230476ed9b751afd6a",
-    "checked_at": "2026-12-23T06:43:06.231Z",
-    "note": "validated 2026-12-23: slower pace (owner), Clance branding, ASR checked (quittersday line 3 flag is the same as in the earlier approved cut)"
+    "sha1": "99c0924f94726dfd0f18091c759433d4222ecc77",
+    "checked_at": "2026-12-24T08:11:22.242Z",
+    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
   },
   "258-starbucks-shutdown.mp4": {
     "approved": true,
@@ -1639,26 +1639,26 @@
   },
   "274-tomatoes.mp4": {
     "approved": true,
-    "sha1": "5694384a626ba0d887ac2da93c05d21794ac3c75",
-    "checked_at": "2026-12-24T01:22:04.965Z",
-    "note": "validated 2026-12-23 20:23 ET: pronunciation OK, frames OK, analytics: reason-to-come-back family (best retention 0.353), female voice, absurd-action 9-word hook, ~35s; new story, made-up and labelled"
+    "sha1": "a21959ff1fd6ee7e2ee80d15c88d9b812b5bbc85",
+    "checked_at": "2026-12-24T08:11:08.680Z",
+    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
   },
   "275-diner-seven.mp4": {
     "approved": true,
-    "sha1": "5bba3f09e7068afa7a26f8b13b96cdcd0ada736b",
-    "checked_at": "2026-12-24T07:45:33.066Z",
-    "note": "checks 2026-12-24: (1) qa.py no flags, Clance heard right; (2) flicker none, contact sheets readable, Clance branding only; (3) reason-to-come-back has the best family retention (0.338), female af_heart, 8-word hook, ~35s. moral: a small personal open thread plus one text brings a regular back; pivot: Clance notices when a regular goes quiet and drafts the text; grip: crossword held hostage six weeks (made up, labelled); hook_type: absurd-action; experiment: none"
+    "sha1": "075ad0e016851e397cee9d0de0475dbd19709b38",
+    "checked_at": "2026-12-24T08:11:13.321Z",
+    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
   },
   "276-street-dog.mp4": {
     "approved": true,
-    "sha1": "429010bc5c703f74798a5727a817023bff88b87d",
-    "checked_at": "2026-12-24T07:45:33.168Z",
-    "note": "checks 2026-12-24: (1) qa.py no flags, Clance heard right; (2) flicker none, contact sheets readable, Clance branding only; (3) explore family overheard-delight, true story (NBC/CNBC, Commoncog quoting Guidara's book, TED description), absurd-action hook. moral: a personal touch is what people remember; pivot: regulars tell you things, then go quiet, and Clance drafts the text; grip: $2 hot dog at a four-star restaurant, 2010; hook_type: absurd-action; experiment: none"
+    "sha1": "2f42d61342a85a6cb03991bc89503c8e3e91e8ad",
+    "checked_at": "2026-12-24T08:11:06.429Z",
+    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
   },
   "277-patch-notes.mp4": {
     "approved": true,
-    "sha1": "27d7a363fecc91fabaf3abde06d5ed1ae53cae6b",
-    "checked_at": "2026-12-24T07:45:33.275Z",
-    "note": "checks 2026-12-24: (1) qa.py no flags, Clance heard right; (2) flicker none, contact sheets readable, Clance branding only; (3) wild new format patch-notes, female af_sarah, 7-word hook, ~34s, made up and labelled. moral: regulars disappear silently and one text restores them; pivot: Clance spots the missing Thursday and drafts that text; grip: shop deleted Dave overnight; hook_type: absurd-action; experiment: none"
+    "sha1": "5e7a435f718f87c2ebfb57031674759af6c22147",
+    "checked_at": "2026-12-24T08:11:11.077Z",
+    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
   }
 }

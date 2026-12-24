@@ -6,9 +6,10 @@
   {
    "say": "Your shop updated overnight and deleted Dave.",
    "caps": [
-    "*Your shop* updated",
-    "overnight and",
-    "*deleted Dave.*"
+    "Your shop",
+    "updated overnight",
+    "and",
+    "^deleted Dave."
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -18,8 +19,8 @@
    "say": "Here are the patch notes, which I made up.",
    "caps": [
     "Here are the",
-    "*patch notes,*",
-    "which I *made up.*"
+    "patch notes,",
+    "which I made up."
    ],
    "gap": 0.3,
    "speed": 1.08,
@@ -28,9 +29,9 @@
   {
    "say": "Removed, Dave's Thursday at four.",
    "caps": [
-    "*Removed:*",
-    "Dave's Thursday",
-    "at four."
+    "~Removed,",
+    "~Dave's Thursday",
+    "~at four."
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -39,8 +40,8 @@
   {
    "say": "Known issue. Nobody noticed.",
    "caps": [
-    "*Known issue:*",
-    "nobody noticed."
+    "~Known issue.",
+    "~Nobody noticed."
    ],
    "gap": 0.4,
    "speed": 1.08,
@@ -49,9 +50,9 @@
   {
    "say": "New feature, Dave gets his hair cut across town.",
    "caps": [
-    "*New feature:*",
-    "Dave gets his hair cut",
-    "*across town.*"
+    "~New feature,",
+    "~Dave gets his hair cut",
+    "~across town."
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -60,9 +61,9 @@
   {
    "say": "Bug report from Dave. Nobody asked where I went.",
    "caps": [
-    "*Bug report* from Dave:",
-    "nobody asked",
-    "where I went."
+    "~Bug report from Dave.",
+    "~Nobody asked",
+    "~where I went."
    ],
    "gap": 0.45,
    "speed": 1.08,
@@ -71,9 +72,9 @@
   {
    "say": "Hotfix, one text. Dave, your Thursday is still open.",
    "caps": [
-    "*Hotfix:* one text.",
-    "Dave, your Thursday",
-    "is *still open.*"
+    "~Hotfix, one text.",
+    "~Dave, your Thursday",
+    "~is still open."
    ],
    "gap": 0.4,
    "speed": 1.08,
@@ -82,8 +83,8 @@
   {
    "say": "Update installed. Dave's back at four.",
    "caps": [
-    "*Update installed.*",
-    "Dave's back at four."
+    "~Update installed.",
+    "~Dave's back at four."
    ],
    "gap": 0.45,
    "speed": 1.08,
@@ -92,8 +93,9 @@
   {
    "say": "Clance spots the missing Thursday, and drafts that text.",
    "caps": [
-    "*Clance* spots the",
-    "missing Thursday,",
+    "~Clance",
+    "spots the missing",
+    "Thursday,",
     "and drafts that text."
    ],
    "gap": 0.35,
@@ -104,7 +106,7 @@
    "say": "So who did your shop delete overnight?",
    "caps": [
     "So who did your shop",
-    "*delete overnight?*"
+    "^delete overnight?"
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -113,8 +115,8 @@
   {
    "say": "Comment, KEEP, to get a full retention audit.",
    "caps": [
-    "Comment *KEEP* to get a",
-    "full *retention audit.*"
+    "~Comment KEEP to get",
+    "~a full retention audit."
    ],
    "gap": 0.2,
    "speed": 1.0,

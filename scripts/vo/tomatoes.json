@@ -6,8 +6,8 @@
   {
    "say": "She drives past nine salons to get to hers.",
    "caps": [
-    "*She drives past*",
-    "*nine salons*",
+    "She drives past",
+    "^nine salons",
     "to get to hers."
    ],
    "gap": 0.35,
@@ -19,7 +19,8 @@
    "caps": [
     "Is the color",
     "better there?",
-    "Honestly, *not really.*"
+    "Honestly,",
+    "^not really."
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -29,8 +30,9 @@
    "say": "But her stylist always asks how the tomatoes are doing.",
    "caps": [
     "But her stylist",
-    "always asks how",
-    "the *tomatoes* are doing."
+    "always asks",
+    "~how the tomatoes",
+    "~are doing."
    ],
    "gap": 0.4,
    "speed": 1.08,
@@ -40,7 +42,7 @@
    "say": "Then one spring, she stopped coming.",
    "caps": [
     "Then one spring,",
-    "she *stopped coming.*"
+    "she stopped coming."
    ],
    "gap": 0.4,
    "speed": 1.08,
@@ -49,9 +51,9 @@
   {
    "say": "Six weeks went by, and that isn't like her.",
    "caps": [
-    "*Six weeks* went by,",
-    "and that",
-    "isn't like her."
+    "^Six weeks",
+    "went by,",
+    "and that isn't like her."
    ],
    "gap": 0.3,
    "speed": 1.08,
@@ -62,7 +64,8 @@
    "caps": [
     "So the stylist",
     "texted her,",
-    "how are those *tomatoes?*"
+    "~how are those",
+    "~tomatoes?"
    ],
    "gap": 0.35,
    "speed": 1.08,
@@ -72,7 +75,8 @@
    "say": "She booked that same afternoon.",
    "caps": [
     "She booked",
-    "that *same afternoon.*"
+    "that",
+    "^same afternoon."
    ],
    "gap": 0.5,
    "speed": 1.08,
@@ -81,7 +85,7 @@
   {
    "say": "I made her up, but you've got one just like her.",
    "caps": [
-    "I *made her up,*",
+    "I made her up,",
     "but you've got one",
     "just like her."
    ],
@@ -92,8 +96,9 @@
   {
    "say": "Clance notices when a regular goes quiet, and drafts the text.",
    "caps": [
-    "*Clance* notices when",
-    "a regular *goes quiet,*",
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
     "and drafts the text."
    ],
    "gap": 0.35,
@@ -104,7 +109,7 @@
    "say": "So who drives past nine salons to get to you?",
    "caps": [
     "So who drives past",
-    "*nine salons*",
+    "^nine salons",
     "to get to you?"
    ],
    "gap": 0.35,
@@ -114,8 +119,8 @@
   {
    "say": "Comment, KEEP, to get a full retention audit.",
    "caps": [
-    "Comment *KEEP* to get a",
-    "full *retention audit.*"
+    "~Comment KEEP to get",
+    "~a full retention audit."
    ],
    "gap": 0.2,
    "speed": 1.0,
