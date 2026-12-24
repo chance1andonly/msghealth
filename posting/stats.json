@@ -45,10 +45,10 @@
       },
       {
         "value": "impossible-number",
-        "reels": 19,
-        "median_views": 114,
+        "reels": 20,
+        "median_views": 112,
         "median_share_rate": 0,
-        "median_retention": 0.285
+        "median_retention": 0.282
       },
       {
         "value": "accusation",
@@ -69,9 +69,9 @@
       {
         "value": "regular-streak",
         "reels": 1,
-        "median_views": 146,
+        "median_views": 149,
         "median_share_rate": 0,
-        "median_retention": 0.26
+        "median_retention": 0.259
       },
       {
         "value": "forgotten-followup",
@@ -317,6 +317,13 @@
         "median_views": 14,
         "median_share_rate": 0,
         "median_retention": 0.072
+      },
+      {
+        "value": "noticed-regulars",
+        "reels": 1,
+        "median_views": 4,
+        "median_share_rate": 0,
+        "median_retention": 0.168
       }
     ],
     "voice": [
@@ -329,10 +336,10 @@
       },
       {
         "value": "male",
-        "reels": 79,
+        "reels": 80,
         "median_views": 122,
         "median_share_rate": 0,
-        "median_retention": 0.283
+        "median_retention": 0.282
       },
       {
         "value": "mixed",
@@ -360,9 +367,9 @@
       {
         "value": "play-by-play",
         "reels": 1,
-        "median_views": 146,
+        "median_views": 149,
         "median_share_rate": 0,
-        "median_retention": 0.26
+        "median_retention": 0.259
       },
       {
         "value": "security-log",
@@ -387,10 +394,10 @@
       },
       {
         "value": "story",
-        "reels": 105,
-        "median_views": 127,
+        "reels": 106,
+        "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.287
       },
       {
         "value": "split-argument",
@@ -508,17 +515,17 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 14,
+        "reels": 13,
         "median_views": 135,
         "median_share_rate": 0,
         "median_retention": 0.252
       },
       {
         "value": "30-45",
-        "reels": 147,
+        "reels": 148,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.283
+        "median_retention": 0.281
       },
       {
         "value": "under30",
@@ -559,7 +566,7 @@
       },
       {
         "value": "none",
-        "reels": 112,
+        "reels": 113,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.281
@@ -591,6 +598,11 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "261-fifty-three",
+        "share_rate": 0,
+        "views": 4
       },
       {
         "file": "260-seven-voicemails",
@@ -626,11 +638,6 @@
         "file": "251-back-in-ten",
         "share_rate": 0,
         "views": 125
-      },
-      {
-        "file": "250-gps-recalculating",
-        "share_rate": 0,
-        "views": 111
       }
     ],
     "by_retention": [
@@ -724,10 +731,10 @@
     ]
   },
   "account_28d": {
-    "reach": 20920,
+    "reach": 20431,
     "profile_views": 35
   },
-  "updated": "2026-12-24T07:24:08.637Z",
+  "updated": "2026-12-24T14:16:21.064Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 185,
@@ -754,7 +761,7 @@
     },
     {
       "hour": 13,
-      "reels": 14,
+      "reels": 13,
       "median_score": 127
     },
     {
@@ -779,7 +786,7 @@
     },
     {
       "hour": 7,
-      "reels": 17,
+      "reels": 18,
       "median_score": 122
     },
     {
@@ -805,7 +812,7 @@
   ],
   "per_day_scores": {
     "7": {
-      "reels": 7,
+      "reels": 6,
       "median_score": 144
     },
     "8": {
@@ -817,12 +824,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 144,
+      "reels": 145,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "261-fifty-three",
+      "posted": "2026-12-22T12:16:53+0000",
+      "dur": 38.9,
+      "views": 4,
+      "retention": 0.168,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "260-seven-voicemails",
       "posted": "2026-12-22T00:16:29+0000",
@@ -1016,8 +1032,8 @@
       "file": "236-the-streak",
       "posted": "2026-12-18T15:21:42+0000",
       "dur": 41.3,
-      "views": 146,
-      "retention": 0.26,
+      "views": 149,
+      "retention": 0.259,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -2476,15 +2492,6 @@
       "dur": 44.4,
       "views": 170,
       "retention": 0.522,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "75-united-guitars",
-      "posted": "2026-11-27T18:14:50+0000",
-      "dur": 46.6,
-      "views": 135,
-      "retention": 0.304,
       "share_rate": 0,
       "save_rate": 0
     }

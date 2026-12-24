@@ -3,6 +3,7 @@
   "timezone": "America/New_York",
   "slots": [
     7,
+    8,
     9,
     10,
     11,
@@ -10,11 +11,10 @@
     13,
     14,
     15,
-    17,
-    19
+    17
   ],
   "per_day": 10,
   "trial": null,
   "basis": "median views of your own reels by posting hour",
-  "slots_updated": "2026-12-24T07:24:08.638Z"
+  "slots_updated": "2026-12-24T14:16:21.065Z"
 }
