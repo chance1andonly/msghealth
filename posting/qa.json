@@ -1220,8 +1220,8 @@
   "204-one-card.mp4": {
     "approved": true,
     "sha1": "48f52236b039b6435ec7b6b51fa5b8c96cd7ac44",
-    "checked_at": "2026-12-24T07:53:46.943Z",
-    "note": "validated 2026-12-24: new paper style approved by owner; ASR no flags; frames checked"
+    "checked_at": "2026-12-24T12:13:17.058Z",
+    "note": "validated 2026-12-24 07:15 ET: pronunciation OK (whisper base.en on the final mix matches scripts/vo/oneclean.json, Clance heard), frames OK (16-frame sheet, Clance only), analytics: Christmas Eve timing, concrete true hook and 39s, owner-approved paper style (E-style-paper), stats 07:24 UTC; caption trimmed to 3 hashtags"
   },
   "205-locked-doors.mp4": {
     "approved": true,
