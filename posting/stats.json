@@ -3,8 +3,8 @@
     "hook_type": [
       {
         "value": "absurd-action",
-        "reels": 97,
-        "median_views": 127,
+        "reels": 98,
+        "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.285
       },
@@ -93,13 +93,6 @@
         "median_views": 136,
         "median_share_rate": 0,
         "median_retention": 0.312
-      },
-      {
-        "value": "reason-to-come-back",
-        "reels": 7,
-        "median_views": 134,
-        "median_share_rate": 0,
-        "median_retention": 0.338
       },
       {
         "value": "say-sorry-first",
@@ -263,6 +256,13 @@
         "median_retention": 0.198
       },
       {
+        "value": "reason-to-come-back",
+        "reels": 8,
+        "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0.334
+      },
+      {
         "value": "easy-regular",
         "reels": 1,
         "median_views": 113,
@@ -329,7 +329,7 @@
     "voice": [
       {
         "value": "female",
-        "reels": 62,
+        "reels": 63,
         "median_views": 125,
         "median_share_rate": 0,
         "median_retention": 0.281
@@ -394,10 +394,10 @@
       },
       {
         "value": "story",
-        "reels": 107,
-        "median_views": 127,
+        "reels": 108,
+        "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.288
+        "median_retention": 0.287
       },
       {
         "value": "split-argument",
@@ -523,9 +523,9 @@
       {
         "value": "45-60",
         "reels": 13,
-        "median_views": 135,
+        "median_views": 127,
         "median_share_rate": 0,
-        "median_retention": 0.247
+        "median_retention": 0.238
       },
       {
         "value": "30-45",
@@ -572,18 +572,18 @@
         "median_retention": 0.28
       },
       {
-        "value": "none",
-        "reels": 115,
-        "median_views": 122,
-        "median_share_rate": 0,
-        "median_retention": 0.281
-      },
-      {
         "value": "E-voice-02",
         "reels": 2,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.308
+      },
+      {
+        "value": "none",
+        "reels": 116,
+        "median_views": 121,
+        "median_share_rate": 0,
+        "median_retention": 0.281
       },
       {
         "value": "E-len-01",
@@ -605,6 +605,11 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "264-wall-drug",
+        "share_rate": 0,
+        "views": 113
       },
       {
         "file": "263-friday-cup",
@@ -640,11 +645,6 @@
         "file": "254-salted-cake",
         "share_rate": 0,
         "views": 114
-      },
-      {
-        "file": "253-nature-doc-regular",
-        "share_rate": 0,
-        "views": 117
       }
     ],
     "by_retention": [
@@ -738,10 +738,10 @@
     ]
   },
   "account_28d": {
-    "reach": 20760,
-    "profile_views": 35
+    "reach": 20867,
+    "profile_views": 36
   },
-  "updated": "2026-12-24T19:25:16.004Z",
+  "updated": "2026-12-24T21:15:51.537Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 183,
@@ -758,7 +758,7 @@
     },
     {
       "hour": 15,
-      "reels": 22,
+      "reels": 23,
       "median_score": 128
     },
     {
@@ -778,7 +778,7 @@
     },
     {
       "hour": 10,
-      "reels": 22,
+      "reels": 21,
       "median_score": 125
     },
     {
@@ -819,7 +819,7 @@
   ],
   "per_day_scores": {
     "7": {
-      "reels": 2,
+      "reels": 1,
       "median_score": 146
     },
     "8": {
@@ -831,12 +831,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 147,
+      "reels": 148,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "264-wall-drug",
+      "posted": "2026-12-22T20:15:44+0000",
+      "dur": 45.6,
+      "views": 113,
+      "retention": 0.183,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "263-friday-cup",
       "posted": "2026-12-22T15:31:28+0000",
@@ -2474,15 +2483,6 @@
       "retention": 0.247,
       "share_rate": 0,
       "save_rate": 0
-    },
-    {
-      "file": "79-schlitz-flakes",
-      "posted": "2026-11-28T15:22:04+0000",
-      "dur": 49.6,
-      "views": 743,
-      "retention": 0.375,
-      "share_rate": 0,
-      "save_rate": 0
     }
   ],
   "top_reels": [
@@ -2591,28 +2591,6 @@
       "comments": 0,
       "caption": "In 1966, school kids traded 5.4 million grocery stamps for two gorillas 🦍\n\nA re",
       "score": 783
-    },
-    {
-      "id": "18225574483345338",
-      "file": "79-schlitz-flakes",
-      "tags": {},
-      "dur": 49.6,
-      "avg_watch_s": 18.578,
-      "retention": 0.375,
-      "share_rate": 0,
-      "save_rate": 0,
-      "interactions": 8,
-      "permalink": "https://www.instagram.com/reel/DgSkIP5ATbG/",
-      "hour": 10,
-      "posted": "2026-11-28T15:22:04+0000",
-      "views": 743,
-      "reach": 624,
-      "saved": 0,
-      "shares": 0,
-      "likes": 8,
-      "comments": 0,
-      "caption": "A beer company had to recall 10 million fucking beers 🍺\n\nThe ads came after dri",
-      "score": 743
     },
     {
       "id": "17955034917056217",
@@ -2881,6 +2859,34 @@
       "comments": 0,
       "caption": "A company sold eight CDs for one penny 💿\n\nColumbia House went from $1.4 billion",
       "score": 174
+    },
+    {
+      "id": "18659783116002436",
+      "file": "233-slow-cooked-regular",
+      "tags": {
+        "hook_type": "absurd-action",
+        "family": "visit-rhythm",
+        "voice": "female",
+        "format": "recipe",
+        "experiment": "none"
+      },
+      "dur": 34.9,
+      "avg_watch_s": 13.595,
+      "retention": 0.39,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 2,
+      "permalink": "https://www.instagram.com/reel/DhEjHX3yStG/",
+      "hour": 20,
+      "posted": "2026-12-18T01:15:13+0000",
+      "views": 172,
+      "reach": 154,
+      "saved": 0,
+      "shares": 0,
+      "likes": 2,
+      "comments": 0,
+      "caption": "How to slow cook your best customer (made up) 🥞\n\nNo call, no text, and one cold",
+      "score": 172
     }
   ]
 }
