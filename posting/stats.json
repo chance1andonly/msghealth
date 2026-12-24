@@ -24,7 +24,7 @@
       },
       {
         "value": "countdown",
-        "reels": 6,
+        "reels": 7,
         "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.265
@@ -180,7 +180,7 @@
       },
       {
         "value": "silent-churn",
-        "reels": 18,
+        "reels": 19,
         "median_views": 121,
         "median_share_rate": 0,
         "median_retention": 0.27
@@ -329,10 +329,10 @@
     "voice": [
       {
         "value": "female",
-        "reels": 61,
-        "median_views": 128,
+        "reels": 62,
+        "median_views": 125,
         "median_share_rate": 0,
-        "median_retention": 0.284
+        "median_retention": 0.281
       },
       {
         "value": "male",
@@ -477,6 +477,13 @@
         "median_retention": 0.242
       },
       {
+        "value": "countdown-tally",
+        "reels": 1,
+        "median_views": 106,
+        "median_share_rate": 0,
+        "median_retention": 0.125
+      },
+      {
         "value": "quiz",
         "reels": 1,
         "median_views": 99,
@@ -515,17 +522,17 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 13,
+        "reels": 14,
         "median_views": 135,
         "median_share_rate": 0,
-        "median_retention": 0.252
+        "median_retention": 0.247
       },
       {
         "value": "30-45",
-        "reels": 148,
+        "reels": 147,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.283
       },
       {
         "value": "under30",
@@ -566,7 +573,7 @@
       },
       {
         "value": "none",
-        "reels": 114,
+        "reels": 115,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.281
@@ -598,6 +605,11 @@
         "file": "198-soup-split",
         "share_rate": 0.0012,
         "views": 935
+      },
+      {
+        "file": "263-friday-cup",
+        "share_rate": 0,
+        "views": 106
       },
       {
         "file": "262-chicken-fries",
@@ -633,11 +645,6 @@
         "file": "253-nature-doc-regular",
         "share_rate": 0,
         "views": 117
-      },
-      {
-        "file": "252-car-wash-texts",
-        "share_rate": 0,
-        "views": 121
       }
     ],
     "by_retention": [
@@ -731,10 +738,10 @@
     ]
   },
   "account_28d": {
-    "reach": 20435,
+    "reach": 20507,
     "profile_views": 35
   },
-  "updated": "2026-12-24T15:18:34.554Z",
+  "updated": "2026-12-24T16:31:16.438Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 185,
@@ -743,11 +750,6 @@
       "hour": 18,
       "reels": 3,
       "median_score": 145
-    },
-    {
-      "hour": 10,
-      "reels": 21,
-      "median_score": 130
     },
     {
       "hour": 11,
@@ -780,6 +782,11 @@
       "median_score": 126
     },
     {
+      "hour": 10,
+      "reels": 22,
+      "median_score": 125
+    },
+    {
       "hour": 20,
       "reels": 11,
       "median_score": 124
@@ -806,13 +813,13 @@
     },
     {
       "hour": 16,
-      "reels": 3,
-      "median_score": 112
+      "reels": 2,
+      "median_score": 21
     }
   ],
   "per_day_scores": {
     "7": {
-      "reels": 5,
+      "reels": 4,
       "median_score": 144
     },
     "8": {
@@ -824,12 +831,21 @@
       "median_score": 119
     },
     "10": {
-      "reels": 146,
+      "reels": 147,
       "median_score": 124
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "263-friday-cup",
+      "posted": "2026-12-22T15:31:28+0000",
+      "dur": 45.1,
+      "views": 106,
+      "retention": 0.125,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "262-chicken-fries",
       "posted": "2026-12-22T14:25:20+0000",
@@ -2483,15 +2499,6 @@
       "dur": 41.9,
       "views": 69,
       "retention": 0.234,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "76-big-mac-regular",
-      "posted": "2026-11-27T21:21:16+0000",
-      "dur": 41.1,
-      "views": 112,
-      "retention": 0.119,
       "share_rate": 0,
       "save_rate": 0
     }
