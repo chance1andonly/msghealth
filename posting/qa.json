@@ -1640,8 +1640,8 @@
   "274-tomatoes.mp4": {
     "approved": true,
     "sha1": "a21959ff1fd6ee7e2ee80d15c88d9b812b5bbc85",
-    "checked_at": "2026-12-24T08:11:08.680Z",
-    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
+    "checked_at": "2026-12-24T14:18:15.479Z",
+    "note": "validated 2026-12-24 9:2x ET: pronunciation OK, frames OK, analytics: absurd-action hook, reason-to-come-back family (best retention 0.338), female voice, 35s; different topic and family from the last two posts"
   },
   "275-diner-seven.mp4": {
     "approved": true,

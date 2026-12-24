@@ -928,3 +928,5 @@ SCALE: reason-to-come-back stays the exploit slot (271); nothing clears 1.5x.
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
 START: patch-notes format (277); overheard-delight family (276).
 SCALE: reason-to-come-back and own-the-flaw stay the exploit slots (275); nothing clears 1.5x.
+
+- 2026-12-24 9am posting run (stats 14:16 UTC): held 276 street-dog before posting. It retells the Eleven Madison Park hot dog already posted as 144-four-star-dog on 12-08 (137 views). Check posting/log.json before building a "true" story.
