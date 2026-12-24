@@ -1636,5 +1636,11 @@
     "sha1": "ce920a2536ae2a3521c1df0500760605dbfe43b4",
     "checked_at": "2026-12-23T21:16:00.453Z",
     "note": "validated 2026-12-23 16:16 ET: pronunciation OK (qa.py whisper transcript matches, Clance heard, no flags), frames OK (contact sheet and spot frames, Clance only), analytics (stats 21:14 UTC): under 35s, absurd-action hook like the leaders, support-call format breaks the run of stories in the last posts"
+  },
+  "274-tomatoes.mp4": {
+    "approved": true,
+    "sha1": "5694384a626ba0d887ac2da93c05d21794ac3c75",
+    "checked_at": "2026-12-24T01:22:04.965Z",
+    "note": "validated 2026-12-23 20:23 ET: pronunciation OK, frames OK, analytics: reason-to-come-back family (best retention 0.353), female voice, absurd-action 9-word hook, ~35s; new story, made-up and labelled"
   }
 }

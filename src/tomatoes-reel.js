@@ -1,0 +1,23 @@
+// Clance · tomatoes · ORIGINAL FICTION (labelled on screen and in the script): a client who drives past nine salons. Plain drawings only.
+(() => {
+  const head = (s) => { dHead(s); text('MADE-UP STORY', CX, 390, 28, 800, D_G, 'center', 0.16); };
+  const salon = (x, y, w, on = false) => { const h = w * 0.95; fillRR(x - w / 2, y - h, w, h, 14, on ? '#efeeea' : '#3a3a3a'); poly([[x - w / 2 - 14, y - h], [x, y - h - w * 0.45], [x + w / 2 + 14, y - h]], on ? '#efeeea' : '#565656'); fillRR(x - w * 0.14, y - w * 0.42, w * 0.28, w * 0.42, 8, on ? '#141414' : '#1b1b1b'); };
+  const car = (x, y, t) => { fillRR(x - 110, y - 90, 220, 70, 26, D_W); fillRR(x - 60, y - 145, 130, 70, 26, D_W); [-62, 62].forEach((d) => { circle(x + d, y - 16, 30, '#141414'); ring(x + d, y - 16, 30, D_W, 7); line(x + d, y - 16, x + d + Math.cos(t * 9) * 24, y - 16 + Math.sin(t * 9) * 24, D_W, 5); }); };
+  const tomato = (x, y, r) => { circle(x, y, r, '#efeeea'); for (let i = 0; i < 5; i++) { const an = -Math.PI / 2 + (i - 2) * 0.55; line(x, y - r * 0.82, x + Math.cos(an) * r * 0.55, y - r * 0.82 + Math.sin(an) * r * 0.35, '#141414', r * 0.13); } };
+  const plant = (x, y, t) => { line(x, y, x, y - 420, D_L, 14); for (let i = 0; i < 4; i++) { const s = i % 2 ? 1 : -1, py = y - 90 - i * 90; line(x, py, x + s * 130, py - 40, D_L, 9); tomato(x + s * 160, py - 10 + Math.sin(t * 2 + i) * 6, 52); } fillRR(x - 130, y, 260, 130, 20, D_G); };
+  const bubble = (y, lines, k, me = true) => { if (k <= 0) return; withFade(k, () => { const x = me ? 200 : 130; fillRR(x, y, 750, 80 + lines.length * 72, 56, me ? '#fff' : 'rgba(255,255,255,0.16)'); lines.forEach((l, i) => text(l, x + 55, y + 76 + i * 72, 52, 700, me ? '#000' : '#fff', 'left', 0)); }); };
+  const road = (t, n) => { for (let i = 0; i < n; i++) { const x = ((i * 190 - t * 170) % 1710 + 1710) % 1710 - 180; salon(x, 830, 130); text('SALON', x, 750, 28, 900, '#efeeea', 'center', 0.06); } line(0, 1120, W, 1120, D_D, 8); for (let i = 0; i < 9; i++) line(((i * 150 - t * 420) % 1350 + 1350) % 1350 - 100, 1170, ((i * 150 - t * 420) % 1350 + 1350) % 1350 - 40, 1170, D_G, 10); };
+  const S = [
+    { type: 'art', sfx: [[0, 'dglitch', 0.16]], draw(t, a, c, L) { head('HER COMMUTE'); road(t, 9); car(540, 1115 + Math.sin(t * 14) * 3, t); dStamp('PAST 9 SALONS', CX, 1270, t, ch(L, 1), 72, -0.04, true); } },
+    { type: 'art', draw(t, a, c, L) { head('BETTER COLOR?'); dMan(330, 1150, 520, D_L); dMan(750, 1150, 520, D_W); dStamp('NOT REALLY', CX, 520, t, ch(L, 2), 84, -0.06, true); } },
+    { type: 'art', sfx: [[2, 'dding', 0.12]], draw(t, a, c, L) { head('THE QUESTION'); bubble(470, ["How are the", 'tomatoes doing?'], dIn(t, a + 0.15, 0.3)); plant(540, 1150, t); } },
+    { type: 'art', draw(t, a, c, L) { head('ONE SPRING'); fillRR(360, 620, 360, 120, 40, D_D); fillRR(385, 420, 100, 290, 40, D_D); fillRR(510, 740, 60, 220, 10, D_G); fillRR(390, 950, 300, 44, 20, D_G); dStamp('NO SHOW', CX, 1170, t, ch(L, 1), 90, -0.06, true); } },
+    { type: 'art', draw(t, a, c, L) { head('THE CALENDAR'); for (let i = 0; i < 6; i++) { const k = dIn(t, a + 0.1 + i * 0.22, 0.2), y = 460 + i * 118; fillRR(170, y, 740, 96, 20, 'rgba(255,255,255,0.08)'); text('WEEK ' + (i + 1), 210, y + 50, 42, 900, D_L, 'left', 0.08); withFade(k, () => text('NOTHING', 870, y + 50, 42, 900, D_W, 'right', 0.08)); } dStamp('NOT LIKE HER', CX, 1270, t, ch(L, 2), 62, -0.04, true); } },
+    { type: 'art', sfx: [[1, 'dmsg', 0.2]], draw(t, a, c, L) { head('THE TEXT'); bubble(520, ['How are those', 'tomatoes?'], dIn(t, ch(L, 1), 0.3)); tomato(540, 1010, 150 + Math.sin(t * 3) * 8); } },
+    { type: 'art', sfx: [[1, 'dding', 0.14]], draw(t, a, c, L) { head('SAME AFTERNOON'); bubble(480, ['Ripe. Can you', 'fit me in at 4?'], dIn(t, a + 0.1, 0.3), false); plant(540, 1200, t); dStamp('BOOKED', CX, 1260, t, ch(L, 1), 90, -0.06, true); } },
+    { type: 'art', draw(t, a, c, L) { head('YOUR CHAIR'); dMan(540, 1140, 500, D_W, { arms: t > ch(L, 1) ? 'wave' : 'down' }); dStamp('MADE UP', CX, 520, t, ch(L, 0), 72, -0.05, true); dStamp('YOU HAVE ONE', CX, 1250, t, ch(L, 1), 66, -0.04, true); } },
+    { type: 'art', noWhoosh: true, sfx: [[1, 'dmsg', 0.2]], rows: [['Ana', 91], ['Dev', 84], ['June', 33], ['Mo', 27]], msg: ['Hi June, how are', 'those tomatoes?'], draw(t, a, c, L) { dHealth(t, a, c, L); } },
+    { type: 'art', sfx: [[1, 'dglitch', 0.12]], draw(t, a, c, L) { head('WHO IS YOURS?'); road(t, 9); car(540, 1115 + Math.sin(t * 14) * 3, t); dStamp('TO GET TO YOU', CX, 1270, t, ch(L, 2), 66, -0.04, true); } },
+  ];
+  window.REEL = { name: 'tomatoes', who: 'June', scenes: S };
+})();

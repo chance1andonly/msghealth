@@ -909,3 +909,6 @@ SCALE: reason-to-come-back (0.353) and own-the-flaw (0.335) stay the exploit slo
 STOP: impossible-number beyond 272, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
 START: support-call format (273); unredeemed-gift family (272).
 SCALE: reason-to-come-back stays the exploit slot (271); nothing clears 1.5x.
+
+### 2026-12-23 (20:08 ET posting run, stats 2026-12-24 01:19 UTC)
+- Only date-locked 204/255/256/257 were queued with 8 of 10 posted, so built 274 "tomatoes" (made up and labelled, female af_heart, absurd-action, reason-to-come-back, ~35s). Story bank add (never repeat): client who drives past nine salons.
