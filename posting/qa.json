@@ -1660,5 +1660,11 @@
     "sha1": "5e7a435f718f87c2ebfb57031674759af6c22147",
     "checked_at": "2026-12-24T15:19:57.016Z",
     "note": "validated 2026-12-24 10:21 ET: pronunciation OK (whisper ASR matches all 11 lines, no flags), frames OK (spot frames, paper style, Clance only), analytics (stats 15:18 UTC): absurd-action hook like the leaders, 35s, female voice, new patch-notes format after two story reels, silent-churn differs from the last two posts"
+  },
+  "278-corner-roll.mp4": {
+    "approved": true,
+    "sha1": "466d58e7cd01e12d7073ee4bc58d6612dbf12e72",
+    "checked_at": "2026-12-24T18:24:23.520Z",
+    "note": "validated 2026-12-24 13:25 ET: pronunciation OK (ASR), frames OK, analytics: absurd-action hook, female voice, reason-to-come-back story ~36s, the best-retention family in the 12-24 review. moral: one text in time keeps a regular; grip: six years of Fridays. Made up and said so."
   }
 }

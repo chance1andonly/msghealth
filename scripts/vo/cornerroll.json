@@ -1,0 +1,134 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This bakery is hiding a cinnamon roll from paying customers.",
+   "caps": [
+    "This bakery is",
+    "^hiding",
+    "a cinnamon roll",
+    "from paying customers."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "It's the corner piece, and it belongs to Marge.",
+   "caps": [
+    "It's the",
+    "^corner piece,",
+    "and it belongs to",
+    "^Marge."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "She picked it up every Friday for six years.",
+   "caps": [
+    "She picked it up",
+    "every Friday",
+    "for",
+    "^six years."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "But one Friday she didn't come, and then she missed three more.",
+   "caps": [
+    "But one Friday",
+    "she didn't come,",
+    "and then she",
+    "missed three more."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The new girl could've sold it. Instead, she texted.",
+   "caps": [
+    "The new girl",
+    "could've sold it.",
+    "Instead,",
+    "^she texted."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "We saved your corner, Marge. It is getting lonely.",
+   "caps": [
+    "~We saved",
+    "~your corner, Marge.",
+    "~It is getting lonely."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Marge showed up that Friday in her slippers.",
+   "caps": [
+    "Marge showed up",
+    "that Friday",
+    "in her",
+    "^slippers."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "I made Marge up, but you've probably got one.",
+   "caps": [
+    "I made Marge up,",
+    "but you've",
+    "probably got one."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "~notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So who gets your corner piece?",
+   "caps": [
+    "So who gets your",
+    "^corner piece?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
