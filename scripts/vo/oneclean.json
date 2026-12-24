@@ -1,0 +1,114 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "He got a Christmas card and mailed it right back.",
+   "caps": [
+    "He got a",
+    "Christmas card",
+    "and mailed it",
+    "right back."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "In 1961, Gary mails one to a school friend, as a prank.",
+   "caps": [
+    "In 1961,",
+    "Gary mails one",
+    "to a school friend,",
+    "as a prank."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "His friend Lee signs it, and a year later, it comes back.",
+   "caps": [
+    "His friend",
+    "Lee",
+    "signs it,",
+    "and a year later,",
+    "it comes back."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "They keep that up for 62 years.",
+   "caps": [
+    "They keep that up for",
+    "62 years."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "After 30 years they stop trusting the mail. Now they hand it over in person.",
+   "caps": [
+    "After 30 years",
+    "they stop",
+    "trusting the mail.",
+    "Now they hand it",
+    "over in person."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "By 2023, both are 78, and the card is almost full.",
+   "caps": [
+    "By 2023,",
+    "both are",
+    "78,",
+    "and the card",
+    "is almost full."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Their plan? Unfold it, and keep going.",
+   "caps": [
+    "Their plan?",
+    "Unfold it,",
+    "and keep going."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Your regulars work the same way. Someone has to send the next one.",
+   "caps": [
+    "Your regulars",
+    "work the same way.",
+    "Someone has to send",
+    "the next one."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Clance finds who's overdue, so you can send it first.",
+   "caps": [
+    "Clance",
+    "finds who's",
+    "overdue,",
+    "so you can",
+    "send it first."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Merry Christmas. Go send one.",
+   "caps": [
+    "Merry Christmas.",
+    "Go send one."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment KEEP to get",
+    "a full retention audit."
+   ],
+   "gap": 0.26
+  }
+ ]
+}
