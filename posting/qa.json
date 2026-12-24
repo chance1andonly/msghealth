@@ -1682,7 +1682,7 @@
   "281-bellboy.mp4": {
     "approved": true,
     "sha1": "f7c83758b52bb4952b475fa830dc844071baccfe",
-    "checked_at": "2026-12-24T19:38:17.559Z",
-    "note": "moral: a loyal regular is worth far more than one visit; pivot: Clance ranks at-risk clients by spend; grip: $2,000 rule, $200,000 guest; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-24T23:20:42.639Z",
+    "note": "validated 2026-12-24 18:22 ET (stats 23:19 UTC): pronunciation OK (ASR matches script), frames OK (11-frame sheet, Clance only), analytics: absurd-action + story (127 median vs 125 account) with a concrete two-grand hook, ~35s; expected at or above median, not a sure 1.5x; topic differs from last two posts"
   }
 }
