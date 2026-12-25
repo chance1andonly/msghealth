@@ -6,7 +6,7 @@
         "reels": 100,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.284
+        "median_retention": 0.285
       },
       {
         "value": "before-after",
@@ -246,7 +246,7 @@
         "reels": 1,
         "median_views": 118,
         "median_share_rate": 0,
-        "median_retention": 0
+        "median_retention": 0.285
       },
       {
         "value": "loyalty-thank-you",
@@ -339,7 +339,7 @@
         "reels": 81,
         "median_views": 122,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.282
       },
       {
         "value": "mixed",
@@ -446,7 +446,7 @@
         "reels": 6,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.242
+        "median_retention": 0.258
       },
       {
         "value": "forecast",
@@ -529,10 +529,10 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 12,
+        "reels": 11,
         "median_views": 127,
         "median_share_rate": 0,
-        "median_retention": 0.226
+        "median_retention": 0.238
       },
       {
         "value": "30-45",
@@ -590,7 +590,7 @@
         "reels": 118,
         "median_views": 121,
         "median_share_rate": 0,
-        "median_retention": 0.278
+        "median_retention": 0.279
       },
       {
         "value": "E-len-01",
@@ -745,13 +745,13 @@
     ]
   },
   "account_28d": {
-    "reach": 21096,
+    "reach": 21206,
     "profile_views": 36
   },
-  "updated": "2026-12-24T23:19:23.555Z",
+  "updated": "2026-12-25T01:17:16.886Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 184,
+  "reels_analyzed": 183,
   "by_hour": [
     {
       "hour": 18,
@@ -775,7 +775,7 @@
     },
     {
       "hour": 14,
-      "reels": 5,
+      "reels": 4,
       "median_score": 127
     },
     {
@@ -826,8 +826,8 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 20,
-      "median_score": 141
+      "reels": 19,
+      "median_score": 142
     },
     "9": {
       "reels": 14,
@@ -1826,7 +1826,7 @@
       "posted": "2026-12-09T15:13:26+0000",
       "dur": 28.7,
       "views": 118,
-      "retention": null,
+      "retention": 0.285,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -2484,15 +2484,6 @@
       "dur": 42.8,
       "views": 139,
       "retention": 0.29,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "81-pudding-miles",
-      "posted": "2026-11-28T19:20:13+0000",
-      "dur": 47.9,
-      "views": 111,
-      "retention": 0.201,
       "share_rate": 0,
       "save_rate": 0
     }
