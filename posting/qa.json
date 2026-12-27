@@ -1760,7 +1760,7 @@
   "302-signorder.mp4": {
     "approved": true,
     "sha1": "e8ebcb9c8b514e30cfabd2221f08ee7a483deeb5",
-    "checked_at": "2026-12-27T19:45:18.172Z",
-    "note": "moral: regulars stay where someone makes the effort to know them; pivot: Clance notices when a regular goes quiet and drafts the text; grip: three hours of study for one order; hook_type: absurd-action; experiment: none. True: CBS News and Christian Science Monitor 2016, Ibby Piracha and barista Krystal Payne, Leesburg Va. QA ok."
+    "checked_at": "2026-12-27T22:19:11.784Z",
+    "note": "validated 2026-12-27 17:18 ET (stats 22:14 UTC): pronunciation OK (ASR: only Ibby/Krystal spelling differs); frames OK (12 stills, Clance only); facts OK (CBS and CSMonitor 2016: three or more hours, note text, frame); analytics: absurd-action number-stake hook matches the top story reels (274 1,181 views, 278 488); topic (learning for a regular) differs from 297 and 300; paper look not yet proven"
   }
 }
