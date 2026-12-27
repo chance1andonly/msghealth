@@ -71,7 +71,7 @@
         "reels": 1,
         "median_views": 149,
         "median_share_rate": 0,
-        "median_retention": 0.324
+        "median_retention": 0.329
       },
       {
         "value": "regular-streak",
@@ -467,7 +467,7 @@
         "reels": 1,
         "median_views": 114,
         "median_share_rate": 0,
-        "median_retention": 0.229
+        "median_retention": 0.232
       },
       {
         "value": "pov",
@@ -592,10 +592,10 @@
       },
       {
         "value": "30-45",
-        "reels": 163,
+        "reels": 162,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.283
+        "median_retention": 0.281
       },
       {
         "value": "under30",
@@ -808,13 +808,13 @@
     ]
   },
   "account_28d": {
-    "reach": 19542,
+    "reach": 19631,
     "profile_views": 34
   },
-  "updated": "2026-12-27T19:26:26.244Z",
+  "updated": "2026-12-27T22:14:42.510Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 199,
+  "reels_analyzed": 198,
   "by_hour": [
     {
       "hour": 18,
@@ -863,7 +863,7 @@
     },
     {
       "hour": 17,
-      "reels": 26,
+      "reels": 25,
       "median_score": 122
     },
     {
@@ -889,8 +889,8 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 18,
-      "median_score": 142
+      "reels": 17,
+      "median_score": 143
     },
     "9": {
       "reels": 14,
@@ -908,7 +908,7 @@
       "posted": "2026-12-25T00:16:36+0000",
       "dur": 34.6,
       "views": 149,
-      "retention": 0.324,
+      "retention": 0.329,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -917,7 +917,7 @@
       "posted": "2026-12-24T22:14:06+0000",
       "dur": 34.7,
       "views": 114,
-      "retention": 0.229,
+      "retention": 0.232,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -926,7 +926,7 @@
       "posted": "2026-12-24T20:14:32+0000",
       "dur": 31.3,
       "views": 152,
-      "retention": 0.396,
+      "retention": 0.4,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -2675,15 +2675,6 @@
       "retention": 0.375,
       "share_rate": 0,
       "save_rate": 0.0014
-    },
-    {
-      "file": "84-crystal-pepsi",
-      "posted": "2026-11-28T22:16:37+0000",
-      "dur": 40,
-      "views": 142,
-      "retention": 0.291,
-      "share_rate": 0,
-      "save_rate": 0
     }
   ],
   "top_reels": [
