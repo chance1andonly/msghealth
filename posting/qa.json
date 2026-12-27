@@ -1708,5 +1708,41 @@
     "sha1": "8210143733a3e1ba03dcfde56a762da29401050a",
     "checked_at": "2026-12-27T18:46:57.647Z",
     "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "294-aprilbill.mp4": {
+    "approved": true,
+    "sha1": "2f03c1a1f70ef8e2dfa00b6713b206d8018ccf23",
+    "checked_at": "2026-12-27T18:53:59.658Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "295-emptychair.mp4": {
+    "approved": true,
+    "sha1": "247c8f5285924660a2e6a4057dedf1aaf71e07a3",
+    "checked_at": "2026-12-27T18:54:01.085Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "296-umbrella.mp4": {
+    "approved": true,
+    "sha1": "ea1470d1a2e5172697b77739c3b2ec8c981812ae",
+    "checked_at": "2026-12-27T18:54:02.436Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "297-plantcutting.mp4": {
+    "approved": true,
+    "sha1": "2e27477108e843a526543bfe521e458159a6fde7",
+    "checked_at": "2026-12-27T18:54:03.748Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "298-textlater.mp4": {
+    "approved": true,
+    "sha1": "8dec8940d2a9afeeae8d3045e5cc1f5d918f24cb",
+    "checked_at": "2026-12-27T18:54:05.052Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "299-oneday.mp4": {
+    "approved": true,
+    "sha1": "8c2b34ccede22c7cdb6e4a4259a199a823946196",
+    "checked_at": "2026-12-27T18:54:06.349Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
   }
 }

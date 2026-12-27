@@ -3,13 +3,13 @@
 window.VO_CLIPS = [
   { dur: 2.66, chunks: [["This barber holds", 0.0], ["one chair empty", 0.88], ["^on Thursdays.", 2.04]] }, // 00
   { dur: 3.185, chunks: [["^It's for Ray.", 0.0], ["Four o'clock,", 0.88], ["every other week,", 1.3], ["for years.", 2.56]] }, // 01
-  { dur: 1.82, chunks: [["Then Ray missed one.", 0.0], ["Then another.", 1.15]] }, // 02
-  { dur: 2.71, chunks: [["He didn't give", 0.0], ["the chair away.", 0.61], ["He sent", 1.53], ["^one text.", 2.25]] }, // 03
+  { dur: 2.235, chunks: [["Then Ray missed one,", 0.0], ["and after that another.", 1.11]] }, // 02
+  { dur: 3.07, chunks: [["So the barber", 0.0], ["kept that chair open,", 0.81], ["and sent", 1.95], ["^one text.", 2.63]] }, // 03
   { dur: 1.585, chunks: [["~Still holding", 0.0], ["~your four o'clock.", 0.85]] }, // 04
   { dur: 2.92, chunks: [["^Ray showed up.", 0.0], ["I made Ray up,", 1.08], ["but not the feeling.", 1.94]] }, // 05
   { dur: 2.89, chunks: [["~Clance shows you", 0.0], ["who's missing,", 0.91], ["and drafts that text.", 1.65]] }, // 06
   { dur: 2.34, chunks: [["~Comment KEEP to get", 0.0], ["~a full retention audit.", 0.86]] }, // 07
 ];
-window.VO_AT = [0.15, 3.21, 6.79, 9.02, 12.12, 14.11, 17.43, 20.72];
-window.VO_SHOW = ["This barber holds one chair empty on Thursdays.", "It's for Ray. Four o'clock, every other week, for years.", "Then Ray missed one. Then another.", "He didn't give the chair away. He sent one text.", "Still holding your four o'clock.", "Ray showed up. I made Ray up, but not the feeling.", "Clance shows you who's missing, and drafts that text.", "Comment KEEP to get a full retention audit."];
-window.VO_TEXT = ["This barber holds one chair empty on Thursdays.", "It's for Ray. Four o'clock, every other week, for years.", "Then Ray missed one. Then another.", "He didn't give the chair away. He sent one text.", "Still holding your four o'clock.", "Ray showed up. I made Ray up, but not the feeling.", "Clance shows you who's missing, and drafts that text.", "Comment KEEP to get a full retention audit."];
+window.VO_AT = [0.15, 3.21, 6.79, 9.43, 12.9, 14.88, 18.2, 21.49];
+window.VO_SHOW = ["This barber holds one chair empty on Thursdays.", "It's for Ray. Four o'clock, every other week, for years.", "Then Ray missed one, and after that another.", "So the barber kept that chair open, and sent one text.", "Still holding your four o'clock.", "Ray showed up. I made Ray up, but not the feeling.", "Clance shows you who's missing, and drafts that text.", "Comment KEEP to get a full retention audit."];
+window.VO_TEXT = ["This barber holds one chair empty on Thursdays.", "It's for Ray. Four o'clock, every other week, for years.", "Then Ray missed one, and after that another.", "So the barber kept that chair open, and sent one text.", "Still holding your four o'clock.", "Ray showed up. I made Ray up, but not the feeling.", "Clance shows you who's missing, and drafts that text.", "Comment KEEP to get a full retention audit."];

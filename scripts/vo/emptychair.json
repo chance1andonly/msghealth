@@ -23,19 +23,19 @@
    "gap": 0.24
   },
   {
-   "say": "Then Ray missed one. Then another.",
+   "say": "Then Ray missed one, and after that another.",
    "caps": [
-    "Then Ray missed one.",
-    "Then another."
+    "Then Ray missed one,",
+    "and after that another."
    ],
    "gap": 0.24
   },
   {
-   "say": "He didn't give the chair away. He sent one text.",
+   "say": "So the barber kept that chair open, and sent one text.",
    "caps": [
-    "He didn't give",
-    "the chair away.",
-    "He sent",
+    "So the barber",
+    "kept that chair open,",
+    "and sent",
     "^one text."
    ],
    "gap": 0.24
