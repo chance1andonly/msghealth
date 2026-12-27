@@ -1,0 +1,67 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "Your hands are covered in hair dye.",
+   "caps": [
+    "Your hands are covered",
+    "^in hair dye."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "A client needs to move to Friday at three.",
+   "caps": [
+    "A client needs",
+    "to move to",
+    "^Friday at 3."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "You could wash up, grab the phone, and hunt for her.",
+   "caps": [
+    "You could wash up,",
+    "grab the phone,",
+    "and hunt for her."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Or you say it out loud.",
+   "caps": [
+    "Or you",
+    "^say it out loud."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "The Clance assistant finds her, finds the time, and shows you.",
+   "caps": [
+    "The Clance assistant",
+    "finds her,",
+    "finds the time,",
+    "and shows you."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "You confirm. Done.",
+   "caps": [
+    "You confirm.",
+    "^Done."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "Give your shop one employee who never clocks out.",
+   "caps": [
+    "Give your shop",
+    "one employee who",
+    "^never clocks out."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It isn't a person. It answers the phone at midnight.",
+   "caps": [
+    "It isn't a person.",
+    "It answers the phone",
+    "^at midnight."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It books the slot while you sleep.",
+   "caps": [
+    "It books the slot",
+    "while you sleep."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "In the morning, you ask who needs a check in.",
+   "caps": [
+    "In the morning,",
+    "you ask",
+    "^who needs",
+    "^a check-in."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "That's the Clance receptionist and assistant.",
+   "caps": [
+    "That's the Clance",
+    "receptionist and assistant."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "The receptionist is an add on, or comes with Enterprise.",
+   "caps": [
+    "The receptionist",
+    "is an add-on,",
+    "or comes with",
+    "Enterprise."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

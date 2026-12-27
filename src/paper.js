@@ -85,7 +85,7 @@ window.paper = (cfg) => {
   };
   const star = (px, py, r, color = ORANGE) => { x.fillStyle = color; x.beginPath(); for (let i = 0; i < 10; i++) { const k = i % 2 ? r * 0.42 : r, a = -Math.PI / 2 + i * Math.PI / 5; x.lineTo(px + Math.cos(a) * k, py + Math.sin(a) * k); } x.fill(); };
 
-  const K = { AT0: 2.6, x, W, H, CX, INK, PAPER, MUTED, ORANGE, at, seg, out, io, back, lerp, rnd, clamp, text, serif, hand, box, disc, line, shadow, sheet, bubble, rhythm, calendar, star };
+  const K = { wordmark: (a, b, c) => wordmark(a, b, c), AT0: 2.6, x, W, H, CX, INK, PAPER, MUTED, ORANGE, at, seg, out, io, back, lerp, rnd, clamp, text, serif, hand, box, disc, line, shadow, sheet, bubble, rhythm, calendar, star };
   let mark = null;
   const wordmark = (cy, w, a) => { if (!mark || a <= 0) return; x.save(); x.globalAlpha *= clamp(a); x.drawImage(mark, CX - w / 2, cy, w, w * mark.height / mark.width); x.restore(); };
 
@@ -172,6 +172,7 @@ window.paper = (cfg) => {
       if (P.after && t >= b && t < AT[CTA] - 0.1) { x.save(); x.globalAlpha = seg(t, b, 0.25) * (1 - seg(t, AT[CTA] - 0.28, 0.18)); P.outro(t, AT[P.after]); x.restore(); }
     }
     if (t >= AT[CTA] - 0.05) ending(t);
+    if (cfg.fiction && t < AT[1]) text('a made-up story', CX, 230, 32, { color: MUTED, track: 4 });
     hero(t); captions(t);
   };
   window.ready = (async () => {

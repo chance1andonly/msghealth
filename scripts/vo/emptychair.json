@@ -1,0 +1,78 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "This barber holds one chair empty on Thursdays.",
+   "caps": [
+    "This barber holds",
+    "one chair empty",
+    "^on Thursdays."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It's for Ray. Four o'clock, every other week, for years.",
+   "caps": [
+    "^It's for Ray.",
+    "Four o'clock,",
+    "every other week,",
+    "for years."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Then Ray missed one. Then another.",
+   "caps": [
+    "Then Ray missed one.",
+    "Then another."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "He didn't give the chair away. He sent one text.",
+   "caps": [
+    "He didn't give",
+    "the chair away.",
+    "He sent",
+    "^one text."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Still holding your four o'clock.",
+   "caps": [
+    "~Still holding",
+    "~your four o'clock."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Ray showed up. I made Ray up, but not the feeling.",
+   "caps": [
+    "^Ray showed up.",
+    "I made Ray up,",
+    "but not the feeling."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Clance shows you who's missing, and drafts that text.",
+   "caps": [
+    "~Clance shows you",
+    "who's missing,",
+    "and drafts that text."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

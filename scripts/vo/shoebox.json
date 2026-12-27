@@ -1,0 +1,69 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "Her whole payroll lives in a shoebox.",
+   "caps": [
+    "Her whole payroll",
+    "lives in",
+    "^a shoebox."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Sticky notes. A napkin. One gum wrapper.",
+   "caps": [
+    "Sticky notes.",
+    "A napkin.",
+    "One gum wrapper."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Then January shows up, and everybody needs a tax form.",
+   "caps": [
+    "^Then January",
+    "shows up,",
+    "and everybody needs",
+    "a tax form."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Clance now has a Workers tab.",
+   "caps": [
+    "~Clance now has",
+    "^a Workers tab."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Each worker's tax type and pay info, in one place.",
+   "caps": [
+    "Each worker's",
+    "tax type and pay info,",
+    "^in one place."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Then file ten ninety nines and W twos from there.",
+   "caps": [
+    "Then file",
+    "^1099s and W-2s",
+    "from there."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

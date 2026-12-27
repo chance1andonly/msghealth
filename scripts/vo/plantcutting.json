@@ -1,0 +1,76 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "A client left her stylist a plant, then vanished.",
+   "caps": [
+    "A client left",
+    "her stylist a plant,",
+    "^then vanished."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It grew one leaf. Then four. Then eleven.",
+   "caps": [
+    "It grew one leaf.",
+    "Then four.",
+    "^Then eleven."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "That's a lot of missed haircuts.",
+   "caps": [
+    "That's a lot of",
+    "^missed haircuts."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So the stylist sent her the leaf count.",
+   "caps": [
+    "So the stylist sent her",
+    "the leaf count."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Eleven leaves. Your turn.",
+   "caps": [
+    "~Eleven leaves.",
+    "~Your turn."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "She came back. It's made up, and you still thought of someone.",
+   "caps": [
+    "^She came back.",
+    "It's made up,",
+    "and you still",
+    "thought of someone."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Clance notices the quiet ones, and drafts the text.",
+   "caps": [
+    "~Clance notices",
+    "the quiet ones,",
+    "and drafts the text."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "An umbrella has been waiting by her door for six weeks.",
+   "caps": [
+    "An umbrella has been",
+    "waiting by her door",
+    "^for six weeks."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It's Nina's. Nina never leaves it that long.",
+   "caps": [
+    "^It's Nina's.",
+    "Nina never leaves it",
+    "that long."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Actually, Nina never stays away that long.",
+   "caps": [
+    "Actually,",
+    "Nina never stays away",
+    "that long."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So her stylist sent a photo of it.",
+   "caps": [
+    "So her stylist",
+    "sent a photo of it."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Your umbrella misses you.",
+   "caps": [
+    "~Your umbrella",
+    "~misses you."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Nina booked that night. I made her up. You have one anyway.",
+   "caps": [
+    "Nina booked",
+    "^that night.",
+    "I made her up.",
+    "You have one anyway."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Clance flags who's gone off their rhythm.",
+   "caps": [
+    "~Clance flags",
+    "who's gone off",
+    "their rhythm."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "April sent her a bill she never saw coming.",
+   "caps": [
+    "April sent her",
+    "a bill she",
+    "^never saw coming."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It was a great year. She spent it like it was all hers.",
+   "caps": [
+    "It was a great year.",
+    "She spent it like",
+    "it was all hers."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Some of it wasn't.",
+   "caps": [
+    "^Some of it wasn't."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Clance estimates what to set aside, from payments that actually came in.",
+   "caps": [
+    "~Clance estimates",
+    "what to set aside,",
+    "from payments that",
+    "^actually came in."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Log your expenses, and it updates.",
+   "caps": [
+    "Log your expenses,",
+    "and it updates."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It's an estimate, so check it with your accountant.",
+   "caps": [
+    "It's an estimate,",
+    "so check it with",
+    "your accountant."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

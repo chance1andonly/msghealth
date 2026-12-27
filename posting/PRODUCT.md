@@ -10,3 +10,9 @@ Renamed from MsgHealth (owner 2026-12-22). Website: tryclance.com. Say "Clance".
 - CSV import from Square, Vagaro, Fresha, Booksy, GlossGenius and similar.
 - Pricing, month to month, unlimited clients: Starter $50 ($25 first month), 300 texts, 1 login; Pro $109 ($54.50), 1,000 texts, 3 logins; Enterprise $279 ($139.50), 2,500 texts, unlimited logins. Annual saves 20%. Extra texts on Starter/Pro $0.033, up to 1,000/month.
 - Not on the site: API keys / third-party API integrations (do not claim). No customer results: never promise outcomes.
+
+## New features (tryclance.com, read 2026-12-27; support pages updated 2026-12-24)
+- AI assistant: type or talk, can read answers aloud. Books, moves, cancels appointments, blocks time, texts clients, notes, reminders (every plan). Shows a preview and waits for confirmation. Questions about your business ("Who should I call today?", revenue, overdue invoices): Pro and up.
+- AI receptionist (Voice AI): answers calls 24/7, hours/services/prices, books into the Clance calendar, transfers to a person or takes a message, logs calls. Included in Enterprise, or $49/mo add-on to Starter/Pro with 50 call minutes.
+- Accountant (Pro and up): Workers tab holds each worker's tax classification and pay info; 1099-NEC, 1099-MISC, W-2 filing through an IRS-authorized e-filing partner (you finish delivery in the partner portal; box amounts are entered manually); SSN/TIN encrypted. Tax set-aside estimate from successful payments minus logged expenses (an estimate, not a return). Receipt scanner, mileage log, P&L.
+- "Workers" means the Workers tab (tax filing). There are no "AI workers": never claim them.

@@ -1684,5 +1684,29 @@
     "sha1": "f7c83758b52bb4952b475fa830dc844071baccfe",
     "checked_at": "2026-12-24T23:20:42.639Z",
     "note": "validated 2026-12-24 18:22 ET (stats 23:19 UTC): pronunciation OK (ASR matches script), frames OK (11-frame sheet, Clance only), analytics: absurd-action + story (127 median vs 125 account) with a concrete two-grand hook, ~35s; expected at or above median, not a sure 1.5x; topic differs from last two posts"
+  },
+  "290-whocalls.mp4": {
+    "approved": true,
+    "sha1": "3c13f36180a69fda26116a80335ca1223d3b2e4e",
+    "checked_at": "2026-12-27T18:46:53.453Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "291-colorhands.mp4": {
+    "approved": true,
+    "sha1": "89915e5e7e1222e59e8de0ae27c6e69f7ac8899a",
+    "checked_at": "2026-12-27T18:46:54.742Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "292-ninerings.mp4": {
+    "approved": true,
+    "sha1": "6dc4ee110a0c6db337f71fec44f005062bd33f09",
+    "checked_at": "2026-12-27T18:46:56.237Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "293-shoebox.mp4": {
+    "approved": true,
+    "sha1": "8210143733a3e1ba03dcfde56a762da29401050a",
+    "checked_at": "2026-12-27T18:46:57.647Z",
+    "note": "paper style; feature facts checked against tryclance.com 12-27"
   }
 }

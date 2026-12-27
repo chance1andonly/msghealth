@@ -1,0 +1,69 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "Who should you call today?",
+   "caps": [
+    "^Who should you",
+    "call today?"
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "You probably can't say. Nobody keeps that in their head.",
+   "caps": [
+    "You probably can't say.",
+    "Nobody keeps that",
+    "in their head."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So ask. In Clance, you type it, or just say it.",
+   "caps": [
+    "So ask.",
+    "In Clance,",
+    "you type it,",
+    "or just say it."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It lists the clients most likely to leave.",
+   "caps": [
+    "It lists",
+    "the clients",
+    "^most likely to leave."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Then it offers to text them a check in.",
+   "caps": [
+    "Then it offers",
+    "to text them",
+    "^a check-in."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "And nothing sends until you confirm.",
+   "caps": [
+    "And nothing sends",
+    "until you",
+    "^confirm."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

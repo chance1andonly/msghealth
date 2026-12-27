@@ -1,0 +1,68 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "The phone rang nine times.",
+   "caps": [
+    "The phone rang",
+    "^nine times."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "She was in the middle of a haircut, so it just kept ringing.",
+   "caps": [
+    "She was mid-haircut,",
+    "so it just",
+    "kept ringing."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Then it stopped, and she figured they would call back.",
+   "caps": [
+    "Then it stopped.",
+    "^She figured",
+    "^they'd call back."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Or maybe they just called the next shop.",
+   "caps": [
+    "Or maybe they called",
+    "^the next shop."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Clance has an AI receptionist that picks up, day or night.",
+   "caps": [
+    "~Clance has",
+    "an AI receptionist",
+    "that picks up,",
+    "^day or night."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It answers questions and books them into your calendar.",
+   "caps": [
+    "It answers questions",
+    "and books them",
+    "into your calendar."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

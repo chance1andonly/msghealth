@@ -1,0 +1,69 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "Text Jess later. She wrote that in March.",
+   "caps": [
+    "^Text Jess later.",
+    "She wrote that",
+    "in March."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Later turned into next week. Next week turned busy.",
+   "caps": [
+    "Later turned into",
+    "next week.",
+    "Next week turned busy."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "The note is still on the mirror. Jess is not in the chair.",
+   "caps": [
+    "The note is still",
+    "on the mirror.",
+    "Jess is not",
+    "in the chair."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Later is where regulars go.",
+   "caps": [
+    "^Later is where",
+    "^regulars go."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "I made Jess up, but check your mirror.",
+   "caps": [
+    "I made Jess up,",
+    "but check",
+    "your mirror."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Clance drafts the text the week she goes quiet.",
+   "caps": [
+    "~Clance drafts the text",
+    "the week",
+    "she goes quiet."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.24
+  }
+ ]
+}
