@@ -3,7 +3,7 @@
     "hook_type": [
       {
         "value": "absurd-action",
-        "reels": 100,
+        "reels": 115,
         "median_views": 126,
         "median_share_rate": 0,
         "median_retention": 0.285
@@ -45,7 +45,7 @@
       },
       {
         "value": "impossible-number",
-        "reels": 20,
+        "reels": 21,
         "median_views": 112,
         "median_share_rate": 0,
         "median_retention": 0.282
@@ -67,11 +67,25 @@
         "median_retention": 0.312
       },
       {
+        "value": "make-it-right",
+        "reels": 1,
+        "median_views": 149,
+        "median_share_rate": 0,
+        "median_retention": 0.324
+      },
+      {
         "value": "regular-streak",
         "reels": 1,
         "median_views": 149,
         "median_share_rate": 0,
         "median_retention": 0.259
+      },
+      {
+        "value": "slow-down-and-chat",
+        "reels": 1,
+        "median_views": 147,
+        "median_share_rate": 0,
+        "median_retention": 0.341
       },
       {
         "value": "forgotten-followup",
@@ -95,6 +109,13 @@
         "median_retention": 0.312
       },
       {
+        "value": "reason-to-come-back",
+        "reels": 13,
+        "median_views": 134,
+        "median_share_rate": 0,
+        "median_retention": 0.338
+      },
+      {
         "value": "say-sorry-first",
         "reels": 1,
         "median_views": 133,
@@ -114,13 +135,6 @@
         "median_views": 133,
         "median_share_rate": 0,
         "median_retention": 0.311
-      },
-      {
-        "value": "answer-the-message",
-        "reels": 17,
-        "median_views": 130,
-        "median_share_rate": 0,
-        "median_retention": 0.287
       },
       {
         "value": "holiday-ritual",
@@ -144,11 +158,25 @@
         "median_retention": 0.279
       },
       {
+        "value": "small-habit",
+        "reels": 1,
+        "median_views": 126,
+        "median_share_rate": 0,
+        "median_retention": 0.275
+      },
+      {
+        "value": "answer-the-message",
+        "reels": 18,
+        "median_views": 125,
+        "median_share_rate": 0,
+        "median_retention": 0.281
+      },
+      {
         "value": "own-the-flaw",
-        "reels": 17,
+        "reels": 19,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.335
+        "median_retention": 0.354
       },
       {
         "value": "loyal-regular",
@@ -170,13 +198,6 @@
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.271
-      },
-      {
-        "value": "silent-churn",
-        "reels": 19,
-        "median_views": 121,
-        "median_share_rate": 0,
-        "median_retention": 0.27
       },
       {
         "value": "win-back",
@@ -249,18 +270,18 @@
         "median_retention": 0.285
       },
       {
+        "value": "silent-churn",
+        "reels": 22,
+        "median_views": 117,
+        "median_share_rate": 0,
+        "median_retention": 0.258
+      },
+      {
         "value": "loyalty-thank-you",
         "reels": 5,
         "median_views": 117,
         "median_share_rate": 0,
         "median_retention": 0.198
-      },
-      {
-        "value": "reason-to-come-back",
-        "reels": 8,
-        "median_views": 114,
-        "median_share_rate": 0,
-        "median_retention": 0.334
       },
       {
         "value": "easy-regular",
@@ -292,7 +313,7 @@
       },
       {
         "value": "missed-signal",
-        "reels": 10,
+        "reels": 11,
         "median_views": 108,
         "median_share_rate": 0,
         "median_retention": 0.28
@@ -303,6 +324,13 @@
         "median_views": 91,
         "median_share_rate": 0,
         "median_retention": 0.216
+      },
+      {
+        "value": "unredeemed-gift",
+        "reels": 1,
+        "median_views": 63,
+        "median_share_rate": 0,
+        "median_retention": 0.203
       },
       {
         "value": "habit-reminder",
@@ -329,14 +357,14 @@
     "voice": [
       {
         "value": "female",
-        "reels": 64,
+        "reels": 76,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.278
+        "median_retention": 0.281
       },
       {
         "value": "male",
-        "reels": 81,
+        "reels": 85,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.282
@@ -394,10 +422,10 @@
       },
       {
         "value": "story",
-        "reels": 109,
+        "reels": 121,
         "median_views": 126,
         "median_share_rate": 0,
-        "median_retention": 0.287
+        "median_retention": 0.294
       },
       {
         "value": "split-argument",
@@ -435,6 +463,13 @@
         "median_retention": 0.276
       },
       {
+        "value": "arrivals-board",
+        "reels": 1,
+        "median_views": 114,
+        "median_share_rate": 0,
+        "median_retention": 0.229
+      },
+      {
         "value": "pov",
         "reels": 4,
         "median_views": 114,
@@ -468,6 +503,13 @@
         "median_views": 111,
         "median_share_rate": 0,
         "median_retention": 0.164
+      },
+      {
+        "value": "patch-notes",
+        "reels": 1,
+        "median_views": 110,
+        "median_share_rate": 0,
+        "median_retention": 0.138
       },
       {
         "value": "museum-tour",
@@ -505,6 +547,20 @@
         "median_retention": 0.256
       },
       {
+        "value": "recall-notice",
+        "reels": 1,
+        "median_views": 49,
+        "median_share_rate": 0,
+        "median_retention": 0.165
+      },
+      {
+        "value": "support-call",
+        "reels": 1,
+        "median_views": 41,
+        "median_share_rate": 0,
+        "median_retention": 0.192
+      },
+      {
         "value": "voicemail",
         "reels": 2,
         "median_views": 25,
@@ -514,9 +570,9 @@
       {
         "value": "courtroom",
         "reels": 2,
-        "median_views": 6,
+        "median_views": 8,
         "median_share_rate": 0,
-        "median_retention": 0.097
+        "median_retention": 0.129
       },
       {
         "value": "reply-comment",
@@ -536,10 +592,10 @@
       },
       {
         "value": "30-45",
-        "reels": 148,
+        "reels": 164,
         "median_views": 124,
         "median_share_rate": 0,
-        "median_retention": 0.281
+        "median_retention": 0.283
       },
       {
         "value": "under30",
@@ -565,6 +621,13 @@
         "median_retention": 0.294
       },
       {
+        "value": "E-style-paper",
+        "reels": 1,
+        "median_views": 126,
+        "median_share_rate": 0,
+        "median_retention": 0.275
+      },
+      {
         "value": "E-hook-01",
         "reels": 2,
         "median_views": 126,
@@ -587,10 +650,10 @@
       },
       {
         "value": "none",
-        "reels": 118,
+        "reels": 133,
         "median_views": 121,
         "median_share_rate": 0,
-        "median_retention": 0.279
+        "median_retention": 0.281
       },
       {
         "value": "E-len-01",
@@ -614,44 +677,44 @@
         "views": 935
       },
       {
-        "file": "266-dale-obituary",
+        "file": "281-bellboy",
         "share_rate": 0,
-        "views": 75
+        "views": 149
       },
       {
-        "file": "265-hyundai-fear",
+        "file": "280-arrivals-board",
         "share_rate": 0,
-        "views": 121
+        "views": 114
       },
       {
-        "file": "264-wall-drug",
+        "file": "279-one-star",
         "share_rate": 0,
-        "views": 113
+        "views": 152
       },
       {
-        "file": "263-friday-cup",
+        "file": "278-corner-roll",
         "share_rate": 0,
-        "views": 106
+        "views": 488
       },
       {
-        "file": "262-chicken-fries",
+        "file": "275-diner-seven",
         "share_rate": 0,
-        "views": 134
+        "views": 111
       },
       {
-        "file": "261-fifty-three",
+        "file": "277-patch-notes",
         "share_rate": 0,
-        "views": 4
+        "views": 110
       },
       {
-        "file": "260-seven-voicemails",
+        "file": "274-tomatoes",
         "share_rate": 0,
-        "views": 25
+        "views": 1181
       },
       {
-        "file": "259-house-key",
+        "file": "204-one-card",
         "share_rate": 0,
-        "views": 3
+        "views": 126
       }
     ],
     "by_retention": [
@@ -680,6 +743,12 @@
         "views": 178
       },
       {
+        "file": "227-avis-number-two",
+        "retention": 0.52,
+        "avg_watch_s": 20.085,
+        "views": 4
+      },
+      {
         "file": "120-hotmail-bill",
         "retention": 0.499,
         "avg_watch_s": 16.85,
@@ -692,6 +761,12 @@
         "views": 341
       },
       {
+        "file": "278-corner-roll",
+        "retention": 0.448,
+        "avg_watch_s": 16.204,
+        "views": 488
+      },
+      {
         "file": "149-watered-whiskey",
         "retention": 0.439,
         "avg_watch_s": 14.474,
@@ -702,18 +777,6 @@
         "retention": 0.425,
         "avg_watch_s": 12.417,
         "views": 146
-      },
-      {
-        "file": "222-carlsberg-breadsticks",
-        "retention": 0.415,
-        "avg_watch_s": 15.393,
-        "views": 201
-      },
-      {
-        "file": "212-wendys-nuggs",
-        "retention": 0.412,
-        "avg_watch_s": 16.395,
-        "views": 169
       }
     ],
     "by_saves": [
@@ -745,48 +808,38 @@
     ]
   },
   "account_28d": {
-    "reach": 21206,
-    "profile_views": 36
+    "reach": 19542,
+    "profile_views": 34
   },
-  "updated": "2026-12-25T01:17:16.886Z",
+  "updated": "2026-12-27T19:14:25.441Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 183,
+  "reels_analyzed": 200,
   "by_hour": [
     {
       "hour": 18,
-      "reels": 3,
+      "reels": 4,
       "median_score": 145
     },
     {
       "hour": 11,
-      "reels": 15,
+      "reels": 17,
       "median_score": 130
     },
     {
       "hour": 15,
-      "reels": 23,
-      "median_score": 128
+      "reels": 25,
+      "median_score": 130
     },
     {
       "hour": 13,
-      "reels": 13,
+      "reels": 14,
       "median_score": 127
     },
     {
       "hour": 14,
-      "reels": 4,
+      "reels": 5,
       "median_score": 127
-    },
-    {
-      "hour": 10,
-      "reels": 21,
-      "median_score": 125
-    },
-    {
-      "hour": 17,
-      "reels": 24,
-      "median_score": 124
     },
     {
       "hour": 20,
@@ -795,12 +848,22 @@
     },
     {
       "hour": 7,
-      "reels": 18,
+      "reels": 20,
       "median_score": 122
     },
     {
       "hour": 8,
       "reels": 8,
+      "median_score": 122
+    },
+    {
+      "hour": 10,
+      "reels": 22,
+      "median_score": 122
+    },
+    {
+      "hour": 17,
+      "reels": 26,
       "median_score": 122
     },
     {
@@ -810,18 +873,18 @@
     },
     {
       "hour": 9,
-      "reels": 16,
-      "median_score": 118
-    },
-    {
-      "hour": 12,
-      "reels": 9,
+      "reels": 18,
       "median_score": 118
     },
     {
       "hour": 19,
-      "reels": 16,
+      "reels": 18,
       "median_score": 118
+    },
+    {
+      "hour": 12,
+      "reels": 10,
+      "median_score": 116
     }
   ],
   "per_day_scores": {
@@ -834,12 +897,156 @@
       "median_score": 119
     },
     "10": {
-      "reels": 150,
+      "reels": 166,
       "median_score": 122
     }
   },
   "per_day_decision": "holding at 10 a day (the maximum)",
   "reels": [
+    {
+      "file": "281-bellboy",
+      "posted": "2026-12-25T00:16:36+0000",
+      "dur": 34.6,
+      "views": 149,
+      "retention": 0.324,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "280-arrivals-board",
+      "posted": "2026-12-24T22:14:06+0000",
+      "dur": 34.7,
+      "views": 114,
+      "retention": 0.229,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "279-one-star",
+      "posted": "2026-12-24T20:14:32+0000",
+      "dur": 31.3,
+      "views": 152,
+      "retention": 0.396,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "278-corner-roll",
+      "posted": "2026-12-24T18:27:50+0000",
+      "dur": 36.2,
+      "views": 488,
+      "retention": 0.448,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "275-diner-seven",
+      "posted": "2026-12-24T16:39:53+0000",
+      "dur": 35.4,
+      "views": 111,
+      "retention": 0.291,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "277-patch-notes",
+      "posted": "2026-12-24T15:26:41+0000",
+      "dur": 34.8,
+      "views": 110,
+      "retention": 0.138,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "274-tomatoes",
+      "posted": "2026-12-24T14:22:23+0000",
+      "dur": 35.2,
+      "views": 1181,
+      "retention": 0.399,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "204-one-card",
+      "posted": "2026-12-24T12:21:29+0000",
+      "dur": 39.3,
+      "views": 126,
+      "retention": 0.275,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "272-gift-drawer",
+      "posted": "2026-12-24T00:20:30+0000",
+      "dur": 38.8,
+      "views": 63,
+      "retention": 0.203,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "273-tech-support",
+      "posted": "2026-12-23T22:20:55+0000",
+      "dur": 31.9,
+      "views": 41,
+      "retention": 0.192,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "271-cracker-jack",
+      "posted": "2026-12-23T20:12:05+0000",
+      "dur": 37.3,
+      "views": 135,
+      "retention": 0.301,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "270-moldy-whopper",
+      "posted": "2026-12-23T19:31:26+0000",
+      "dur": 40.5,
+      "views": 118,
+      "retention": 0.259,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "269-gary-recall",
+      "posted": "2026-12-23T17:15:48+0000",
+      "dur": 44.3,
+      "views": 49,
+      "retention": 0.165,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "268-chat-checkout",
+      "posted": "2026-12-23T16:21:47+0000",
+      "dur": 43.3,
+      "views": 147,
+      "retention": 0.341,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "267-space-cookie",
+      "posted": "2026-12-23T14:20:13+0000",
+      "dur": 43.1,
+      "views": 111,
+      "retention": 0.254,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "140-sears-santa",
+      "posted": "2026-12-23T12:23:37+0000",
+      "dur": 33.6,
+      "views": 4,
+      "retention": 0.087,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "266-dale-obituary",
       "posted": "2026-12-22T22:17:09+0000",
@@ -907,8 +1114,8 @@
       "file": "259-house-key",
       "posted": "2026-12-21T22:27:49+0000",
       "dur": 34.6,
-      "views": 3,
-      "retention": 0.265,
+      "views": 5,
+      "retention": 0.413,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -916,8 +1123,8 @@
       "file": "258-starbucks-shutdown",
       "posted": "2026-12-21T20:16:25+0000",
       "dur": 35.8,
-      "views": 4,
-      "retention": 0.066,
+      "views": 5,
+      "retention": 0.047,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -988,8 +1195,8 @@
       "file": "247-state-v-quiet-shop",
       "posted": "2026-12-20T00:17:26+0000",
       "dur": 34.8,
-      "views": 6,
-      "retention": 0.097,
+      "views": 8,
+      "retention": 0.129,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -1168,8 +1375,8 @@
       "file": "227-avis-number-two",
       "posted": "2026-12-17T14:24:51+0000",
       "dur": 38.6,
-      "views": 3,
-      "retention": 0.044,
+      "views": 4,
+      "retention": 0.52,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -1420,8 +1627,8 @@
       "file": "199-nice-tie",
       "posted": "2026-12-14T12:19:50+0000",
       "dur": 33.7,
-      "views": 1,
-      "retention": 0.029,
+      "views": 3,
+      "retention": 0.057,
       "share_rate": 0,
       "save_rate": 0
     },
@@ -2546,6 +2753,34 @@
       "score": 1264
     },
     {
+      "id": "18089076911355037",
+      "file": "274-tomatoes",
+      "tags": {
+        "hook_type": "absurd-action",
+        "family": "reason-to-come-back",
+        "voice": "female",
+        "format": "story",
+        "experiment": "none"
+      },
+      "dur": 35.2,
+      "avg_watch_s": 14.029,
+      "retention": 0.399,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 20,
+      "permalink": "https://www.instagram.com/reel/DhVZ8vnSLY3/",
+      "hour": 9,
+      "posted": "2026-12-24T14:22:23+0000",
+      "views": 1181,
+      "reach": 1081,
+      "saved": 0,
+      "shares": 0,
+      "likes": 20,
+      "comments": 0,
+      "caption": "She drives past nine salons to get to hers. 🍅\n\nIt's a made-up story, but the sm",
+      "score": 1181
+    },
+    {
       "id": "18028404563719823",
       "file": "198-soup-split",
       "tags": {
@@ -2594,6 +2829,34 @@
       "comments": 0,
       "caption": "In 1966, school kids traded 5.4 million grocery stamps for two gorillas 🦍\n\nA re",
       "score": 783
+    },
+    {
+      "id": "18123652054792942",
+      "file": "278-corner-roll",
+      "tags": {
+        "hook_type": "absurd-action",
+        "family": "reason-to-come-back",
+        "voice": "female",
+        "format": "story",
+        "experiment": "none"
+      },
+      "dur": 36.2,
+      "avg_watch_s": 16.204,
+      "retention": 0.448,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 8,
+      "permalink": "https://www.instagram.com/reel/DhV2E4hqVfl/",
+      "hour": 13,
+      "posted": "2026-12-24T18:27:50+0000",
+      "views": 488,
+      "reach": 442,
+      "saved": 0,
+      "shares": 0,
+      "likes": 8,
+      "comments": 0,
+      "caption": "This bakery is hiding a cinnamon roll from paying customers. 🧁\n\nIt's a made-up ",
+      "score": 488
     },
     {
       "id": "17955034917056217",
@@ -2834,62 +3097,6 @@
       "comments": 0,
       "caption": "He skipped pizza for 11 days, and somebody actually noticed 🍕\n\nHow long could y",
       "score": 175
-    },
-    {
-      "id": "17906333277607641",
-      "file": "122-penny-cds",
-      "tags": {
-        "hook_type": "impossible-number",
-        "family": "silent-churn",
-        "voice": "male",
-        "format": "story",
-        "experiment": "none"
-      },
-      "dur": 36.5,
-      "avg_watch_s": 11.755,
-      "retention": 0.322,
-      "share_rate": 0,
-      "save_rate": 0,
-      "interactions": 1,
-      "permalink": "https://www.instagram.com/reel/Dgiw0GuKEFK/",
-      "hour": 17,
-      "posted": "2026-12-04T22:20:29+0000",
-      "views": 174,
-      "reach": 153,
-      "saved": 0,
-      "shares": 0,
-      "likes": 1,
-      "comments": 0,
-      "caption": "A company sold eight CDs for one penny 💿\n\nColumbia House went from $1.4 billion",
-      "score": 174
-    },
-    {
-      "id": "18659783116002436",
-      "file": "233-slow-cooked-regular",
-      "tags": {
-        "hook_type": "absurd-action",
-        "family": "visit-rhythm",
-        "voice": "female",
-        "format": "recipe",
-        "experiment": "none"
-      },
-      "dur": 34.9,
-      "avg_watch_s": 13.595,
-      "retention": 0.39,
-      "share_rate": 0,
-      "save_rate": 0,
-      "interactions": 2,
-      "permalink": "https://www.instagram.com/reel/DhEjHX3yStG/",
-      "hour": 20,
-      "posted": "2026-12-18T01:15:13+0000",
-      "views": 172,
-      "reach": 154,
-      "saved": 0,
-      "shares": 0,
-      "likes": 2,
-      "comments": 0,
-      "caption": "How to slow cook your best customer (made up) 🥞\n\nNo call, no text, and one cold",
-      "score": 172
     }
   ]
 }
