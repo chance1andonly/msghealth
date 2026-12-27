@@ -592,7 +592,7 @@
       },
       {
         "value": "30-45",
-        "reels": 162,
+        "reels": 161,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.281
@@ -808,17 +808,17 @@
     ]
   },
   "account_28d": {
-    "reach": 19631,
+    "reach": 19663,
     "profile_views": 34
   },
-  "updated": "2026-12-27T22:14:42.510Z",
+  "updated": "2026-12-27T23:17:18.797Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 198,
+  "reels_analyzed": 197,
   "by_hour": [
     {
       "hour": 18,
-      "reels": 4,
+      "reels": 3,
       "median_score": 145
     },
     {
@@ -889,8 +889,8 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 17,
-      "median_score": 143
+      "reels": 16,
+      "median_score": 141
     },
     "9": {
       "reels": 14,
@@ -2666,15 +2666,6 @@
       "retention": 0.194,
       "share_rate": 0,
       "save_rate": 0
-    },
-    {
-      "file": "82-gorilla-stamps",
-      "posted": "2026-11-28T23:24:54+0000",
-      "dur": 38.3,
-      "views": 783,
-      "retention": 0.375,
-      "share_rate": 0,
-      "save_rate": 0.0014
     }
   ],
   "top_reels": [
@@ -2789,28 +2780,6 @@
       "comments": 0,
       "caption": "Two people, one bowl of soup, and both think they got dumped 🍜\n\nMade-up story, ",
       "score": 935
-    },
-    {
-      "id": "18128770753686751",
-      "file": "82-gorilla-stamps",
-      "tags": {},
-      "dur": 38.3,
-      "avg_watch_s": 14.359,
-      "retention": 0.375,
-      "share_rate": 0,
-      "save_rate": 0.0014,
-      "interactions": 9,
-      "permalink": "https://www.instagram.com/reel/DgTba7BTx6v/",
-      "hour": 18,
-      "posted": "2026-11-28T23:24:54+0000",
-      "views": 783,
-      "reach": 697,
-      "saved": 1,
-      "shares": 0,
-      "likes": 8,
-      "comments": 0,
-      "caption": "In 1966, school kids traded 5.4 million grocery stamps for two gorillas 🦍\n\nA re",
-      "score": 783
     },
     {
       "id": "18123652054792942",
@@ -3079,6 +3048,34 @@
       "comments": 0,
       "caption": "He skipped pizza for 11 days, and somebody actually noticed 🍕\n\nHow long could y",
       "score": 175
+    },
+    {
+      "id": "17906333277607641",
+      "file": "122-penny-cds",
+      "tags": {
+        "hook_type": "impossible-number",
+        "family": "silent-churn",
+        "voice": "male",
+        "format": "story",
+        "experiment": "none"
+      },
+      "dur": 36.5,
+      "avg_watch_s": 11.755,
+      "retention": 0.322,
+      "share_rate": 0,
+      "save_rate": 0,
+      "interactions": 1,
+      "permalink": "https://www.instagram.com/reel/Dgiw0GuKEFK/",
+      "hour": 17,
+      "posted": "2026-12-04T22:20:29+0000",
+      "views": 174,
+      "reach": 153,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "caption": "A company sold eight CDs for one penny 💿\n\nColumbia House went from $1.4 billion",
+      "score": 174
     }
   ]
 }
