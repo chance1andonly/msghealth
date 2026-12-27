@@ -592,7 +592,7 @@
       },
       {
         "value": "30-45",
-        "reels": 164,
+        "reels": 163,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.283
@@ -811,10 +811,10 @@
     "reach": 19542,
     "profile_views": 34
   },
-  "updated": "2026-12-27T19:14:25.441Z",
+  "updated": "2026-12-27T19:26:26.244Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 200,
+  "reels_analyzed": 199,
   "by_hour": [
     {
       "hour": 18,
@@ -828,8 +828,8 @@
     },
     {
       "hour": 15,
-      "reels": 25,
-      "median_score": 130
+      "reels": 24,
+      "median_score": 128
     },
     {
       "hour": 13,
@@ -889,7 +889,7 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 19,
+      "reels": 18,
       "median_score": 142
     },
     "9": {
@@ -2682,15 +2682,6 @@
       "dur": 40,
       "views": 142,
       "retention": 0.291,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "77-jcpenney-coupons",
-      "posted": "2026-11-28T20:14:24+0000",
-      "dur": 42.8,
-      "views": 139,
-      "retention": 0.29,
       "share_rate": 0,
       "save_rate": 0
     }
