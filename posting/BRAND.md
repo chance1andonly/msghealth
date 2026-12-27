@@ -11,3 +11,6 @@
 - Minimal but crafted: each story gets its own physical objects that move; dark backdrop, off-white paper, serif for big words, orange only for emphasis.
 - Captions never repeat a word on screen: in scripts/vo/NAME.json a caps chunk starting "^" is shown big by the kit, "~" is shown by the picture; the rest are plain captions.
 - Before rendering, look at one still per line.
+
+## Product-feature reels (owner asked 2026-12-27)
+Keep tryclance.com updates in the mix: AI assistant, AI receptionist, Workers tab / accountant (facts in PRODUCT.md only). About 4 of every 10 reels.
