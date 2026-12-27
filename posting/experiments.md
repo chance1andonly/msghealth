@@ -643,3 +643,17 @@ SCALE: reason-to-come-back and own-the-flaw stay the exploit slots (275); nothin
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
 START: arrivals-board format (280); make-it-right family (281).
 SCALE: reason-to-come-back and own-the-flaw stay the exploit slots (279); nothing clears 1.5x.
+
+## Daily review 2026-12-27, afternoon batch (stats 19:14 UTC, 199 reels, GROWTH section 7)
+- Top 3 share_rate (50+ views): 235-luka-ninja 0.81% (137 views, one share), 198-soup-split 0.12% (935), 281-bellboy 0% (149). Top save_rate: 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 196-marmite-rescue 0.74% (156).
+- Top 3 retention (50+ views): 243-crooked-line 0.919 (213), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178).
+- Bottom 3 retention (50+ views): 186-buckleys-awful 0.107 (68), 202-crown-pilot 0.121 (88), 263-friday-cup 0.125 (106).
+- Breakouts: 274-tomatoes 1,181 views / 0.399; 278-corner-roll 488 / 0.448 (both made up, female, reason-to-come-back, well over 2x the account median of 124 views, 0.284 retention).
+- Tags (3+ reels, median views / retention): winners family reason-to-come-back 134 / 0.338 and own-the-flaw 124 / 0.354; losers loyalty-thank-you 117 / 0.198, loyalty-math 121 / 0.213, win-back 121 / 0.214. hook absurd-action 126 / 0.285; losers secret-reveal 114 / 0.213, accusation 109 / 0.239. voice female 124 / 0.281 vs male 122 / 0.282. format countdown 137 / 0.32, story 126 / 0.294; loser pov 114 / 0.213. length under30 0.321, 30-45 0.283, 45-60 0.238. Nothing with 3+ reels clears 1.5x.
+- Account 28d: reach 19,542, profile views 34. Follows data missing, so posting days cannot be tied to follows. IG research not run (no IG_TOKEN here).
+- Posting gap: log.json shows no posts between 2026-12-25 00:16 UTC and 2026-12-27 19:20 UTC.
+- Experiments: E-hook-01 live (255 posts from 12-30, 257 from 12-31). E-len-01 still owes a fresh 55 s cut. E-style-paper running on the 290-299 batch.
+- Built: 300 doughjar (sibling of 274, made up), 301 dogbone (sibling of 278, made up), 302 signorder (explore: learned-for-you, true). The 48 h sequel window for 274 and 278 had already passed.
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
+START: learned-for-you family (302).
+SCALE: reason-to-come-back with a named odd object (tomatoes, corner piece) gets two siblings (300, 301).

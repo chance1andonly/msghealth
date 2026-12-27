@@ -1744,5 +1744,23 @@
     "sha1": "8c2b34ccede22c7cdb6e4a4259a199a823946196",
     "checked_at": "2026-12-27T18:54:06.349Z",
     "note": "paper style; feature facts checked against tryclance.com 12-27"
+  },
+  "300-doughjar.mp4": {
+    "approved": true,
+    "sha1": "1fbb34c1cb6f54609ba36c15f07d86e3b4e9277c",
+    "checked_at": "2026-12-27T19:45:17.961Z",
+    "note": "moral: the small thing you remember about a regular is why they come back, and silence should be noticed; pivot: Clance notices when a regular goes quiet and drafts the text; grip: a barber worried about a jar; hook_type: absurd-action; experiment: none. Sibling of 274-tomatoes (1,181 views). Made up, said in script. QA ok: ASR hears the last 'Doug?' as 'dog' (name heard right in the earlier lines)."
+  },
+  "301-dogbone.mp4": {
+    "approved": true,
+    "sha1": "6947429773b543cf17807ce6b6ad25bfae0a35a6",
+    "checked_at": "2026-12-27T19:45:18.064Z",
+    "note": "moral: something held for a regular and one message bring them back; pivot: Clance notices when a regular goes quiet and drafts the text; grip: a butcher who will not sell one bone; hook_type: absurd-action; experiment: none. Sibling of 278-corner-roll (488 views, 0.448 retention). Made up, said in script. QA ok."
+  },
+  "302-signorder.mp4": {
+    "approved": true,
+    "sha1": "e8ebcb9c8b514e30cfabd2221f08ee7a483deeb5",
+    "checked_at": "2026-12-27T19:45:18.172Z",
+    "note": "moral: regulars stay where someone makes the effort to know them; pivot: Clance notices when a regular goes quiet and drafts the text; grip: three hours of study for one order; hook_type: absurd-action; experiment: none. True: CBS News and Christian Science Monitor 2016, Ibby Piracha and barista Krystal Payne, Leesburg Va. QA ok."
   }
 }

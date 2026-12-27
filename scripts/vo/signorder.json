@@ -1,0 +1,138 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "She studied for three hours to take one order.",
+   "caps": [
+    "She studied for",
+    "^three hours",
+    "to take",
+    "one order."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Her customer, Ibby, is deaf, and he typed his orders on his phone.",
+   "caps": [
+    "Her customer, Ibby,",
+    "is deaf,",
+    "and he typed",
+    "his orders",
+    "on his phone."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He came to that Virginia Starbucks several times a week.",
+   "caps": [
+    "He came to that",
+    "Virginia Starbucks",
+    "^several times",
+    "a week."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So after serving him once, Krystal went home and started learning sign language.",
+   "caps": [
+    "So after serving",
+    "him once,",
+    "Krystal went home",
+    "and started learning",
+    "^sign language."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Next visit, she asked what he wanted, with her hands.",
+   "caps": [
+    "Next visit,",
+    "she asked",
+    "what he wanted,",
+    "^with her hands."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then she handed him a note.",
+   "caps": [
+    "Then she handed",
+    "him a note."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "I've been learning, just so you can have the same experience as everyone else.",
+   "caps": [
+    "~I've been learning,",
+    "~just so you can have",
+    "~the same experience",
+    "~as everyone else."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He saved it, and said he wanted it framed.",
+   "caps": [
+    "He saved it,",
+    "and said",
+    "he wanted it",
+    "^framed."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So who would you study three hours for?",
+   "caps": [
+    "So who would you",
+    "study",
+    "^three hours",
+    "for?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

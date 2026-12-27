@@ -1,0 +1,133 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This butcher won't sell one bone to anyone.",
+   "caps": [
+    "This butcher",
+    "won't sell",
+    "^one bone,",
+    "to anyone."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "It's saved for Biscuit, a very serious little dog.",
+   "caps": [
+    "It's saved for",
+    "^Biscuit,",
+    "a very serious",
+    "little dog."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "His owner, Rosa, picked one up every Saturday.",
+   "caps": [
+    "His owner, Rosa,",
+    "picked one up",
+    "^every Saturday."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then five Saturdays went by, with no Rosa.",
+   "caps": [
+    "Then five",
+    "Saturdays",
+    "went by,",
+    "with no Rosa."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So the butcher sent her a text about his freezer.",
+   "caps": [
+    "So the butcher",
+    "sent her a text",
+    "about his freezer."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Biscuit's bone is taking up all my room.",
+   "caps": [
+    "~Biscuit's bone",
+    "~is taking up",
+    "~all my room."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "She came that Saturday, and Biscuit looked robbed.",
+   "caps": [
+    "She came",
+    "that Saturday,",
+    "and Biscuit",
+    "^looked robbed."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "I made Biscuit up, but you've got a Rosa.",
+   "caps": [
+    "I made Biscuit up,",
+    "but you've got",
+    "a Rosa."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So who are you saving a bone for?",
+   "caps": [
+    "So who are you",
+    "^saving a bone",
+    "for?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

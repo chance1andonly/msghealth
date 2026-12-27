@@ -1,0 +1,124 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This barber is worried about a jar named Doug.",
+   "caps": [
+    "This barber is",
+    "worried about",
+    "a jar named",
+    "~Doug."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Doug is a sourdough starter, and he belongs to Sam.",
+   "caps": [
+    "Doug is a",
+    "^sourdough starter,",
+    "and he belongs",
+    "to Sam."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Sam comes in every month, and the first question is always Doug.",
+   "caps": [
+    "Sam comes in",
+    "every month,",
+    "and the first",
+    "question is",
+    "^always Doug."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then Sam missed a month, and then another one.",
+   "caps": [
+    "Then Sam",
+    "missed a month,",
+    "and then",
+    "another one."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So the barber texted, is Doug still alive?",
+   "caps": [
+    "So the barber",
+    "texted,",
+    "~is Doug",
+    "~still alive?"
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Sam booked that night, and he brought a loaf.",
+   "caps": [
+    "Sam booked",
+    "that night,",
+    "and he brought",
+    "^a loaf."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "I made them up, but you've got a client like Sam.",
+   "caps": [
+    "I made them up,",
+    "but you've got",
+    "a client like Sam."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So, who is your Doug?",
+   "caps": [
+    "So who is",
+    "^your Doug?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

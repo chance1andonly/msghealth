@@ -947,3 +947,10 @@ SCALE: reason-to-come-back and own-the-flaw stay the exploit slots (275); nothin
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
 START: arrivals-board format (280); make-it-right family (281).
 SCALE: reason-to-come-back and own-the-flaw stay the exploit slots (279); nothing clears 1.5x.
+
+## Daily review 2026-12-27, afternoon batch (stats 19:14 UTC, 199 reels)
+- Full tables in experiments.md under the same date. Short version: 274-tomatoes (1,181 views) and 278-corner-roll (488) broke out; built siblings 300 doughjar and 301 dogbone, plus explore 302 signorder (true).
+- Story facts, 302: CBS News and Christian Science Monitor 2016 (Leesburg, Va.; Ibby Piracha; barista Krystal Payne spent three or more hours learning ASL; note "I've been learning ASL, American Sign Language, just so you can have the same experience as everyone else" (CSM drops the long form); he wanted it framed). The reel's shortened note drops "ASL". Visit frequency "several times a week" is CSM only.
+- Story bank add (never repeat): Starbucks sign language barista 2016; sourdough starter Doug (made up); butcher's saved dog bone (made up).
+- Order: date-locked 255, 257, 256 sit at the head of order.json so they post on their days.
+- Process: node_modules link target was missing; created /home/claude/ext/msghealth/node_modules -> /opt/npm-tools/node_modules.
