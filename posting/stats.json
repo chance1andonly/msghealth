@@ -599,7 +599,7 @@
       },
       {
         "value": "30-45",
-        "reels": 158,
+        "reels": 157,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.281
@@ -808,23 +808,18 @@
     ]
   },
   "account_28d": {
-    "reach": 19790,
+    "reach": 20121,
     "profile_views": 35
   },
-  "updated": "2026-12-28T19:25:56.566Z",
+  "updated": "2026-12-28T20:22:51.753Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 189,
+  "reels_analyzed": 188,
   "by_hour": [
     {
       "hour": 18,
       "reels": 2,
       "median_score": 145
-    },
-    {
-      "hour": 20,
-      "reels": 9,
-      "median_score": 133
     },
     {
       "hour": 11,
@@ -845,6 +840,11 @@
       "hour": 14,
       "reels": 5,
       "median_score": 127
+    },
+    {
+      "hour": 20,
+      "reels": 8,
+      "median_score": 124
     },
     {
       "hour": 7,
@@ -889,7 +889,7 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 8,
+      "reels": 7,
       "median_score": 145
     },
     "9": {
@@ -2583,15 +2583,6 @@
       "dur": 45.7,
       "views": 135,
       "retention": 0.223,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "92-doughnut-hole",
-      "posted": "2026-11-30T01:25:48+0000",
-      "dur": 40.8,
-      "views": 154,
-      "retention": 0.349,
       "share_rate": 0,
       "save_rate": 0
     }
