@@ -1,0 +1,144 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "He googled how to break up with his barber.",
+   "caps": [
+    "He googled",
+    "~how to break up",
+    "~with his barber."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Marcus had the same chair for three years.",
+   "caps": [
+    "Marcus had",
+    "the same chair",
+    "for",
+    "^three years."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then he skipped a week, and another, and nobody said a thing.",
+   "caps": [
+    "Then he",
+    "skipped a week,",
+    "and another,",
+    "and nobody",
+    "said a thing."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So he searched, is it rude to just stop going?",
+   "caps": [
+    "So he searched:",
+    "~is it rude",
+    "~to just stop going?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Next, barbers near me, open late.",
+   "caps": [
+    "Next:",
+    "~barbers near me,",
+    "~open late."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He had five tabs open when his phone buzzed.",
+   "caps": [
+    "He had",
+    "^five tabs",
+    "open",
+    "when his phone buzzed."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Marcus, your Friday at six is still open. Want it?",
+   "caps": [
+    "~Marcus,",
+    "~your Friday at six",
+    "~is still open.",
+    "~Want it?"
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He closed every tab.",
+   "caps": [
+    "He closed",
+    "^every tab."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "I made Marcus up, but you might have one.",
+   "caps": [
+    "I made Marcus up,",
+    "but you might",
+    "have one."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So what are your regulars googling?",
+   "caps": [
+    "So what are",
+    "your regulars",
+    "^googling?"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This pizza place paid people to hate it.",
+   "caps": [
+    "This pizza place",
+    "paid people to",
+    "^hate it."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "In Richmond, California, a bistro took a quarter off your pizza for a one star review.",
+   "caps": [
+    "In Richmond,",
+    "California,",
+    "a bistro took",
+    "a quarter off",
+    "your pizza",
+    "~for a one star review."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The chef said he was sick of being sold ads.",
+   "caps": [
+    "The chef said",
+    "he was sick of",
+    "being sold ads."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So his fans got to work. Delicious food, one wrote. Way too clean, wrote another.",
+   "caps": [
+    "So his fans",
+    "got to work.",
+    "~Delicious food,",
+    "~one wrote.",
+    "~Way too clean,",
+    "~wrote another."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "More than a thousand one star reviews piled up, and he said business went up.",
+   "caps": [
+    "More than",
+    "^a thousand",
+    "~one star reviews",
+    "piled up,",
+    "and he said",
+    "business went up."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Those people weren't reviewing him. They were standing by him.",
+   "caps": [
+    "Those people",
+    "weren't reviewing him.",
+    "They were",
+    "^standing by him."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "If you cut hair, Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "If you cut hair,",
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So would your regulars hate you like that?",
+   "caps": [
+    "So would your",
+    "regulars",
+    "^hate you",
+    "like that?"
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

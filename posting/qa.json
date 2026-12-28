@@ -1780,5 +1780,23 @@
     "sha1": "164c0c4ed91731df1901b138cbb855369562d64d",
     "checked_at": "2026-12-28T16:22:14.768Z",
     "note": "validated 2026-12-28 11:30 ET (stats 16:17 UTC): pronunciation OK (ASR matches every line); frames OK (stills per line, Clance only); analytics: absurd-action hook with a female voice like the best recent stories (274 1181, 278 488 views), split-screen (198 had 935), new topic after eggnog and polish stories. A judgment, not proven"
+  },
+  "306-hatepizza.mp4": {
+    "approved": true,
+    "sha1": "17137383094e05a797a716e3c26797c3483a0c90",
+    "checked_at": "2026-12-28T19:40:53.359Z",
+    "note": "moral: loyal regulars stand by you; pivot: Clance notices when a regular goes quiet and drafts the text; grip: paid (25% off) for one-star reviews, 1,000+ of them, Richmond CA 2014; hook_type: absurd-action; experiment: none. qa+flicker+sheets ok"
+  },
+  "307-breakupsearch.mp4": {
+    "approved": true,
+    "sha1": "329904e20fcad490eee0a244608a734e010bf567",
+    "checked_at": "2026-12-28T19:40:53.476Z",
+    "note": "moral: people drift away silently and one timely text keeps them; pivot: Clance notices the break and drafts the text; grip: googling how to break up with his barber (labelled fiction); hook_type: absurd-action; experiment: none. qa+flicker+sheets ok"
+  },
+  "308-holdout.mp4": {
+    "approved": true,
+    "sha1": "27ac22eff57f1933044a790fc5cc08891cf834ce",
+    "checked_at": "2026-12-28T19:40:53.613Z",
+    "note": "moral: reach out to quiet regulars and check what your text really did; pivot: Clance holds back 1 in 10 flagged clients at random; grip: ignoring one of ten on purpose (labelled fiction, no outcome claimed); hook_type: absurd-action; experiment: none. qa+flicker+sheets ok"
   }
 }

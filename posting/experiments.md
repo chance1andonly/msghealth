@@ -671,3 +671,14 @@ STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short
 START: split-screen format (305).
 SCALE: reason-to-come-back (304) and own-the-flaw stay the exploit slots; nothing clears 1.5x.
 - Story bank add (never repeat): Stew Leonard's eggnog rock; Swamp nail polish (made up); barber who stares at the door (made up).
+
+## Daily review 2026-12-28, afternoon batch (stats 19:14 UTC, 189 reels, GROWTH section 7)
+- Top 3 share_rate (50+ views): 235-luka-ninja 0.81% (137 views, one share), 198-soup-split 0.12% (935), 281-bellboy 0% (149). Top save_rate: 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120), 196-marmite-rescue 0.74% (156).
+- Top 3 retention (50+ views): 243-crooked-line 0.919 (213), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178).
+- Bottom 3 retention (50+ views): 186-buckleys-awful 0.107 (68), 202-crown-pilot 0.121 (88), 263-friday-cup 0.125 (106).
+- Tags (3+ reels): winners family reason-to-come-back 134 views / 0.338 and own-the-flaw 124 / 0.354; losers hook secret-reveal 114 / 0.213 and accusation 109 / 0.239, family loyalty-math 121 / 0.213 and win-back 121 / 0.214. Nothing clears 1.5x the account.
+- Account 28d: reach 19,790, profile views 35. Follows data missing, so posting days cannot be tied to follows. IG research not run (no IG_TOKEN here).
+- Experiments: E-hook-01 live (255 posts from 12-30, 257 from 12-31). E-len-01 still owes a fresh 55 s cut. No stats rows yet for reels after 281, so no verdict on E-style-paper.
+STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
+START: search-history format (307); feature-holdout family (308).
+SCALE: own-the-flaw (306) and reason-to-come-back stay the exploit slots; nothing clears 1.5x.

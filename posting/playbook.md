@@ -968,3 +968,9 @@ STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short
 START: split-screen format (305).
 SCALE: reason-to-come-back (304) and own-the-flaw stay the exploit slots; nothing clears 1.5x.
 - Story bank add (never repeat): Stew Leonard's eggnog rock; Swamp nail polish (made up); barber who stares at the door (made up).
+
+## Daily review 2026-12-28, afternoon batch (stats 19:14 UTC, 189 reels)
+- Full tables in experiments.md under the same date. Built 306 hatepizza (exploit: own-the-flaw, true), 307 breakupsearch (wild: search-history format, made up), 308 holdout (explore: feature-holdout, made-up barber, real product fact). All female af_heart, paper style.
+- Facts, 306: The Hustle (2024), Entrepreneur 2014-09-23, Boing Boing 2014-09-18 (Botto Bistro, Richmond CA, 25% off for a one-star review, chef tired of ad sales pitches). "More than a thousand" uses the low count (1,083, Entrepreneur). "He said business went up" is the chef's own claim. The "Way too clean / great attitudes" card shortens Entrepreneur's quote; "Delicious food, priced fairly" is from The Hustle. Cerretini also admitted posting fake positive reviews: not used, no claim about Yelp's conduct.
+- Story bank add (never repeat): Botto Bistro one-star discount 2014; barber breakup search history (made up); barber who skips one in ten (made up).
+- Process: node_modules link target was missing again; linked /home/claude/ext/msghealth/node_modules -> /opt/npm-tools/node_modules.
