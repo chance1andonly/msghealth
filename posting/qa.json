@@ -1778,7 +1778,7 @@
   "305-staring-barber.mp4": {
     "approved": true,
     "sha1": "164c0c4ed91731df1901b138cbb855369562d64d",
-    "checked_at": "2026-12-28T07:34:12.142Z",
-    "note": "2026-12-28 qa+stills+flicker ok, original fiction, labelled. moral: waiting does nothing, one text brings them back; pivot: Clance notices when a regular goes quiet and drafts the text; grip: a barber trying to stare a client back, three Tuesdays gone; hook_type: absurd-action; experiment: none (wild: split-screen)"
+    "checked_at": "2026-12-28T16:22:14.768Z",
+    "note": "validated 2026-12-28 11:30 ET (stats 16:17 UTC): pronunciation OK (ASR matches every line); frames OK (stills per line, Clance only); analytics: absurd-action hook with a female voice like the best recent stories (274 1181, 278 488 views), split-screen (198 had 935), new topic after eggnog and polish stories. A judgment, not proven"
   }
 }
