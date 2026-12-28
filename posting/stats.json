@@ -585,7 +585,7 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 8,
+        "reels": 7,
         "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.223
@@ -808,13 +808,13 @@
     ]
   },
   "account_28d": {
-    "reach": 19633,
-    "profile_views": 34
+    "reach": 19790,
+    "profile_views": 35
   },
-  "updated": "2026-12-28T18:23:43.199Z",
+  "updated": "2026-12-28T19:14:50.902Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 191,
+  "reels_analyzed": 190,
   "by_hour": [
     {
       "hour": 18,
@@ -862,13 +862,13 @@
       "median_score": 122
     },
     {
-      "hour": 17,
-      "reels": 25,
-      "median_score": 122
-    },
-    {
       "hour": 16,
       "reels": 3,
+      "median_score": 121
+    },
+    {
+      "hour": 17,
+      "reels": 24,
       "median_score": 121
     },
     {
@@ -889,8 +889,8 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 10,
-      "median_score": 141
+      "reels": 9,
+      "median_score": 145
     },
     "9": {
       "reels": 14,
@@ -2601,15 +2601,6 @@
       "dur": 47.9,
       "views": 8,
       "retention": 0.17,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "90-aol-cancel",
-      "posted": "2026-11-29T22:19:46+0000",
-      "dur": 48.6,
-      "views": 127,
-      "retention": 0.226,
       "share_rate": 0,
       "save_rate": 0
     }
