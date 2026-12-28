@@ -1772,8 +1772,8 @@
   "304-swamp-polish.mp4": {
     "approved": true,
     "sha1": "82b129b46dd2c862a97b7c9d3aee5ceb608c6ea7",
-    "checked_at": "2026-12-28T07:34:12.059Z",
-    "note": "2026-12-28 qa+stills+flicker ok, original fiction, labelled. moral: a regular's absence shows in the one thing only they use; pivot: Clance notices when a regular goes quiet and drafts the text; grip: a polish only one woman wears, three Fridays gone; hook_type: absurd-action; experiment: none"
+    "checked_at": "2026-12-28T14:18:37.790Z",
+    "note": "validated 2026-12-28 09:2x ET after 14:16 UTC stats: pronunciation OK (ASR matches script), frames OK (Clance only), analytics: female absurd-action reason-to-come-back story, the shape of 274 tomatoes (1,181) and 278 corner roll (488) vs ~122 median"
   },
   "305-staring-barber.mp4": {
     "approved": true,
