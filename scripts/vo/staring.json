@@ -1,0 +1,147 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This barber thinks staring at the door works.",
+   "caps": [
+    "This barber thinks",
+    "^staring",
+    "at the door",
+    "works."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "His name is Ray, and Ray does not chase people.",
+   "caps": [
+    "His name is",
+    "^Ray,",
+    "and Ray does not",
+    "chase people."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Dennis hasn't shown up for three of his Tuesdays.",
+   "caps": [
+    "Dennis hasn't",
+    "shown up",
+    "for three of",
+    "his Tuesdays."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Tasha works the next chair, and tells Ray to send one text.",
+   "caps": [
+    "Tasha works",
+    "the next chair,",
+    "and tells Ray",
+    "to send",
+    "^one text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "He knows where we are.",
+   "caps": [
+    "~He knows",
+    "~where we are."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.0,
+   "voice": "am_adam"
+  },
+  {
+   "say": "So while Ray kept staring, Tasha started typing.",
+   "caps": [
+    "So while Ray",
+    "kept staring,",
+    "Tasha started",
+    "^typing."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Tuesday at two is yours, if you want it.",
+   "caps": [
+    "~Tuesday at two",
+    "~is yours,",
+    "~if you want it."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Dennis wrote back. I thought you gave it away.",
+   "caps": [
+    "Dennis wrote back.",
+    "~I thought you",
+    "~gave it away."
+   ],
+   "gap": 0.55,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "I made this up, but maybe you're a Ray too.",
+   "caps": [
+    "I made this up,",
+    "but maybe",
+    "you're a Ray too."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So how long have you been staring at your door?",
+   "caps": [
+    "So how long",
+    "have you been",
+    "^staring",
+    "at your door?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

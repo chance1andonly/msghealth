@@ -1762,5 +1762,23 @@
     "sha1": "e8ebcb9c8b514e30cfabd2221f08ee7a483deeb5",
     "checked_at": "2026-12-27T22:19:11.784Z",
     "note": "validated 2026-12-27 17:18 ET (stats 22:14 UTC): pronunciation OK (ASR: only Ibby/Krystal spelling differs); frames OK (12 stills, Clance only); facts OK (CBS and CSMonitor 2016: three or more hours, note text, frame); analytics: absurd-action number-stake hook matches the top story reels (274 1,181 views, 278 488); topic (learning for a regular) differs from 297 and 300; paper look not yet proven"
+  },
+  "303-eggnog-rock.mp4": {
+    "approved": true,
+    "sha1": "4bb4e09273eed4e6bccdf822882cdf024ff22007",
+    "checked_at": "2026-12-28T07:34:11.971Z",
+    "note": "2026-12-28 qa+stills+flicker ok, TRUE (Inc 2018, Long Island Press 2020, returnonhappiness; no rock weight claimed). moral: winning the argument can lose the customer, and most leave without one; pivot: Clance notices when a regular goes quiet and drafts the text; grip: a sour-eggnog fight behind a rule on a rock; hook_type: absurd-action; experiment: none"
+  },
+  "304-swamp-polish.mp4": {
+    "approved": true,
+    "sha1": "82b129b46dd2c862a97b7c9d3aee5ceb608c6ea7",
+    "checked_at": "2026-12-28T07:34:12.059Z",
+    "note": "2026-12-28 qa+stills+flicker ok, original fiction, labelled. moral: a regular's absence shows in the one thing only they use; pivot: Clance notices when a regular goes quiet and drafts the text; grip: a polish only one woman wears, three Fridays gone; hook_type: absurd-action; experiment: none"
+  },
+  "305-staring-barber.mp4": {
+    "approved": true,
+    "sha1": "164c0c4ed91731df1901b138cbb855369562d64d",
+    "checked_at": "2026-12-28T07:34:12.142Z",
+    "note": "2026-12-28 qa+stills+flicker ok, original fiction, labelled. moral: waiting does nothing, one text brings them back; pivot: Clance notices when a regular goes quiet and drafts the text; grip: a barber trying to stare a client back, three Tuesdays gone; hook_type: absurd-action; experiment: none (wild: split-screen)"
   }
 }

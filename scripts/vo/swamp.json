@@ -1,0 +1,134 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This ugly green polish has one customer.",
+   "caps": [
+    "This ugly",
+    "green polish",
+    "has",
+    "^one customer."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "It's called Swamp, and Gloria wears it every other Friday.",
+   "caps": [
+    "It's called",
+    "^Swamp,",
+    "and Gloria wears it",
+    "every other Friday."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Then three of her Fridays went by, with no Gloria.",
+   "caps": [
+    "Then three",
+    "of her Fridays",
+    "went by,",
+    "^with no Gloria."
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "The owner waited, and Swamp started getting thick.",
+   "caps": [
+    "The owner waited,",
+    "and Swamp",
+    "started getting",
+    "^thick."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So she finally sent Gloria a text.",
+   "caps": [
+    "So she finally",
+    "sent Gloria",
+    "a text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Nobody else will wear Swamp. Please come back.",
+   "caps": [
+    "~Nobody else",
+    "~will wear Swamp.",
+    "~Please come back."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Gloria came in, sat down, and asked for pink.",
+   "caps": [
+    "Gloria came in,",
+    "sat down,",
+    "and asked for",
+    "^pink."
+   ],
+   "gap": 0.6,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "I made Gloria up, but you've got a Gloria.",
+   "caps": [
+    "I made Gloria up,",
+    "but you've got",
+    "a Gloria."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So who is your green bottle waiting for?",
+   "caps": [
+    "So who is your",
+    "^green bottle",
+    "waiting for?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}

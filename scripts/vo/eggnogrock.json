@@ -1,0 +1,134 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.05,
+ "lines": [
+  {
+   "say": "This giant rock exists because of eggnog.",
+   "caps": [
+    "This giant rock",
+    "exists because of",
+    "^eggnog."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Stew Leonard had just opened his grocery store.",
+   "caps": [
+    "^Stew Leonard",
+    "had just opened",
+    "his grocery store."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "A woman walked in, and said the eggnog was sour.",
+   "caps": [
+    "A woman walked in,",
+    "and said",
+    "~the eggnog was sour."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Stew tasted it, and told her it was fine.",
+   "caps": [
+    "Stew tasted it,",
+    "and told her",
+    "~it was fine."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "She stormed out, and swore she'd never come back.",
+   "caps": [
+    "She stormed out,",
+    "and swore she'd",
+    "^never come back."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Stew won the argument, and lost the customer.",
+   "caps": [
+    "Stew won",
+    "the argument,",
+    "and lost",
+    "^the customer."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So he put a new rule on a rock. The customer is always right.",
+   "caps": [
+    "So he put",
+    "a new rule",
+    "on a rock.",
+    "~The customer",
+    "~is always right."
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Your customers probably won't yell first. They'll just stop booking.",
+   "caps": [
+    "Your customers",
+    "probably won't",
+    "yell first.",
+    "They'll just",
+    "^stop booking."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Clance notices when a regular goes quiet, and drafts the text.",
+   "caps": [
+    "~Clance",
+    "notices when",
+    "a regular goes quiet,",
+    "and drafts the text."
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "So who would your rock be about?",
+   "caps": [
+    "So who would",
+    "^your rock",
+    "be about?"
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "gain": 1.45
+  },
+  {
+   "say": "Comment, KEEP, to get a full retention audit.",
+   "caps": [
+    "~Comment KEEP to get",
+    "~a full retention audit."
+   ],
+   "gap": 0.2,
+   "speed": 1.0,
+   "gain": 1.45,
+   "show": "Comment KEEP to get a full retention audit."
+  }
+ ]
+}
