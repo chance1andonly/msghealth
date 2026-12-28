@@ -585,7 +585,7 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 10,
+        "reels": 9,
         "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.226
@@ -808,13 +808,13 @@
     ]
   },
   "account_28d": {
-    "reach": 19233,
+    "reach": 19411,
     "profile_views": 34
   },
-  "updated": "2026-12-28T14:16:04.627Z",
+  "updated": "2026-12-28T16:17:48.491Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 194,
+  "reels_analyzed": 193,
   "by_hour": [
     {
       "hour": 18,
@@ -828,7 +828,7 @@
     },
     {
       "hour": 11,
-      "reels": 17,
+      "reels": 16,
       "median_score": 130
     },
     {
@@ -889,7 +889,7 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 13,
+      "reels": 12,
       "median_score": 143
     },
     "9": {
@@ -2628,15 +2628,6 @@
       "dur": 36,
       "views": 143,
       "retention": 0.384,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "87-fired-boss",
-      "posted": "2026-11-29T16:16:34+0000",
-      "dur": 46.3,
-      "views": 117,
-      "retention": 0.265,
       "share_rate": 0,
       "save_rate": 0
     }
