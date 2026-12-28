@@ -592,7 +592,7 @@
       },
       {
         "value": "30-45",
-        "reels": 161,
+        "reels": 160,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.281
@@ -808,18 +808,23 @@
     ]
   },
   "account_28d": {
-    "reach": 19663,
+    "reach": 19691,
     "profile_views": 34
   },
-  "updated": "2026-12-27T23:17:18.797Z",
+  "updated": "2026-12-28T01:18:52.814Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 197,
+  "reels_analyzed": 196,
   "by_hour": [
     {
       "hour": 18,
       "reels": 3,
       "median_score": 145
+    },
+    {
+      "hour": 20,
+      "reels": 9,
+      "median_score": 133
     },
     {
       "hour": 11,
@@ -840,11 +845,6 @@
       "hour": 14,
       "reels": 5,
       "median_score": 127
-    },
-    {
-      "hour": 20,
-      "reels": 10,
-      "median_score": 124
     },
     {
       "hour": 7,
@@ -889,8 +889,8 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 16,
-      "median_score": 141
+      "reels": 15,
+      "median_score": 143
     },
     "9": {
       "reels": 14,
@@ -2655,15 +2655,6 @@
       "dur": 42.7,
       "views": 175,
       "retention": 0.203,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "83-knocker-upper",
-      "posted": "2026-11-29T01:19:13+0000",
-      "dur": 37.9,
-      "views": 9,
-      "retention": 0.194,
       "share_rate": 0,
       "save_rate": 0
     }
