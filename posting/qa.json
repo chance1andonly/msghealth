@@ -1700,8 +1700,8 @@
   "292-ninerings.mp4": {
     "approved": true,
     "sha1": "6dc4ee110a0c6db337f71fec44f005062bd33f09",
-    "checked_at": "2026-12-27T18:46:56.237Z",
-    "note": "paper style; feature facts checked against tryclance.com 12-27"
+    "checked_at": "2026-12-28T01:21:40.113Z",
+    "note": "validated 2026-12-27 20:22 ET (stats 01:18 UTC): pronunciation OK (ASR matches every line); frames OK (8 stills, Clance only); analytics: concrete-number missed-call hook, short (22.6s; 179 rude-beer at 24.5s held 0.456 retention), feature reel to restore the 4-in-10 product mix after four story reels, topic differs from dog bone and sign order. Feature reels have no view data yet, so this is a judgment, not proven"
   },
   "293-shoebox.mp4": {
     "approved": true,
