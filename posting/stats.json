@@ -585,7 +585,7 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 7,
+        "reels": 6,
         "median_views": 127,
         "median_share_rate": 0,
         "median_retention": 0.223
@@ -811,14 +811,14 @@
     "reach": 19790,
     "profile_views": 35
   },
-  "updated": "2026-12-28T19:14:50.902Z",
+  "updated": "2026-12-28T19:25:56.566Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 190,
+  "reels_analyzed": 189,
   "by_hour": [
     {
       "hour": 18,
-      "reels": 3,
+      "reels": 2,
       "median_score": 145
     },
     {
@@ -889,7 +889,7 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 9,
+      "reels": 8,
       "median_score": 145
     },
     "9": {
@@ -2592,15 +2592,6 @@
       "dur": 40.8,
       "views": 154,
       "retention": 0.349,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "91-voyager-shout",
-      "posted": "2026-11-29T23:16:10+0000",
-      "dur": 47.9,
-      "views": 8,
-      "retention": 0.17,
       "share_rate": 0,
       "save_rate": 0
     }
