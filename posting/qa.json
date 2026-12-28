@@ -1694,8 +1694,8 @@
   "291-colorhands.mp4": {
     "approved": true,
     "sha1": "89915e5e7e1222e59e8de0ae27c6e69f7ac8899a",
-    "checked_at": "2026-12-27T18:46:54.742Z",
-    "note": "paper style; feature facts checked against tryclance.com 12-27"
+    "checked_at": "2026-12-28T16:31:19.737Z",
+    "note": "validated 2026-12-28 11:35 ET (stats 16:17 UTC): pronunciation OK (ASR matches every line); frames OK (2 stills per line, Clance only); analytics: short (19s; under-30 retention 0.321 vs 0.283) concrete-scene hook, a feature reel to restore the 4-in-10 mix, every-plan feature. Feature reels have no view data yet, so this is a judgment, not proven"
   },
   "292-ninerings.mp4": {
     "approved": true,
