@@ -1790,8 +1790,8 @@
   "307-breakupsearch.mp4": {
     "approved": true,
     "sha1": "329904e20fcad490eee0a244608a734e010bf567",
-    "checked_at": "2026-12-28T19:40:53.476Z",
-    "note": "moral: people drift away silently and one timely text keeps them; pivot: Clance notices the break and drafts the text; grip: googling how to break up with his barber (labelled fiction); hook_type: absurd-action; experiment: none. qa+flicker+sheets ok"
+    "checked_at": "2026-12-28T22:18:29.605Z",
+    "note": "validated 2026-12-28 17:20 ET: pronunciation OK (ASR matches all 12 lines), frames OK (Clance only, caption zone clear), analytics: concrete-scene story hook under the winning story format, female voice, 36 s; should beat the typical recent reel (median 124 views), not predicted to match breakouts"
   },
   "308-holdout.mp4": {
     "approved": true,
