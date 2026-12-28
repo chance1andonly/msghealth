@@ -585,17 +585,10 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 9,
+        "reels": 8,
         "median_views": 127,
         "median_share_rate": 0,
-        "median_retention": 0.226
-      },
-      {
-        "value": "30-45",
-        "reels": 159,
-        "median_views": 124,
-        "median_share_rate": 0,
-        "median_retention": 0.283
+        "median_retention": 0.223
       },
       {
         "value": "under30",
@@ -603,6 +596,13 @@
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.321
+      },
+      {
+        "value": "30-45",
+        "reels": 158,
+        "median_views": 122,
+        "median_share_rate": 0,
+        "median_retention": 0.281
       }
     ],
     "experiment": [
@@ -808,13 +808,13 @@
     ]
   },
   "account_28d": {
-    "reach": 19411,
+    "reach": 19633,
     "profile_views": 34
   },
-  "updated": "2026-12-28T16:17:48.491Z",
+  "updated": "2026-12-28T18:23:43.199Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 193,
+  "reels_analyzed": 191,
   "by_hour": [
     {
       "hour": 18,
@@ -833,12 +833,12 @@
     },
     {
       "hour": 15,
-      "reels": 24,
+      "reels": 23,
       "median_score": 128
     },
     {
       "hour": 13,
-      "reels": 14,
+      "reels": 13,
       "median_score": 127
     },
     {
@@ -889,8 +889,8 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 12,
-      "median_score": 143
+      "reels": 10,
+      "median_score": 141
     },
     "9": {
       "reels": 14,
@@ -2610,24 +2610,6 @@
       "dur": 48.6,
       "views": 127,
       "retention": 0.226,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "89-waitress-fortune",
-      "posted": "2026-11-29T20:15:01+0000",
-      "dur": 51.6,
-      "views": 144,
-      "retention": 0.275,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "88-chewy-flowers",
-      "posted": "2026-11-29T18:29:04+0000",
-      "dur": 36,
-      "views": 143,
-      "retention": 0.384,
       "share_rate": 0,
       "save_rate": 0
     }
