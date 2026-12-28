@@ -585,10 +585,10 @@
     "length": [
       {
         "value": "45-60",
-        "reels": 11,
+        "reels": 10,
         "median_views": 127,
         "median_share_rate": 0,
-        "median_retention": 0.238
+        "median_retention": 0.226
       },
       {
         "value": "30-45",
@@ -808,13 +808,13 @@
     ]
   },
   "account_28d": {
-    "reach": 19781,
-    "profile_views": 35
+    "reach": 19233,
+    "profile_views": 34
   },
-  "updated": "2026-12-28T07:24:48.022Z",
+  "updated": "2026-12-28T14:16:04.627Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 195,
+  "reels_analyzed": 194,
   "by_hour": [
     {
       "hour": 18,
@@ -858,7 +858,7 @@
     },
     {
       "hour": 10,
-      "reels": 22,
+      "reels": 21,
       "median_score": 122
     },
     {
@@ -889,8 +889,8 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 14,
-      "median_score": 141
+      "reels": 13,
+      "median_score": 143
     },
     "9": {
       "reels": 14,
@@ -2637,15 +2637,6 @@
       "dur": 46.3,
       "views": 117,
       "retention": 0.265,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "86-ten-minute-fire",
-      "posted": "2026-11-29T15:22:46+0000",
-      "dur": 50.9,
-      "views": 135,
-      "retention": 0.252,
       "share_rate": 0,
       "save_rate": 0
     }
