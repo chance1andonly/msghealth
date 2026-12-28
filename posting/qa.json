@@ -1724,8 +1724,8 @@
   "296-umbrella.mp4": {
     "approved": true,
     "sha1": "ea1470d1a2e5172697b77739c3b2ec8c981812ae",
-    "checked_at": "2026-12-27T18:54:02.436Z",
-    "note": "paper style; feature facts checked against tryclance.com 12-27"
+    "checked_at": "2026-12-28T18:24:51.132Z",
+    "note": "validated 2026-12-28 13:26 ET (stats 18:23 UTC): pronunciation OK (whisper-small ASR matches every line; 'Clance flags' heard as 'Clant's flags', same sound); frames OK (20 stills, readable, Clance only, labelled made-up; flicker.py no A-B-A); analytics: concrete one-scene hook with a number (six weeks), short 23s, female voice like 274 (1181) and 278 (488); new topic after 305 wait-vs-text and 291 hands-free. Paper reels have no view data yet, so a judgment, not proven"
   },
   "297-plantcutting.mp4": {
     "approved": true,
