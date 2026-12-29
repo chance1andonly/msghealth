@@ -1798,5 +1798,11 @@
     "sha1": "27ac22eff57f1933044a790fc5cc08891cf834ce",
     "checked_at": "2026-12-29T00:20:16.392Z",
     "note": "validated 2026-12-28 19:25 ET: pronunciation OK (ASR matches script), frames OK (18 frames, Clance only), analytics: absurd-action barber hook, ~33s (30-45s band has best retention), female voice; topic differs from 306 pizza and 307 search history; stats refreshed 00:17Z (recent reels not yet scored). Caption trimmed to 3 hashtags."
+  },
+  "320-save-their-seat-1.mp4": {
+    "approved": true,
+    "sha1": "f8adf5bbe7318cd3514234621bce7dbae31f953d",
+    "checked_at": "2026-12-29T04:47:08.090Z",
+    "note": "owner approved part 1 in chat 2026-12-28 23:46 ET: post as is, do not rewrite or re-render. Series part 1 of 5, so no KEEP call to action by design"
   }
 }
