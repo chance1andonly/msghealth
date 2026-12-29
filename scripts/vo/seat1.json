@@ -1,73 +1,77 @@
 {
  "voice": "af_heart",
  "speed": 1.08,
- "start": 0.55,
+ "start": 0.4,
  "lines": [
   {
-   "say": "Your last client told you something. Do you still remember it?",
+   "say": "They both came in thirty days ago. Which one's overdue?",
    "caps": [
-    "Your last client",
-    "told you something.",
-    "Do you still",
-    "^remember it?"
+    "They both came in",
+    "thirty days ago.",
+    "~Which one's overdue?"
    ],
-   "gap": 0.26
+   "gap": 0.22
   },
   {
-   "say": "Maybe a job interview. A new puppy. A kid starting school.",
+   "say": "Marcus gets a fade. Livv gets color. Take a guess.",
    "caps": [
-    "Maybe a",
-    "job interview.",
-    "A new puppy.",
-    "A kid starting school."
+    "~Marcus gets a fade.",
+    "~Liv gets color.",
+    "^Take a guess."
    ],
-   "gap": 0.26
+   "gap": 1.15
   },
   {
-   "say": "Ask about it next time, and they feel known.",
+   "say": "It's Marcus. He comes every two weeks, so he's sixteen days late.",
    "caps": [
-    "Ask about it",
-    "next time,",
-    "and they",
-    "^feel known."
+    "^It's Marcus.",
+    "He comes every two weeks,",
+    "~so he's sixteen days late."
    ],
-   "gap": 0.26
+   "gap": 0.28
   },
   {
-   "say": "So before the next person sits down, write one line.",
+   "say": "Liv comes every eight weeks. She's right on track.",
    "caps": [
-    "So before the next",
-    "person sits down,",
-    "^write one line."
+    "Liv comes every",
+    "eight weeks.",
+    "She's right on track."
    ],
-   "gap": 0.26
+   "gap": 0.28
   },
   {
-   "say": "Their name, that one thing, and how often they come in.",
+   "say": "So next to every name, write how often they come in.",
    "caps": [
-    "~Their name,",
-    "~that one thing,",
-    "and how often",
+    "So next to",
+    "every name,",
+    "^write how often",
     "they come in."
    ],
-   "gap": 0.26
+   "gap": 0.28
   },
   {
-   "say": "That last part tells you when somebody's slipping. That's tip two.",
+   "say": "That's how you catch the next Marcus early.",
    "caps": [
-    "That last part",
-    "tells you when",
-    "somebody's slipping.",
-    "^That's tip two."
+    "That's how you",
+    "catch the next",
+    "Marcus early."
    ],
-   "gap": 0.26
+   "gap": 0.3
   },
   {
-   "say": "Saving their seat.",
+   "say": "Part two is the message to send him.",
    "caps": [
-    "~Saving their seat."
+    "~Part two is",
+    "~the message to send him."
    ],
-   "gap": 0.26
+   "gap": 0.3
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "~Save their seat."
+   ],
+   "gap": 0.3
   }
  ]
 }

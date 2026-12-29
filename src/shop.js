@@ -1,4 +1,4 @@
-// "Saving their seat" series: one detailed illustrated shop; the camera travels to a different spot for each beat.
+// "Save their seat" series: one detailed illustrated shop; the camera travels to a different spot for each beat.
 window.shopWorld = (K) => {
   const { x } = K, P = K.PAPER, O = K.ORANGE, INK = K.INK;
   const R = (px, py, w, h, r, f, s, lw) => K.box(px, py, w, h, r, f, s, lw);
@@ -88,6 +88,18 @@ window.shopReel = (tip, build) => window.paperReel((K) => {
     for (let i = 1; i < keys.length; i++) { const p = io((t - keys[i].t + 0.25) / 0.75); if (p <= 0) break; cur = { x: K.lerp(cur.x, keys[i].x, p), y: K.lerp(cur.y, keys[i].y, p), z: K.lerp(cur.z, keys[i].z, p) }; }
     return cur;
   };
+  // series banner: the name, which part this is, and five little seats so the next part is expected
+  const header = (t) => {
+    const x = K.x, total = cfg.total || 5;
+    x.save(); x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1;
+    K.text('SAVE THEIR SEAT', 540, 178, 40, { weight: 800, color: K.PAPER, track: 9 });
+    K.box(370, 204, 340, 72, 36, K.ORANGE); K.text(`PART ${tip} OF ${total}`, 540, 253, 38, { weight: 800, color: K.INK, track: 4 });
+    for (let i = 0; i < total; i++) {
+      const px = 540 + (i - (total - 1) / 2) * 74, on = i === tip - 1, c = on ? K.ORANGE : 'rgba(239,238,234,0.28)';
+      K.box(px - 17, 298, 34, 36, [14, 14, 5, 5], c); K.box(px - 23, 336, 46, 14, 7, c); K.box(px - 4, 350, 8, 14, 2, c);
+    }
+    x.restore();
+  };
   const draw = (t, reserved) => {
     const x = K.x, w = world(), c = camera(t), z = c.z * (1 + 0.012 * Math.sin(t * 0.7));
     x.save(); x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1;
@@ -95,16 +107,19 @@ window.shopReel = (tip, build) => window.paperReel((K) => {
     w.room(t); w.mirror(t); w.wall(t, cfg.ring ? cfg.ring(t) : 0); w.station(t); w.chair(t, reserved); cfg.props(t, w);
     x.restore();
     // shade the top and bottom so the words stay readable
-    [[0, 560, 0.85, 0], [1180, 1700, 0, 0.9]].forEach(([a, b, m, n]) => { const g = x.createLinearGradient(0, a, 0, b); g.addColorStop(0, `rgba(10,9,8,${m})`); g.addColorStop(1, `rgba(10,9,8,${n})`); x.fillStyle = g; x.fillRect(0, a, 1080, a ? 1920 - a : b - a); });
+    [[0, 720, 0.92, 0], [1180, 1700, 0, 0.9]].forEach(([a, b, m, n]) => { const g = x.createLinearGradient(0, a, 0, b); g.addColorStop(0, `rgba(10,9,8,${m})`); g.addColorStop(1, `rgba(10,9,8,${n})`); x.fillStyle = g; x.fillRect(0, a, 1080, a ? 1920 - a : b - a); });
+    header(t);
   };
   return {
-    name: `seat${tip}`, seriesTitle: 'SAVING THEIR SEAT', series: `TIP ${tip}`, hero: cfg.hero, sfx: cfg.sfx,
+    name: `seat${tip}`, hero: cfg.hero, sfx: cfg.sfx,
     scenes: [[0, (t) => draw(t, 0)]],
     ending: (t, a) => {
       draw(t, K.seg(t, a + 0.15, 0.55));
       const p = K.out(K.seg(t, a, 0.5));
-      K.serif('Saving their seat.', 540, 450 + (1 - p) * 40, 108, { a: p });
-      K.wordmark(1700, 190, K.seg(t, a + 0.4, 0.4) * 0.8);
+      K.serif('Save their seat.', 540, 500 + (1 - p) * 40, 118, { a: p });
+      const q = K.out(K.seg(t, a + 0.35, 0.45));
+      K.text(cfg.next, 540, 1600 + (1 - q) * 30, 46, { weight: 700, color: K.ORANGE, a: q });
+      K.wordmark(1720, 190, K.seg(t, a + 0.4, 0.4) * 0.8);
     },
   };
 });
