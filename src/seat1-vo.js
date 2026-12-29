@@ -2,14 +2,14 @@
 // caption chunk start times and when each clip starts. Don't edit by hand.
 window.VO_CLIPS = [
   { dur: 3.125, chunks: [["They both came in", 0.0], ["thirty days ago.", 0.99], ["~Which one's overdue?", 2.14]] }, // 00
-  { dur: 3.365, chunks: [["~Marcus gets a fade.", 0.0], ["~Liv gets color.", 1.55], ["^Take a guess.", 2.6]] }, // 01
+  { dur: 3.49, chunks: [["~Marcus gets a fade.", 0.0], ["~Dana gets color.", 1.51], ["^Take a guess.", 2.72]] }, // 01
   { dur: 3.68, chunks: [["^It's Marcus.", 0.0], ["He comes every two weeks,", 0.83], ["~so he's sixteen days late.", 2.25]] }, // 02
-  { dur: 2.865, chunks: [["Liv comes every", 0.0], ["eight weeks.", 1.56], ["She's right on track.", 1.75]] }, // 03
+  { dur: 2.99, chunks: [["Dana comes every", 0.0], ["eight weeks.", 1.69], ["She's right on track.", 1.88]] }, // 03
   { dur: 2.85, chunks: [["So next to", 0.0], ["every name,", 0.58], ["^write how often", 1.46], ["they come in.", 2.17]] }, // 04
   { dur: 2.005, chunks: [["That's how you", 0.0], ["catch the next", 0.76], ["Marcus early.", 1.11]] }, // 05
   { dur: 2.08, chunks: [["~Part two is", 0.0], ["~the message to send him.", 0.79]] }, // 06
   { dur: 0.98, chunks: [["~Save their seat.", 0.0]] }, // 07
 ];
-window.VO_AT = [0.4, 3.92, 8.58, 12.68, 15.96, 19.23, 21.68, 24.2];
-window.VO_SHOW = ["They both came in thirty days ago. Which one's overdue?", "Marcus gets a fade. Livv gets color. Take a guess.", "It's Marcus. He comes every two weeks, so he's sixteen days late.", "Liv comes every eight weeks. She's right on track.", "So next to every name, write how often they come in.", "That's how you catch the next Marcus early.", "Part two is the message to send him.", "Save their seat."];
-window.VO_TEXT = ["They both came in thirty days ago. Which one's overdue?", "Marcus gets a fade. Livv gets color. Take a guess.", "It's Marcus. He comes every two weeks, so he's sixteen days late.", "Liv comes every eight weeks. She's right on track.", "So next to every name, write how often they come in.", "That's how you catch the next Marcus early.", "Part two is the message to send him.", "Save their seat."];
+window.VO_AT = [0.4, 3.92, 8.71, 12.8, 16.21, 19.48, 21.93, 24.45];
+window.VO_SHOW = ["They both came in thirty days ago. Which one's overdue?", "Marcus gets a fade. Dana gets color. Take a guess.", "It's Marcus. He comes every two weeks, so he's sixteen days late.", "Dana comes every eight weeks. She's right on track.", "So next to every name, write how often they come in.", "That's how you catch the next Marcus early.", "Part two is the message to send him.", "Save their seat."];
+window.VO_TEXT = ["They both came in thirty days ago. Which one's overdue?", "Marcus gets a fade. Dana gets color. Take a guess.", "It's Marcus. He comes every two weeks, so he's sixteen days late.", "Dana comes every eight weeks. She's right on track.", "So next to every name, write how often they come in.", "That's how you catch the next Marcus early.", "Part two is the message to send him.", "Save their seat."];

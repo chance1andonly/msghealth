@@ -31,10 +31,11 @@ window.shopReel(1, (K) => {
       const gone = off(t, 4);
       if (gone > 0) { x.save(); x.globalAlpha *= gone;
         card(384, 'Marcus', 'fade', 'every 2 weeks', '16 days late', true, K.clamp(0.75 + t * 0.8));
-        card(696, 'Liv', 'color', 'every 8 weeks', '26 days to go', false, K.clamp(0.7 + t * 0.7));
+        card(696, 'Dana', 'color', 'every 8 weeks', '26 days to go', false, K.clamp(0.7 + t * 0.7));
         w.R(440, 996, 200, 38, 19, 'rgba(10,9,8,0.82)'); K.text('example clients', 540, 1023, 24, { weight: 600, color: K.PAPER });
         // the hook is readable from the very first frame
-        const h = 1 - K.seg(t, K.at(1, 0) - 0.2, 0.25); K.serif('Which one\u2019s', 540, 500, 112, { a: h }); K.serif('overdue?', 540, 610, 124, { a: h, italic: true, color: O });
+        const h = 1 - K.seg(t, K.at(1, 0) - 0.2, 0.25);
+        x.save(); x.setTransform(1, 0, 0, 1, 0, 0); K.serif('Which one\u2019s', 540, 480, 108, { a: h }); K.serif('overdue?', 540, 600, 124, { a: h, italic: true, color: O }); x.restore();
         // three-beat countdown while the viewer guesses
         const g0 = K.at(1, 2) + 0.55, n = Math.floor((t - g0) / 0.42);
         if (n >= 0 && n < 3 && t < K.at(2, 0) - 0.1) { w.D(540, 1090, 56, O); K.text(String(3 - n), 540, 1112, 64, { weight: 800, color: I }); }
@@ -44,7 +45,7 @@ window.shopReel(1, (K) => {
       if (b > 0) { x.save(); x.translate(540, 920 + (1 - K.out(b)) * 200); x.rotate(-0.02); x.globalAlpha *= K.clamp(b * 2);
         w.soft(() => w.R(-270, -170, 540, 340, 14, '#7a3f28'), 50, 30); w.R(-254, -158, 508, 316, 8, K.PAPER);
         w.L(30, -140, 30, 140, 'rgba(200,85,43,0.5)', 3); for (let i = 0; i < 3; i++) w.L(-225, -40 + i * 80, 225, -40 + i * 80, 'rgba(40,70,120,0.25)', 3);
-        ['Marcus', 'Liv', 'Jo'].forEach((n, i) => K.hand(n, -220, -54 + i * 80, 66, { align: 'left' }));
+        ['Marcus', 'Dana', 'Jo'].forEach((n, i) => K.hand(n, -220, -54 + i * 80, 66, { align: 'left' }));
         ['2 weeks', '8 weeks', '5 weeks'].forEach((s, i) => { const p = K.seg(t, K.at(4, 2) + i * 0.4, 0.45); if (p > 0) { x.save(); x.beginPath(); x.rect(55, -118 + i * 80, 210 * p, 92); x.clip(); K.hand(s, 60, -54 + i * 80, 62, { align: 'left', color: '#c8552b' }); x.restore(); } });
         x.restore(); }
       // part two teaser: the draft, still hidden

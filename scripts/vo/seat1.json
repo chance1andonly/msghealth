@@ -13,10 +13,10 @@
    "gap": 0.22
   },
   {
-   "say": "Marcus gets a fade. Livv gets color. Take a guess.",
+   "say": "Marcus gets a fade. Dana gets color. Take a guess.",
    "caps": [
     "~Marcus gets a fade.",
-    "~Liv gets color.",
+    "~Dana gets color.",
     "^Take a guess."
    ],
    "gap": 1.15
@@ -31,9 +31,9 @@
    "gap": 0.28
   },
   {
-   "say": "Liv comes every eight weeks. She's right on track.",
+   "say": "Dana comes every eight weeks. She's right on track.",
    "caps": [
-    "Liv comes every",
+    "Dana comes every",
     "eight weeks.",
     "She's right on track."
    ],
