@@ -1,0 +1,162 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "A village called Dull teamed up with a town called Boring.",
+   "caps": [
+    "A",
+    "village",
+    "called",
+    "Dull",
+    "teamed",
+    "up",
+    "with",
+    "a",
+    "town",
+    "called",
+    "Boring."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Then they asked Bland. Bland said yes.",
+   "caps": [
+    "Then",
+    "they",
+    "asked",
+    "Bland.",
+    "Bland",
+    "said",
+    "yes."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Now people go sightseeing at the road sign.",
+   "caps": [
+    "Now",
+    "people",
+    "go",
+    "sightseeing",
+    "at",
+    "the",
+    "road",
+    "sign."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So what's dull at your shop?",
+   "caps": [
+    "So",
+    "what's",
+    "dull",
+    "at",
+    "your",
+    "shop?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Tuesday. Two o'clock.",
+   "caps": [
+    "Tuesday.",
+    "Two",
+    "o'clock."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Stop hiding it. Name it.",
+   "caps": [
+    "Stop",
+    "hiding",
+    "it.",
+    "Name",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "The quiet cut.",
+   "caps": [
+    "The",
+    "quiet",
+    "cut."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "No small talk. No questions. Just hair.",
+   "caps": [
+    "No",
+    "small",
+    "talk.",
+    "No",
+    "questions.",
+    "Just",
+    "hair."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Somebody in your phone needs that.",
+   "caps": [
+    "Somebody",
+    "in",
+    "your",
+    "phone",
+    "needs",
+    "that."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Send them this.",
+   "caps": [
+    "Send",
+    "them",
+    "this."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Tuesday is dull here. Want the quiet cut?",
+   "caps": [
+    "Tuesday",
+    "is",
+    "dull",
+    "here.",
+    "Want",
+    "the",
+    "quiet",
+    "cut?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

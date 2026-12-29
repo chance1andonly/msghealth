@@ -1834,5 +1834,11 @@
     "sha1": "80a1dda93e8c8d99f5e73bc35410d1aa026d1708",
     "checked_at": "2026-12-29T18:03:42.945Z",
     "note": "fast cut, checks passed; facts: CNN, Washington Post Oct 2018"
+  },
+  "332-true-story-dull-boring.mp4": {
+    "approved": true,
+    "sha1": "9ff819a868cd9b98f737d6c0d9995277aaa93907",
+    "checked_at": "2026-12-29T19:33:45.681Z",
+    "note": "fast cut, checks passed"
   }
 }
