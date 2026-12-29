@@ -6,7 +6,10 @@ const { sfx, vo, T, DUR } = await film.page.evaluate(() => ({ sfx: window.SFX, v
 const D = 'assets/sfx/drive/', S = { whoosh: [D + 'woosh-fav1.mp3', 0.341], riser: [D + 'riser-2.mp3', 1.513], tick: [D + 'knock-wood.mp3', 0.287, 0.7], msg: [D + 'ui-message.mp3', 0.281], click: ['assets/sfx/click-mouse-soft.wav', 0.009], type: [D + 'typing-fast.mp3', 0.086, 1.5], count: [D + 'counter-readout.mp3', 0.589, 1.3], chime: ['assets/audio/doorchime.wav', 0], hit: [D + 'impact-2.mp3', 0.148] };
 // any name from assets/sfx/cinema/library.json works as a kind; so does any file of the CC0 kit in assets/sfx (without .wav)
 for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/sfx/cinema/library.json'))))) S[k] = [`assets/sfx/cinema/${k}.mp3`, v.anchor];
-const px = path.join(ROOT, 'assets/sfx/pixabay/library.json'); if (fs.existsSync(px)) for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(px)))) S[k] = [`assets/sfx/pixabay/${k}.mp3`, v.anchor];
+const px = path.join(ROOT, 'assets/sfx/pixabay/library.json'); if (fs.existsSync(px)) for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(px)))) if (fs.existsSync(path.join(ROOT, `assets/sfx/pixabay/${k}.mp3`))) S[k] = [`assets/sfx/pixabay/${k}.mp3`, v.anchor];
+// the Pixabay sounds are locked away in a public repo (scripts/sfx-unpack.sh); without them use open-licence stand-ins
+const STAND = [[/click|snap/, 'click-toggle-firm'], [/pop/, 'pop-light'], [/metal|boom|stutter|pulse/, 'impact-light-soft'], [/swell|sweep|reveal|rev/, 'swipe-slow-soft'], [/./, 'swipe-fast-firm']];
+for (const c of sfx) if (/^px-/.test(c.kind) && !S[c.kind]) { const k = STAND.find(([r]) => r.test(c.kind))[1]; S[c.kind] = S[k] || [`assets/sfx/${k}.wav`, 0.02]; }
 // a sound whose tail runs past the end carries on at the start, so the loop has no gap
 if (T.loop) for (const c of [...sfx]) if (c.t > DUR - 2.2) sfx.push({ ...c, t: c.t - DUR });
 for (const c of sfx) if (!S[c.kind] && fs.existsSync(path.join(ROOT, `assets/sfx/${c.kind}.wav`))) S[c.kind] = [`assets/sfx/${c.kind}.wav`, 0.02];

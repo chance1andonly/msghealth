@@ -46,7 +46,7 @@ async function worker(k, from, to) {
   const film = await openFilm(ENTRY);
   const out = path.join(TMP, `part${k}.mp4`);
   const ff = spawn(FFMPEG, ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-    '-c:v', 'libx264', '-preset', 'slow', ...(/^(motion|fast)/.test(ENTRY) ? ['-crf', '21', '-maxrate', '10M', '-bufsize', '20M'] : ['-crf', '17', '-tune', 'animation']), '-pix_fmt', 'yuv420p', '-r', String(FPS), out], { stdio: ['pipe', 'inherit', 'inherit'] });
+    '-c:v', 'libx264', '-preset', 'slow', ...(/^(motion|fast)/.test(ENTRY) ? ['-crf', '23', '-maxrate', '8M', '-bufsize', '20M'] : ['-crf', '17', '-tune', 'animation']), '-pix_fmt', 'yuv420p', '-r', String(FPS), out], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let f = from; f < to; f++) {
     const buf = await film.frame(f / FPS, 'image/jpeg', 0.96);
     if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
