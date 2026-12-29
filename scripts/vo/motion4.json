@@ -1,0 +1,84 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "They left you on read. Now what?",
+   "caps": [
+    "They left you on read. Now what?"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Don't send another one tonight.",
+   "caps": [
+    "Don't send another one tonight."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Quiet isn't always a no.",
+   "caps": [
+    "Quiet isn't always a no."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "It could be a new job, a tight month, or a busy one.",
+   "caps": [
+    "It could be a new job, a tight month, or a busy one."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "So wait one usual gap. For Marcus, that's two weeks.",
+   "caps": [
+    "So wait one usual gap. For Marcus, that's two weeks."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Then try one last time.",
+   "caps": [
+    "Then try one last time."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Saw this and thought of you.",
+   "caps": [
+    "Saw this and thought of you."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Still quiet? Let them go kindly.",
+   "caps": [
+    "Still quiet? Let them go kindly."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "The door stays open.",
+   "caps": [
+    "The door stays open."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Part five is why we care this much.",
+   "caps": [
+    "Part five is why we care this much."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save their seat."
+   ],
+   "gap": 0.2
+  }
+ ]
+}

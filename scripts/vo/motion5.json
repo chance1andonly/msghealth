@@ -1,0 +1,84 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "I built this to answer one question. Who stopped coming in?",
+   "caps": [
+    "I built this to answer one question. Who stopped coming in?"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "My mom does hair. Her chair paid our bills.",
+   "caps": [
+    "My mom does hair. Her chair paid our bills."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Some regulars slowly stopped coming.",
+   "caps": [
+    "Some regulars slowly stopped coming."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Nobody complained.",
+   "caps": [
+    "Nobody complained."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "She found out after the chair had been empty for months.",
+   "caps": [
+    "She found out after the chair had been empty for months."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "The software we found cost more than we could afford.",
+   "caps": [
+    "The software we found cost more than we could afford."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "So I started building our own.",
+   "caps": [
+    "So I started building our own."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Clance learns how often each client comes in,",
+   "caps": [
+    "Clance learns how often each client comes in,"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "and shows you who's slipping, while you can still say hi.",
+   "caps": [
+    "and shows you who's slipping, while you can still say hi."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment KEEP to get a full retention audit."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save their seat."
+   ],
+   "gap": 0.2
+  }
+ ]
+}

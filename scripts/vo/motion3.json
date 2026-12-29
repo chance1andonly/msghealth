@@ -1,0 +1,84 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "Is twenty percent off worth it, if he was coming back anyway?",
+   "caps": [
+    "Is twenty percent off worth it, if he was coming back anyway?"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Say a cut is forty dollars.",
+   "caps": [
+    "Say a cut is forty dollars."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "You just gave away eight.",
+   "caps": [
+    "You just gave away eight."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Ten regulars, that's eighty dollars.",
+   "caps": [
+    "Ten regulars, that's eighty dollars."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "And some of them weren't leaving. They just forgot.",
+   "caps": [
+    "And some of them weren't leaving. They just forgot."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "A discount says, we had a slow week.",
+   "caps": [
+    "A discount says, we had a slow week."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "It doesn't say, we noticed you.",
+   "caps": [
+    "It doesn't say, we noticed you."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "So lead with their name, not a number.",
+   "caps": [
+    "So lead with their name, not a number."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Save the deal for when price is the real problem.",
+   "caps": [
+    "Save the deal for when price is the real problem."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Part four. What if nobody answers?",
+   "caps": [
+    "Part four. What if nobody answers?"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save their seat."
+   ],
+   "gap": 0.2
+  }
+ ]
+}

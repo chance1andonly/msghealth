@@ -1,0 +1,28 @@
+// "Save their seat" series frame for motion reels: beat grid, header, sign-off card and seamless loop. A part only writes its own chain.
+// seatPart(n, (S) => ({ beats:[...], hold:[rect], holdFill, holdInner?, next, draw(t), sfx, blurs, lit?(t) }))
+// draw(t) must also look right for t in [-1.2, 0]: the loop shows it there. Keep words above y 1580 (Instagram covers the bottom).
+window.seatPart = (n, make) => {
+  const K = window.motionKit(), { x, W, H, CX, CY, C, E, lerp, clamp, seg, clip, fill, shade, vig, glow, type, fitSize, lineW, slam, rr, track, shape, line, seat, wordmark } = K, B = 60 / 95, D = 7.9, DUR = 30.3, LP = DUR - 1.2, b = (k) => D + k * B, END = b(29.5) - 0.12;
+  const A = [], S = { ...K, B, D, DUR, LP, END, b, A,
+    foot: (name, t, o) => (w, h) => clip(x, name, t, -w / 2, -h / 2, w, h, o),
+    night: (t, hot = 1) => glow(t, C.ink, [[C.orange, 0.15, 0.08, 0.8, 0.6], [C.hot, 1.05, 1.0, 0.5 * hot, 0.8]], 1),
+    day: (t) => glow(t, C.cream, [[C.orange, 0.05, 0.08, 0.8, 0.7], [C.amber, 1, 0.95, 0.8, 0.6]], 1),
+    spread: (t, at, px, py, d, draw) => { const p = seg(t, at, d); if (p <= 0) return; if (p >= 1) return draw(t); x.save(); x.beginPath(); x.arc(px, py, E.out(p) * 2000, 0, 7); x.clip(); draw(t); x.restore(); },
+    on: (t, a, z = 99, i = 0.16, o = 0.14) => Math.min(seg(t, a, i), 1 - seg(t, z - o, o)), pop: (t, a, d = 0.6) => E.spring(seg(t, a, d)),
+    top: (t, a, z, s, o = {}) => line(t, a, z, s, CX, o.y || 450, o.size || 165, { c: S.light(t) ? C.ink : C.cream, ...o }), low: (t, a, z, s, o = {}) => line(t, a, z, s, CX, o.y || 1540, o.size || 170, { f: 'it', c: S.light(t) ? '#c8431a' : C.orange, ...o }),
+    typed: (t, a, d, s) => s.slice(0, Math.floor(seg(t, a, d) * s.length + 0.001)) + (t > a - 0.1 && t < a + d + 0.25 ? '|' : ''),
+    disc: (px, py, r, f) => { if (r <= 0) return; x.beginPath(); x.arc(px, py, r, 0, 7); x.fillStyle = f; x.fill(); }, seg2: (px, py, qx, qy, c, w) => { x.beginPath(); x.moveTo(px, py); x.lineTo(qx, qy); x.strokeStyle = c; x.lineWidth = w; x.lineCap = 'round'; x.stroke(); },
+    at: (px, py, k, fn, rot = 0) => { if (k <= 0) return; x.save(); x.translate(px, py); x.rotate(rot); x.scale(k, k); fn(); x.restore(); },
+    puppy: () => { S.disc(0, 0, 70, '#d9a56b'); [-1, 1].forEach((s) => { x.save(); x.translate(s * 68, -22); x.rotate(-s * 0.4); x.beginPath(); x.ellipse(0, 18, 25, 50, 0, 0, 7); x.fillStyle = '#8a5a3b'; x.fill(); x.restore(); }); S.disc(-25, -14, 9, C.ink); S.disc(25, -14, 9, C.ink); S.disc(0, 18, 13, C.ink); S.disc(0, 46, 11, C.hot); } };
+  const cfg = make(S); cfg.beats.forEach((k, i) => A.push(i === 0 ? 0.1 : b(k))); const P = cfg.build(); S.light = P.light || (() => false); window.VO_AT = A;
+  const endcard = (t) => { const bx = track(t, [[0, P.hold], [END, [CX, CY, 1120, 1960, 0, 0], 0.55, E.io]]), c = P.holdChair ? 1 : seg(t, END + 0.05, 0.35);
+    shape(bx, { fill: P.holdFill || C.orange, shadow: 0.35 * (1 - seg(t, END, 0.4)) }, (w, h) => { if (P.holdInner && t < END + 0.2) { x.save(); x.globalAlpha *= 1 - seg(t, END - 0.02, 0.2); P.holdInner(t, w, h); x.restore(); } if (c > 0) clip(x, 'chair', Math.max(0, t - END) + 0.3, -w / 2, -h / 2, w, h, { a: c, z: 1.16, ox: 0.62, filter: 'contrast(1.05) saturate(1.1)' }); });
+    vig(0.9 * seg(t, END + 0.1, 0.4) ); line(t, A[A.length - 1], LP + 0.12, 'save their', CX, 470, 230, { f: 'it' }); const v = A[A.length - 1] + 0.42, z = E.in(seg(t, LP, 0.28)); if (z < 1) { x.save(); x.translate(0, -900 * z); slam(t, v, 'SEAT', CX, 790, fitSize('SEAT', 900), { c: C.orange, a: 1 - z }); x.restore(); }
+    for (let i = 0; i < 5; i++) { const p = S.pop(t, END + 0.45 + i * 0.07, 0.6), out = E.in(seg(t, LP + i * 0.03, 0.25)); if (p <= 0 || out >= 1 || (i === n - 1 && t > LP)) continue; seat(CX + (i - 2) * 100, lerp(1300, 1440, p), 1.5 * p * (1 - out), i < n ? C.orange : 'rgba(243,238,230,0.5)'); }
+    const q = E.expo(seg(t, END + 0.95, 0.5)) * (1 - seg(t, LP, 0.18)); type(P.next, CX, 1570 + (1 - q) * 30, 84, { f: 'it', a: q }); wordmark(1625, 190, q); };
+  const loop = (t) => { const u = t - DUR, [cx, cy, w, h, r] = track(t, [[0, [CX + (n - 3) * 100, 1436, 62, 90, 16]], [LP, [CX, 1150, 420, 300, 110], 0.36, E.io], [LP + 0.26, [CX, CY, 1084, 1924, 0], 0.62, E.io]]); if (t <= LP) return; x.save(); x.beginPath(); x.roundRect(cx - w / 2, cy - h / 2, w, h, Math.min(r, w / 2, h / 2)); x.clip(); fill(C.orange); const a = seg(t, LP + 0.3, 0.35); if (a > 0) { x.save(); P.draw(u); x.restore(); if (a < 1) { x.globalAlpha = 1 - a; fill(C.orange); } } x.restore(); };
+  window.motionReel(K, { name: `motion${n}`, dur: DUR, scenes: [[0, DUR, (t) => { if (t < END + 0.62) P.draw(t); if (t > END) endcard(t); loop(t); }]], blurs: [...P.blurs, END, END + 0.25, LP, LP + 0.35, LP + 0.6],
+    header: (t) => { if (t > END + 0.1 && t < LP + 0.6) return; x.save(); if (t > LP) x.translate(0, -260 * (1 - E.out(seg(t, LP + 0.6, 0.45)))); rr(CX - 262, 150, 524, 74, 37, 'rgba(11,10,10,0.85)'); type('SAVE THEIR SEAT', CX - 226, 198, 32, { al: 'left', f: 'bold', tr: 0.04 }); rr(CX + 106, 162, 144, 50, 25, C.orange); type(`PART ${n}/5`, CX + 178, 197, 28, { f: 'bold', c: C.ink, tr: -0.01 }); if (P.label && P.label(t)) type('example client' + (P.many ? 's' : ''), CX, 268, 28, { f: 'mid', c: S.light(t) ? C.ink : C.cream, a: 0.75, tr: 0 }); x.restore(); },
+    track: { file: 'assets/music/lounge.m4a', from: 16.2 - D, dropAt: D, pre: 0.2, post: 0.22, calm: true, loop: 0.5 },
+    sfx: [...P.sfx.map(([t, kind, gain]) => ({ t, kind, gain })), { t: END + 0.2, kind: 'swoosh-soft', gain: 0.3 }, { t: b(31), kind: 'chime', gain: 0.45 }, { t: LP + 0.35, kind: 'swoosh-soft', gain: 0.28 }] });
+};
