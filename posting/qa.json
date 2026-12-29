@@ -1796,7 +1796,7 @@
   "308-holdout.mp4": {
     "approved": true,
     "sha1": "27ac22eff57f1933044a790fc5cc08891cf834ce",
-    "checked_at": "2026-12-28T19:40:53.613Z",
-    "note": "moral: reach out to quiet regulars and check what your text really did; pivot: Clance holds back 1 in 10 flagged clients at random; grip: ignoring one of ten on purpose (labelled fiction, no outcome claimed); hook_type: absurd-action; experiment: none. qa+flicker+sheets ok"
+    "checked_at": "2026-12-29T00:20:16.392Z",
+    "note": "validated 2026-12-28 19:25 ET: pronunciation OK (ASR matches script), frames OK (18 frames, Clance only), analytics: absurd-action barber hook, ~33s (30-45s band has best retention), female voice; topic differs from 306 pizza and 307 search history; stats refreshed 00:17Z (recent reels not yet scored). Caption trimmed to 3 hashtags."
   }
 }
