@@ -95,7 +95,7 @@ window.shopReel = (tip, build) => window.paperReel((K) => {
     w.room(t); w.mirror(t); w.wall(t, cfg.ring ? cfg.ring(t) : 0); w.station(t); w.chair(t, reserved); cfg.props(t, w);
     x.restore();
     // shade the top and bottom so the words stay readable
-    [[0, 560, 0.85, 0], [1180, 1700, 0, 0.9]].forEach(([a, b, m, n]) => { const g = x.createLinearGradient(0, a, 0, b); g.addColorStop(0, `rgba(10,9,8,${m})`); g.addColorStop(1, `rgba(10,9,8,${n})`); x.fillStyle = g; x.fillRect(0, a, 1080, b - a); });
+    [[0, 560, 0.85, 0], [1180, 1700, 0, 0.9]].forEach(([a, b, m, n]) => { const g = x.createLinearGradient(0, a, 0, b); g.addColorStop(0, `rgba(10,9,8,${m})`); g.addColorStop(1, `rgba(10,9,8,${n})`); x.fillStyle = g; x.fillRect(0, a, 1080, a ? 1920 - a : b - a); });
   };
   return {
     name: `seat${tip}`, seriesTitle: 'SAVING THEIR SEAT', series: `TIP ${tip}`, hero: cfg.hero, sfx: cfg.sfx,
