@@ -4,9 +4,9 @@
 (() => {
   const K = window.motionKit(), { x, W, H, CX, CY, C, E, clamp, lerp, seg, rnd, clip, fill, shade, vig, glow, type, fitSize, lineW, scrim, slam, rr, lift, track, shape, line, seat, cursor, wordmark } = K;
   const B = 60 / 95, D = 7.9, b = (n) => D + n * B;
-  window.VO_AT = [0.1, b(-9), b(-7), 4.8, D, b(2), b(7), b(12), b(17.5), b(21.5), b(25), b(27.5)];
-  const A = window.VO_AT, V = window.VO_CLIPS, say = (l, c = 0) => A[l] + V[l].chunks[c][1], DUR = 28.3;
-  const Q = A[1] - 0.12, M = A[2] - 0.12, N = A[3] - 0.14, K3 = b(-3), R = b(2) - 0.05, L8 = say(5, 1) - 0.15, G = b(7) - 0.1, CAL = b(12) - 0.1, DIVE = say(7, 1) + 0.25, UI = b(17.5) - 0.12, ROW = A[9] + 0.1, TAP = say(9, 1) + 0.12, MSG = b(25) - 0.2, END = b(27.5) - 0.12;
+  window.VO_AT = [0.1, b(-9), b(-7), 4.8, D, b(2), b(7), b(12), b(17.5), b(22.5), b(26.5), b(29.5)];
+  const A = window.VO_AT, V = window.VO_CLIPS, say = (l, c = 0) => A[l] + V[l].chunks[c][1], DUR = 30.3, LP = DUR - 1.2; // 48 beats = 12 bars, so picture and music both loop
+  const Q = A[1] - 0.12, M = A[2] - 0.12, N = A[3] - 0.14, K3 = b(-3), R = b(2) - 0.05, L8 = say(5, 1) - 0.15, G = b(7) - 0.1, CAL = b(12) - 0.1, DIVE = say(7, 1) + 0.25, UI = b(17.5) - 0.12, ROW = A[9] + 0.1, TAP = say(9, 1) + 0.12, MSG = b(26.5) - 0.2, END = b(29.5) - 0.12;
   const foot = (name, t, o) => (w, h) => clip(x, name, t, -w / 2, -h / 2, w, h, o);
 
   // ---------- backgrounds: each one spreads out of (or shrinks into) the object on stage
@@ -80,7 +80,13 @@
 
   // typing dots -> the five seats
   const dots = (t) => { if (t < MSG + 0.35) return; for (let i = 0; i < 5; i++) { const src = Math.min(i, 2), born = E.spring(seg(t, MSG + 0.35 + src * 0.07, 0.5)), f = E.io(seg(t, END + 0.08 + i * 0.05, 0.75)), j = t < END ? Math.max(0, Math.sin(t * 9 - src * 0.7)) : 0, sx = 212 + src * 92, sy = 1196 - src * 3 - j * 26; if (i > 2 && f <= 0) continue;
-      const px1 = lerp(sx, CX + (i - 2) * 100, f), py1 = lerp(sy, 1490, f) - Math.sin(f * Math.PI) * 160; if (f < 0.75) { x.beginPath(); x.arc(px1, py1, 29 * born, 0, 7); x.fillStyle = f > 0.3 && i ? 'rgba(243,238,230,0.7)' : f > 0.3 ? C.orange : C.ink; x.fill(); } else seat(px1, py1, 1.5 * lerp(0.7, 1, E.spring(seg(f, 0.75, 0.25))), i ? 'rgba(243,238,230,0.5)' : C.orange); } };
+      const lv = seg(t, LP + i * 0.03, 0.25); if (lv >= 1 || (i === 0 && t > LP)) continue; const px1 = lerp(sx, CX + (i - 2) * 100, f), py1 = lerp(sy, 1490, f) - Math.sin(f * Math.PI) * 160; if (f < 0.75) { x.beginPath(); x.arc(px1, py1, 29 * born, 0, 7); x.fillStyle = f > 0.3 && i ? 'rgba(243,238,230,0.7)' : f > 0.3 ? C.orange : C.ink; x.fill(); } else seat(lerp(px1, CX - 200, E.in(lv)), py1, (1 - lv) * 1.5 * lerp(0.7, 1, E.spring(seg(f, 0.75, 0.25))), i ? 'rgba(243,238,230,0.5)' : C.orange); } };
+
+  const loop = (t) => { const u = t - DUR, q = E.io(seg(t, LP + 0.56, 0.56)), rev = (y, h, name, tt, o, cy, oy) => { if (q <= 0) return; x.save(); x.beginPath(); x.rect(0, y, W, h); x.clip(); shape([540, cy, 1080, 980, 0, 0], {}, (w, k) => { foot(name, tt, o)(w, k); if (oy) shade(0.2); }); x.restore(); };
+    rev(965, 960 * q, 'dye2', u + 1.6, { z: 1.1 }, 1430, 0); rev(975 - 980 * q, 980 * q, 'clippers', u + 1.3, { z: 1.12, oy: -0.2 }, 490, 1);
+    line(t, LP + 0.5, 99, 'they both came in', CX, 640, 150, { f: 'it', st: 0.05 });
+    const bx = track(t, [[0, [CX - 200, 1486, 62, 90, 16, 0]], [LP, [CX, 1200, 420, 150, 75, -0.03], 0.32, E.io], [LP + 0.24, [540, 970, 1500, 270, 0, -0.09], 0.5, E.io]]);
+    if (t > LP) shape(bx, { fill: C.orange }, () => { const s0 = fitSize('30 DAYS AGO', 960); type('30 DAYS AGO', 14 - u * 14, s0 * 0.36 + (1 - E.out(seg(t, LP + 0.45, 0.4))) * 300, s0, { c: C.ink }); }); };
 
   const draw = (t) => {
     // backgrounds
@@ -91,7 +97,7 @@
     if (t < D + 0.45) {
       name(t, M + 0.08, N + 0.12, 'MARCUS', C.cream, mBox(t)); name(t, N + 0.08, K3 + 0.02, 'DANA', C.ink, dBox(t));
       const order = t > N ? ['m', 'd'] : ['d', 'm'];
-      for (const o of order) { if (o === 'm' && t < D) shape(mBox(t), { shadow: t > Q ? 0.45 : 0 }, (w, h) => { foot('clippers', t, { z: 1.12, oy: -0.2 })(w, h); { const f = seg(t, M + 0.02, 0.3); if (f > 0) clip(x, 'fade', t, -w / 2, -h / 2, w, h, { a: f, z: 1.05 }); } if (t < Q + 0.3) shade(0.2 * (1 - seg(t, Q, 0.3))); cardNote(t, M + 0.35, N)(w, h); }); if (o === 'd') shape(dBox(t), { shadow: t > Q ? 0.45 : 0 }, (w, h) => { foot('dye2', t + 0.3, { z: 1.1 })(w, h); cardNote(t, N + 0.35, K3 - 0.1)(w, h); }); }
+      for (const o of order) { if (o === 'm' && t < D) shape(mBox(t), { shadow: t > Q ? 0.45 : 0 }, (w, h) => { foot('clippers', t + 1.3, { z: 1.12, oy: -0.2 })(w, h); { const f = seg(t, M + 0.02, 0.3); if (f > 0) clip(x, 'fade', t, -w / 2, -h / 2, w, h, { a: f, z: 1.05 }); } if (t < Q + 0.3) shade(0.2 * (1 - seg(t, Q, 0.3))); cardNote(t, M + 0.35, N)(w, h); }); if (o === 'd') shape(dBox(t), { shadow: t > Q ? 0.45 : 0 }, (w, h) => { foot('dye2', t + 1.6, { z: 1.1 })(w, h); cardNote(t, N + 0.35, K3 - 0.1)(w, h); }); }
       line(t, -1, Q + 0.12, 'they both came in', CX, 640, 150, { f: 'it' }); line(t, Q + 0.08, M + 0.1, 'WHICH ONE\u2019S', CX, 590, 175);
       line(t, K3 + 0.1, D - 0.02, 'take a guess', CX, 1780, 120, { f: 'it', c: C.ink }); orange(t);
     }
@@ -110,13 +116,13 @@
     if (t > UI) { line(t, A[8], A[9] - 0.02, 'write how often', CX, 480, 158); line(t, say(8, 1), A[9] - 0.02, 'next to every name', CX, 1640, 150, { f: 'it', c: C.orange }); line(t, A[9], MSG + 0.1, 'past their number?', CX, 480, 140); line(t, say(9, 1), MSG + 0.1, 'TEXT THEM FIRST', CX, 1640, 130, { tr: -0.01 }); line(t, A[10] - 0.05, END + 0.1, 'PART 2', CX, 700, 330); line(t, A[10] + 0.35, END + 0.1, 'what to say', CX, 1600, 230, { f: 'it', c: C.orange });
       if (t > ROW && t < MSG + 0.2) { const p = E.io(seg(t, ROW, 0.6)), pr = Math.max(0, 1 - Math.abs(t - TAP) / 0.12), q = E.in(seg(t, MSG - 0.05, 0.25)); cursor(lerp(1180, 730, p) + q * 500, lerp(1500, 790, p) + q * 700, 1.5, pr); } }
     dots(t);
-    if (t > END) { line(t, A[11], 99, 'save their', CX, 470, 230, { f: 'it' }); slam(t, say(11) + 0.42, 'SEAT', CX, 790, fitSize('SEAT', 900), { c: C.orange }); const q = E.expo(seg(t, END + 1.05, 0.5)); type('part 2 next', CX, 1630 + (1 - q) * 30, 84, { f: 'it', a: q }); wordmark(1705, 210, q); }
+    if (t > END) { line(t, A[11], LP + 0.12, 'save their', CX, 470, 230, { f: 'it' }); { const z = E.in(seg(t, LP, 0.28)); if (z < 1) { x.save(); x.translate(0, -900 * z); slam(t, say(11) + 0.42, 'SEAT', CX, 790, fitSize('SEAT', 900), { c: C.orange, a: 1 - z }); x.restore(); } } const q = E.expo(seg(t, END + 1.05, 0.5)) * (1 - seg(t, LP, 0.18)); type('part 2 next', CX, 1630 + (1 - q) * 30, 84, { f: 'it', a: q }); wordmark(1705, 210, q); if (t > LP) loop(t); }
   };
 
   const S = (t, kind, gain) => ({ t, kind, gain });
-  window.motionReel(K, { name: 'motion1', dur: DUR, scenes: [[0, DUR, draw]], punches: [[D, 0.14]], blurs: [Q, M, N, K3 - 0.08, D, R, G, CAL, DIVE + 0.2, DIVE + 0.5, UI, MSG, END, END + 0.25],
-    header: (t) => { if (t > END + 0.1) return; const lit = (t > N + 0.3 && t < D) || (t > G + 0.3 && t < CAL + 0.2); rr(CX - 262, 150, 524, 74, 37, 'rgba(11,10,10,0.85)'); type('SAVE THEIR SEAT', CX - 226, 198, 32, { al: 'left', f: 'bold', tr: 0.04 }); rr(CX + 106, 162, 144, 50, 25, C.orange); type('PART 1/5', CX + 178, 197, 28, { f: 'bold', c: C.ink, tr: -0.01 }); if (t > M && t < CAL) type('example clients', CX, 268, 28, { f: 'mid', c: lit ? C.ink : C.cream, a: 0.75, tr: 0 }); },
-    // calm salon bed (owner 2026-12-28: trap was too much). "Green Chair RnB" is 95 BPM; its beat comes in on the reveal
-    track: window.ALT_TRACK || { file: 'assets/music/greenchair.m4a', from: 10.09 - D, dropAt: D, pre: 0.42, post: 0.3, calm: true },
-    sfx: [S(Q + 0.1, 'swoosh-soft', 0.35), S(M + 0.1, 'swoosh-soft', 0.3), S(N + 0.12, 'swoosh-soft', 0.3), S(K3, 'data-tick', 0.3), S(b(-2), 'data-tick', 0.35), S(b(-1), 'data-tick', 0.4), S(D, 'scissors', 0.4), S(R + 0.15, 'sweep-short', 0.3), S(L8 + 0.05, 'data-countup-short', 0.18), S(G + 0.2, 'sweep-small', 0.22), ...[0, 1, 2, 3, 4, 5].map((i) => S(CAL + 0.3 + i * 0.09, 'pop-light', 0.13)), S(DIVE + 0.5, 'air-zoom', 0.16), S(UI + 0.1, 'slide-tech', 0.3), S(UI + 0.8, 'type', 0.18), S(TAP, 'click-mouse-soft', 0.6), S(MSG + 0.35, 'msg', 0.25), S(END + 0.25, 'swoosh-soft', 0.3), S(b(29), 'chime', 0.45)] });
+  window.motionReel(K, { name: 'motion1', dur: DUR, scenes: [[0, DUR, draw]], punches: [[D, 0.14]], blurs: [Q, M, N, K3 - 0.08, D, R, G, CAL, DIVE + 0.2, DIVE + 0.5, UI, MSG, END, END + 0.25, LP, LP + 0.3, LP + 0.6],
+    header: (t) => { if (t > END + 0.1 && t < LP + 0.5) return; x.save(); if (t > LP) x.translate(0, -260 * (1 - E.out(seg(t, LP + 0.5, 0.5)))); const lit = (t > N + 0.3 && t < D) || (t > G + 0.3 && t < CAL + 0.2); rr(CX - 262, 150, 524, 74, 37, 'rgba(11,10,10,0.85)'); type('SAVE THEIR SEAT', CX - 226, 198, 32, { al: 'left', f: 'bold', tr: 0.04 }); rr(CX + 106, 162, 144, 50, 25, C.orange); type('PART 1/5', CX + 178, 197, 28, { f: 'bold', c: C.ink, tr: -0.01 }); if (t > M && t < CAL) type('example clients', CX, 268, 28, { f: 'mid', c: lit ? C.ink : C.cream, a: 0.75, tr: 0 }); x.restore(); },
+    // signature track (owner's pick 2026-12-28): "Lo-Fi 03" by Lily J, lounge jazz, 4-bar pattern; loop: the last half second fades into the lead-in
+    track: { file: 'assets/music/lounge.m4a', from: 16.2 - D, dropAt: D, pre: 0.2, post: 0.22, calm: true, loop: 0.5 },
+    sfx: [S(Q + 0.1, 'swoosh-soft', 0.35), S(M + 0.1, 'swoosh-soft', 0.3), S(N + 0.12, 'swoosh-soft', 0.3), S(K3, 'data-tick', 0.3), S(b(-2), 'data-tick', 0.35), S(b(-1), 'data-tick', 0.4), S(D, 'scissors', 0.4), S(R + 0.15, 'sweep-short', 0.3), S(L8 + 0.05, 'data-countup-short', 0.18), S(G + 0.2, 'sweep-small', 0.22), ...[0, 1, 2, 3, 4, 5].map((i) => S(CAL + 0.3 + i * 0.09, 'pop-light', 0.13)), S(DIVE + 0.5, 'air-zoom', 0.16), S(UI + 0.1, 'slide-tech', 0.3), S(UI + 0.8, 'type', 0.18), S(TAP, 'click-mouse-soft', 0.6), S(MSG + 0.35, 'msg', 0.25), S(END + 0.25, 'swoosh-soft', 0.3), S(b(31), 'chime', 0.45), S(LP + 0.3, 'swoosh-soft', 0.3), S(LP + 0.55, 'sweep-short', 0.2)] });
 })();
