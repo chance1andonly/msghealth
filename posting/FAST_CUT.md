@@ -27,6 +27,41 @@ Look at the approved ones before writing: `src/fast2-reel.js` to `src/fast5-reel
 
 **Check before queueing:** stills every half second, and look at them for overlapping, cropped or hidden words; render; `python3 scripts/qa.py fastN` (its KEEP block is expected except in part 5) and compare every heard line with the script; look at frames of the finished file, including first and last; loudness about -14 LUFS.
 
+# CHOOSING THE STORY (owner 2026-12-29, after seeing 332 and 333: "I really like the editing style", but the stories "need to invoke emotion", and "that emotion needs to be directed towards the pain point of clients not coming back"). THIS SECTION WINS over every older note about picking stories.
+A funny or odd fact is no longer enough. Pick the story for the feeling first, then edit it in the same style.
+
+**The gate. All seven must be yes, or drop the story:**
+1. **One person** the viewer can picture, with something they want. Not a company, a town or a number.
+2. **Something to lose**, clear in the first line.
+3. **An open question** from line 1 that is only answered at the turn. Never give the ending away in the hook.
+4. **The feeling changes at least twice** (worry, then hope, then relief). Prefer worry, anger, suspense, wonder, laughter and warmth. Never leave people only sad: end on relief or on something to do.
+5. **It is already about our pain:** someone stopped coming, was missed, was forgotten, was remembered, waited, or came back. If the link needs explaining, the story is wrong.
+6. **The bridge line works:** "She felt ___. Your client feels ___ when ___." Same feeling on both sides, in one short sentence.
+7. **True**, two reliable sources, told kindly. No children's names, no deaths used for shock, no invented feelings or quotes.
+
+**Shape (26 s):** line 1 = the person and what is at stake. Then "Welcome back to Save Their Seat." Then the story in 3 or 4 lines, holding the answer back. The answer lands at about 12 s. Bridge line, straight to the chair that is empty. One exact thing to do or say. A line to finish or send. "Save their seat."
+
+**Why (research 2026-12-29).** Treat these as reasons, not laws; only the first two are about video:
+- Video ads: a quick surprise grabs people, joy keeps them, and several small lifts beat one long one; a small lab study of 58 people (library.hbs.edu/working-knowledge/creating-online-ads-we-want-to-watch).
+- TikTok's own research with 8,000 users: ads that raised more emotion were remembered more, and happiness lasted longer than surprise (ads.tiktok.com/business/en-US/blog/creative-effectiveness). It sells ads, so read it with care.
+- 35,000 online articles: arousing feelings and not knowing what happens next keep people reading; sadness is a calm feeling and is weaker (magazine.wharton.upenn.edu, "Catching Eyes in the Attention Economy").
+- About 7,000 news articles and lab tests: amusement and anger raise sharing, sadness lowers it (scientificamerican.com, "What Makes Content Go Viral").
+- One named person moved people to give $2.12 on average, statistics $1.21 (Small, Loewenstein, Slovic 2007; charity giving, not video).
+- Our own reels, a hint only: 243 crooked line (92% watched, 213 views) and 274 tomatoes (40% watched, 1,181 views) are both about one client and one person who noticed.
+
+**Product demos (owner: "a few product demos into the posts").** About 1 reel in 5, so one a day. It must be the answer to the feeling, never an advert added at the end: story, bridge, then 4 to 6 seconds of Clance doing the one thing the story was about, then the last line. Show one feature only, taken from posting/PRODUCT.md (for example the at-risk list, or a drafted text waiting for approval), drawn as a clean app screen with "example clients" on it. No promised results. Tag the meta.json "demo": true and compare its watch share with that day's other reels, because ad endings lost viewers before.
+
+**Captions.** Every caption mentions **@tryclance** on its own line just above the hashtags: "Follow @tryclance for more."
+
+**Emotional leads (search says we have never told them):**
+- **NEXT: the widow and "Mind the gap".** Margaret McCollum used to sit on the platform at Embankment station to hear her late husband's recorded voice. A new system replaced it. She asked for a copy; they found the old tape and put him back. (ltmuseum.co.uk "Mind the gap", cbsnews.com 2013-03-20.) Bridge: people come back for one small thing, and nobody told the staff what it was. Do not say it still plays today. Tell it warmly.
+- Mister Rogers said out loud that he was feeding the fish, because a blind child wrote that she worried about them (nowiknow.com/freds-fish, mentalfloss.com). Bridge: one person told him, and he never made her ask twice. Do not name the child.
+- A Welsh barber lay down on the floor in silence to cut a frightened little boy's hair; then the boy hugged him (huffingtonpost.co.uk, abc11.com 2015-11-09). Do not name or draw the boy as himself. Bridge: he changed the cut to fit the client.
+- Strangers turned up after nobody came to a child's birthday party (cbsnews.com/sacramento). Still needs a second source and care: no child's name.
+- Japan's wind phone, a phone box where people call someone they miss (atlasobscura.com, japantimes.co.jp). Heavy; only if it can end on relief.
+Keep at least 5 here. Look for: someone who noticed a person was missing, a place that kept something for one customer, a small thing taken away and given back, an apology that worked, someone too embarrassed to return.
+**Already told, never again:** the Shrimp Basket cook who checked on a missing regular, Hachiko, the Domino's regular.
+
 # Self-improving (owner 2026-12-29, his words: "not just straight up copying the ones that worked but making ones like it and tweaking the faults of them")
 **Never remake or retell a story we already posted.** Make NEW ones in the same family as the winners, with the winners' faults fixed. Before using any story, search scripts/vo and posting/posted for the company, person or event; if it is there, drop it.
 
@@ -43,7 +78,7 @@ Each morning run, in this order:
 | The average viewer left after 10 to 16 s, usually on the dated backstory line ("In April twenty nineteen...") | No dates or company history in the voice; put the year on screen only if it matters |
 | The surprise and the lesson came after 20 to 40 s, when most people had gone | Whole true story told by about 12 s, then straight to the viewer's own chair |
 | 33 to 56 s long; under 30 s holds better (32% against 28%) | 26 s: `beats: 52` in the reel file |
-| Last quarter was an ad ("Clance spots who's gone quiet...") | No ad line. The end card carries the name |
+| Last quarter was an ad ("Clance spots who's gone quiet...") | No ad line. The end card carries the name. Only the one demo reel a day shows the app, as the answer to the story |
 | Almost no shares, saves or comments | End on something to finish, send or steal: a fill-in line, a question to ask, a message to copy |
 
 # True story reels
@@ -52,13 +87,13 @@ Model: `src/fast7-reel.js` (Nebraska: `n: 0, badge: 'TRUE STORY', beats: 52`). S
 
 **Shape:** odd true fact as the first line; "Welcome back to Save Their Seat."; the story in 3 or 4 very short lines; the turn ("Now look at your chair."); the lesson in 4 or 5 short lines with one exact thing to do or say; one line the viewer finishes or steals; "Save their seat."
 
-**Families that hold people (watch share):** own the flaw 35%, a reason to come back 34%, guilt-free return 33% (3 reels only), loyal regular 30%. Weak: clients quietly leaving 26%, loyalty math 21%. Two of every three stories from the top two families, the third tries something new.
+**Families that hold people (watch share):** own the flaw 35%, a reason to come back 34%, guilt-free return 33% (3 reels only), loyal regular 30%. Weak: clients quietly leaving 26%, loyalty math 21%. Use these only to choose between stories that already pass the gate in CHOOSING THE STORY.
 
 **Truth rules:** every fact needs two reliable sources, linked in the first comment of the reel's src file. Say only what they say; no invented quotes, numbers or feelings, and no "it worked" unless a source shows it. If a fact cannot be confirmed, drop the story. Be fair to the company; no logos or copied packaging.
 
 **Made:** Nebraska "nothing to do here" 2018 (331); Dull, Boring and Bland team up (332, tests a finished text to screenshot, for saves); Museum of Bad Art theft (333, tests "send this to someone hiding from their barber", for shares).
 **Prop scenes used in 332 and 333 (do not repeat soon):** signs shaking hands, sheep, class note, binoculars, snail clock, cloth and name tag, volume bars, popped bubbles, face grid, lever, screenshot frame; walking painting, paint roller, reward poster, parcel, pole hide-and-seek, interrogation lamp, sun then gavel, opening door, beanie.
-**Leads found with several news sources each (open two and confirm every fact before writing):**
+**Older leads, funny or blunt brands. Use one only if it passes the gate in CHOOSING THE STORY (most will not) (open two and confirm every fact before writing):**
 - Alamo Drafthouse played an ejected texter's angry voicemail before films (goodmorningamerica.com, nbcnews.com, gizmodo.com): one clear house rule keeps the regulars who want it.
 - Liquid Death made a metal album from hate comments (loudwire.com, marketingdive.com).
 - Oatly runs a website that collects its own bad press (grocerygazette.co.uk, thedrum.com); the address has a curse word, do not show it.
