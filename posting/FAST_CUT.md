@@ -39,6 +39,8 @@ A funny or odd fact is no longer enough. Pick the story for the feeling first, t
 6. **The bridge line works:** "She felt ___. Your client feels ___ when ___." Same feeling on both sides, in one short sentence.
 7. **True**, two reliable sources, told kindly. No children's names, no deaths used for shock, no invented feelings or quotes.
 
+**The line we do not cross (owner 2026-12-29, on the widow story: "a really good hook", but it could look like "exploiting a woman's suffering").** No death, grief, illness, disability, or a child's hurt as the hook or the selling point. Test: would the person in the story be glad to see it on a business account? If not, drop it. **Keep what made that hook good:** someone keeps doing one odd, tender thing, and you have to know why. Get the feeling from kindness, loyalty, embarrassment, being remembered, a near miss or a reunion.
+
 **Shape (26 s):** line 1 = the person and what is at stake. Then "Welcome back to Save Their Seat." Then the story in 3 or 4 lines, holding the answer back. The answer lands at about 12 s. Bridge line, straight to the chair that is empty. One exact thing to do or say. A line to finish or send. "Save their seat."
 
 **Why (research 2026-12-29).** Treat these as reasons, not laws; only the first two are about video:
@@ -54,11 +56,10 @@ A funny or odd fact is no longer enough. Pick the story for the feeling first, t
 **Captions.** Every caption mentions **@tryclance** on its own line just above the hashtags: "Follow @tryclance for more."
 
 **Emotional leads (search says we have never told them):**
-- **NEXT: the widow and "Mind the gap".** Margaret McCollum used to sit on the platform at Embankment station to hear her late husband's recorded voice. A new system replaced it. She asked for a copy; they found the old tape and put him back. (ltmuseum.co.uk "Mind the gap", cbsnews.com 2013-03-20.) Bridge: people come back for one small thing, and nobody told the staff what it was. Do not say it still plays today. Tell it warmly.
-- Mister Rogers said out loud that he was feeding the fish, because a blind child wrote that she worried about them (nowiknow.com/freds-fish, mentalfloss.com). Bridge: one person told him, and he never made her ask twice. Do not name the child.
-- A Welsh barber lay down on the floor in silence to cut a frightened little boy's hair; then the boy hugged him (huffingtonpost.co.uk, abc11.com 2015-11-09). Do not name or draw the boy as himself. Bridge: he changed the cut to fit the client.
-- Strangers turned up after nobody came to a child's birthday party (cbsnews.com/sacramento). Still needs a second source and care: no child's name.
-- Japan's wind phone, a phone box where people call someone they miss (atlasobscura.com, japantimes.co.jp). Heavy; only if it can end on relief.
+- **NEXT: Mister Rogers and the fish.** He kept saying out loud on TV that he was feeding the fish, because a child who could not see had written that she worried about them (nowiknow.com/freds-fish, mentalfloss.com "35 things"). Hook on the odd habit, never on the child; say why only at the turn, kindly; do not name or draw her, and do not draw or imitate him. Bridge: she told him once, and he kept doing it. Your client told you something once too.
+- A Welsh barber lay down on the floor to cut a frightened little boy's hair, and got a hug (huffingtonpost.co.uk, abc11.com 2015-11-09). Only as a story about the barber's patience: no name, no diagnosis, no drawing of the boy.
+The list is short on purpose after the owner's note below: find at least 3 more warm ones in the next run.
+**DROPPED, do not make:** the widow and "Mind the gap", the wind phone, the child whose birthday party nobody came to. They use somebody's pain.
 Keep at least 5 here. Look for: someone who noticed a person was missing, a place that kept something for one customer, a small thing taken away and given back, an apology that worked, someone too embarrassed to return.
 **Already told, never again:** the Shrimp Basket cook who checked on a missing regular, Hachiko, the Domino's regular.
 
