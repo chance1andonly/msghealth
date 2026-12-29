@@ -9,6 +9,11 @@ window.shopReel(1, (K) => {
     // [line, chunk, centre x, centre y, zoom]
     camera: [[0, 0, 540, 790, 1.08], [1, 2, 540, 790, 1.14], [2, 0, 540, 790, 1.1], [3, 0, 540, 790, 1.1], [4, 0, 540, 920, 1.3], [5, 0, 1310, 820, 1.45], [6, 0, 540, 900, 1.12], [7, 0, 540, 1080, 0.98]],
     ring: (t) => K.seg(t, K.at(5, 1) - 0.2, 0.7),
+    // the hook is readable from the very first frame (drawn above the shading)
+    overlay: (t) => {
+      const x = K.x, h = 1 - K.seg(t, K.at(1, 0) - 0.2, 0.25);
+      x.save(); x.setTransform(1, 0, 0, 1, 0, 0); K.serif('Which one\u2019s', 540, 480, 108, { a: h }); K.serif('overdue?', 540, 600, 124, { a: h, italic: true, color: K.ORANGE }); x.restore();
+    },
     props: (t, w) => {
       const x = K.x, O = K.ORANGE, I = K.INK;
       const icon = (kind, py) => { w.D(0, py, 58, '#2f4a52');
@@ -33,9 +38,6 @@ window.shopReel(1, (K) => {
         card(384, 'Marcus', 'fade', 'every 2 weeks', '16 days late', true, K.clamp(0.75 + t * 0.8));
         card(696, 'Dana', 'color', 'every 8 weeks', '26 days to go', false, K.clamp(0.7 + t * 0.7));
         w.R(440, 996, 200, 38, 19, 'rgba(10,9,8,0.82)'); K.text('example clients', 540, 1023, 24, { weight: 600, color: K.PAPER });
-        // the hook is readable from the very first frame
-        const h = 1 - K.seg(t, K.at(1, 0) - 0.2, 0.25);
-        x.save(); x.setTransform(1, 0, 0, 1, 0, 0); K.serif('Which one\u2019s', 540, 480, 108, { a: h }); K.serif('overdue?', 540, 600, 124, { a: h, italic: true, color: O }); x.restore();
         // three-beat countdown while the viewer guesses
         const g0 = K.at(1, 2) + 0.55, n = Math.floor((t - g0) / 0.42);
         if (n >= 0 && n < 3 && t < K.at(2, 0) - 0.1) { w.D(540, 1090, 56, O); K.text(String(3 - n), 540, 1112, 64, { weight: 800, color: I }); }

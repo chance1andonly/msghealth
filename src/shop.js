@@ -108,7 +108,7 @@ window.shopReel = (tip, build) => window.paperReel((K) => {
     x.restore();
     // shade the top and bottom so the words stay readable
     [[0, 720, 0.92, 0], [1180, 1700, 0, 0.9]].forEach(([a, b, m, n]) => { const g = x.createLinearGradient(0, a, 0, b); g.addColorStop(0, `rgba(10,9,8,${m})`); g.addColorStop(1, `rgba(10,9,8,${n})`); x.fillStyle = g; x.fillRect(0, a, 1080, a ? 1920 - a : b - a); });
-    header(t);
+    header(t); if (cfg.overlay) cfg.overlay(t);
   };
   return {
     name: `seat${tip}`, hero: cfg.hero, sfx: cfg.sfx,
