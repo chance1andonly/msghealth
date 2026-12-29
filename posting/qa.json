@@ -1840,5 +1840,11 @@
     "sha1": "9ff819a868cd9b98f737d6c0d9995277aaa93907",
     "checked_at": "2026-12-29T19:33:45.681Z",
     "note": "fast cut, checks passed"
+  },
+  "333-true-story-bad-art.mp4": {
+    "approved": true,
+    "sha1": "885f42c8844ebf40b5361a5e24af90e277e4ec8e",
+    "checked_at": "2026-12-29T19:36:27.989Z",
+    "note": "fast cut, checks passed"
   }
 }

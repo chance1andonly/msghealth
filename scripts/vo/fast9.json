@@ -1,0 +1,167 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "Somebody stole a painting from the Museum of Bad Art.",
+   "caps": [
+    "Somebody",
+    "stole",
+    "a",
+    "painting",
+    "from",
+    "the",
+    "Museum",
+    "of",
+    "Bad",
+    "Art."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "The first reward? Six dollars fifty.",
+   "caps": [
+    "The",
+    "first",
+    "reward?",
+    "Six",
+    "dollars",
+    "fifty."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Ten years later, it just showed up.",
+   "caps": [
+    "Ten",
+    "years",
+    "later,",
+    "it",
+    "just",
+    "showed",
+    "up."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Wrapped in brown paper.",
+   "caps": [
+    "Wrapped",
+    "in",
+    "brown",
+    "paper."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Some clients come back like that.",
+   "caps": [
+    "Some",
+    "clients",
+    "come",
+    "back",
+    "like",
+    "that."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "They left. Now they feel weird.",
+   "caps": [
+    "They",
+    "left.",
+    "Now",
+    "they",
+    "feel",
+    "weird."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So don't open with, where have you been?",
+   "caps": [
+    "So",
+    "don't",
+    "open",
+    "with,",
+    "where",
+    "have",
+    "you",
+    "been?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "It sounds friendly. It feels like court.",
+   "caps": [
+    "It",
+    "sounds",
+    "friendly.",
+    "It",
+    "feels",
+    "like",
+    "court."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Say this instead.",
+   "caps": [
+    "Say",
+    "this",
+    "instead."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "There you are! Same as last time?",
+   "caps": [
+    "There",
+    "you",
+    "are!",
+    "Same",
+    "as",
+    "last",
+    "time?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Send this to someone hiding from their barber.",
+   "caps": [
+    "Send",
+    "this",
+    "to",
+    "someone",
+    "hiding",
+    "from",
+    "their",
+    "barber."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

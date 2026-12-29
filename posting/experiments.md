@@ -699,3 +699,8 @@ SCALE: own-the-flaw and reason-to-come-back; under 30 s.
 WON: 149 whiskey and 180 rude beer (1,300 views each against 122 typical): a company blunt about its own product.
 FAULTS: average viewer gone at 10 to 16 s, often on the dated backstory line; lesson after 20 s; ad line; almost no shares.
 TEST: 331 Nebraska, a new story in the same family with the turn at 12 s, 26 s long, no ad line, a sentence to finish in the comments. Compare with 149 and 180 after two days.
+
+## 2026-12-29 2pm batch
+TEST: 332 Dull and Boring (own the flaw, turn at 9 s) ends on a finished text to screenshot. Compare its saves with 331.
+TEST: 333 Museum of Bad Art (guilt-free return) ends on "send this to someone hiding from their barber". Compare its shares with 331.
+Both keep 26 s, no spoken date, no ad line. Read them on or after 2026-12-31; one reel each is only a hint.

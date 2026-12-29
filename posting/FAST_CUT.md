@@ -56,7 +56,15 @@ Model: `src/fast7-reel.js` (Nebraska: `n: 0, badge: 'TRUE STORY', beats: 52`). S
 
 **Truth rules:** every fact needs two reliable sources, linked in the first comment of the reel's src file. Say only what they say; no invented quotes, numbers or feelings, and no "it worked" unless a source shows it. If a fact cannot be confirmed, drop the story. Be fair to the company; no logos or copied packaging.
 
-**Made:** Nebraska "nothing to do here" 2018 (331).
-**Leads to check (search our old reels first, then two sources):** Alamo Drafthouse turning an angry voicemail into a cinema ad; Liquid Death's album of hate comments; Oatly printing its critics; Newcastle Brown Ale's "No Bollocks" ads; Listerine "the taste people hate"; Smucker's "with a name like"; small towns, hotels, diners or museums that brag about being small, slow, ugly or last; shops that told customers to buy less; places that reward people for coming back in an odd way. Keep at least 5 fresh checked leads here.
+**Made:** Nebraska "nothing to do here" 2018 (331); Dull, Boring and Bland team up (332, tests a finished text to screenshot, for saves); Museum of Bad Art theft (333, tests "send this to someone hiding from their barber", for shares).
+**Prop scenes used in 332 and 333 (do not repeat soon):** signs shaking hands, sheep, class note, binoculars, snail clock, cloth and name tag, volume bars, popped bubbles, face grid, lever, screenshot frame; walking painting, paint roller, reward poster, parcel, pole hide-and-seek, interrogation lamp, sun then gavel, opening door, beanie.
+**Leads found with several news sources each (open two and confirm every fact before writing):**
+- Alamo Drafthouse played an ejected texter's angry voicemail before films (goodmorningamerica.com, nbcnews.com, gizmodo.com): one clear house rule keeps the regulars who want it.
+- Liquid Death made a metal album from hate comments (loudwire.com, marketingdive.com).
+- Oatly runs a website that collects its own bad press (grocerygazette.co.uk, thedrum.com); the address has a curse word, do not show it.
+- Newcastle Brown Ale advertised the Super Bowl ad it did not make (time.com, adweek.com).
+- Dick's Last Resort, the restaurant that is rude on purpose: search result only, still needs checking.
+- Not searched yet: Listerine "the taste people hate"; Smucker's "with a name like"; odd rewards for coming back.
+Dropped, already told: Snowbird one-star ads, Jumbo chat checkout, Hans Brinker, Patagonia.
 
 **Topics already used:** set 1, above.
