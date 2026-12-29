@@ -149,12 +149,12 @@ window.paper = (cfg) => {
 
   const SFX = window.SFX = [];
   const cue = (t, kind, gain) => SFX.push({ t, kind, gain });
-  (cfg.sfx || []).forEach(([l, c, kind, gain]) => cue(at(l, c), kind, gain));
+  (cfg.sfx || []).forEach(([l, c, kind, gain, off]) => cue(at(l, c) + (off || 0), kind, gain));
   if (cfg.product) { cue(at(cfg.product.line), 'dding', 0.1); cue(at(cfg.product.line) + 1.3, 'dmsg', 0.15); }
   cue(at(CTA), 'dwhooshsoft', 0.1);
   window.MUSIC = { bpm: 76, root: 43, brandAt: AT[CTA], mood: 'quirky' };
   window.VO = V.map((c, i) => ({ file: `assets/audio/${cfg.name}/vo-${String(i).padStart(2, '0')}.wav`, at: AT[i], dur: c.dur }));
-  window.REEL = { name: cfg.name };
+  window.REEL = { name: cfg.name, nomusic: !!cfg.nomusic };
 
   window.renderFrame = (t) => {
     x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.drawImage(bg, 0, 0);

@@ -111,7 +111,7 @@ window.shopReel = (tip, build) => window.paperReel((K) => {
     header(t); if (cfg.overlay) cfg.overlay(t);
   };
   return {
-    name: `seat${tip}`, hero: cfg.hero, sfx: cfg.sfx,
+    name: `seat${tip}`, hero: cfg.hero, sfx: cfg.sfx, nomusic: cfg.nomusic,
     scenes: [[0, (t) => draw(t, 0)]],
     ending: (t, a) => {
       draw(t, K.seg(t, a + 0.15, 0.55));

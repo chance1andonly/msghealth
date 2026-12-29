@@ -5,7 +5,8 @@ window.shopReel(1, (K) => {
   return {
     next: 'Part 2: what to text Marcus',
     hero: { '1.2': { y: 500, size: 130 }, '2.0': { y: 500, size: 140, italic: true, color: '#ff7a45' }, '4.2': { y: 500, size: 108 } },
-    sfx: [[1, 0, 'dmsg', 0.05], [1, 1, 'dmsg', 0.05], [2, 0, 'dding', 0.08], [6, 0, 'dwhooshsoft', 0.08]],
+    nomusic: true,
+    sfx: [[1, 0, 'dmsg', 0.05], [1, 1, 'dmsg', 0.05], [2, 0, 'driser', 0.16, -0.05], [1, 2, 'dknock', 0.1, 0.55], [1, 2, 'dknock', 0.13, 0.97], [1, 2, 'dknock', 0.17, 1.39], [2, 0, 'dhit', 0.13], [6, 0, 'driser', 0.12]],
     // [line, chunk, centre x, centre y, zoom]
     camera: [[0, 0, 540, 790, 1.08], [1, 2, 540, 790, 1.14], [2, 0, 540, 790, 1.1], [3, 0, 540, 790, 1.1], [4, 0, 540, 920, 1.3], [5, 0, 1310, 820, 1.45], [6, 0, 540, 900, 1.12], [7, 0, 540, 1080, 0.98]],
     ring: (t) => K.seg(t, K.at(5, 1) - 0.2, 0.7),
