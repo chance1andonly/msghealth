@@ -1712,8 +1712,8 @@
   "294-aprilbill.mp4": {
     "approved": true,
     "sha1": "2f03c1a1f70ef8e2dfa00b6713b206d8018ccf23",
-    "checked_at": "2026-12-27T18:53:59.658Z",
-    "note": "paper style; feature facts checked against tryclance.com 12-27"
+    "checked_at": "2026-12-29T01:22:41.388Z",
+    "note": "validated 2026-12-28 20:30 ET: pronunciation OK (ASR matches script), frames OK (8 frames, Clance only), analytics: stats 00:17Z; human-scene withheld-stake hook matches winners, different topic and format from the last two posts, year-end tax timing; optimize refresh stuck queued on GitHub"
   },
   "295-emptychair.mp4": {
     "approved": true,
