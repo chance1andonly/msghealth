@@ -1,0 +1,171 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "Nebraska paid for ads saying there's nothing to do here.",
+   "caps": [
+    "Nebraska",
+    "paid",
+    "for",
+    "ads",
+    "saying",
+    "there's",
+    "nothing",
+    "to",
+    "do",
+    "here."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "It ranked dead last with tourists.",
+   "caps": [
+    "It",
+    "ranked",
+    "dead",
+    "last",
+    "with",
+    "tourists."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So they quit pretending.",
+   "caps": [
+    "So",
+    "they",
+    "quit",
+    "pretending."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "New slogan. Honestly, it's not for everyone.",
+   "caps": [
+    "New",
+    "slogan.",
+    "Honestly,",
+    "it's",
+    "not",
+    "for",
+    "everyone."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "It went viral overnight.",
+   "caps": [
+    "It",
+    "went",
+    "viral",
+    "overnight."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Now look at your chair.",
+   "caps": [
+    "Now",
+    "look",
+    "at",
+    "your",
+    "chair."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "You're not for everyone either.",
+   "caps": [
+    "You're",
+    "not",
+    "for",
+    "everyone",
+    "either."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So say who you're for.",
+   "caps": [
+    "So",
+    "say",
+    "who",
+    "you're",
+    "for."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Fades? Yes. Perms? Never.",
+   "caps": [
+    "Fades?",
+    "Yes.",
+    "Perms?",
+    "Never."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "People who fit come back.",
+   "caps": [
+    "People",
+    "who",
+    "fit",
+    "come",
+    "back."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "The wrong ones? Send them to a friend.",
+   "caps": [
+    "The",
+    "wrong",
+    "ones?",
+    "Send",
+    "them",
+    "to",
+    "a",
+    "friend."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Honestly, I'm not for everyone. I'm for...",
+   "caps": [
+    "Honestly,",
+    "I'm",
+    "not",
+    "for",
+    "everyone.",
+    "I'm",
+    "for..."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

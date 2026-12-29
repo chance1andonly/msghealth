@@ -14,7 +14,7 @@ window.fastReel = (make) => {
     shake: (t, a, amp = 26, d = 0.35) => { const p = seg(t, a, d); return p > 0 && p < 1 ? [Math.sin(t * 95) * amp * (1 - p) ** 2, Math.cos(t * 113) * amp * (1 - p) ** 2] : [0, 0]; },
     roll: (v, px, py, size, o = {}) => { const h = size * 1.05, s = Math.floor(v), f = v - s; x.save(); x.beginPath(); x.rect(px - size * 0.4, py - size * 0.86, size * 0.8, size); x.clip(); type(String(((s % 10) + 10) % 10), px, py - f * h, size, o); type(String(((s + 1) % 10 + 10) % 10), px, py + (1 - f) * h, size, o); x.restore(); },
     pointer: K.cursor };
-  const cfg = make(S), G = 60 / 118.75; /* cfg.grid = [[scene units], [music beats at 118.75 BPM]] pins every cut to a beat */
+  const cfg = make(S), G = 60 / 118.75; if (cfg.beats) S.DUR = Math.floor(cfg.beats * G * 30) / 30; /* cfg.beats: length in music beats (52 = 26 s), default 60 = 30.3 s */ /* cfg.grid = [[scene units], [music beats at 118.75 BPM]] pins every cut to a beat */
   const T = cfg.grid ? S.T = (b) => { const [a, c] = cfg.grid; let i = 0; while (i < a.length - 2 && b > a[i + 1]) i++; return (c[i] + (b - a[i]) / (a[i + 1] - a[i]) * (c[i + 1] - c[i])) * G; } : (b) => b * B; cfg.lines.forEach((b, i) => at.push(i ? T(b) : 0.1)); const P = cfg.build(S), snap = (b) => (cfg.grid ? cfg.grid[0].find((v) => Math.abs(v - b) < 0.16) ?? b : b), sc = P.scenes.map(([b, d]) => [T(snap(b)), d]), DUR = S.DUR; window.VO_AT = at;
   const scene = (i, t) => { x.save(); x.beginPath(); x.rect(0, 0, W, H); x.clip(); sc[i][1](i >= sc.length ? t - DUR : t, sc[i][0]); x.restore(); };
   sc.push([DUR, (t) => sc[0][1](t - DUR, 0)]);

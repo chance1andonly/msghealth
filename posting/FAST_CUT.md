@@ -27,20 +27,35 @@ Look at the approved ones before writing: `src/fast2-reel.js` to `src/fast5-reel
 
 **Check before queueing:** stills every half second, and look at them for overlapping, cropped or hidden words; render; `python3 scripts/qa.py fastN` (its KEEP block is expected except in part 5) and compare every heard line with the script; look at frames of the finished file, including first and last; loudness about -14 LUFS.
 
-# True story reels (owner 2026-12-29: story-like videos from real stories, made with what the earlier posts taught us, that teach how to handle client retention)
-Model: `src/fast6-reel.js` (`n: 0, badge: 'TRUE STORY'`, sign-off `sign(t, a, l, 0)`, `loopA`). Same style, checks and sound as above.
+# Self-improving (owner 2026-12-29, his words: "not just straight up copying the ones that worked but making ones like it and tweaking the faults of them")
+**Never remake or retell a story we already posted.** Make NEW ones in the same family as the winners, with the winners' faults fixed. Before using any story, search scripts/vo and posting/posted for the company, person or event; if it is there, drop it.
 
-**What our own numbers say (184 reels, 2026-12-29):** typical reel 122 views. The two best story reels, 149 watered-down whiskey (1,320 views, 44% watched) and 180 rude beer (1,264, 40%), are both TRUE stories of a company being blunt about its own product. "Own the flaw" has the best watch share of the big families (35%), "reason to come back" next (34%), "silent churn" low (26%). Under 30 s beats 30-45 s (32% against 28%). Views are small, so treat these as hints and keep testing.
+Each morning run, in this order:
+1. **Autopsy.** `python3 scripts/autopsy.py` shows the most watched, longest held and weakest reels with the line at which the average viewer had left.
+2. **Why it won.** One line: the family and the kind of hook (for example "a company is blunt about its own product").
+3. **What was wrong with it.** One line: what was on screen or being said when people left, and what never happened (shares, saves, comments).
+4. **New story, same family, that fault fixed.** Write it in the reel's meta.json: `"vo":"fastN"`, `"like":"which winner"`, `"fixes":"what is different"`.
+5. **Did the fix work?** When a reel with `fixes` is two days old, compare its watch share, shares and comments with the reel it is `like`. Keep the fix in the list below if it helped, cross it out if it did not. Change one or two things at a time.
 
-**Shape:** odd true fact as the hook, first line; "Welcome back to Save Their Seat."; year and name; the mistake or the clever move, step by step, each step its own scene; the turn ("Lucky them."); then at least a third of the reel on the viewer's own chair: a question they answer in their head, and one exact thing to do or say this week. "Save their seat."
+**Faults found so far (autopsy of 184 reels, 2026-12-29) and the current fixes:**
+| Fault | Fix |
+|---|---|
+| The average viewer left after 10 to 16 s, usually on the dated backstory line ("In April twenty nineteen...") | No dates or company history in the voice; put the year on screen only if it matters |
+| The surprise and the lesson came after 20 to 40 s, when most people had gone | Whole true story told by about 12 s, then straight to the viewer's own chair |
+| 33 to 56 s long; under 30 s holds better (32% against 28%) | 26 s: `beats: 52` in the reel file |
+| Last quarter was an ad ("Clance spots who's gone quiet...") | No ad line. The end card carries the name |
+| Almost no shares, saves or comments | End on something to finish, send or steal: a fill-in line, a question to ask, a message to copy |
 
-**Truth rules:** every fact needs two reliable sources, put as links in the first comment of the reel's src file. Say only what they say; no invented quotes, numbers or feelings; no claim that the lesson is proven unless a study says so. If a fact cannot be confirmed, drop the story. Be fair to the company, no logos or copied packaging.
+# True story reels
+Model: `src/fast7-reel.js` (Nebraska: `n: 0, badge: 'TRUE STORY', beats: 52`). Same look, checks and sound as above.
 
-**Bank (retell winners in the new style, a new angle and new scenes each; tick when made):**
-- [x] Maker's Mark waters down its bourbon, 2013. Do: ask "What would you change next time?" (330)
-- [ ] The car wash cards: 300 cards, 8 washes for a free one; half had two free stamps already on them. 34% finished against 19%. Do: start a new client's card with two stamps filled. Checked: msbfile03.usc.edu Nunes and Dreze 2006 (Journal of Consumer Research), coglode.com/nuggets/endowed-progress-effect
-- [ ] L.L.Bean: 90 of his first 100 pairs of boots came back in 1912; he refunded them and fixed the boot. Do: offer the fix before they ask. Checked: global.llbean.com/llb/shop/20010459.html, pressherald.com
-- [ ] Giraffe bread: Lily, three and a half, tells Sainsbury's its tiger bread looks like a giraffe; Chris King, "27 and a third", writes back; renamed January 2012. Do: answer like a person. Checked: thenextweb.com, thedrum.com 2012-01-31
-- To check with two sources before using: a beer brand paying to advertise insults about itself (180), Domino's "tastes like cardboard" ads 2009, Volkswagen "Lemon", Avis "We try harder", Carlsberg's stale breadsticks tweet, Les Schwab free beef in February, Harrah's 26% of gamblers and 82% of revenue, the college texting study on summer melt, Market Basket shoppers' boycott 2014, Starbucks closing for one evening in 2008, the professor's Christmas cards to strangers. Then find new ones: businesses that lost or won back regulars, own-the-flaw first.
+**Shape:** odd true fact as the first line; "Welcome back to Save Their Seat."; the story in 3 or 4 very short lines; the turn ("Now look at your chair."); the lesson in 4 or 5 short lines with one exact thing to do or say; one line the viewer finishes or steals; "Save their seat."
+
+**Families that hold people (watch share):** own the flaw 35%, a reason to come back 34%, guilt-free return 33% (3 reels only), loyal regular 30%. Weak: clients quietly leaving 26%, loyalty math 21%. Two of every three stories from the top two families, the third tries something new.
+
+**Truth rules:** every fact needs two reliable sources, linked in the first comment of the reel's src file. Say only what they say; no invented quotes, numbers or feelings, and no "it worked" unless a source shows it. If a fact cannot be confirmed, drop the story. Be fair to the company; no logos or copied packaging.
+
+**Made:** Nebraska "nothing to do here" 2018 (331).
+**Leads to check (search our old reels first, then two sources):** Alamo Drafthouse turning an angry voicemail into a cinema ad; Liquid Death's album of hate comments; Oatly printing its critics; Newcastle Brown Ale's "No Bollocks" ads; Listerine "the taste people hate"; Smucker's "with a name like"; small towns, hotels, diners or museums that brag about being small, slow, ugly or last; shops that told customers to buy less; places that reward people for coming back in an odd way. Keep at least 5 fresh checked leads here.
 
 **Topics already used:** set 1, above.

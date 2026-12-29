@@ -694,3 +694,8 @@ SCALE: own-the-flaw (306) and reason-to-come-back stay the exploit slots; nothin
 STOP: secret-reveal and accusation hooks; loyalty-math and loyalty-thank-you; anything over 45 s.
 START: nothing new until the owner answers on the fast cut style.
 SCALE: own-the-flaw and reason-to-come-back; under 30 s.
+
+## 2026-12-29 autopsy (owner asked for real self-improvement)
+WON: 149 whiskey and 180 rude beer (1,300 views each against 122 typical): a company blunt about its own product.
+FAULTS: average viewer gone at 10 to 16 s, often on the dated backstory line; lesson after 20 s; ad line; almost no shares.
+TEST: 331 Nebraska, a new story in the same family with the turn at 12 s, 26 s long, no ad line, a sentence to finish in the comments. Compare with 149 and 180 after two days.

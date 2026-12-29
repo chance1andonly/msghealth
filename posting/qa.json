@@ -1828,5 +1828,11 @@
     "sha1": "4eaa0140a32f483388104d74dc4e146dd6a35f58",
     "checked_at": "2026-12-29T17:12:18.727Z",
     "note": "fast cut, checks passed; facts: CBS, CNN, NPR Feb 2013"
+  },
+  "331-true-story-nebraska.mp4": {
+    "approved": true,
+    "sha1": "80a1dda93e8c8d99f5e73bc35410d1aa026d1708",
+    "checked_at": "2026-12-29T18:03:42.945Z",
+    "note": "fast cut, checks passed; facts: CNN, Washington Post Oct 2018"
   }
 }
