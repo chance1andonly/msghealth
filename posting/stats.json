@@ -808,10 +808,10 @@
     ]
   },
   "account_28d": {
-    "reach": 20860,
-    "profile_views": 36
+    "reach": 20904,
+    "profile_views": 37
   },
-  "updated": "2026-12-29T01:33:55.143Z",
+  "updated": "2026-12-29T07:24:53.509Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 185,
@@ -901,7 +901,7 @@
       "median_score": 122
     }
   },
-  "per_day_decision": "holding at 10 a day (the maximum)",
+  "per_day_decision": "holding: not enough reels at this rate yet (need 4, have 0)",
   "reels": [
     {
       "file": "281-bellboy",
