@@ -174,7 +174,7 @@ window.paper = (cfg) => {
     }
     if (t >= AT[CTA] - 0.05) ending(t);
     if (cfg.fiction && t < AT[1]) text('a made-up story', CX, 230, 32, { color: MUTED, track: 4 });
-    if (cfg.series && t < AT[CTA] - 0.05) { text("MOM\u2019S CHAIR", CX, 214, 34, { weight: 800, color: ORANGE, track: 8 }); text(cfg.series, CX, 262, 28, { weight: 500, color: MUTED, track: 4 }); }
+    if (cfg.series && t < AT[CTA] - 0.05) { text(cfg.seriesTitle || "MOM\u2019S CHAIR", CX, 214, 34, { weight: 800, color: ORANGE, track: 8 }); text(cfg.series, CX, 262, 28, { weight: 500, color: MUTED, track: 4 }); }
     hero(t); captions(t);
   };
   window.ready = (async () => {

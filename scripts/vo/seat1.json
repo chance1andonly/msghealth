@@ -1,0 +1,73 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "start": 0.55,
+ "lines": [
+  {
+   "say": "Your last client told you something. Do you still remember it?",
+   "caps": [
+    "Your last client",
+    "told you something.",
+    "Do you still",
+    "^remember it?"
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Maybe a job interview. A new puppy. A kid starting school.",
+   "caps": [
+    "Maybe a",
+    "job interview.",
+    "A new puppy.",
+    "A kid starting school."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Ask about it next time, and they feel known.",
+   "caps": [
+    "Ask about it",
+    "next time,",
+    "and they",
+    "^feel known."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "So before the next person sits down, write one line.",
+   "caps": [
+    "So before the next",
+    "person sits down,",
+    "^write one line."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Their name, that one thing, and how often they come in.",
+   "caps": [
+    "~Their name,",
+    "~that one thing,",
+    "and how often",
+    "they come in."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "That last part tells you when somebody's slipping. That's tip two.",
+   "caps": [
+    "That last part",
+    "tells you when",
+    "somebody's slipping.",
+    "^That's tip two."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Saving their seat.",
+   "caps": [
+    "~Saving their seat."
+   ],
+   "gap": 0.26
+  }
+ ]
+}
