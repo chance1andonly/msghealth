@@ -1,0 +1,198 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "Is twenty percent off worth it?",
+   "caps": [
+    "Is",
+    "twenty",
+    "percent",
+    "off",
+    "worth",
+    "it?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Not if he was coming back anyway.",
+   "caps": [
+    "Not",
+    "if",
+    "he",
+    "was",
+    "coming",
+    "back",
+    "anyway."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Say a cut is forty dollars.",
+   "caps": [
+    "Say",
+    "a",
+    "cut",
+    "is",
+    "forty",
+    "dollars."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Twenty percent off? You lose eight.",
+   "caps": [
+    "Twenty",
+    "percent",
+    "off?",
+    "You",
+    "lose",
+    "eight."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Do that for ten regulars.",
+   "caps": [
+    "Do",
+    "that",
+    "for",
+    "ten",
+    "regulars."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Eighty dollars. Gone.",
+   "caps": [
+    "Eighty",
+    "dollars.",
+    "Gone."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And some of them weren't even leaving.",
+   "caps": [
+    "And",
+    "some",
+    "of",
+    "them",
+    "weren't",
+    "even",
+    "leaving."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "They just forgot.",
+   "caps": [
+    "They",
+    "just",
+    "forgot."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "A discount says, we're slow.",
+   "caps": [
+    "A",
+    "discount",
+    "says,",
+    "we're",
+    "slow."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Their name says, we noticed.",
+   "caps": [
+    "Their",
+    "name",
+    "says,",
+    "we",
+    "noticed."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So try this first.",
+   "caps": [
+    "So",
+    "try",
+    "this",
+    "first."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Hey Marcus, it's about that time.",
+   "caps": [
+    "Hey",
+    "Marcus,",
+    "it's",
+    "about",
+    "that",
+    "time."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "No deal. No coupon.",
+   "caps": [
+    "No",
+    "deal.",
+    "No",
+    "coupon."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Just his chair, waiting.",
+   "caps": [
+    "Just",
+    "his",
+    "chair,",
+    "waiting."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "If price is the problem, then talk price.",
+   "caps": [
+    "If",
+    "price",
+    "is",
+    "the",
+    "problem,",
+    "then",
+    "talk",
+    "price."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

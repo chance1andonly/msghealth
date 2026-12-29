@@ -1,0 +1,198 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "How to text a regular, without sounding like their ex.",
+   "caps": [
+    "How",
+    "to",
+    "text",
+    "a",
+    "regular,",
+    "without",
+    "sounding",
+    "like",
+    "their",
+    "ex."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Haven't seen you in forever?",
+   "caps": [
+    "Haven't",
+    "seen",
+    "you",
+    "in",
+    "forever?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "That's a guilt trip.",
+   "caps": [
+    "That's",
+    "a",
+    "guilt",
+    "trip."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Delete it.",
+   "caps": [
+    "Delete",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "A good text has three things.",
+   "caps": [
+    "A",
+    "good",
+    "text",
+    "has",
+    "three",
+    "things."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "One. Their name.",
+   "caps": [
+    "One.",
+    "Their",
+    "name."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Not hey girl. Not hey boss.",
+   "caps": [
+    "Not",
+    "hey",
+    "girl.",
+    "Not",
+    "hey",
+    "boss."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Two. Something only you would know.",
+   "caps": [
+    "Two.",
+    "Something",
+    "only",
+    "you",
+    "would",
+    "know."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Like the fade for his sister's wedding.",
+   "caps": [
+    "Like",
+    "the",
+    "fade",
+    "for",
+    "his",
+    "sister's",
+    "wedding."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Three. One open time.",
+   "caps": [
+    "Three.",
+    "One",
+    "open",
+    "time."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Not, let me know.",
+   "caps": [
+    "Not,",
+    "let",
+    "me",
+    "know."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Friday at four? That's a yes or a no.",
+   "caps": [
+    "Friday",
+    "at",
+    "four?",
+    "That's",
+    "a",
+    "yes",
+    "or",
+    "a",
+    "no."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Put it together.",
+   "caps": [
+    "Put",
+    "it",
+    "together."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Now hit send.",
+   "caps": [
+    "Now",
+    "hit",
+    "send."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And if they say stop, you stop.",
+   "caps": [
+    "And",
+    "if",
+    "they",
+    "say",
+    "stop,",
+    "you",
+    "stop."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

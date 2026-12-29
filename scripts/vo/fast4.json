@@ -1,0 +1,199 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "They left you on red.",
+   "caps": [
+    "They",
+    "left",
+    "you",
+    "on",
+    "red."
+   ],
+   "gap": 0.1,
+   "show": "They left you on read."
+  },
+  {
+   "say": "Now what?",
+   "caps": [
+    "Now",
+    "what?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Rule one. Don't text again tonight.",
+   "caps": [
+    "Rule",
+    "one.",
+    "Don't",
+    "text",
+    "again",
+    "tonight."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Put the phone down.",
+   "caps": [
+    "Put",
+    "the",
+    "phone",
+    "down."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Quiet isn't always a no.",
+   "caps": [
+    "Quiet",
+    "isn't",
+    "always",
+    "a",
+    "no."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "New job. Tight month. Sick kid.",
+   "caps": [
+    "New",
+    "job.",
+    "Tight",
+    "month.",
+    "Sick",
+    "kid."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "You don't know yet.",
+   "caps": [
+    "You",
+    "don't",
+    "know",
+    "yet."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So wait one full gap.",
+   "caps": [
+    "So",
+    "wait",
+    "one",
+    "full",
+    "gap."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Marcus comes every two weeks?",
+   "caps": [
+    "Marcus",
+    "comes",
+    "every",
+    "two",
+    "weeks?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Wait two weeks.",
+   "caps": [
+    "Wait",
+    "two",
+    "weeks."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Then send one more.",
+   "caps": [
+    "Then",
+    "send",
+    "one",
+    "more."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Not, did you get my text?",
+   "caps": [
+    "Not,",
+    "did",
+    "you",
+    "get",
+    "my",
+    "text?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Try, saw this and thought of you.",
+   "caps": [
+    "Try,",
+    "saw",
+    "this",
+    "and",
+    "thought",
+    "of",
+    "you."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Still quiet?",
+   "caps": [
+    "Still",
+    "quiet?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Let them go, kindly.",
+   "caps": [
+    "Let",
+    "them",
+    "go,",
+    "kindly."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And leave the door open.",
+   "caps": [
+    "And",
+    "leave",
+    "the",
+    "door",
+    "open."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

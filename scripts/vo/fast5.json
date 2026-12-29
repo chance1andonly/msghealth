@@ -1,0 +1,192 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "Who stopped coming in?",
+   "caps": [
+    "Who",
+    "stopped",
+    "coming",
+    "in?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "I built a whole app to answer that.",
+   "caps": [
+    "I",
+    "built",
+    "a",
+    "whole",
+    "app",
+    "to",
+    "answer",
+    "that."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "My mom does hair.",
+   "caps": [
+    "My",
+    "mom",
+    "does",
+    "hair."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Her chair paid our bills.",
+   "caps": [
+    "Her",
+    "chair",
+    "paid",
+    "our",
+    "bills."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Then some regulars slowly stopped.",
+   "caps": [
+    "Then",
+    "some",
+    "regulars",
+    "slowly",
+    "stopped."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Nobody complained.",
+   "caps": [
+    "Nobody",
+    "complained."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "The chair just sat empty.",
+   "caps": [
+    "The",
+    "chair",
+    "just",
+    "sat",
+    "empty."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She found out months later.",
+   "caps": [
+    "She",
+    "found",
+    "out",
+    "months",
+    "later."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "We looked for software.",
+   "caps": [
+    "We",
+    "looked",
+    "for",
+    "software."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "We couldn't afford it.",
+   "caps": [
+    "We",
+    "couldn't",
+    "afford",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So I started building our own.",
+   "caps": [
+    "So",
+    "I",
+    "started",
+    "building",
+    "our",
+    "own."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "It's called Clance.",
+   "caps": [
+    "It's",
+    "called",
+    "Clance."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "It learns each client's rhythm.",
+   "caps": [
+    "It",
+    "learns",
+    "each",
+    "client's",
+    "rhythm."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And shows you who's slipping.",
+   "caps": [
+    "And",
+    "shows",
+    "you",
+    "who's",
+    "slipping."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Comment KEEP to get a full retention audit.",
+   "caps": [
+    "Comment",
+    "KEEP",
+    "to",
+    "get",
+    "a",
+    "full",
+    "retention",
+    "audit."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}
