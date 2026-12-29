@@ -1,4 +1,11 @@
 # SIGNATURE STYLE: MOTION (owner 2026-12-28, replaces the paper style for new reels)
+
+**FAST CUT (owner loved the look 2026-12-29; sound version awaiting his OK). This overrides older motion rules below where they differ.**
+- Built with `src/fast.js`; the model is `src/fast1-reel.js`. A new kind of scene about every spoken line, words land as they are said, no fixed headline layout, a different transition each time.
+- Music: clean electronic, soft house or ambient synth, 110-120 BPM, never vocals. Current track `softhouse` (118.75 BPM). Every cut sits on a beat (`grid`).
+- Music loudness is 20-30% of the voice (`ratio: 0.26`, measured by motion-audio.mjs).
+- Muffle the music (`muffle`) under the 3 or 4 lines that matter most, and open it again on the next beat. Not on every line.
+- Sound effects: Pixabay motion-graphics set (`px-*`) first, mixed with the older kits; varied and soft.
 **STATUS 2026-12-29 (read first):** all five parts of "Save their seat" are made (src/motion1-5-reel.js). The owner approved and queued part 1 only. Parts 2-5 are with the owner for review: do not remake, queue or approve them. Until the owner answers, the daily batch does only STEP 0 (learn from the numbers) and makes no new reels.
 **Structure (owner 2026-12-29):** hook first, then "Welcome back to Save Their Seat." (part 1 of a series: "Welcome to..."), then straight into the tip. NEVER say or show what the next part is about: people scroll as soon as they hear it. This overrides every older line about teasing the next part. The last spoken words are still "Save their seat." In src/series.js the welcome card is built in: set `welcome` (story time where the hook ends) and `hero` (the hook's orange object).
 **Pronunciation:** past-tense "read" is respelled "red" in "say" (with "show" for the real spelling); check every word with two pronunciations (read, lead, live, close, tear, wind).

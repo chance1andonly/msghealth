@@ -1,0 +1,236 @@
+{
+ "px-metal-hit": {
+  "anchor": 0.37,
+  "from": "metal-hit",
+  "cut": [
+   0.1,
+   1.8
+  ],
+  "rms": 0.28
+ },
+ "px-whoosh": {
+  "anchor": 0.21,
+  "from": "whoosh-motion",
+  "cut": [
+   0.05,
+   1.0
+  ],
+  "rms": 0.26
+ },
+ "px-slowmo-whoosh": {
+  "anchor": 0.26,
+  "from": "slowmo-whoosh",
+  "cut": [
+   0.45,
+   1.6
+  ],
+  "rms": 0.39
+ },
+ "px-reveal": {
+  "anchor": 0.32,
+  "from": "mt-06",
+  "cut": [
+   0.3,
+   2.4
+  ],
+  "rms": 0.32
+ },
+ "px-glide": {
+  "anchor": 0.37,
+  "from": "mt-19",
+  "cut": [
+   0.7,
+   2.6
+  ],
+  "rms": 0.35
+ },
+ "px-swell-tech": {
+  "anchor": 1.88,
+  "from": "mt-02",
+  "cut": [
+   0.3,
+   3.4
+  ],
+  "rms": 0.42
+ },
+ "px-swell-dark": {
+  "anchor": 1.31,
+  "from": "mt-07",
+  "cut": [
+   0.4,
+   3.6
+  ],
+  "rms": 0.36
+ },
+ "px-pulse-low": {
+  "anchor": 0.47,
+  "from": "mt-04",
+  "cut": [
+   1.0,
+   2.3
+  ],
+  "rms": 0.4
+ },
+ "px-whirl": {
+  "anchor": 0.3,
+  "from": "mt-12",
+  "cut": [
+   0,
+   1.6
+  ],
+  "rms": 0.36
+ },
+ "px-sweep-long": {
+  "anchor": 1.42,
+  "from": "mt-03",
+  "cut": [
+   0.8,
+   3.6
+  ],
+  "rms": 0.21
+ },
+ "px-boom-sweep": {
+  "anchor": 0.42,
+  "from": "mt-22",
+  "cut": [
+   1.7,
+   3.8
+  ],
+  "rms": 0.31
+ },
+ "px-stutter-low": {
+  "anchor": 0.1,
+  "from": "mt-15",
+  "cut": [
+   0,
+   0.9
+  ],
+  "rms": 0.48
+ },
+ "px-rev-in": {
+  "anchor": 0.63,
+  "from": "slowmo-punch",
+  "cut": [
+   0.9,
+   2.9
+  ],
+  "rms": 0.28
+ },
+ "px-swish-snap": {
+  "anchor": 0.14,
+  "from": "pack",
+  "cut": [
+   72.35,
+   72.72
+  ],
+  "rms": 0.19
+ },
+ "px-swish-tick": {
+  "anchor": 0.22,
+  "from": "pack",
+  "cut": [
+   73.5,
+   73.87
+  ],
+  "rms": 0.22
+ },
+ "px-snap-a": {
+  "anchor": 0.06,
+  "from": "pack",
+  "cut": [
+   74.33,
+   74.52
+  ],
+  "rms": 0.19
+ },
+ "px-swish-b": {
+  "anchor": 0.2,
+  "from": "pack",
+  "cut": [
+   75.85,
+   76.35
+  ],
+  "rms": 0.15
+ },
+ "px-zing": {
+  "anchor": 0.22,
+  "from": "pack",
+  "cut": [
+   117.22,
+   117.65
+  ],
+  "rms": 0.14
+ },
+ "px-flick": {
+  "anchor": 0.09,
+  "from": "pack",
+  "cut": [
+   121.05,
+   121.35
+  ],
+  "rms": 0.21
+ },
+ "px-snap-b": {
+  "anchor": 0.02,
+  "from": "pack",
+  "cut": [
+   13.45,
+   13.62
+  ],
+  "rms": 0.12
+ },
+ "px-click-a": {
+  "anchor": 0.06,
+  "from": "pack",
+  "cut": [
+   14.8,
+   15.02
+  ],
+  "rms": 0.18
+ },
+ "px-click-b": {
+  "anchor": 0.08,
+  "from": "pack",
+  "cut": [
+   15.42,
+   15.62
+  ],
+  "rms": 0.09
+ },
+ "px-click-c": {
+  "anchor": 0.05,
+  "from": "pack",
+  "cut": [
+   70.15,
+   70.32
+  ],
+  "rms": 0.13
+ },
+ "px-click-d": {
+  "anchor": 0.06,
+  "from": "pack",
+  "cut": [
+   16.65,
+   16.82
+  ],
+  "rms": 0.07
+ },
+ "px-pop-c": {
+  "anchor": 0.2,
+  "from": "pack",
+  "cut": [
+   0,
+   0.25
+  ],
+  "rms": 0.09
+ },
+ "px-swish-c": {
+  "anchor": 0.31,
+  "from": "pack",
+  "cut": [
+   2.05,
+   2.5
+  ],
+  "rms": 0.16
+ }
+}

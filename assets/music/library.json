@@ -108,5 +108,15 @@
   "build": 16,
   "mood": "warm lounge jazz, bass and brass",
   "use": "signature candidate; slowed 1% to 95 BPM"
+ },
+ "softhouse": {
+  "file": "assets/music/softhouse.m4a",
+  "title": "Deep Urban",
+  "by": "Eugenio Mininni",
+  "mixkit_id": 623,
+  "bpm": 118.75,
+  "from": 20.75,
+  "mood": "clean soft tech house, instrumental",
+  "use": "signature for the fast cut style; slowed from 124 to 118.75 BPM; first bar at 20.75 s"
  }
 }
