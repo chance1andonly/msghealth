@@ -1,0 +1,96 @@
+{
+ "voice": "af_heart",
+ "speed": 1.14,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "They both came in thirty days ago.",
+   "caps": [
+    "They both came in thirty days ago."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "So which one's overdue?",
+   "caps": [
+    "So which one's overdue?"
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Marcus gets a fade.",
+   "caps": [
+    "Marcus gets a fade."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Dana gets color.",
+   "caps": [
+    "Dana gets color."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "It's Marcus.",
+   "caps": [
+    "It's Marcus."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "He comes every two weeks. So he's sixteen days late.",
+   "caps": [
+    "He comes every two weeks.",
+    "So he's sixteen days late."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Dana comes every eight weeks. She's right on time.",
+   "caps": [
+    "Dana comes every eight weeks.",
+    "She's right on time."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Your calendar won't tell you that. It only shows who's coming.",
+   "caps": [
+    "Your calendar won't tell you that.",
+    "It only shows who's coming."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "So write how often, next to every name.",
+   "caps": [
+    "So write how often,",
+    "next to every name."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Past their number? Text them first.",
+   "caps": [
+    "Past their number?",
+    "Text them first."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Part two is what to say.",
+   "caps": [
+    "Part two is what to say."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save their seat."
+   ],
+   "gap": 0.2
+  }
+ ]
+}

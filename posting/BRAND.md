@@ -1,3 +1,18 @@
+# SIGNATURE STYLE: MOTION (owner 2026-12-28, replaces the paper style for new reels)
+The owner sent four motion-graphics showcases and called the paper style bland. New reels use src/motion.js; study src/motion1-reel.js, scripts/vo/motion1.json, motion1.html.
+**What the references share:** a statement hook in giant type, a camera that never stops, a new picture every 1-2 s, real footage inside the graphics, one idea per shot, cuts on the beat, dark and light shots alternating, a quiet build and then a drop.
+**Every reel:**
+- Series "Save their seat", part N of 5: header pill, five seats at the end, end card = real barber chair + "save their SEAT". Last spoken line is "Save their seat." (not "Go check your chair", the owner found it demanding). KEEP CTA only on part 5. qa.py's KEEP block is expected on parts 1-4.
+- Teaches one thing a barber or stylist can do today. One idea most people in the niche get wrong. Ends by opening the next part.
+- Hook from the owner's 50-hooks list (#39 was used in part 1); readable on the first frame with sound off.
+- Every spoken line is readable on screen as type; no separate captions.
+- Type: Inter Tight 900 + Instrument Serif italic. Colours: ink, cream, orange, hot red, amber. At least 4 real clips per reel.
+- Music: a licensed track with a build and a drop (window.TRACK); the drop lands on the reveal and scene changes sit on its beat. Never synthesise music. Effects stay quiet.
+- Vary the set pieces between parts (new graphics per reel, not part 1 with new words).
+- Invented clients are labelled "example clients". No made-up stats, no cursing, no blaming stylists, no tragedy hooks, no trash talk.
+**Build:** bash scripts/footage.sh, VO, ENTRY=motionN.html node scripts/motion-stills.mjs out.jpg (look at it, fix clipped words), render (6-7 min), qa.py. Never commit assets/footage/frames. Only use footage and music listed in assets/footage/SOURCES.md; the shell cannot reach stock sites, so ask the owner when new clips are needed.
+**Cadence:** 4-5 posts a day at most (max_per_day in schedule.json). Quality over count.
+
 # Clance brand (owner 2026-12-22, overrides every older brand, name and colour note)
 - Name: Clance. Domain: tryclance.com (spoken "try Clance dot com"). Wordmark: assets/clance-wordmark.png (off-white) / clance-wordmark-dark.png. Never set the name in another font as a logo.
 - Colours from tryclance.com: background #0a0a0b, off-white #efeeea, warm grey #b4b2ad / #7d7b78, orange accent #ff7a45 (caption highlight and CTA button only; sparingly). No purple. Fonts Inter / Inter Tight.
