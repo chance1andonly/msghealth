@@ -135,13 +135,15 @@
    "gap": 0.1
   },
   {
-   "say": "It's called Clance.",
+   "say": "It's called, Clants.",
    "caps": [
     "It's",
-    "called",
+    "called,",
     "Clance."
    ],
-   "gap": 0.1
+   "gap": 0.1,
+   "speed": 0.85,
+   "show": "It's called Clance."
   },
   {
    "say": "It learns each client's rhythm.",

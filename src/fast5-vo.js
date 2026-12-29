@@ -13,12 +13,12 @@ window.VO_CLIPS = [
   { dur: 1.05, chunks: [["We", 0], ["looked", 0.16], ["for", 0.35], ["software.", 0.57]] }, // 09
   { dur: 0.99, chunks: [["We", 0], ["couldn't", 0.16], ["afford", 0.44], ["it.", 0.74]] }, // 10
   { dur: 1.415, chunks: [["So", 0], ["I", 0.17], ["started", 0.31], ["building", 0.64], ["our", 0.92], ["own.", 1.09]] }, // 11
-  { dur: 1.05, chunks: [["It's", 0], ["called", 0.22], ["Clance.", 0.58]] }, // 12
+  { dur: 1.17, chunks: [["It's", 0], ["called,", 0.18], ["Clance.", 0.72]] }, // 12
   { dur: 1.56, chunks: [["It", 0], ["learns", 0.14], ["each", 0.42], ["client's", 0.66], ["rhythm.", 1.11]] }, // 13
   { dur: 1.155, chunks: [["And", 0], ["shows", 0.13], ["you", 0.35], ["who's", 0.5], ["slipping.", 0.7]] }, // 14
   { dur: 2.065, chunks: [["Comment", 0], ["KEEP", 0.35], ["to", 0.56], ["get", 0.74], ["a", 0.89], ["full", 1.04], ["retention", 1.22], ["audit.", 1.58]] }, // 15
   { dur: 0.88, chunks: [["Save", 0], ["their", 0.29], ["seat.", 0.46]] }, // 16
 ];
-window.VO_AT = [0.1, 1.5, 3.4, 5.39, 6.81, 8.45, 10.57, 12.04, 13.7, 15.44, 16.89, 18.28, 20.1, 21.55, 23.51, 25.06, 27.53];
+window.VO_AT = [0.1, 1.5, 3.4, 5.39, 6.81, 8.45, 10.57, 12.04, 13.7, 15.44, 16.89, 18.28, 20.1, 21.67, 23.63, 25.18, 27.65];
 window.VO_SHOW = ["Who stopped coming in?", "I built a whole app to answer that.", "Welcome back to Save Their Seat.", "My mom does hair.", "Her chair paid our bills.", "Then some regulars slowly stopped.", "Nobody complained.", "The chair just sat empty.", "She found out months later.", "We looked for software.", "We couldn't afford it.", "So I started building our own.", "It's called Clance.", "It learns each client's rhythm.", "And shows you who's slipping.", "Comment KEEP to get a full retention audit.", "Save their seat."];
-window.VO_TEXT = ["Who stopped coming in?", "I built a whole app to answer that.", "Welcome back to Save Their Seat.", "My mom does hair.", "Her chair paid our bills.", "Then some regulars slowly stopped.", "Nobody complained.", "The chair just sat empty.", "She found out months later.", "We looked for software.", "We couldn't afford it.", "So I started building our own.", "It's called Clance.", "It learns each client's rhythm.", "And shows you who's slipping.", "Comment KEEP to get a full retention audit.", "Save their seat."];
+window.VO_TEXT = ["Who stopped coming in?", "I built a whole app to answer that.", "Welcome back to Save Their Seat.", "My mom does hair.", "Her chair paid our bills.", "Then some regulars slowly stopped.", "Nobody complained.", "The chair just sat empty.", "She found out months later.", "We looked for software.", "We couldn't afford it.", "So I started building our own.", "It's called, Clants.", "It learns each client's rhythm.", "And shows you who's slipping.", "Comment KEEP to get a full retention audit.", "Save their seat."];

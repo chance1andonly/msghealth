@@ -1,14 +1,14 @@
 # SIGNATURE STYLE: MOTION (owner 2026-12-28, replaces the paper style for new reels)
 
-**FAST CUT (owner loved the look 2026-12-29; sound version awaiting his OK). This overrides older motion rules below where they differ.**
-- Built with `src/fast.js`; the model is `src/fast1-reel.js`. A new kind of scene about every spoken line, words land as they are said, no fixed headline layout, a different transition each time.
+**FAST CUT (owner approved part 1, look and sound, 2026-12-29). This overrides older motion rules below where they differ.**
+- Built with `src/fast.js` and the shared props in `src/fastkit.js`; the models are `src/fast2-reel.js` to `src/fast5-reel.js` (lines and scenes are given straight in music beats, 60 per reel). A new kind of scene about every spoken line, words land as they are said, no fixed headline layout, a different transition each time.
 - Music: clean electronic, soft house or ambient synth, 110-120 BPM, never vocals. Current track `softhouse` (118.75 BPM). Every cut sits on a beat (`grid`).
 - Music loudness is 20-30% of the voice (`ratio: 0.26`, measured by motion-audio.mjs).
 - Muffle the music (`muffle`) under the 3 or 4 lines that matter most, and open it again on the next beat. Not on every line.
 - Sound effects: Pixabay motion-graphics set (`px-*`) first, mixed with the older kits; varied and soft.
-**STATUS 2026-12-29 (read first):** all five parts of "Save their seat" are made (src/motion1-5-reel.js). The owner approved and queued part 1 only. Parts 2-5 are with the owner for review: do not remake, queue or approve them. Until the owner answers, the daily batch does only STEP 0 (learn from the numbers) and makes no new reels.
+**STATUS 2026-12-29 (read first):** the owner approved and queued the fast cut of "Save their seat" part 1. Fast cuts of parts 2-5 (src/fast2..5-reel.js) are with the owner for review: do not remake, queue or approve them. Until the owner answers, the daily batch does only STEP 0 (learn from the numbers) and makes no new reels. Part 5 also waits for his mother's OK on the family details.
 **Structure (owner 2026-12-29):** hook first, then "Welcome back to Save Their Seat." (part 1 of a series: "Welcome to..."), then straight into the tip. NEVER say or show what the next part is about: people scroll as soon as they hear it. This overrides every older line about teasing the next part. The last spoken words are still "Save their seat." In src/series.js the welcome card is built in: set `welcome` (story time where the hook ends) and `hero` (the hook's orange object).
-**Pronunciation:** past-tense "read" is respelled "red" in "say" (with "show" for the real spelling); check every word with two pronunciations (read, lead, live, close, tear, wind).
+**Pronunciation:** in the fast style say "Clants" (with "show": "Clance") at speed 0.85 with a comma before it; at full speed it sounds like "Clans". past-tense "read" is respelled "red" in "say" (with "show" for the real spelling); check every word with two pronunciations (read, lead, live, close, tear, wind).
 **For the next series:** use src/series.js (seatPart: beat grid, header, sign-off, seamless loop); a part only writes its own chain. Keep words above y 1580, because Instagram's caption covers the bottom of the screen. Alternate dark and light backgrounds.
 The owner sent four motion-graphics showcases and called the paper style bland. New reels use src/motion.js; study src/motion1-reel.js, scripts/vo/motion1.json, motion1.html.
 **What the references share:** a statement hook in giant type, a camera that never stops, something changing every 1-2 s, real footage inside the graphics, one idea per shot, changes on the beat, dark and light shots alternating, a build toward the reveal.
