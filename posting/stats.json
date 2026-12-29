@@ -599,7 +599,7 @@
       },
       {
         "value": "45-60",
-        "reels": 4,
+        "reels": 3,
         "median_views": 113,
         "median_share_rate": 0,
         "median_retention": 0.183
@@ -808,13 +808,13 @@
     ]
   },
   "account_28d": {
-    "reach": 20904,
-    "profile_views": 37
+    "reach": 20200,
+    "profile_views": 36
   },
-  "updated": "2026-12-29T07:24:53.509Z",
+  "updated": "2026-12-29T15:18:47.540Z",
   "timezone": "America/New_York",
   "metric": "views",
-  "reels_analyzed": 185,
+  "reels_analyzed": 184,
   "by_hour": [
     {
       "hour": 18,
@@ -832,14 +832,14 @@
       "median_score": 128
     },
     {
-      "hour": 13,
-      "reels": 13,
-      "median_score": 127
-    },
-    {
       "hour": 14,
       "reels": 5,
       "median_score": 127
+    },
+    {
+      "hour": 13,
+      "reels": 12,
+      "median_score": 126
     },
     {
       "hour": 20,
@@ -889,8 +889,8 @@
   ],
   "per_day_scores": {
     "8": {
-      "reels": 4,
-      "median_score": 141
+      "reels": 3,
+      "median_score": 145
     },
     "9": {
       "reels": 14,
@@ -2547,15 +2547,6 @@
       "dur": 37.5,
       "views": 175,
       "retention": 0.352,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "95-saturn-party",
-      "posted": "2026-11-30T18:20:02+0000",
-      "dur": 45.1,
-      "views": 127,
-      "retention": 0.238,
       "share_rate": 0,
       "save_rate": 0
     }
