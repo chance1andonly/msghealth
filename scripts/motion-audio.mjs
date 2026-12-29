@@ -9,11 +9,11 @@ for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, '
 for (const c of sfx) if (!S[c.kind] && fs.existsSync(path.join(ROOT, `assets/sfx/${c.kind}.wav`))) S[c.kind] = [`assets/sfx/${c.kind}.wav`, 0.02];
 for (const c of sfx) if (!S[c.kind]) throw new Error('unknown sound ' + c.kind);
 const inp = ['-ss', String(Math.max(0, T.from)), '-t', String(DUR), '-i', T.file], g = [], a = T.dropAt;
-g.push(`[0:a]aresample=48000,volume='if(lt(t,${a - 0.22}),${T.pre},if(lt(t,${a - 0.02}),0.05,${T.post}))':eval=frame,afade=t=out:st=${DUR - 1.1}:d=1.1[mus]`);
+g.push(`[0:a]aresample=48000,volume='${T.calm ? `if(lt(t,${a - 0.02}),${T.pre},${T.post})` : `if(lt(t,${a - 0.22}),${T.pre},if(lt(t,${a - 0.02}),0.05,${T.post}))`}':eval=frame,afade=t=in:d=0.3,afade=t=out:st=${DUR - 1.1}:d=1.1[mus]`);
 vo.forEach((v, i) => { inp.push('-i', v.file); const ms = Math.round(v.at * 1000); g.push(`[${i + 1}:a]aresample=48000,pan=stereo|c0=c0|c1=c0,volume=1.6,adelay=${ms}|${ms}[v${i}]`); });
 sfx.forEach((c, i) => { const [f, an, len] = S[c.kind]; inp.push('-i', f); const st = c.t - an, ms = Math.max(0, Math.round(st * 1000)); g.push(`[${vo.length + 1 + i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=${Math.max(0, -st)}:${len || 6},asetpts=PTS-STARTPTS,volume=${c.gain * 0.5},adelay=${ms}|${ms}[s${i}]`); });
 g.push(`${vo.map((_, i) => `[v${i}]`).join('')}amix=inputs=${vo.length}:normalize=0,apad=whole_dur=${DUR},asplit=2[voice][key]`);
-g.push(`[mus][key]sidechaincompress=threshold=0.04:ratio=3.2:attack=12:release=220[duck]`);
+g.push(`[mus][key]sidechaincompress=threshold=0.04:ratio=${T.calm ? 2 : 3.2}:attack=${T.calm ? 40 : 12}:release=${T.calm ? 450 : 220}[duck]`);
 g.push(`[duck][voice]${sfx.map((_, i) => `[s${i}]`).join('')}amix=inputs=${2 + sfx.length}:normalize=0:duration=longest,atrim=0:${DUR}[mix]`);
 const tmp = out.replace('.wav', '-raw.wav'); execFileSync('ffmpeg', ['-loglevel', 'error', '-y', ...inp, '-filter_complex', g.join(';'), '-map', '[mix]', '-ar', '48000', '-c:a', 'pcm_f32le', tmp], { cwd: ROOT, stdio: 'inherit' });
 const m = spawnSync('ffmpeg', ['-hide_banner', '-i', tmp, '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8' }).stderr, I = +m.match(/I:\s+(-?[\d.]+) LUFS\s*\n\s*Threshold/)[1];

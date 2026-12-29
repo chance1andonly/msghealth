@@ -7,7 +7,8 @@
   "bpm": 95,
   "drop": 16.0,
   "build": 16.0,
-  "mood": "dark trap: near-silent build, huge drop"
+  "mood": "dark trap: near-silent build, huge drop",
+  "use": "not in use: owner found the trap/drop sound too much (2026-12-28)"
  },
  "hiphopbeat": {
   "file": "assets/music/hiphopbeat.m4a",
@@ -17,7 +18,8 @@
   "bpm": 120,
   "drop": 16.0,
   "build": 16.0,
-  "mood": "sparse, serious, big lift"
+  "mood": "sparse, serious, big lift",
+  "use": "not in use: owner found the trap/drop sound too much (2026-12-28)"
  },
  "needforspeed": {
   "file": "assets/music/needforspeed.m4a",
@@ -27,7 +29,8 @@
   "bpm": 70,
   "drop": 13.71,
   "build": 13.7,
-  "mood": "determined trap, short build"
+  "mood": "determined trap, short build",
+  "use": "not in use: owner found the trap/drop sound too much (2026-12-28)"
  },
  "complicated": {
   "file": "assets/music/complicated.m4a",
@@ -37,7 +40,8 @@
   "bpm": 79,
   "drop": 16.0,
   "build": 16.0,
-  "mood": "melodic, tense, emotional"
+  "mood": "melodic, tense, emotional",
+  "use": "not in use: owner found the trap/drop sound too much (2026-12-28)"
  },
  "sparta": {
   "file": "assets/music/sparta.m4a",
@@ -47,7 +51,8 @@
   "bpm": 120,
   "drop": 16.0,
   "build": 16.0,
-  "mood": "dramatic, heavy bass hits"
+  "mood": "dramatic, heavy bass hits",
+  "use": "not in use: owner found the trap/drop sound too much (2026-12-28)"
  },
  "greed": {
   "file": "assets/music/greed.m4a",
@@ -57,7 +62,8 @@
   "bpm": 100,
   "drop": 16.0,
   "build": 16.0,
-  "mood": "mystery, sneaky"
+  "mood": "mystery, sneaky",
+  "use": "not in use: owner found the trap/drop sound too much (2026-12-28)"
  },
  "masters": {
   "file": "assets/music/masters.m4a",
@@ -67,7 +73,8 @@
   "bpm": 100,
   "drop": 16.0,
   "build": 16.0,
-  "mood": "cinematic electronic, hypnotic"
+  "mood": "cinematic electronic, hypnotic",
+  "use": "not in use: owner found the trap/drop sound too much (2026-12-28)"
  },
  "deepurban": {
   "file": "assets/music/deepurban.m4a",
@@ -77,6 +84,29 @@
   "bpm": 123.75,
   "drop": 16.0,
   "build": 16.0,
-  "mood": "clean tech house, upbeat"
+  "mood": "clean tech house, upbeat",
+  "use": "not in use: owner found the trap/drop sound too much (2026-12-28)"
+ },
+ "greenchair": {
+  "file": "assets/music/greenchair.m4a",
+  "title": "Green Chair RnB",
+  "by": "Diego Nava",
+  "mixkit_id": 485,
+  "bpm": 95,
+  "drop": 10.09,
+  "build": 10,
+  "mood": "calm salon R&B; the beat eases in",
+  "use": "signature candidate"
+ },
+ "lounge": {
+  "file": "assets/music/lounge.m4a",
+  "title": "Lo-Fi 03",
+  "by": "Lily J",
+  "mixkit_id": 765,
+  "bpm": 95,
+  "drop": 16.2,
+  "build": 16,
+  "mood": "warm lounge jazz, bass and brass",
+  "use": "signature candidate; slowed 1% to 95 BPM"
  }
 }
