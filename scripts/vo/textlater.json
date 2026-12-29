@@ -4,13 +4,14 @@
  "start": 0.15,
  "lines": [
   {
-   "say": "Text Jess later. She wrote that in March.",
+   "say": "Text, Jess, later. She wrote that in March.",
    "caps": [
     "^Text Jess later.",
     "She wrote that",
     "in March."
    ],
-   "gap": 0.24
+   "gap": 0.24,
+   "show": "Text Jess later. She wrote that in March."
   },
   {
    "say": "Later turned into next week. Next week turned busy.",
@@ -49,13 +50,15 @@
    "gap": 0.24
   },
   {
-   "say": "Clance drafts the text the week she goes quiet.",
+   "say": "Clants drafts the text the week she goes quiet.",
    "caps": [
     "~Clance drafts the text",
     "the week",
     "she goes quiet."
    ],
-   "gap": 0.24
+   "gap": 0.24,
+   "show": "Clance drafts the text the week she goes quiet.",
+   "speed": 0.94
   },
   {
    "say": "Comment KEEP to get a full retention audit.",

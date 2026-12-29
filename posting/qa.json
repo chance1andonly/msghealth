@@ -1735,9 +1735,9 @@
   },
   "298-textlater.mp4": {
     "approved": true,
-    "sha1": "8dec8940d2a9afeeae8d3045e5cc1f5d918f24cb",
-    "checked_at": "2026-12-27T18:54:05.052Z",
-    "note": "paper style; feature facts checked against tryclance.com 12-27"
+    "sha1": "3d0735cf7b6bca13955844b14d931a2d620d0a43",
+    "checked_at": "2026-12-29T15:29:15.991Z",
+    "note": "validated 2026-12-29 10:3x ET (stats 15:18 UTC): pronunciation OK (re-voiced hook and brand line, whisper small.en matches every line), frames OK (stills per line, Clance only, caption zone clear), analytics: story format with a female voice, 21s, note-on-the-mirror hook, a different topic and style from 320 (fast-cut tip). Recent leaders are absurd-action stories (274 1181, 278 488); not predicted to match them"
   },
   "299-oneday.mp4": {
     "approved": true,
