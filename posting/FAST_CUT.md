@@ -47,6 +47,7 @@ Each morning run, in this order:
 | Almost no shares, saves or comments | End on something to finish, send or steal: a fill-in line, a question to ask, a message to copy |
 
 # True story reels
+**THE BENCHMARK (owner, 2026-12-29, on Nebraska: he loved it, "keep making videos like that").** Before queueing any reel, compare its stills with Nebraska's: as funny, as fast, a real scene for every line, and an ending people want to finish. If it is weaker, fix it first. Like it, never a copy of it: new story, new props, new ending.
 Model: `src/fast7-reel.js` (Nebraska: `n: 0, badge: 'TRUE STORY', beats: 52`). Same look, checks and sound as above.
 
 **Shape:** odd true fact as the first line; "Welcome back to Save Their Seat."; the story in 3 or 4 very short lines; the turn ("Now look at your chair."); the lesson in 4 or 5 short lines with one exact thing to do or say; one line the viewer finishes or steals; "Save their seat."
