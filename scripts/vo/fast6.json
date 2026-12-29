@@ -1,0 +1,196 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "This company watered down its own whiskey.",
+   "caps": [
+    "This",
+    "company",
+    "watered",
+    "down",
+    "its",
+    "own",
+    "whiskey."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And told everyone.",
+   "caps": [
+    "And",
+    "told",
+    "everyone."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Twenty thirteen. Maker's Mark is running out of bourbon.",
+   "caps": [
+    "Twenty",
+    "thirteen.",
+    "Maker's",
+    "Mark",
+    "is",
+    "running",
+    "out",
+    "of",
+    "bourbon."
+   ],
+   "gap": 0.1,
+   "speed": 1.05
+  },
+  {
+   "say": "So they add more water.",
+   "caps": [
+    "So",
+    "they",
+    "add",
+    "more",
+    "water."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Forty five percent becomes forty two.",
+   "caps": [
+    "Forty",
+    "five",
+    "percent",
+    "becomes",
+    "forty",
+    "two."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Then they email their fans.",
+   "caps": [
+    "Then",
+    "they",
+    "email",
+    "their",
+    "fans."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Thousands of people complain.",
+   "caps": [
+    "Thousands",
+    "of",
+    "people",
+    "complain."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "About a week later, they take it back.",
+   "caps": [
+    "About",
+    "a",
+    "week",
+    "later,",
+    "they",
+    "take",
+    "it",
+    "back."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Honestly? Lucky them.",
+   "caps": [
+    "Honestly?",
+    "Lucky",
+    "them."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Somebody told them.",
+   "caps": [
+    "Somebody",
+    "told",
+    "them."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Would your client?",
+   "caps": [
+    "Would",
+    "your",
+    "client?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Or would he say, looks great,",
+   "caps": [
+    "Or",
+    "would",
+    "he",
+    "say,",
+    "looks",
+    "great,"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "and book somewhere else?",
+   "caps": [
+    "and",
+    "book",
+    "somewhere",
+    "else?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So ask him first.",
+   "caps": [
+    "So",
+    "ask",
+    "him",
+    "first."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "What would you change next time?",
+   "caps": [
+    "What",
+    "would",
+    "you",
+    "change",
+    "next",
+    "time?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

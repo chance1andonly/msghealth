@@ -1822,5 +1822,11 @@
     "sha1": "b28f24dbacd4309eb94459c946ca912656d3c2d6",
     "checked_at": "2026-12-29T15:33:22.694Z",
     "note": "approved by the owner 2026-12-29"
+  },
+  "330-true-story-whiskey.mp4": {
+    "approved": true,
+    "sha1": "4eaa0140a32f483388104d74dc4e146dd6a35f58",
+    "checked_at": "2026-12-29T17:12:18.727Z",
+    "note": "fast cut, checks passed; facts: CBS, CNN, NPR Feb 2013"
   }
 }
