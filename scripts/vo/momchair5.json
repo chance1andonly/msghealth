@@ -1,0 +1,75 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.55,
+ "lines": [
+  {
+   "say": "My mom found out a client was gone after months of an empty chair.",
+   "caps": [
+    "My mom found out",
+    "a client was gone",
+    "after months of",
+    "^an empty chair."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "She's a single mother of seven. Every regular counted.",
+   "caps": [
+    "She's a single mother",
+    "^of seven.",
+    "Every regular counted."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "We looked at software. The subscriptions added up to more than we could afford.",
+   "caps": [
+    "We looked at software.",
+    "The subscriptions",
+    "added up to more",
+    "^than we could afford."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So I started building something myself. I was a sophomore in high school.",
+   "caps": [
+    "So I started",
+    "building it myself.",
+    "I was a sophomore",
+    "^in high school."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It watches each client's rhythm, and tells you who's slipping while you can still say hi.",
+   "caps": [
+    "~It watches each",
+    "client's rhythm,",
+    "and tells you",
+    "who's slipping",
+    "while you can still",
+    "^say hi."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It's called Clance. Comment KEEP to get a full retention audit.",
+   "caps": [
+    "~It's called Clance.",
+    "Comment KEEP",
+    "to get a full",
+    "retention audit."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Go check your chair.",
+   "caps": [
+    "~Go check your chair."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

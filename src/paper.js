@@ -108,6 +108,7 @@ window.paper = (cfg) => {
     bubble(1080, P.msg, seg(t, a + 1.3, 0.45), 1, 40);
   }
   function ending(t) {
+    if (cfg.ending) return cfg.ending(t, at(CTA));
     const a = at(CTA), p = out(seg(t, a, 0.5));
     wordmark(520 + (1 - p) * 30, 520, p);
     text('tryclance.com', CX, 770, 40, { weight: 500, color: MUTED, a: p, track: 2 });
@@ -173,6 +174,7 @@ window.paper = (cfg) => {
     }
     if (t >= AT[CTA] - 0.05) ending(t);
     if (cfg.fiction && t < AT[1]) text('a made-up story', CX, 230, 32, { color: MUTED, track: 4 });
+    if (cfg.series && t < AT[CTA] - 0.05) { text("MOM\u2019S CHAIR", CX, 214, 34, { weight: 800, color: ORANGE, track: 8 }); text(cfg.series, CX, 262, 28, { weight: 500, color: MUTED, track: 4 }); }
     hero(t); captions(t);
   };
   window.ready = (async () => {

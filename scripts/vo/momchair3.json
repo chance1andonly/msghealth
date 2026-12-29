@@ -1,0 +1,82 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.55,
+ "lines": [
+  {
+   "say": "Please don't win them back with a discount.",
+   "caps": [
+    "Please don't",
+    "win them back",
+    "^with a discount."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Twenty percent off says, we had a slow week. It doesn't say, we noticed you.",
+   "caps": [
+    "~Twenty percent off",
+    "says we had",
+    "a slow week.",
+    "It doesn't say",
+    "^we noticed you."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Send three things. First, their name.",
+   "caps": [
+    "Send three things.",
+    "First,",
+    "^their name."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Second, something only you would know. Like the bangs they're growing out.",
+   "caps": [
+    "Second, something",
+    "only you would know.",
+    "Like the bangs",
+    "they're growing out."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Third, one open time. Friday at four, if you want it.",
+   "caps": [
+    "Third,",
+    "one open time.",
+    "~Friday at four,",
+    "~if you want it."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "No guilt trip. And if they ask you to stop, you stop.",
+   "caps": [
+    "^No guilt trip.",
+    "And if they ask",
+    "you to stop,",
+    "you stop."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "But what if they never answer? That's chair four.",
+   "caps": [
+    "But what if",
+    "they never answer?",
+    "^That's chair four."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Go check your chair.",
+   "caps": [
+    "~Go check your chair."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

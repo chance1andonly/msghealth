@@ -1,0 +1,81 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.55,
+ "lines": [
+  {
+   "say": "My mom was losing clients, and she didn't know.",
+   "caps": [
+    "My mom was",
+    "losing clients,",
+    "^and she didn't know."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "She cuts hair. Seven kids, one chair paying for all of it.",
+   "caps": [
+    "She cuts hair.",
+    "^Seven kids.",
+    "One chair paying",
+    "for all of it."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Her regulars never complained. They just slowly stopped coming.",
+   "caps": [
+    "Her regulars",
+    "never complained.",
+    "They just slowly",
+    "^stopped coming."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Nobody breaks up with their hairdresser out loud.",
+   "caps": [
+    "Nobody breaks up",
+    "with their hairdresser",
+    "^out loud."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So think of one person who used to come in all the time.",
+   "caps": [
+    "So think of",
+    "one person",
+    "who used to come in",
+    "all the time."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "When was the last time? If you have to guess, that's the problem.",
+   "caps": [
+    "When was",
+    "^the last time?",
+    "If you have to guess,",
+    "that's the problem."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "There's a way to find every one of them. That's chair two.",
+   "caps": [
+    "There's a way",
+    "to find every one.",
+    "^That's chair two."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Go check your chair.",
+   "caps": [
+    "~Go check your chair."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

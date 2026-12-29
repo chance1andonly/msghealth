@@ -1,0 +1,82 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.55,
+ "lines": [
+  {
+   "say": "You can be booked all week, and still be losing people.",
+   "caps": [
+    "You can be",
+    "booked all week,",
+    "and still be",
+    "^losing people."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Make three columns. Name, last visit, and usual gap.",
+   "caps": [
+    "Make three columns.",
+    "~Name,",
+    "~last visit,",
+    "~and usual gap."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "One of them matters more than the other two.",
+   "caps": [
+    "One of them",
+    "matters more",
+    "than the other two."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It isn't the last visit. Six weeks is normal for one person, and a warning for another.",
+   "caps": [
+    "It isn't",
+    "the last visit.",
+    "Six weeks is normal",
+    "for one person,",
+    "and a warning",
+    "for another."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "It's the usual gap.",
+   "caps": [
+    "It's the",
+    "^usual gap."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "My rule of thumb: past double their gap, they go on a list.",
+   "caps": [
+    "My rule of thumb:",
+    "^past double",
+    "their gap,",
+    "they go on a list."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "What you send that list is where it goes wrong. That's chair three.",
+   "caps": [
+    "What you send them",
+    "is where it goes wrong.",
+    "^That's chair three."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Go check your chair.",
+   "caps": [
+    "~Go check your chair."
+   ],
+   "gap": 0.24
+  }
+ ]
+}

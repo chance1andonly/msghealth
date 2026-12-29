@@ -1,0 +1,81 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "start": 0.55,
+ "lines": [
+  {
+   "say": "You texted them. Nothing came back.",
+   "caps": [
+    "You texted them.",
+    "^Nothing came back."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Do not send another one tonight.",
+   "caps": [
+    "Do not send",
+    "another one",
+    "^tonight."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Silence isn't always a no. It can be a new job, a tight month, or a busy one.",
+   "caps": [
+    "Silence isn't",
+    "always a no.",
+    "It can be",
+    "a new job,",
+    "a tight month,",
+    "or a busy one."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Let their usual gap come around once more.",
+   "caps": [
+    "Let their usual gap",
+    "come around",
+    "^once more."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Then try one last time, with something useful, not a chase.",
+   "caps": [
+    "Then try",
+    "one last time,",
+    "with something useful,",
+    "^not a chase."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Still quiet? Let them go kindly. The door stays open.",
+   "caps": [
+    "Still quiet?",
+    "Let them go kindly.",
+    "^The door stays open."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So why does a text about an empty chair matter so much to me? That's chair five.",
+   "caps": [
+    "So why does",
+    "an empty chair",
+    "matter so much to me?",
+    "^That's chair five."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Go check your chair.",
+   "caps": [
+    "~Go check your chair."
+   ],
+   "gap": 0.24
+  }
+ ]
+}
