@@ -11,6 +11,13 @@
    "gap": 0.2
   },
   {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome back to Save Their Seat."
+   ],
+   "gap": 0.2
+  },
+  {
    "say": "Say a cut is forty dollars.",
    "caps": [
     "Say a cut is forty dollars."
@@ -63,13 +70,6 @@
    "say": "Save the deal for when price is the real problem.",
    "caps": [
     "Save the deal for when price is the real problem."
-   ],
-   "gap": 0.2
-  },
-  {
-   "say": "Part four. What if nobody answers?",
-   "caps": [
-    "Part four. What if nobody answers?"
    ],
    "gap": 0.2
   },

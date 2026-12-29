@@ -11,6 +11,13 @@
    "gap": 0.2
   },
   {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome back to Save Their Seat."
+   ],
+   "gap": 0.2
+  },
+  {
    "say": "My mom does hair. Her chair paid our bills.",
    "caps": [
     "My mom does hair. Her chair paid our bills."
@@ -53,16 +60,16 @@
    "gap": 0.2
   },
   {
-   "say": "Clance learns how often each client comes in,",
+   "say": "Clance learns each client's rhythm,",
    "caps": [
-    "Clance learns how often each client comes in,"
+    "Clance learns each client's rhythm,"
    ],
    "gap": 0.2
   },
   {
-   "say": "and shows you who's slipping, while you can still say hi.",
+   "say": "and shows you who's slipping.",
    "caps": [
-    "and shows you who's slipping, while you can still say hi."
+    "and shows you who's slipping."
    ],
    "gap": 0.2
   },

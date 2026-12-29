@@ -18,6 +18,13 @@
    "gap": 0.2
   },
   {
+   "say": "Welcome to Save Their Seat.",
+   "caps": [
+    "Welcome to Save Their Seat."
+   ],
+   "gap": 0.2
+  },
+  {
    "say": "Marcus gets a fade.",
    "caps": [
     "Marcus gets a fade."
@@ -75,13 +82,6 @@
    "caps": [
     "Past their number?",
     "Text them first."
-   ],
-   "gap": 0.2
-  },
-  {
-   "say": "Part two is what to say.",
-   "caps": [
-    "Part two is what to say."
    ],
    "gap": 0.2
   },

@@ -2,17 +2,18 @@
 // caption chunk start times and when each clip starts. Don't edit by hand.
 window.VO_CLIPS = [
   { dur: 3.185, chunks: [["I built this to answer one question. Who stopped coming in?", 0.0]] }, // 00
-  { dur: 2.57, chunks: [["My mom does hair. Her chair paid our bills.", 0.0]] }, // 01
-  { dur: 1.96, chunks: [["Some regulars slowly stopped coming.", 0.0]] }, // 02
-  { dur: 1.14, chunks: [["Nobody complained.", 0.0]] }, // 03
-  { dur: 2.835, chunks: [["She found out after the chair had been empty for months.", 0.0]] }, // 04
-  { dur: 2.52, chunks: [["The software we found cost more than we could afford.", 0.0]] }, // 05
-  { dur: 1.5, chunks: [["So I started building our own.", 0.0]] }, // 06
-  { dur: 2.7, chunks: [["Clance learns how often each client comes in,", 0.0]] }, // 07
-  { dur: 2.71, chunks: [["and shows you who's slipping, while you can still say hi.", 0.0]] }, // 08
-  { dur: 2.29, chunks: [["Comment KEEP to get a full retention audit.", 0.0]] }, // 09
-  { dur: 0.94, chunks: [["Save their seat.", 0.0]] }, // 10
+  { dur: 1.695, chunks: [["Welcome back to Save Their Seat.", 0.0]] }, // 01
+  { dur: 2.57, chunks: [["My mom does hair. Her chair paid our bills.", 0.0]] }, // 02
+  { dur: 1.96, chunks: [["Some regulars slowly stopped coming.", 0.0]] }, // 03
+  { dur: 1.14, chunks: [["Nobody complained.", 0.0]] }, // 04
+  { dur: 2.835, chunks: [["She found out after the chair had been empty for months.", 0.0]] }, // 05
+  { dur: 2.52, chunks: [["The software we found cost more than we could afford.", 0.0]] }, // 06
+  { dur: 1.5, chunks: [["So I started building our own.", 0.0]] }, // 07
+  { dur: 1.905, chunks: [["Clance learns each client's rhythm,", 0.0]] }, // 08
+  { dur: 1.215, chunks: [["and shows you who's slipping.", 0.0]] }, // 09
+  { dur: 2.29, chunks: [["Comment KEEP to get a full retention audit.", 0.0]] }, // 10
+  { dur: 0.94, chunks: [["Save their seat.", 0.0]] }, // 11
 ];
-window.VO_AT = [0.1, 3.69, 6.65, 9.01, 10.55, 13.79, 16.71, 18.61, 21.71, 24.82, 27.51];
-window.VO_SHOW = ["I built this to answer one question. Who stopped coming in?", "My mom does hair. Her chair paid our bills.", "Some regulars slowly stopped coming.", "Nobody complained.", "She found out after the chair had been empty for months.", "The software we found cost more than we could afford.", "So I started building our own.", "Clance learns how often each client comes in,", "and shows you who's slipping, while you can still say hi.", "Comment KEEP to get a full retention audit.", "Save their seat."];
-window.VO_TEXT = ["I built this to answer one question. Who stopped coming in?", "My mom does hair. Her chair paid our bills.", "Some regulars slowly stopped coming.", "Nobody complained.", "She found out after the chair had been empty for months.", "The software we found cost more than we could afford.", "So I started building our own.", "Clance learns how often each client comes in,", "and shows you who's slipping, while you can still say hi.", "Comment KEEP to get a full retention audit.", "Save their seat."];
+window.VO_AT = [0.1, 3.69, 5.78, 8.75, 11.11, 12.65, 15.88, 18.8, 20.7, 23.01, 24.62, 27.32];
+window.VO_SHOW = ["I built this to answer one question. Who stopped coming in?", "Welcome back to Save Their Seat.", "My mom does hair. Her chair paid our bills.", "Some regulars slowly stopped coming.", "Nobody complained.", "She found out after the chair had been empty for months.", "The software we found cost more than we could afford.", "So I started building our own.", "Clance learns each client's rhythm,", "and shows you who's slipping.", "Comment KEEP to get a full retention audit.", "Save their seat."];
+window.VO_TEXT = ["I built this to answer one question. Who stopped coming in?", "Welcome back to Save Their Seat.", "My mom does hair. Her chair paid our bills.", "Some regulars slowly stopped coming.", "Nobody complained.", "She found out after the chair had been empty for months.", "The software we found cost more than we could afford.", "So I started building our own.", "Clance learns each client's rhythm,", "and shows you who's slipping.", "Comment KEEP to get a full retention audit.", "Save their seat."];

@@ -2,17 +2,17 @@
 // caption chunk start times and when each clip starts. Don't edit by hand.
 window.VO_CLIPS = [
   { dur: 3.235, chunks: [["Is twenty percent off worth it, if he was coming back anyway?", 0.0]] }, // 00
-  { dur: 1.54, chunks: [["Say a cut is forty dollars.", 0.0]] }, // 01
-  { dur: 1.26, chunks: [["You just gave away eight.", 0.0]] }, // 02
-  { dur: 1.965, chunks: [["Ten regulars, that's eighty dollars.", 0.0]] }, // 03
-  { dur: 2.435, chunks: [["And some of them weren't leaving. They just forgot.", 0.0]] }, // 04
-  { dur: 2.03, chunks: [["A discount says, we had a slow week.", 0.0]] }, // 05
-  { dur: 1.515, chunks: [["It doesn't say, we noticed you.", 0.0]] }, // 06
-  { dur: 1.785, chunks: [["So lead with their name, not a number.", 0.0]] }, // 07
-  { dur: 2.895, chunks: [["Save the deal for when price is the real problem.", 0.0]] }, // 08
-  { dur: 2.11, chunks: [["Part four. What if nobody answers?", 0.0]] }, // 09
+  { dur: 1.695, chunks: [["Welcome back to Save Their Seat.", 0.0]] }, // 01
+  { dur: 1.54, chunks: [["Say a cut is forty dollars.", 0.0]] }, // 02
+  { dur: 1.26, chunks: [["You just gave away eight.", 0.0]] }, // 03
+  { dur: 1.965, chunks: [["Ten regulars, that's eighty dollars.", 0.0]] }, // 04
+  { dur: 2.435, chunks: [["And some of them weren't leaving. They just forgot.", 0.0]] }, // 05
+  { dur: 2.03, chunks: [["A discount says, we had a slow week.", 0.0]] }, // 06
+  { dur: 1.515, chunks: [["It doesn't say, we noticed you.", 0.0]] }, // 07
+  { dur: 1.785, chunks: [["So lead with their name, not a number.", 0.0]] }, // 08
+  { dur: 2.895, chunks: [["Save the deal for when price is the real problem.", 0.0]] }, // 09
   { dur: 0.94, chunks: [["Save their seat.", 0.0]] }, // 10
 ];
-window.VO_AT = [0.1, 3.73, 5.67, 7.33, 9.7, 12.54, 14.96, 16.88, 19.06, 22.36, 24.87];
-window.VO_SHOW = ["Is twenty percent off worth it, if he was coming back anyway?", "Say a cut is forty dollars.", "You just gave away eight.", "Ten regulars, that's eighty dollars.", "And some of them weren't leaving. They just forgot.", "A discount says, we had a slow week.", "It doesn't say, we noticed you.", "So lead with their name, not a number.", "Save the deal for when price is the real problem.", "Part four. What if nobody answers?", "Save their seat."];
-window.VO_TEXT = ["Is twenty percent off worth it, if he was coming back anyway?", "Say a cut is forty dollars.", "You just gave away eight.", "Ten regulars, that's eighty dollars.", "And some of them weren't leaving. They just forgot.", "A discount says, we had a slow week.", "It doesn't say, we noticed you.", "So lead with their name, not a number.", "Save the deal for when price is the real problem.", "Part four. What if nobody answers?", "Save their seat."];
+window.VO_AT = [0.1, 3.73, 5.83, 7.77, 9.43, 11.79, 14.63, 17.06, 18.97, 21.16, 24.45];
+window.VO_SHOW = ["Is twenty percent off worth it, if he was coming back anyway?", "Welcome back to Save Their Seat.", "Say a cut is forty dollars.", "You just gave away eight.", "Ten regulars, that's eighty dollars.", "And some of them weren't leaving. They just forgot.", "A discount says, we had a slow week.", "It doesn't say, we noticed you.", "So lead with their name, not a number.", "Save the deal for when price is the real problem.", "Save their seat."];
+window.VO_TEXT = ["Is twenty percent off worth it, if he was coming back anyway?", "Welcome back to Save Their Seat.", "Say a cut is forty dollars.", "You just gave away eight.", "Ten regulars, that's eighty dollars.", "And some of them weren't leaving. They just forgot.", "A discount says, we had a slow week.", "It doesn't say, we noticed you.", "So lead with their name, not a number.", "Save the deal for when price is the real problem.", "Save their seat."];

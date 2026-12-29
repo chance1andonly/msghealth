@@ -1,16 +1,16 @@
 // Part 4: nobody answered. Chain: read message -> "hello??" typed and deleted -> moon -> three reasons -> 14-day dial -> one last text with a photo -> door -> opens on the chair -> sign-off.
-window.seatPart(4, (S) => ({ beats: [0, -9, -6, 0, 5, 10.5, 14, 17.5, 21, 24, 29.5], build: () => {
+window.seatPart(4, (S) => ({ beats: [0, -9, -6, 0, 5.5, 11.5, 15, 19, 23, 26], build: () => {
   const { x, C, E, CX, W, H, A, D, b, B, END, track, shape, line, type, lineW, clip, shade, rr, seg, lerp, rnd, on, pop, top, low, disc, at, seg2, night, day, spread, foot, glow, fill } = S;
-  const Q = A[1] - 0.12, T2 = A[2] - 0.12, T4 = A[4] - 0.14, T5 = A[5] - 0.12, T6 = A[6] - 0.12, T7 = A[7] - 0.12, T8 = A[8] - 0.1, T9 = A[9] - 0.12;
+  const Q = A[1] - 0.12, T2 = A[2] - 0.12, T4 = A[4] - 0.14, T5 = A[5] - 0.12, T6 = A[6] - 0.12, T7 = A[7] - 0.12, T8 = A[8] - 0.1, T9 = 99;
   const m = (t) => track(t, [[-9, [570, 1080, 900, 320, 90, -0.02]], [Q, [570, 800, 860, 300, 84, -0.02], 0.7], [T2, [CX, 980, 200, 200, 100, 0], 0.4, E.in]]);
   const back = (t) => track(t, [[-9, [CX, 960, 1080, 1920, 0, 0]], [Q, [CX, 960, 1080, 1920, 0, 0], 0.1]]);
   const n = (t) => track(t, [[0, [800, 960, 100, 60, 30, 0]], [Q + 0.25, [700, 1130, 600, 190, 80, 0.02], 0.6], [T2, [CX, 980, 540, 540, 270, 0], 0.75], [D - 0.05, [CX, 700, 860, 240, 60, -0.02], 0.65]]);
   const why = [['new job', '#ffffff', 0.55], ['tight month', C.amber, 1.55], ['busy month', C.orange, 2.35]];
   const cardY = (i) => 700 + i * 280, ph = (t) => track(t, [[0, [CX, 980, 200, 200, 100, 0]], [T4 + 0.1, [CX, 1000, 560, 560, 280, 0], 0.75], [T5, [CX, 1000, 880, 260, 84, -0.02], 0.7], [T6, [CX, 1030, 860, 860, 76, -0.02], 0.75], [T7, [CX, 1010, 600, 940, 26, 0], 0.75], [T9, [CX, 1010, 880, 760, 64, -0.03], 0.75]]);
   const icon = (i) => { if (i === 0) { rr(-46, -26, 92, 66, 12, C.ink); x.lineWidth = 11; x.strokeStyle = C.ink; x.strokeRect(-20, -46, 40, 24); } if (i === 1) { disc(0, 0, 52, C.ink); type('$', 0, 27, 78, { c: C.amber }); } if (i === 2) { rr(-48, -42, 96, 90, 14, C.ink); for (let k = 0; k < 9; k++) rr(-34 + (k % 3) * 26, -18 + Math.floor(k / 3) * 21, 17, 13, 3, C.orange); } };
-  return { next: 'part 5 next', hold: [CX, 1010, 880, 760, 64, -0.03], holdChair: true, holdFill: C.ink,
-    light: (t) => t > D && t < T7 + 0.15, label: (t) => t > T4 && t < T7, blurs: [Q, T2, D, T4, T5, T6, T7, T8, T9],
-    sfx: [[Q + 0.3, 'pop-medium-in', 0.22], [Q + 0.65, 'keyboard-type', 0], [A[1] + 0.9, 'writing-eraser', 0.22], [T2 + 0.2, 'sweep-short', 0.28], [D + 0.05, 'swoosh-soft', 0.3], [D + why[0][2], 'foley-card-touch', 0.4], [D + why[1][2], 'foley-card-touch', 0.4], [D + why[2][2], 'foley-card-touch', 0.4], [T4 + 0.15, 'sweep-small', 0.22], ...Array.from({ length: 14 }, (_, i) => [T4 + 0.75 + i * 0.12, 'data-tick', 0.16]), [T5 + 0.1, 'swoosh-soft', 0.28], [T6 + 0.35, 'type', 0.17], [T7 + 0.2, 'foley-wood-slide', 0.35], [T8 + 0.12, 'click-latch-soft', 0.45], [T8 + 0.3, 'foley-wood-slide', 0.28], [T9 + 0.15, 'swoosh-soft', 0.25]].filter((s) => s[2]),
+  return { welcome: Q, hero: m, hold: [CX, 1010, 600, 940, 26, 0], holdChair: true, holdFill: C.ink,
+    light: (t) => t > D && t < T7 + 0.15, label: (t) => t > T4 && t < T7, blurs: [Q, T2, D, T4, T5, T6, T7, T8],
+    sfx: [[Q + 0.3, 'pop-medium-in', 0.22], [Q + 0.65, 'keyboard-type', 0], [A[1] + 0.9, 'writing-eraser', 0.22], [T2 + 0.2, 'sweep-short', 0.28], [D + 0.05, 'swoosh-soft', 0.3], [D + why[0][2], 'foley-card-touch', 0.4], [D + why[1][2], 'foley-card-touch', 0.4], [D + why[2][2], 'foley-card-touch', 0.4], [T4 + 0.15, 'sweep-small', 0.22], ...Array.from({ length: 14 }, (_, i) => [T4 + 0.75 + i * 0.12, 'data-tick', 0.16]), [T5 + 0.1, 'swoosh-soft', 0.28], [T6 + 0.35, 'type', 0.17], [T7 + 0.2, 'foley-wood-slide', 0.35], [T8 + 0.12, 'click-latch-soft', 0.45], [T8 + 0.3, 'foley-wood-slide', 0.28]].filter((s) => s[2]),
     draw: (t) => {
       night(t, 0.6); const f = 1 - seg(t, T2, 0.5); if (t < D) { for (let i = 0; i < 46; i++) disc(rnd(i) * W, 260 + rnd(i + 50) * 1500, 2 + rnd(i + 9) * 4, `rgba(243,238,230,${0.75 * seg(t, T2 + rnd(i) * 0.4, 0.4)})`); if (f > 0) { x.save(); x.globalAlpha *= f; foot; clip(x, 'pole', t + 1.3, 0, 0, W, H, { z: 1.0, ox: 0.75 }); shade(0.5); x.restore(); } }
       spread(t, D - 0.02, CX, 900, 0.6, day); if (t > T7) spread(t, T7 + 0.08, CX, 1010, 0.6, (q) => night(q, 0.6));
@@ -32,6 +32,5 @@ window.seatPart(4, (S) => ({ beats: [0, -9, -6, 0, 5, 10.5, 14, 17.5, 21, 24, 29
         if (door > 0 && open < 1) { const [cx, cy, w, h] = bx, sx = Math.max(0.03, Math.cos(open * Math.PI * 0.5)); x.save(); x.translate(cx - w / 2, cy); x.transform(sx, -0.16 * Math.sin(open * Math.PI * 0.5), 0, 1, 0, 0); x.globalAlpha *= door; rr(0, -h / 2, w, h, 26, '#e85a20'); x.globalAlpha *= 1; for (const [dy, dh] of [[-h / 2 + 60, h * 0.4], [h * 0.0 + 20, h / 2 - 80]]) { x.lineWidth = 8; x.strokeStyle = 'rgba(11,10,10,0.25)'; x.beginPath(); x.roundRect(60, dy, w - 120, dh, 18); x.stroke(); } disc(w - 62, 0, 22, C.ink); x.restore(); } }
       top(t, A[4], T5 + 0.05, 'wait one usual gap'); low(t, A[4] + 1.7, T5 + 0.05, 'for Marcus, 2 weeks', { y: 1540, size: 150 });
       top(t, A[5], T6 + 0.05, 'then try one'); low(t, A[5] + 0.45, T6 + 0.05, 'last time', { y: 1420, size: 230 }); top(t, A[6], T7 + 0.05, 'short and kind');
-      top(t, A[7], T8 + 0.05, 'still quiet?'); low(t, A[7] + 0.85, T8 + 0.05, 'let them go kindly', { y: 1590, size: 150 }); top(t, A[8], T9 + 0.05, 'the door'); low(t, A[8] + 0.45, T9 + 0.05, 'stays open', { y: 1590, size: 190 });
-      top(t, A[9], END + 0.1, 'PART 5', { y: 560, size: 270 }); low(t, A[9] + 0.55, END + 0.1, 'why we care this much', { y: 1550, size: 145 });
+      top(t, A[7], T8 + 0.05, 'still quiet?'); low(t, A[7] + 0.85, T8 + 0.05, 'let them go kindly', { y: 1590, size: 150 }); top(t, A[8], END + 0.1, 'the door'); low(t, A[8] + 0.45, END + 0.1, 'stays open', { y: 1590, size: 190 });
     } }; } }));

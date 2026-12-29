@@ -3,17 +3,17 @@
 window.VO_CLIPS = [
   { dur: 1.84, chunks: [["They both came in thirty days ago.", 0.0]] }, // 00
   { dur: 1.14, chunks: [["So which one's overdue?", 0.0]] }, // 01
-  { dur: 1.295, chunks: [["Marcus gets a fade.", 0.0]] }, // 02
-  { dur: 1.09, chunks: [["Dana gets color.", 0.0]] }, // 03
-  { dur: 0.875, chunks: [["It's Marcus.", 0.0]] }, // 04
-  { dur: 2.97, chunks: [["He comes every two weeks.", 0.0], ["So he's sixteen days late.", 1.56]] }, // 05
-  { dur: 2.845, chunks: [["Dana comes every eight weeks.", 0.0], ["She's right on time.", 1.79]] }, // 06
-  { dur: 3.225, chunks: [["Your calendar won't tell you that.", 0.0], ["It only shows who's coming.", 1.84]] }, // 07
-  { dur: 2.335, chunks: [["So write how often,", 0.0], ["next to every name.", 1.19]] }, // 08
-  { dur: 2.025, chunks: [["Past their number?", 0.0], ["Text them first.", 0.98]] }, // 09
-  { dur: 1.385, chunks: [["Part two is what to say.", 0.0]] }, // 10
+  { dur: 1.47, chunks: [["Welcome to Save Their Seat.", 0.0]] }, // 02
+  { dur: 1.295, chunks: [["Marcus gets a fade.", 0.0]] }, // 03
+  { dur: 1.09, chunks: [["Dana gets color.", 0.0]] }, // 04
+  { dur: 0.875, chunks: [["It's Marcus.", 0.0]] }, // 05
+  { dur: 2.97, chunks: [["He comes every two weeks.", 0.0], ["So he's sixteen days late.", 1.56]] }, // 06
+  { dur: 2.845, chunks: [["Dana comes every eight weeks.", 0.0], ["She's right on time.", 1.79]] }, // 07
+  { dur: 3.225, chunks: [["Your calendar won't tell you that.", 0.0], ["It only shows who's coming.", 1.84]] }, // 08
+  { dur: 2.335, chunks: [["So write how often,", 0.0], ["next to every name.", 1.19]] }, // 09
+  { dur: 2.025, chunks: [["Past their number?", 0.0], ["Text them first.", 0.98]] }, // 10
   { dur: 0.94, chunks: [["Save their seat.", 0.0]] }, // 11
 ];
-window.VO_AT = [0.1, 2.34, 3.88, 5.58, 7.07, 8.34, 11.71, 14.96, 18.58, 21.32, 23.74, 25.53];
-window.VO_SHOW = ["They both came in thirty days ago.", "So which one's overdue?", "Marcus gets a fade.", "Dana gets color.", "It's Marcus.", "He comes every two weeks. So he's sixteen days late.", "Dana comes every eight weeks. She's right on time.", "Your calendar won't tell you that. It only shows who's coming.", "So write how often, next to every name.", "Past their number? Text them first.", "Part two is what to say.", "Save their seat."];
-window.VO_TEXT = ["They both came in thirty days ago.", "So which one's overdue?", "Marcus gets a fade.", "Dana gets color.", "It's Marcus.", "He comes every two weeks. So he's sixteen days late.", "Dana comes every eight weeks. She's right on time.", "Your calendar won't tell you that. It only shows who's coming.", "So write how often, next to every name.", "Past their number? Text them first.", "Part two is what to say.", "Save their seat."];
+window.VO_AT = [0.1, 2.34, 3.88, 5.75, 7.45, 8.94, 10.21, 13.58, 16.83, 20.45, 23.19, 25.61];
+window.VO_SHOW = ["They both came in thirty days ago.", "So which one's overdue?", "Welcome to Save Their Seat.", "Marcus gets a fade.", "Dana gets color.", "It's Marcus.", "He comes every two weeks. So he's sixteen days late.", "Dana comes every eight weeks. She's right on time.", "Your calendar won't tell you that. It only shows who's coming.", "So write how often, next to every name.", "Past their number? Text them first.", "Save their seat."];
+window.VO_TEXT = ["They both came in thirty days ago.", "So which one's overdue?", "Welcome to Save Their Seat.", "Marcus gets a fade.", "Dana gets color.", "It's Marcus.", "He comes every two weeks. So he's sixteen days late.", "Dana comes every eight weeks. She's right on time.", "Your calendar won't tell you that. It only shows who's coming.", "So write how often, next to every name.", "Past their number? Text them first.", "Save their seat."];

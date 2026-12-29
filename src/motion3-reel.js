@@ -1,16 +1,16 @@
 // Part 3: is 20% off worth it. Chain: price tag -> $40 cut card -> bar, the tag is the slice that breaks off -> ten slices -> ten clients -> sale sign -> flips to a note -> message + drawer -> unread message -> chair.
-window.seatPart(3, (S) => ({ beats: [0, -6.5, -3.5, 0, 4, 9, 12.5, 15.5, 19, 24.5, 29.5], build: () => {
+window.seatPart(3, (S) => ({ beats: [0, -6.5, -3.5, 0, 4.5, 10, 13.5, 16.5, 20.5, 25.5], build: () => {
   const { x, C, E, K, CX, W, A, D, b, B, END, track, shape, line, type, fitSize, lineW, clip, shade, rr, seg, lerp, on, pop, top, low, disc, at, seg2, night, day, spread, foot } = S;
-  const Q = A[1] - 0.14, T2 = A[2] - 0.1, T4 = A[4] - 0.1, T5 = A[5] - 0.14, T6 = A[6] - 0.1, T7 = A[7] - 0.12, T8 = A[8] - 0.12, T9 = A[9] - 0.16;
+  const Q = A[1] - 0.14, T2 = A[2] - 0.1, T4 = A[4] - 0.1, T5 = A[5] - 0.14, T6 = A[6] - 0.1, T7 = A[7] - 0.12, T8 = A[8] - 0.12, T9 = 99;
   const tag = (t) => track(t, [[-9, [CX, 1010, 900, 470, 70, -0.06]], [Q, [820, 640, 360, 190, 40, 0.12], 0.75], [T2, [880, 980, 176, 220, 26, 0], 0.6], [T2 + 0.75, [880, 1230, 176, 220, 26, 0.16], 0.6], [D - 0.02, [172, 985, 164, 164, 34, 0], 0.55]]);
   const card = (t) => track(t, [[-9, [CX, 960, 1080, 1920, 0, 0]], [Q, [CX, 1000, 740, 880, 60, -0.03], 0.8], [T2, [CX, 980, 880, 220, 40, 0], 0.7], [T2 + 0.75, [450, 980, 700, 220, 40, 0], 0.5], [D - 0.08, [172, 985, 60, 60, 30, 0], 0.3, E.in]]);
   const gx = (i) => 172 + (i % 5) * 184, gy = (i) => 985 + Math.floor(i / 5) * 200;
   const sign = (t) => track(t, [[0, [CX, 1085, 300, 200, 60, 0]], [T5 + 0.12, [CX, 1010, 860, 440, 54, 0], 0.75], [T7, [CX, 960, 900, 330, 90, -0.02], 0.7], [T8, [CX, 800, 760, 260, 80, 0.02], 0.7], [T9, [CX, 1010, 900, 330, 90, -0.02], 0.7]]);
   const names = ['fade', 'dye', 'lineup', 'updo', 'cut', 'clippers', 'dye2', 'barber', 'fade', 'updo'];
   const drawer = (t) => track(t, [[0, [CX, 800, 400, 100, 40, 0]], [T8, [CX, 1330, 860, 330, 50, 0], 0.75], [T9, [CX, 1010, 500, 100, 50, 0], 0.32, E.in]]);
-  return { next: 'part 4 next', hold: [CX, 1010, 900, 330, 90, -0.02], holdInner: (t, w, h) => { type('Hey Marcus,', -w / 2 + 70, -20, 100, { al: 'left', f: 'bold', c: C.ink }); type('Friday at 4 is open.', -w / 2 + 70, 88, 78, { al: 'left', f: 'mid', c: C.ink, tr: -0.02 }); },
-    light: (t) => t > D && t < T5 + 0.2, many: true, label: (t) => t > T4 && t < END, blurs: [Q, T2, T2 + 0.75, D, T4, T5, T6, T7, T8, T8 + 0.5, T9],
-    sfx: [[Q + 0.1, 'swoosh-soft', 0.32], [T2 + 0.15, 'foley-card-slide', 0.4], [T2 + 0.8, 'click-snap-medium', 0.4], ...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => [D + 0.12 + i * 0.13, 'click-tap-soft', 0.28]), [T4 + 0.1, 'pop-medium-bubble', 0.22], [T5 + 0.2, 'sweep-small', 0.22], [T6 + 0.15, 'foley-wood-touch', 0.4], [T7 + 0.1, 'swoosh-soft', 0.28], [T8 + 0.15, 'foley-wood-slide', 0.35], [T8 + 0.85, 'foley-paper-touch', 0.4], [T9 + 0.05, 'foley-wood-touch', 0.35], [T9 + 0.4, 'msg', 0.22]],
+  return { welcome: Q, hero: tag, hold: [CX, 1330, 860, 330, 50, 0], holdFill: '#2b2523', holdInner: (t, w, h) => { rr(-w / 2 + 24, -h / 2 + 24, w - 48, h - 48, 34, '#3a312d'); rr(-90, -14, 180, 28, 14, C.cream); },
+    light: (t) => t > D && t < T5 + 0.2, many: true, label: (t) => t > T4 && t < END, blurs: [Q, T2, T2 + 0.75, D, T4, T5, T6, T7, T8, T8 + 0.5],
+    sfx: [[Q + 0.1, 'swoosh-soft', 0.32], [T2 + 0.15, 'foley-card-slide', 0.4], [T2 + 0.8, 'click-snap-medium', 0.4], ...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => [D + 0.12 + i * 0.13, 'click-tap-soft', 0.28]), [T4 + 0.1, 'pop-medium-bubble', 0.22], [T5 + 0.2, 'sweep-small', 0.22], [T6 + 0.15, 'foley-wood-touch', 0.4], [T7 + 0.1, 'swoosh-soft', 0.28], [T8 + 0.15, 'foley-wood-slide', 0.35], [T8 + 0.85, 'foley-paper-touch', 0.4]],
     draw: (t) => {
       night(t); spread(t, D - 0.04, 172, 985, 0.6, day); if (t > T5) spread(t, T5 + 0.05, CX, 1085, 0.6, night);
       if (t < D + 0.25) shape(card(t), { fill: C.cream, shadow: 0.4 }, (w, h) => { const c = 1 - seg(t, T2 + 0.05, 0.25); if (c > 0) { x.save(); x.globalAlpha *= c; foot('lineup', t + 1.3, { z: 1.05 })(w, h); shade(0.06 + 0.16 * (1 - seg(t, Q, 0.4))); type('$40', 0, h * 0.36, 330, { a: on(t, Q + 0.3, T2 + 0.15) }); x.restore(); }
@@ -31,6 +31,5 @@ window.seatPart(3, (S) => ({ beats: [0, -6.5, -3.5, 0, 4, 9, 12.5, 15.5, 19, 24.
       top(t, A[5], T6 + 0.05, 'a discount says'); top(t, A[6], T7 + 0.05, 'it doesn\u2019t say'); top(t, A[7], T8 + 0.05, 'their name first'); low(t, A[7] + 0.95, T8 + 0.05, 'not a number', { y: 1420 });
       // the drawer
       if (t > T8 && t < T9 + 0.34) { const bx = drawer(t), tg = track(t, [[0, [CX, 840, 200, 110, 28, 0]], [T8 + 0.2, [CX, 1090, 420, 220, 44, -0.08], 0.55], [T8 + 0.95, [CX, 1275, 420, 220, 44, 0], 0.45, E.io], [T9 - 0.02, [CX, 1010, 200, 60, 30, 0], 0.26, E.in]]); if (t > T8 + 0.2) { shape(tg, { fill: C.orange, shadow: 0.3 }, () => { disc(-170, 0, 12, C.ink); type('20% OFF', 16, 28, 82, { c: C.ink }); }); } shape(bx, { fill: '#2b2523', shadow: 0.5 }, (w, h) => { rr(-w / 2 + 24, -h / 2 + 24, w - 48, h - 48, 34, '#3a312d'); rr(-90, -14, 180, 28, 14, C.cream); }); }
-      top(t, A[8], T9 + 0.05, 'save the deal'); low(t, A[8] + 0.75, T9 + 0.05, 'for a real price problem', { y: 1590, size: 120 });
-      top(t, A[9], END + 0.1, 'PART 4', { y: 640, size: 300 }); low(t, A[9] + 0.55, END + 0.1, 'what if nobody answers?', { y: 1450, size: 140 }); type('Read 9:47 PM', 950, 1240, 40, { al: 'right', f: 'mid', c: C.mute, a: on(t, T9 + 0.6, END + 0.1), tr: 0 });
+      top(t, A[8], END + 0.1, 'save the deal'); low(t, A[8] + 0.75, END + 0.1, 'for a real price problem', { y: 1590, size: 120 });
     } }; } }));
