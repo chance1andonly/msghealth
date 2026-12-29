@@ -1,0 +1,33 @@
+// "Fast cut" frame (owner 2026-12-29: must be addicting, never sleepy). Words land as they are spoken, every phrase is a new kind of scene,
+// every change uses a different transition. fastReel({ name, n, lines:[beat...], scenes:[[startBeat, draw(t,a)]], trans:{sceneIndex:{kind,d,...}}, sfx, quiet:[from,to] })
+window.fastReel = (make) => {
+  const K = window.motionKit(), { x, W, H, CX, CY, C, E, lerp, clamp, seg, type, fill, rr, seat, lineW } = K, B = 60 / 95, V = window.VO_CLIPS;
+  // word starts: keep the measured ones, spread words that share a time so each still gets its own hit
+  const words = V.map((v) => { const s = v.chunks.map(([, a]) => a); for (let i = 1; i < s.length; i++) if (s[i] < s[i - 1] + 0.1) { let j = i; while (j < s.length && s[j] < s[i - 1] + 0.1) j++; const end = j < s.length ? s[j] : Math.min(v.dur - 0.12, s[i - 1] + 0.3 * (j - i + 1)); for (let k = i; k < j; k++) s[k] = s[i - 1] + (end - s[i - 1]) * (k - i + 1) / (j - i + 1); } return s; });
+  const at = [], S = { ...K, B, DUR: 30.3, w: (l, i) => at[l] + words[l][i] - 0.03, say: (l) => at[l], end: (l) => at[l] + V[l].dur,
+    // one word: enters by kind (pop, slam, rise, left, right, drop, spin), can leave at z
+    word: (t, a, s, px, py, size, o = {}) => { if (t < a) return; const k = o.in || 'pop', d = o.d || 0.42, p = E.spring(seg(t, a, d)), e = E.expo(seg(t, a, d * 0.8)), z = o.z == null ? 0 : E.in(seg(t, o.z - 0.14, 0.14)); if (z >= 1) return; const { f = 'big' } = o; if (o.max) size = Math.min(size, size * o.max / lineW(s, size, f, o.tr)); let dx = 0, dy = 0, sc = 1, rot = o.rot || 0;
+      if (k === 'pop') sc = lerp(0.3, 1, p); if (k === 'slam') sc = lerp(2.4, 1, e); if (k === 'rise') dy = (1 - e) * size; if (k === 'left') dx = -(1 - e) * W; if (k === 'right') dx = (1 - e) * W; if (k === 'drop') { dy = -(1 - p) * 900; rot += (1 - p) * 0.3; } if (k === 'spin') { rot += (1 - p) * -2.2; sc = p; }
+      x.save(); x.translate(px + dx, py + dy - size * 0.36); x.rotate(rot); x.scale(sc * (1 - z), sc * (1 - z)); type(s, 0, size * 0.36, size, { ...o, max: 0, a: Math.min(1, (t - a) / 0.05 + 0.3) }); x.restore(); },
+    // a line of words, each landing when spoken, spaced and shrunk to fit: items [wordIndex, text, {f,c,in,k}]
+    row: (t, l, items, y, size, o = {}) => { const gap = size * 0.2, ws = items.map(([, s, q = {}]) => lineW(s, size * (q.k || 1), q.f || 'big', q.tr)), tot = ws.reduce((m, v) => m + v, 0) + gap * (items.length - 1), f = Math.min(1, (o.max || 970) / tot); let px = (o.x || CX) - tot * f / 2; items.forEach(([i, s, q = {}], j) => { const wd = ws[j] * f; S.word(t, S.w(l, i), s, px + wd / 2, y, size * (q.k || 1) * f, { c: o.c, z: o.z, ...q }); px += wd + gap * f; }); },
+    shake: (t, a, amp = 26, d = 0.35) => { const p = seg(t, a, d); return p > 0 && p < 1 ? [Math.sin(t * 95) * amp * (1 - p) ** 2, Math.cos(t * 113) * amp * (1 - p) ** 2] : [0, 0]; },
+    roll: (v, px, py, size, o = {}) => { const h = size * 1.05, s = Math.floor(v), f = v - s; x.save(); x.beginPath(); x.rect(px - size * 0.4, py - size * 0.86, size * 0.8, size); x.clip(); type(String(((s % 10) + 10) % 10), px, py - f * h, size, o); type(String(((s + 1) % 10 + 10) % 10), px, py + (1 - f) * h, size, o); x.restore(); },
+    pointer: K.cursor };
+  const cfg = make(S), T = (b) => b * B; cfg.lines.forEach((b, i) => at.push(i ? T(b) : 0.1)); const P = cfg.build(S), sc = P.scenes.map(([b, d]) => [T(b), d]), DUR = S.DUR; window.VO_AT = at;
+  const scene = (i, t) => { x.save(); x.beginPath(); x.rect(0, 0, W, H); x.clip(); sc[i][1](i >= sc.length ? t - DUR : t, sc[i][0]); x.restore(); };
+  sc.push([DUR, (t) => sc[0][1](t - DUR, 0)]);
+  const push = (t, T0, a, b, dx, dy) => { const m = t < T0 ? 0.5 * Math.pow(seg(t, T0 - 0.15, 0.15), 3) : 1 - 0.5 * Math.pow(1 - seg(t, T0, 0.36), 4); x.save(); x.translate(-dx * W * m, -dy * H * m); a(Math.min(t, T0 - 0.001)); x.restore(); x.save(); x.translate(dx * W * (1 - m), dy * H * (1 - m)); b(t); x.restore(); };
+  const kinds = {
+    cut: (t, T0, o, a, b) => (t < T0 ? a : b)(t), push: (t, T0, o, a, b) => push(t, T0, a, b, o.dx || 0, o.dy || 0),
+    swipe: (t, T0, o, a, b) => K.swipe(t, T0, o.d, a, b, o.obj, o.dir || 1), through: (t, T0, o, a, b) => K.through(t, T0 - o.d, o.d, a, b, o.at, o.hole, o.zoom || 30), glitch: (t, T0, o, a, b) => K.glitch(t, T0, a, b),
+    zoom: (t, T0, o, a, b) => { const pre = t < T0, p = pre ? E.in(seg(t, T0 - 0.16, 0.16)) : E.expo(seg(t, T0, 0.4)), k = pre ? 1 + 2.2 * p : lerp(0.45, 1, p); if (!pre && p < 1) fill(o.c || C.ink); x.save(); x.translate(CX, CY); x.scale(k, k); x.rotate(pre ? 0.12 * p : -0.1 * (1 - p)); x.translate(-CX, -CY); if (!pre && p < 1) { x.beginPath(); x.roundRect(0, 0, W, H, 80 * (1 - p)); x.clip(); } (pre ? a : b)(t); x.restore(); },
+    flip: (t, T0, o, a, b) => { const pre = t < T0, p = pre ? E.in(seg(t, T0 - 0.15, 0.15)) : E.out(seg(t, T0, 0.3)), k = Math.max(0.01, pre ? 1 - p : p); fill(o.c || C.orange); x.save(); x.translate(CX, CY); x.transform(k, (pre ? 0.12 : -0.12) * (1 - k), 0, 1 - 0.08 * (1 - k), 0, 0); x.translate(-CX, -CY); x.beginPath(); x.rect(0, 0, W, H); x.clip(); (pre ? a : b)(t); x.restore(); },
+    circle: (t, T0, o, a, b) => { a(Math.min(t, T0 + 0.3)); const p = E.out(seg(t, T0, 0.42)); x.save(); x.beginPath(); x.arc(o.at[0], o.at[1], Math.max(0.1, p * 2100), 0, 7); x.clip(); b(t); x.restore(); } };
+  const span = { cut: [0, 0], push: [0.15, 0.36], glitch: [0.17, 0.17], zoom: [0.16, 0.4], flip: [0.15, 0.3], circle: [0, 0.42] };
+  const draw = (t) => { for (let i = 1; i < sc.length; i++) { const o = P.trans[i] || { kind: 'cut' }, T0 = sc[i][0], [p, q] = o.kind === 'swipe' ? [o.d / 2, o.d / 2] : o.kind === 'through' ? [o.d, 0] : span[o.kind]; if (t >= T0 - p && t < T0 + q) return kinds[o.kind](t, T0, o, (u) => scene(i - 1, u), (u) => scene(i, u)); } let i = 0; while (i + 1 < sc.length && t >= sc[i + 1][0]) i++; scene(i, t); };
+  const blurs = sc.flatMap(([a], i) => (i ? [a - 0.16, a] : [])).concat(P.blurs || []);
+  window.motionReel(K, { name: cfg.name, dur: DUR, scenes: [[0, DUR, draw]], blurs,
+    header: (t) => { if (P.quiet && t > P.quiet[0] && t < P.quiet[1]) return; rr(CX - 262, 150, 524, 74, 37, 'rgba(11,10,10,0.88)'); type('SAVE THEIR SEAT', CX - 226, 198, 32, { al: 'left', f: 'bold', tr: 0.04 }); rr(CX + 106, 162, 144, 50, 25, C.orange); type(`PART ${cfg.n}/5`, CX + 178, 197, 28, { f: 'bold', c: C.ink, tr: -0.01 }); if (P.label && P.label(t)) { rr(CX - 118, 236, 236, 42, 21, 'rgba(11,10,10,0.6)'); type('example clients', CX, 266, 26, { f: 'mid', tr: 0 }); } },
+    track: { file: 'assets/music/lounge.m4a', from: 16.2 - 7.9, dropAt: 7.9, pre: 0.26, post: 0.3, calm: true, loop: 0.5, quiet: P.quiet }, sfx: P.sfx.map(([t, kind, gain]) => ({ t, kind, gain })) });
+};

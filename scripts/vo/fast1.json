@@ -1,0 +1,209 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "They both came in thirty days ago.",
+   "caps": [
+    "They",
+    "both",
+    "came",
+    "in",
+    "thirty",
+    "days",
+    "ago."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Which one's overdue?",
+   "caps": [
+    "Which",
+    "one's",
+    "overdue?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "You've got three seconds.",
+   "caps": [
+    "You've",
+    "got",
+    "three",
+    "seconds."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "It's Marcus.",
+   "caps": [
+    "It's",
+    "Marcus."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He comes every two weeks.",
+   "caps": [
+    "He",
+    "comes",
+    "every",
+    "two",
+    "weeks."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So he's sixteen days late,",
+   "caps": [
+    "So",
+    "he's",
+    "sixteen",
+    "days",
+    "late,"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "and nobody noticed.",
+   "caps": [
+    "and",
+    "nobody",
+    "noticed."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Dana? Every eight weeks.",
+   "caps": [
+    "Dana?",
+    "Every",
+    "eight",
+    "weeks."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She's fine. Leave her alone.",
+   "caps": [
+    "She's",
+    "fine.",
+    "Leave",
+    "her",
+    "alone."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Here's the problem.",
+   "caps": [
+    "Here's",
+    "the",
+    "problem."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your calendar only shows who's coming.",
+   "caps": [
+    "Your",
+    "calendar",
+    "only",
+    "shows",
+    "who's",
+    "coming."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "It never tells you who stopped.",
+   "caps": [
+    "It",
+    "never",
+    "tells",
+    "you",
+    "who",
+    "stopped."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So steal this.",
+   "caps": [
+    "So",
+    "steal",
+    "this."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Next to every name, write one number.",
+   "caps": [
+    "Next",
+    "to",
+    "every",
+    "name,",
+    "write",
+    "one",
+    "number."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "How often they come in.",
+   "caps": [
+    "How",
+    "often",
+    "they",
+    "come",
+    "in."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Past their number? Text them.",
+   "caps": [
+    "Past",
+    "their",
+    "number?",
+    "Text",
+    "them."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Before somebody else cuts their hair.",
+   "caps": [
+    "Before",
+    "somebody",
+    "else",
+    "cuts",
+    "their",
+    "hair."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

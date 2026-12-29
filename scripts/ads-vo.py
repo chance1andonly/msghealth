@@ -48,7 +48,8 @@ clips, at, t = [], [], spec.get('start', 0.3)
 for i, ln in enumerate(spec['lines']):
     # PACE (owner 2026-12-23: too fast to follow, "Clance" rushed): never above 1.0; lines naming the brand at most 0.9
     speed = min(ln.get('speed', spec['speed']) * 0.88, 1.0)
-    if 'lance' in ln['say']: speed = min(speed, 0.88)
+    if spec.get('fast'): speed = min(ln.get('speed', spec['speed']), 1.18)  # owner 2026-12-29: word-synced fast cut
+    if 'lance' in ln['say']: speed = min(speed, 0.95 if spec.get('fast') else 0.88)
     x, sr = k.create(spoken_years(ln['say']), voice=ln.get('voice', spec['voice']), speed=speed, lang='en-us')
     hop = int(sr * 0.005); e = np.array([np.sqrt((x[j:j + hop] ** 2).mean()) for j in range(0, len(x) - hop, hop)])
     v = np.where(e > e.max() * 0.04)[0]; a = max(0, (v[0] - 4) * hop); b = min(len(x), (v[-1] + 14) * hop)
@@ -59,6 +60,16 @@ for i, ln in enumerate(spec['lines']):
     for s in syls[:-1]:
         acc += s; f = int(s0 + (s1 - s0) * acc / tot); lo, hi = max(s0, f - 18), min(s1, f + 18)
         starts.append(round((lo + int(np.argmin(sm[lo:hi]))) * 0.01 + 0.03, 2))
+    if spec.get('fast'):
+        from kokoro_onnx.tokenizer import Tokenizer
+        tk = globals().setdefault('_tk', Tokenizer()); ws = ln['say'].split(' '); wt = []
+        for j, w in enumerate(ws):
+            ph = re.sub(r'[ˈˌ\s.,?!]', '', tk.phonemize(w, 'en-us')); u = len(ph) + 0.6 * sum(ph.count(c) for c in 'ːaɪeoɔʊ') + 0.5
+            if j == len(ws) - 1: u *= 1.25
+            elif w[-1] in ',.?!': u = u * 1.2 + 4.5
+            wt.append(u)
+        a0, a1 = s0 * 0.01, s1 * 0.01; c = 0; starts = []
+        for u in wt: starts.append(round(max(0, a0 + (a1 - a0) * c / sum(wt) - 0.02), 2)); c += u
     dur = round(len(x) / sr, 3); clips.append({'dur': dur, 'chunks': [[c, s] for c, s in zip(ln['caps'], starts)]})
     at.append(round(t, 2)); t += dur + max(ln.get('gap', 0.22) + 0.14, 0.4)
 rows = ['  ' + json.dumps(o, ensure_ascii=False).replace('{"dur"', '{ dur').replace('"chunks"', 'chunks').replace('}', ' }') + f', // {i:02d}' for i, o in enumerate(clips)]
