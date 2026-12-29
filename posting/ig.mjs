@@ -186,17 +186,17 @@ async function optimize() {
   const byHour = {}; rows.forEach((r) => (byHour[r.hour] ||= []).push(r.score));
   const ranked = Object.entries(byHour).filter(([h, v]) => v.length >= 2 && h >= 6).map(([h, v]) => ({ hour: +h, reels: v.length, median_score: med(v) })).sort((a, b) => b.median_score - a.median_score);
 
-  // How many posts a day? Hill-climb between 3 and 10 on total score per day (posts per day x median score per reel), using only
+  // How many posts a day? Hill-climb between 3 and max_per_day (owner 2026-12-28: 5) on total score per day (posts per day x median score per reel), using only
   // reels this autoposter posted, grouped by the per_day setting in force when they went out. Old log entries count as 3 a day.
   const posted = new Map(log.map((l) => [l.media_id, l.per_day || 3]));
   const groups = {}; rows.forEach((r) => { const d = posted.get(r.id); if (d) (groups[d] ||= []).push(r.score); });
-  const cur = Math.min(10, Math.max(3, sch.per_day || 3)), MIN = 4, tested = Object.keys(groups).map(Number).filter((d) => groups[d].length >= MIN).sort((a, b) => a - b);
+  const MAX = sch.max_per_day || 5, cur = Math.min(MAX, Math.max(3, sch.per_day || 3)), MIN = 4, tested = Object.keys(groups).map(Number).filter((d) => groups[d].length >= MIN).sort((a, b) => a - b);
   const total = (d) => d * med(groups[d]), lower = tested.filter((d) => d < cur).pop();
   let perDay = cur, why = 'holding: not enough reels at this rate yet (need ' + MIN + ', have ' + (groups[cur]?.length || 0) + ')';
   if (tested.includes(cur)) {
     if (lower != null && (total(cur) < 0.9 * total(lower) || med(groups[cur]) < 0.5 * med(groups[lower]))) { perDay = lower; why = `back to ${lower} a day: ${cur} a day scored ${total(cur)} vs ${total(lower)} a day at ${lower}`; }
-    else if (cur < 10) { perDay = Math.min(10, cur + (lower == null ? 2 : 1)); why = `trying ${perDay} a day: ${cur} a day is holding up (median ${med(groups[cur])} per reel)`; }
-    else why = 'holding at 10 a day (the maximum)';
+    else if (cur < MAX) { perDay = Math.min(MAX, cur + (lower == null ? 2 : 1)); why = `trying ${perDay} a day: ${cur} a day is holding up (median ${med(groups[cur])} per reel)`; }
+    else why = `holding at ${MAX} a day (the owner's maximum)`;
   }
   say('posts per day:', why);
 
