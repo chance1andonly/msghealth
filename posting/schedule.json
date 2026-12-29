@@ -2,15 +2,16 @@
   "ig_user_id": "17841449627448338",
   "timezone": "America/New_York",
   "slots": [
+    8,
     11,
-    13,
     14,
-    15,
+    17,
     20
   ],
   "per_day": 5,
   "trial": null,
-  "basis": "median views of your own reels by posting hour",
+  "basis": "fixed by the owner 2026-12-29: 5 a day, spread out",
   "slots_updated": "2026-12-29T15:18:47.542Z",
-  "max_per_day": 5
+  "max_per_day": 5,
+  "fixed": true
 }
