@@ -682,3 +682,15 @@ SCALE: reason-to-come-back (304) and own-the-flaw stay the exploit slots; nothin
 STOP: impossible-number, secret-reveal and accusation hooks; pov and ultra-short formats; loyalty-math and loyalty-thank-you.
 START: search-history format (307); feature-holdout family (308).
 SCALE: own-the-flaw (306) and reason-to-come-back stay the exploit slots; nothing clears 1.5x.
+
+## Daily review 2026-12-29, night batch (stats 07:24 UTC, 185 reels; STEP 0 only, no reels made: owner is reviewing "Save their seat")
+- Against the targets (162 reels with 50+ views): 10 have average watch share above 40%, 2 have any shares. Median 126.5 views, 0.288 watch share.
+- Won: 243-crooked-line 0.919 (213 views), 125-card-strangers 0.874 (164), 187-free-beef 0.534 (178). Shares: 235-luka-ninja 0.81% (137 views, one share), 198-soup-split 0.12% (935). Saves: 145-fine-text 1.1% (99), 167-soda-billboard 0.95% (120).
+- Lost: 186-buckleys-awful 0.107 (68), 202-crown-pilot 0.121 (88), 263-friday-cup 0.125 (106).
+- Tags (3+ reels, watch share): own-the-flaw 0.354 and reason-to-come-back 0.338 lead; loyalty-thank-you 0.198, loyalty-math 0.213, win-back 0.214 and secret-reveal 0.213 trail. Under 30 s 0.321 (24 reels), 30-45 s 0.281 (156), 45-60 s 0.183 (4, too few to trust).
+- Account 28d: reach 20,904, profile views 37. Follows data missing. Reels under 2 days old are not counted yet, so E-style-paper (posted from 12-27) and E-style-motion (not posted) have no verdict.
+- Live experiment: E-hook-01 (255 posts from 12-30, 257 from 12-31).
+- Lesson for the motion reels: stay under 30 s. Win-back as a theme has watched poorly, so open on the client or a named odd detail, not on the win-back message itself.
+STOP: secret-reveal and accusation hooks; loyalty-math and loyalty-thank-you; anything over 45 s.
+START: nothing new until the owner answers on the fast cut style.
+SCALE: own-the-flaw and reason-to-come-back; under 30 s.
