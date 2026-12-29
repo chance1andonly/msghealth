@@ -1,0 +1,158 @@
+{
+ "sweep-small": {
+  "anchor": 0.33,
+  "dur": 0.78,
+  "use": "quick object move",
+  "mixkit_id": 166
+ },
+ "swoosh-soft": {
+  "anchor": 0.11,
+  "dur": 0.57,
+  "use": "card slides",
+  "mixkit_id": 3115
+ },
+ "vacuum": {
+  "anchor": 1.57,
+  "dur": 2.26,
+  "use": "shrink into something",
+  "mixkit_id": 1465
+ },
+ "air-zoom": {
+  "anchor": 0.45,
+  "dur": 1.27,
+  "use": "expand",
+  "mixkit_id": 2608
+ },
+ "slide-tech": {
+  "anchor": 0.09,
+  "dur": 1.65,
+  "use": "panel or list slides in",
+  "mixkit_id": 3120
+ },
+ "sweep-short": {
+  "anchor": 0.46,
+  "dur": 0.61,
+  "use": "light move",
+  "mixkit_id": 175
+ },
+ "air": {
+  "anchor": 0.71,
+  "dur": 2.31,
+  "use": "big soft move",
+  "mixkit_id": 1489
+ },
+ "arrow": {
+  "anchor": 0.29,
+  "dur": 1.1,
+  "use": "fast fly-in",
+  "mixkit_id": 1491
+ },
+ "swirl": {
+  "anchor": 1.97,
+  "dur": 2.49,
+  "use": "spin, ring, dial",
+  "mixkit_id": 1493
+ },
+ "stutter": {
+  "anchor": 2.04,
+  "dur": 2.52,
+  "use": "stuttering whoosh into a hit",
+  "mixkit_id": 787
+ },
+ "pop-light": {
+  "anchor": 0.02,
+  "dur": 0.18,
+  "use": "small thing appears",
+  "mixkit_id": 3005
+ },
+ "riser-trailer": {
+  "anchor": 2.53,
+  "dur": 2.58,
+  "use": "2.5 s build into a drop",
+  "mixkit_id": 790
+ },
+ "riser-synth": {
+  "anchor": 1.93,
+  "dur": 8,
+  "use": "long synth swell",
+  "mixkit_id": 645
+ },
+ "riser-stutter": {
+  "anchor": 5.25,
+  "dur": 6.54,
+  "use": "6 s tense build",
+  "mixkit_id": 1144
+ },
+ "swell": {
+  "anchor": 3.86,
+  "dur": 8,
+  "use": "suspense swell",
+  "mixkit_id": 786
+ },
+ "impact-big": {
+  "anchor": 2.17,
+  "dur": 3.77,
+  "use": "reveal, use low",
+  "mixkit_id": 788
+ },
+ "impact-deep": {
+  "anchor": 0.55,
+  "dur": 2.15,
+  "use": "reveal",
+  "mixkit_id": 1143
+ },
+ "heartbeat": {
+  "anchor": 0.09,
+  "dur": 1.69,
+  "use": "tension beats, countdown",
+  "mixkit_id": 498
+ },
+ "drum-deep": {
+  "anchor": 0.16,
+  "dur": 1.76,
+  "use": "title hit",
+  "mixkit_id": 563
+ },
+ "scissors": {
+  "anchor": 0.14,
+  "dur": 1.2,
+  "use": "barbershop: snip",
+  "mixkit_id": 2378
+ },
+ "service-bell": {
+  "anchor": 0.01,
+  "dur": 1.18,
+  "use": "shop counter",
+  "mixkit_id": 931
+ },
+ "clock-tick": {
+  "anchor": 0,
+  "dur": 8,
+  "use": "countdown, waiting (use len)",
+  "mixkit_id": 1046
+ },
+ "tape-rewind": {
+  "anchor": 1.35,
+  "dur": 2.95,
+  "use": "going back in time",
+  "mixkit_id": 1088
+ },
+ "sweep-metal": {
+  "anchor": 0.61,
+  "dur": 1.72,
+  "use": "many pieces rearranging",
+  "mixkit_id": 2639
+ },
+ "zoom-impact": {
+  "anchor": 0.51,
+  "dur": 1.22,
+  "use": "camera dive",
+  "mixkit_id": 772
+ },
+ "glitch-electric": {
+  "anchor": 0.79,
+  "dur": 2.39,
+  "use": "glitch transition",
+  "mixkit_id": 2596
+ }
+}

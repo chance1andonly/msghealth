@@ -4,6 +4,10 @@ import fs from 'node:fs'; import path from 'node:path'; import { execFileSync, s
 const out = process.argv[2], film = await openFilm(process.env.ENTRY);
 const { sfx, vo, T, DUR } = await film.page.evaluate(() => ({ sfx: window.SFX, vo: window.VO, T: window.TRACK, DUR: DURATION })); await film.close();
 const D = 'assets/sfx/drive/', S = { whoosh: [D + 'woosh-fav1.mp3', 0.341], riser: [D + 'riser-2.mp3', 1.513], tick: [D + 'knock-wood.mp3', 0.287, 0.7], msg: [D + 'ui-message.mp3', 0.281], click: ['assets/sfx/click-mouse-soft.wav', 0.009], type: [D + 'typing-fast.mp3', 0.086, 1.5], count: [D + 'counter-readout.mp3', 0.589, 1.3], chime: ['assets/audio/doorchime.wav', 0], hit: [D + 'impact-2.mp3', 0.148] };
+// any name from assets/sfx/cinema/library.json works as a kind; so does any file of the CC0 kit in assets/sfx (without .wav)
+for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/sfx/cinema/library.json'))))) S[k] = [`assets/sfx/cinema/${k}.mp3`, v.anchor];
+for (const c of sfx) if (!S[c.kind] && fs.existsSync(path.join(ROOT, `assets/sfx/${c.kind}.wav`))) S[c.kind] = [`assets/sfx/${c.kind}.wav`, 0.02];
+for (const c of sfx) if (!S[c.kind]) throw new Error('unknown sound ' + c.kind);
 const inp = ['-ss', String(Math.max(0, T.from)), '-t', String(DUR), '-i', T.file], g = [], a = T.dropAt;
 g.push(`[0:a]aresample=48000,volume='if(lt(t,${a - 0.22}),${T.pre},if(lt(t,${a - 0.02}),0.05,${T.post}))':eval=frame,afade=t=out:st=${DUR - 1.1}:d=1.1[mus]`);
 vo.forEach((v, i) => { inp.push('-i', v.file); const ms = Math.round(v.at * 1000); g.push(`[${i + 1}:a]aresample=48000,pan=stereo|c0=c0|c1=c0,volume=1.6,adelay=${ms}|${ms}[v${i}]`); });

@@ -77,8 +77,26 @@ window.motionKit = () => {
 
   // film grain, a new offset each frame
   const [gr, gc] = mk(512, 512); { const d = gc.createImageData(512, 512); for (let i = 0; i < d.data.length; i += 4) { const v = rnd(i * 0.37) * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } gc.putImageData(d, 0, 0); }
+  // ---- morphing: one object keeps turning into the next. keys = [[at, [values], seconds, ease]]; every value list has the same length
+  const track = (t, keys) => { let v = keys[0][1].slice(); for (const [at, to, d = 0.75, e = E.spring] of keys.slice(1)) { if (t <= at) break; const p = e(clamp((t - at) / d)); v = v.map((q, i) => lerp(q, to[i], p)); } return v; };
+  // a rounded shape [cx, cy, w, h, r, rot]; draw(ctx, w, h) paints inside it, origin at its centre
+  const shape = ([cx, cy, w, h, r, rot = 0], { fill: f, shadow = 0, a = 1 } = {}, draw) => { w = Math.max(0, w); h = Math.max(0, h); if (w < 1 || h < 1 || a <= 0) return; x.save(); x.globalAlpha *= clamp(a); x.translate(cx, cy); x.rotate(rot); r = clamp(r, 0, Math.min(w, h) / 2);
+    if (shadow) { x.save(); x.shadowColor = `rgba(0,0,0,${shadow})`; x.shadowBlur = 80; x.shadowOffsetY = 45; rr(-w / 2, -h / 2, w, h, r, f || C.ink); x.restore(); } else if (f) rr(-w / 2, -h / 2, w, h, r, f);
+    if (draw) { x.beginPath(); x.roundRect(-w / 2, -h / 2, w, h, r); x.clip(); draw(w, h); } x.restore(); };
+  // a line of type that rises in at a and leaves upward at z
+  const line = (t, a, z, s, px, py, size, o = {}) => { if (t < a || t > z) return; const q = E.in(seg(t, z - 0.2, 0.2)); if (q <= 0) return rise(t, a, s, px, py, size, o); const f = o.f || 'big'; size = Math.min(size, size * (o.max || 960) / lineW(s, size, f, o.tr)); x.save(); x.beginPath(); x.rect(-W, py - size * 1.02, W * 3, size * 1.32); x.clip(); type(s, px, py - q * size * 1.3, size, { ...o, al: 'center' }); x.restore(); };
+  // ---- the five transitions from the owner's reference (2026-12-28). at = moment of the switch; a, b = functions that draw each scene.
+  // 1 SWIPE: something in the scene grows, crosses the camera and leaves the next scene behind it. obj(t) draws it at the origin, ~600 px wide.
+  const swipe = (t, at, d, a, b, obj, dir = 1) => { const l = seg(t, at - d / 2, d), p = l * l * (3 - 2 * l); if (p <= 0) return a(t); if (p >= 1) return b(t); const cx = lerp(dir > 0 ? -1100 : W + 1100, dir > 0 ? W + 1100 : -1100, p); a(t); x.save(); x.beginPath(); dir > 0 ? x.rect(-W, -H, W + cx, H * 3) : x.rect(cx, -H, W * 3, H * 3); x.clip(); b(t); x.restore(); x.save(); x.translate(cx, CY); x.scale(3.6, 3.6); obj(t); x.restore(); };
+  // 2 THROUGH: the next scene is seen through a hole in an object (a letter, a ring, a window) and we fly in. hole(k) traces the hole path centred on [hx, hy].
+  const through = (t, at, d, a, b, [hx, hy], hole, zoom = 40) => { const p = seg(t, at, d); if (p >= 1) return b(t); const z = Math.exp(Math.log(zoom) * E.in(p)); x.save(); x.translate(lerp(hx, CX, E.io(p)), lerp(hy, CY, E.io(p))); x.scale(z, z); x.translate(-hx, -hy); a(t); x.restore(); x.save(); x.beginPath(); x.save(); x.translate(lerp(hx, CX, E.io(p)), lerp(hy, CY, E.io(p))); x.scale(z, z); x.translate(-hx, -hy); hole(x); x.restore(); x.clip(); b(t); x.restore(); };
+  // 3 MORPH: K.track + K.shape above.
+  // 4 GLITCH: white blocks in difference mode for a few frames around the switch. Use at most once per reel.
+  const glitch = (t, at, a, b) => { (t < at ? a : b)(t); const f = Math.floor((t - at) * 30); if (f < -4 || f > 4 || f === 2) return; x.save(); x.globalCompositeOperation = 'difference'; x.fillStyle = '#fff'; for (let i = 0; i < 5; i++) { const h = 40 + rnd(f * 7 + i) * 420; x.fillRect(rnd(f * 3 + i) * W - W * 0.3, rnd(f * 5 + i * 2) * H, W * (0.4 + rnd(f + i)), h); } x.restore(); };
+  // 5 MATCH CUT: two different things share one movement. Leaves over 5 frames, lands over 10 (1:2), both eased 80%. Returns [which, offset 0..1] to place them.
+  const match = (t, at) => { const o = 5 / 30, n = 10 / 30; if (t < at) return [0, Math.pow(seg(t, at - o, o), 3.5) * 0.5]; return [1, 0.5 + 0.5 * (1 - Math.pow(1 - seg(t, at, n), 3.5))]; };
   let mark = null; const wordmark = (cy, w, a = 1) => { if (mark && a > 0) { x.save(); x.globalAlpha *= clamp(a); x.drawImage(mark, CX - w / 2, cy, w, w * mark.height / mark.width); x.restore(); } };
-  return { W, H, CX, CY, x, C, E, F, clamp, lerp, seg, rnd, clip, fill, shade, vig, glow, type, fitSize, lineW, scrim, rise, slam, masked, rr, lift, card3d, layer, seat, cursor, wordmark, main, scn, gr, cache,
+  return { W, H, CX, CY, x, C, E, F, clamp, lerp, seg, rnd, clip, fill, shade, vig, glow, type, fitSize, lineW, scrim, rise, slam, masked, rr, lift, card3d, layer, track, shape, line, swipe, through, glitch, match, seat, cursor, wordmark, main, scn, gr, cache,
     take: () => { const w = wait; wait = []; return w; }, load: () => new Promise((r) => { const im = new Image(); im.onload = () => { mark = im; r(); }; im.onerror = r; im.src = 'assets/clance-wordmark.png'; }) };
 };
 window.motionReel = (K, cfg) => {
@@ -99,9 +117,9 @@ window.motionReel = (K, cfg) => {
     for (const [f, c, d, m = 0.9] of cfg.flashes || []) if (t >= f && t < f + d) { x.save(); x.globalAlpha = m * Math.pow(1 - (t - f) / d, 2); x.fillStyle = c; x.fillRect(0, 0, W, H); x.restore(); }
     if (cfg.header) cfg.header(t);
   };
-  const near = (t) => (cfg.whips || []).some(([w]) => t > w - 0.16 && t < w + 0.14);
+  const near = (t) => (cfg.whips || []).some(([w]) => t > w - 0.16 && t < w + 0.14) || (cfg.blurs || []).some((b) => t > b - 0.05 && t < b + 0.3);
   window.renderFrame = async (t) => {
-    const n = window.PREVIEW ? 1 : near(t) ? 14 : 4, shutter = 0.5 / 30;
+    const n = window.PREVIEW ? 1 : near(t) ? 12 : 4, shutter = 0.5 / 30;
     for (let guard = 0; guard < 4; guard++) { for (let i = 0; i < n; i += Math.max(1, n - 1)) shot(Math.max(0, t + shutter * i / n)); const w = K.take(); if (!w.length) break; await Promise.all(w); }
     main.setTransform(1, 0, 0, 1, 0, 0); main.globalCompositeOperation = 'source-over';
     for (let i = 0; i < n; i++) { shot(Math.max(0, t + shutter * i / n)); main.globalAlpha = 1 / (i + 1); main.drawImage(scn, 0, 0); }

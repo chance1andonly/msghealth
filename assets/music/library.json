@@ -1,0 +1,82 @@
+{
+ "thunder": {
+  "file": "assets/music/thunder.m4a",
+  "title": "Thunder",
+  "by": "Arulo",
+  "mixkit_id": 318,
+  "bpm": 95,
+  "drop": 16.0,
+  "build": 16.0,
+  "mood": "dark trap: near-silent build, huge drop"
+ },
+ "hiphopbeat": {
+  "file": "assets/music/hiphopbeat.m4a",
+  "title": "Hip-Hop Beat",
+  "by": "Mauro Urbina",
+  "mixkit_id": 768,
+  "bpm": 120,
+  "drop": 16.0,
+  "build": 16.0,
+  "mood": "sparse, serious, big lift"
+ },
+ "needforspeed": {
+  "file": "assets/music/needforspeed.m4a",
+  "title": "Need for speed",
+  "by": "Arulo",
+  "mixkit_id": 369,
+  "bpm": 70,
+  "drop": 13.71,
+  "build": 13.7,
+  "mood": "determined trap, short build"
+ },
+ "complicated": {
+  "file": "assets/music/complicated.m4a",
+  "title": "Complicated",
+  "by": "Arulo",
+  "mixkit_id": 281,
+  "bpm": 79,
+  "drop": 16.0,
+  "build": 16.0,
+  "mood": "melodic, tense, emotional"
+ },
+ "sparta": {
+  "file": "assets/music/sparta.m4a",
+  "title": "Sparta",
+  "by": "Arulo",
+  "mixkit_id": 370,
+  "bpm": 120,
+  "drop": 16.0,
+  "build": 16.0,
+  "mood": "dramatic, heavy bass hits"
+ },
+ "greed": {
+  "file": "assets/music/greed.m4a",
+  "title": "Greed",
+  "by": "Arulo",
+  "mixkit_id": 404,
+  "bpm": 100,
+  "drop": 16.0,
+  "build": 16.0,
+  "mood": "mystery, sneaky"
+ },
+ "masters": {
+  "file": "assets/music/masters.m4a",
+  "title": "Masking the Masters",
+  "by": "Eugenio Mininni",
+  "mixkit_id": 552,
+  "bpm": 100,
+  "drop": 16.0,
+  "build": 16.0,
+  "mood": "cinematic electronic, hypnotic"
+ },
+ "deepurban": {
+  "file": "assets/music/deepurban.m4a",
+  "title": "Deep Urban",
+  "by": "Eugenio Mininni",
+  "mixkit_id": 623,
+  "bpm": 123.75,
+  "drop": 16.0,
+  "build": 16.0,
+  "mood": "clean tech house, upbeat"
+ }
+}
