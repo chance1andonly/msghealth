@@ -1844,7 +1844,7 @@
   "333-true-story-bad-art.mp4": {
     "approved": true,
     "sha1": "885f42c8844ebf40b5361a5e24af90e277e4ec8e",
-    "checked_at": "2026-12-29T19:36:27.989Z",
-    "note": "fast cut, checks passed"
+    "checked_at": "2026-12-30T01:10:58.456Z",
+    "note": "validated 2026-12-29 20:11 ET: already passed gate (meta gate=passed); contact sheet rechecked, Clance branding only; analytics: absurd true-story hook matching top reels 149/180, 26s fast cut with a send ask"
   }
 }
