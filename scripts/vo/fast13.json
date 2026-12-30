@@ -1,0 +1,169 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "He missed one ball, and got blamed for years.",
+   "caps": [
+    "He",
+    "missed",
+    "one",
+    "ball,",
+    "and",
+    "got",
+    "blamed",
+    "for",
+    "years."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Decades later, the team invited him back.",
+   "caps": [
+    "Decades",
+    "later,",
+    "the",
+    "team",
+    "invited",
+    "him",
+    "back."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He said no.",
+   "caps": [
+    "He",
+    "said",
+    "no."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "A few days later, he changed his mind.",
+   "caps": [
+    "A",
+    "few",
+    "days",
+    "later,",
+    "he",
+    "changed",
+    "his",
+    "mind."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He walked out. The crowd stood up.",
+   "caps": [
+    "He",
+    "walked",
+    "out.",
+    "The",
+    "crowd",
+    "stood",
+    "up."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "They cheered for minutes. He cried.",
+   "caps": [
+    "They",
+    "cheered",
+    "for",
+    "minutes.",
+    "He",
+    "cried."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He felt blamed.",
+   "caps": [
+    "He",
+    "felt",
+    "blamed."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client feels blamed, when you joke, look who's alive!",
+   "caps": [
+    "Your",
+    "client",
+    "feels",
+    "blamed,",
+    "when",
+    "you",
+    "joke,",
+    "look",
+    "who's",
+    "alive!"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So when they walk in, stand up.",
+   "caps": [
+    "So",
+    "when",
+    "they",
+    "walk",
+    "in,",
+    "stand",
+    "up."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Say their name. That's it.",
+   "caps": [
+    "Say",
+    "their",
+    "name.",
+    "That's",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Send this to whoever sits closest to the door.",
+   "caps": [
+    "Send",
+    "this",
+    "to",
+    "whoever",
+    "sits",
+    "closest",
+    "to",
+    "the",
+    "door."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

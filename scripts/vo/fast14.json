@@ -1,0 +1,172 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "He walked into a stadium, and got booed. Just him.",
+   "caps": [
+    "He",
+    "walked",
+    "into",
+    "a",
+    "stadium,",
+    "and",
+    "got",
+    "booed.",
+    "Just",
+    "him."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Four thousand seats for away fans. One guy came.",
+   "caps": [
+    "Four",
+    "thousand",
+    "seats",
+    "for",
+    "away",
+    "fans.",
+    "One",
+    "guy",
+    "came."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He cheered anyway.",
+   "caps": [
+    "He",
+    "cheered",
+    "anyway."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Then the booing turned into clapping.",
+   "caps": [
+    "Then",
+    "the",
+    "booing",
+    "turned",
+    "into",
+    "clapping."
+   ],
+   "gap": 0.1,
+   "speed": 1.05
+  },
+  {
+   "say": "They invited him for coffee.",
+   "caps": [
+    "They",
+    "invited",
+    "him",
+    "for",
+    "coffee."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He felt unwelcome, until then.",
+   "caps": [
+    "He",
+    "felt",
+    "unwelcome,",
+    "until",
+    "then."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client feels unwelcome, when nobody looks up.",
+   "caps": [
+    "Your",
+    "client",
+    "feels",
+    "unwelcome,",
+    "when",
+    "nobody",
+    "looks",
+    "up."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "But clients don't boo. They just stop coming.",
+   "caps": [
+    "But",
+    "clients",
+    "don't",
+    "boo.",
+    "They",
+    "just",
+    "stop",
+    "coming."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So look up. Offer the coffee.",
+   "caps": [
+    "So",
+    "look",
+    "up.",
+    "Offer",
+    "the",
+    "coffee."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Then tell, Clants, how they take it.",
+   "caps": [
+    "Then",
+    "tell",
+    "Clance",
+    "how",
+    "they",
+    "take",
+    "it."
+   ],
+   "gap": 0.1,
+   "show": "Then tell Clance how they take it.",
+   "speed": 0.95
+  },
+  {
+   "say": "How does your favorite client take theirs?",
+   "caps": [
+    "How",
+    "does",
+    "your",
+    "favorite",
+    "client",
+    "take",
+    "theirs?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

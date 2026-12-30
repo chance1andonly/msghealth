@@ -1864,5 +1864,17 @@
     "sha1": "251937c40d178ae1fb50a67c448f5844e349c0cd",
     "checked_at": "2026-12-30T08:10:11.704Z",
     "note": "fast cut, checks passed"
+  },
+  "337-true-story-stand-up.mp4": {
+    "approved": true,
+    "sha1": "7edf4e8492af3fe0548e639bd122427a1d12208f",
+    "checked_at": "2026-12-30T19:40:53.556Z",
+    "note": "fast cut, checks passed"
+  },
+  "338-true-story-one-guy-came.mp4": {
+    "approved": true,
+    "sha1": "536359664c017436497642c36f1fc8612d287596",
+    "checked_at": "2026-12-30T19:40:53.646Z",
+    "note": "fast cut, checks passed"
   }
 }

@@ -714,3 +714,8 @@ LEARN: no reel with "fixes" is two days old, and 320 and 331 to 333 have no numb
 TEST: 334 Mister Rogers, 335 the man in the car, 336 the swimsuit letter: emotional stories against the "odd fact" baseline 331 to 333 (watch share, shares, comments).
 TEST: 335 carries the first product demo (about 5 s, late). Compare its watch share with 334 and 336, posted the same day.
 TEST: comment prompts: 334 asks a question, 336 leaves a blank to fill. Compare comments. Read on or after 2027-01-01; one reel each is only a hint.
+
+## 2026-12-30 2pm batch
+TEST: 337 Buckner (guilt-free return): the advice is a body move, and the last line asks viewers to send it to a coworker. Compare its shares with 333 and 334.
+TEST: 338 the lone fan: second product demo, about 2 s of app instead of 5, a different feature. Compare its watch share with 335, and its comments (easy question) with 334 and 336.
+Read on or after 2027-01-02; one reel each is only a hint.
