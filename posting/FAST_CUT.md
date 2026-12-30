@@ -56,12 +56,16 @@ A funny or odd fact is no longer enough. Pick the story for the feeling first, t
 **Captions.** Every caption mentions **@tryclance** on its own line just above the hashtags: "Follow @tryclance for more."
 
 **Emotional leads (search says we have never told them):**
-- **NEXT: Mister Rogers and the fish.** He kept saying out loud on TV that he was feeding the fish, because a child who could not see had written that she worried about them (nowiknow.com/freds-fish, mentalfloss.com "35 things"). Hook on the odd habit, never on the child; say why only at the turn, kindly; do not name or draw her, and do not draw or imitate him. Bridge: she told him once, and he kept doing it. Your client told you something once too.
+- **NEXT: The coffee regular whose name she never knew.** Moriah Stephens served one man for years, knew him only by his order, and more than ten years later recognised him by that order; he said he was proud of her (mprnews.org 2024-07-18, "Thank You, Stranger"). Needs a second source. Bridge: he was remembered by his order; your client feels known when you say "the usual?".
+- The code phrase: a man always ordered cocoa "and add some cinnamon, please", changed jobs, and years later his old barista knew him by those words from the back room (scoop.upworthy.com, from Reddit). Weak sourcing: needs a better second source or drop.
+- Sheldon the delivery driver: staff at a biscuit shop wrote notes on his cups for months, hoping he would come in and say hello; he did (yourtango.com 2024-10-26, from TikTok). Needs a second source.
+- The 2002 bad check: a pizza shop owner opened a letter of apology 13 years later, with the money inside (consumerist.com and theblaze.com, 2015-02-05). Close to 335, so wait a few weeks.
+- A 15-year-old Valentine's dinner debt: a customer went back to repay the chef who fed him when he could not pay (consumerist.com 2013-05-17, news.yahoo.com sideshow). Open both. Same family as 335, so wait.
+- A B.C. barber hangs up his customers' retired hats (ctvnews.ca, Sawatsky Sign-Off). Check that it is not about deaths.
 - A Welsh barber lay down on the floor to cut a frightened little boy's hair, and got a hug (huffingtonpost.co.uk, abc11.com 2015-11-09). Only as a story about the barber's patience: no name, no diagnosis, no drawing of the boy.
-The list is short on purpose after the owner's note below: find at least 3 more warm ones in the next run.
 **DROPPED, do not make:** the widow and "Mind the gap", the wind phone, the child whose birthday party nobody came to. They use somebody's pain.
 Keep at least 5 here. Look for: someone who noticed a person was missing, a place that kept something for one customer, a small thing taken away and given back, an apology that worked, someone too embarrassed to return.
-**Already told, never again:** the Shrimp Basket cook who checked on a missing regular, Hachiko, the Domino's regular.
+**Already told, never again:** Mister Rogers and the fish (334), the dine-and-dash dollar paid 70 years later (335), the J.Crew swimsuit letter (336), the Shrimp Basket cook who checked on a missing regular, Hachiko, the Domino's regular.
 
 # Self-improving (owner 2026-12-29, his words: "not just straight up copying the ones that worked but making ones like it and tweaking the faults of them")
 **Never remake or retell a story we already posted.** Make NEW ones in the same family as the winners, with the winners' faults fixed. Before using any story, search scripts/vo and posting/posted for the company, person or event; if it is there, drop it.
@@ -92,8 +96,9 @@ Model: `src/fast7-reel.js` (Nebraska: `n: 0, badge: 'TRUE STORY', beats: 52`). S
 
 **Truth rules:** every fact needs two reliable sources, linked in the first comment of the reel's src file. Say only what they say; no invented quotes, numbers or feelings, and no "it worked" unless a source shows it. If a fact cannot be confirmed, drop the story. Be fair to the company; no logos or copied packaging.
 
-**Made:** Nebraska "nothing to do here" 2018 (331); Dull, Boring and Bland team up (332, tests a finished text to screenshot, for saves); Museum of Bad Art theft (333, tests "send this to someone hiding from their barber", for shares).
+**Made:** Nebraska "nothing to do here" 2018 (331); Dull, Boring and Bland team up (332, tests a finished text to screenshot, for saves); Museum of Bad Art theft (333, tests "send this to someone hiding from their barber", for shares); Mister Rogers and the fish (334, first emotional story); the man who stayed in the car (335, product demo); the swimsuit letter (336, tests "Bring back the ___" for comments).
 **Prop scenes used in 332 and 333 (do not repeat soon):** signs shaking hands, sheep, class note, binoculars, snail clock, cloth and name tag, volume bars, popped bubbles, face grid, lever, screenshot frame; walking painting, paint roller, reward poster, parcel, pole hide-and-seek, interrogation lamp, sun then gavel, opening door, beanie.
+**Prop scenes used in 334 to 336 (do not repeat soon):** TV fish tank, words sinking in water, giant eyes, sound rings in the dark, fish food tin, letter from an envelope, school of fish, hair dryer, puppy, index card, comment box; car with eyes, neon sign, plate and sneakers, unrolling dollar, odometer, flipping door sign, ball and chain, windscreen wipers, app list and draft; clothes rail, washing line, factory belt, typewriter, cut coupon, magazine, lamp, surfing suit, megaphone, rolled towel, cassette, marquee.
 **Older leads, funny or blunt brands. Use one only if it passes the gate in CHOOSING THE STORY (most will not) (open two and confirm every fact before writing):**
 - Alamo Drafthouse played an ejected texter's angry voicemail before films (goodmorningamerica.com, nbcnews.com, gizmodo.com): one clear house rule keeps the regulars who want it.
 - Liquid Death made a metal album from hate comments (loudwire.com, marketingdive.com).

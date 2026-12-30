@@ -708,3 +708,9 @@ Both keep 26 s, no spoken date, no ad line. Read them on or after 2026-12-31; on
 ## 2026-12-29 owner feedback on stories
 Editing style approved. Stories must now pass the emotion gate in posting/FAST_CUT.md (one person, something to lose, open question, same feeling as a client not coming back). 331, 332 and 333 are the "odd fact" baseline.
 TEST from 12-30: emotional stories against 331 to 333, on watch share, shares and comments. TEST: one product demo a day, tagged "demo". Every caption now mentions @tryclance.
+
+## 2026-12-30 2am batch
+LEARN: no reel with "fixes" is two days old, and 320 and 331 to 333 have no numbers in stats.json yet, so the faults table is unchanged. Winners are the same as on 12-29 (149, 180, 274); average viewer still leaves at 10 to 22 s.
+TEST: 334 Mister Rogers, 335 the man in the car, 336 the swimsuit letter: emotional stories against the "odd fact" baseline 331 to 333 (watch share, shares, comments).
+TEST: 335 carries the first product demo (about 5 s, late). Compare its watch share with 334 and 336, posted the same day.
+TEST: comment prompts: 334 asks a question, 336 leaves a blank to fill. Compare comments. Read on or after 2027-01-01; one reel each is only a hint.

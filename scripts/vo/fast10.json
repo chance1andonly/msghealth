@@ -1,0 +1,177 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "Mister Rogers kept saying, out loud, that he was feeding the fish.",
+   "caps": [
+    "Mister",
+    "Rogers",
+    "kept",
+    "saying,",
+    "out",
+    "loud,",
+    "that",
+    "he",
+    "was",
+    "feeding",
+    "the",
+    "fish."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Odd, right? We could all see it.",
+   "caps": [
+    "Odd,",
+    "right?",
+    "We",
+    "could",
+    "all",
+    "see",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "But one little girl couldn't.",
+   "caps": [
+    "But",
+    "one",
+    "little",
+    "girl",
+    "couldn't."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And she worried about them.",
+   "caps": [
+    "And",
+    "she",
+    "worried",
+    "about",
+    "them."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So he got a letter. Please say when you are feeding your fish.",
+   "caps": [
+    "So",
+    "he",
+    "got",
+    "a",
+    "letter.",
+    "Please",
+    "say",
+    "when",
+    "you",
+    "are",
+    "feeding",
+    "your",
+    "fish."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She asked once. He kept doing it.",
+   "caps": [
+    "She",
+    "asked",
+    "once.",
+    "He",
+    "kept",
+    "doing",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client told you something once, too.",
+   "caps": [
+    "Your",
+    "client",
+    "told",
+    "you",
+    "something",
+    "once,",
+    "too."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Hates the hot dryer. Got a puppy.",
+   "caps": [
+    "Hates",
+    "the",
+    "hot",
+    "dryer.",
+    "Got",
+    "a",
+    "puppy."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "After every cut, write one thing down.",
+   "caps": [
+    "After",
+    "every",
+    "cut,",
+    "write",
+    "one",
+    "thing",
+    "down."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Next visit, say it first.",
+   "caps": [
+    "Next",
+    "visit,",
+    "say",
+    "it",
+    "first."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "What did a client tell you once?",
+   "caps": [
+    "What",
+    "did",
+    "a",
+    "client",
+    "tell",
+    "you",
+    "once?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

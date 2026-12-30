@@ -1,0 +1,168 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "He sent his daughter in to pay, and stayed in the car.",
+   "caps": [
+    "He",
+    "sent",
+    "his",
+    "daughter",
+    "in",
+    "to",
+    "pay,",
+    "and",
+    "stayed",
+    "in",
+    "the",
+    "car."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "When he was ten, he ate there and ran.",
+   "caps": [
+    "When",
+    "he",
+    "was",
+    "ten,",
+    "he",
+    "ate",
+    "there",
+    "and",
+    "ran."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "The bill? One dollar.",
+   "caps": [
+    "The",
+    "bill?",
+    "One",
+    "dollar."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "That was over seventy years ago.",
+   "caps": [
+    "That",
+    "was",
+    "over",
+    "seventy",
+    "years",
+    "ago."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "The owner said, please come back. Just don't dash out.",
+   "caps": [
+    "The",
+    "owner",
+    "said,",
+    "please",
+    "come",
+    "back.",
+    "Just",
+    "don't",
+    "dash",
+    "out."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He felt guilty about a dollar.",
+   "caps": [
+    "He",
+    "felt",
+    "guilty",
+    "about",
+    "a",
+    "dollar."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client feels guilty about being gone.",
+   "caps": [
+    "Your",
+    "client",
+    "feels",
+    "guilty",
+    "about",
+    "being",
+    "gone."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So they stay in the car, too.",
+   "caps": [
+    "So",
+    "they",
+    "stay",
+    "in",
+    "the",
+    "car,",
+    "too."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Clants, shows who's overdue, and drafts the text.",
+   "caps": [
+    "Clance",
+    "shows",
+    "who's",
+    "overdue,",
+    "and",
+    "drafts",
+    "the",
+    "text."
+   ],
+   "gap": 0.1,
+   "speed": 0.95,
+   "show": "Clance shows who's overdue, and drafts the text."
+  },
+  {
+   "say": "No need to explain. Want the usual?",
+   "caps": [
+    "No",
+    "need",
+    "to",
+    "explain.",
+    "Want",
+    "the",
+    "usual?"
+   ],
+   "gap": 0.1,
+   "speed": 1.05
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

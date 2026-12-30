@@ -1,0 +1,177 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "She begged a big brand to bring back one swimsuit.",
+   "caps": [
+    "She",
+    "begged",
+    "a",
+    "big",
+    "brand",
+    "to",
+    "bring",
+    "back",
+    "one",
+    "swimsuit."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "They'd stopped making it. She missed it.",
+   "caps": [
+    "They'd",
+    "stopped",
+    "making",
+    "it.",
+    "She",
+    "missed",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So she wrote the boss an open letter.",
+   "caps": [
+    "So",
+    "she",
+    "wrote",
+    "the",
+    "boss",
+    "an",
+    "open",
+    "letter."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "You'd expect a coupon.",
+   "caps": [
+    "You'd",
+    "expect",
+    "a",
+    "coupon."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "The boss bought a magazine ad.",
+   "caps": [
+    "The",
+    "boss",
+    "bought",
+    "a",
+    "magazine",
+    "ad."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your wish is my command. Within reason.",
+   "caps": [
+    "Your",
+    "wish",
+    "is",
+    "my",
+    "command.",
+    "Within",
+    "reason."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And the swimsuit came back.",
+   "caps": [
+    "And",
+    "the",
+    "swimsuit",
+    "came",
+    "back."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She missed something, and said so.",
+   "caps": [
+    "She",
+    "missed",
+    "something,",
+    "and",
+    "said",
+    "so."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client won't.",
+   "caps": [
+    "Your",
+    "client",
+    "won't."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "The hot towel. The old playlist.",
+   "caps": [
+    "The",
+    "hot",
+    "towel.",
+    "The",
+    "old",
+    "playlist."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So ask one regular, what do you miss?",
+   "caps": [
+    "So",
+    "ask",
+    "one",
+    "regular,",
+    "what",
+    "do",
+    "you",
+    "miss?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Now finish this. Bring back the...",
+   "caps": [
+    "Now",
+    "finish",
+    "this.",
+    "Bring",
+    "back",
+    "the..."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}
