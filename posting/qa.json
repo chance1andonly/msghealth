@@ -1858,5 +1858,11 @@
     "sha1": "d6353cd09e0ee5741a1c0ef7f596a2301c373329",
     "checked_at": "2026-12-30T08:02:36.861Z",
     "note": "fast cut, checks passed"
+  },
+  "335-true-story-stayed-in-the-car.mp4": {
+    "approved": true,
+    "sha1": "251937c40d178ae1fb50a67c448f5844e349c0cd",
+    "checked_at": "2026-12-30T08:10:11.704Z",
+    "note": "fast cut, checks passed"
   }
 }
