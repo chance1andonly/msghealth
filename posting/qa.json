@@ -1888,5 +1888,11 @@
     "sha1": "0e6ecb873e7153077bb7bbd7084927801880fe14",
     "checked_at": "2026-12-31T07:39:45.084Z",
     "note": "fast cut, checks passed"
+  },
+  "339-true-story-pepperoni-ban.mp4": {
+    "approved": true,
+    "sha1": "444907f322bdcc5a7a8b17ba059b9cd763cee805",
+    "checked_at": "2026-12-31T07:42:30.977Z",
+    "note": "fast cut, checks passed"
   }
 }
