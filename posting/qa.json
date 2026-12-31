@@ -1894,5 +1894,11 @@
     "sha1": "444907f322bdcc5a7a8b17ba059b9cd763cee805",
     "checked_at": "2026-12-31T07:42:30.977Z",
     "note": "fast cut, checks passed"
+  },
+  "342-true-story-slowest-marathon.mp4": {
+    "approved": true,
+    "sha1": "9cc0e110d5507438c076301bfeaf6b4d4596fcef",
+    "checked_at": "2026-12-31T19:30:19.141Z",
+    "note": "fast cut, checks passed"
   }
 }

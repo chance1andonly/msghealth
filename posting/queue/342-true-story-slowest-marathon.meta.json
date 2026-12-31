@@ -1,0 +1,15 @@
+{
+ "gate": "passed",
+ "vo": "fast18",
+ "like": "339-true-story-pepperoni-ban (funny return after years), 333-true-story-bad-art (guilt-free return)",
+ "fixes": "the last question is one anyone with hair can answer in two words (tests comments); the text to copy picks up where you left off instead of asking where they went; a joke in the middle (six kids) before the turn",
+ "bridge": "He left without a word. Your client did too, and nobody's invited them back.",
+ "demo": false,
+ "tags": {
+  "hook_type": "open-question",
+  "family": "guilt-free-return",
+  "voice": "female",
+  "format": "motion",
+  "experiment": "H-emotional-story"
+ }
+}

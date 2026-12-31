@@ -1,0 +1,167 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "He quit an Olympic race, and told nobody.",
+   "caps": [
+    "He",
+    "quit",
+    "an",
+    "Olympic",
+    "race,",
+    "and",
+    "told",
+    "nobody."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "It was too hot. He stopped for juice.",
+   "caps": [
+    "It",
+    "was",
+    "too",
+    "hot.",
+    "He",
+    "stopped",
+    "for",
+    "juice."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Then he just went home. To Japan.",
+   "caps": [
+    "Then",
+    "he",
+    "just",
+    "went",
+    "home.",
+    "To",
+    "Japan."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Fifty four years later, Sweden invited him back, to finish.",
+   "caps": [
+    "Fifty",
+    "four",
+    "years",
+    "later,",
+    "Sweden",
+    "invited",
+    "him",
+    "back,",
+    "to",
+    "finish."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He did. Slowest marathon ever.",
+   "caps": [
+    "He",
+    "did.",
+    "Slowest",
+    "marathon",
+    "ever."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "On the way, he had six kids.",
+   "caps": [
+    "On",
+    "the",
+    "way,",
+    "he",
+    "had",
+    "six",
+    "kids."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He left without a word. Your client did too.",
+   "caps": [
+    "He",
+    "left",
+    "without",
+    "a",
+    "word.",
+    "Your",
+    "client",
+    "did",
+    "too."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And nobody's invited them back.",
+   "caps": [
+    "And",
+    "nobody's",
+    "invited",
+    "them",
+    "back."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So send this. Ready to pick up where we left off?",
+   "caps": [
+    "So",
+    "send",
+    "this.",
+    "Ready",
+    "to",
+    "pick",
+    "up",
+    "where",
+    "we",
+    "left",
+    "off?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "What's the longest you've gone without a haircut?",
+   "caps": [
+    "What's",
+    "the",
+    "longest",
+    "you've",
+    "gone",
+    "without",
+    "a",
+    "haircut?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

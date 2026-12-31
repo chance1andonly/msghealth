@@ -726,3 +726,8 @@ TEST: 339 the pepperoni ban: funny guilt-free return, a text to copy, a yes/no q
 TEST: 340 the wrong grandma: warm, third demo (one drafted text with a named day). Compare its watch share with 335 and 338.
 TEST: 341 join the club: open question carried by two famous names, a sentence to finish about the viewer's own hair. Compare comments with 336.
 Read on or after 2027-01-03; one reel each is only a hint.
+
+## 2026-12-31 2pm batch
+TEST: 342 the slowest marathon (guilt-free return): a joke before the turn, a text that picks up where you left off, and a question anyone can answer in two words. Compare comments with 339 and 341.
+TEST: 343 nobody told him (loyal regular): 27 s instead of 26, a cliffhanger text, and a kind tag as the last line. Compare shares and comments with 337 and 338.
+No demo in either, because 340 carries it on 2027-01-01. Read on or after 2027-01-04; one reel each is only a hint.

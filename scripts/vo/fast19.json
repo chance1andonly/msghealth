@@ -1,0 +1,175 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "This man was a rock star, and nobody told him.",
+   "caps": [
+    "This",
+    "man",
+    "was",
+    "a",
+    "rock",
+    "star,",
+    "and",
+    "nobody",
+    "told",
+    "him."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "His records flopped in America.",
+   "caps": [
+    "His",
+    "records",
+    "flopped",
+    "in",
+    "America."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So he did demolition work.",
+   "caps": [
+    "So",
+    "he",
+    "did",
+    "demolition",
+    "work."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "But in South Africa, he was huge.",
+   "caps": [
+    "But",
+    "in",
+    "South",
+    "Africa,",
+    "he",
+    "was",
+    "huge."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "For years, he had no idea.",
+   "caps": [
+    "For",
+    "years,",
+    "he",
+    "had",
+    "no",
+    "idea."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Then his daughter found a fan page.",
+   "caps": [
+    "Then",
+    "his",
+    "daughter",
+    "found",
+    "a",
+    "fan",
+    "page."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He flew over. Thousands were waiting.",
+   "caps": [
+    "He",
+    "flew",
+    "over.",
+    "Thousands",
+    "were",
+    "waiting."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He was loved. Nobody told him.",
+   "caps": [
+    "He",
+    "was",
+    "loved.",
+    "Nobody",
+    "told",
+    "him."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client is missed. Nobody tells them.",
+   "caps": [
+    "Your",
+    "client",
+    "is",
+    "missed.",
+    "Nobody",
+    "tells",
+    "them."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So text one. You still owe me the end of that story.",
+   "caps": [
+    "So",
+    "text",
+    "one.",
+    "You",
+    "still",
+    "owe",
+    "me",
+    "the",
+    "end",
+    "of",
+    "that",
+    "story."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Tag someone who's a star, and doesn't know it.",
+   "caps": [
+    "Tag",
+    "someone",
+    "who's",
+    "a",
+    "star,",
+    "and",
+    "doesn't",
+    "know",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}
