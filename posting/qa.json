@@ -1874,8 +1874,8 @@
   "338-true-story-one-guy-came.mp4": {
     "approved": true,
     "sha1": "536359664c017436497642c36f1fc8612d287596",
-    "checked_at": "2026-12-30T19:40:53.646Z",
-    "note": "fast cut, checks passed"
+    "checked_at": "2026-12-31T16:10:59.302Z",
+    "note": "already passed (gate: passed in meta) 2026-12-31 11am slot"
   },
   "340-true-story-wrong-grandma.mp4": {
     "approved": true,
