@@ -1,0 +1,15 @@
+{
+ "gate": "passed",
+ "vo": "fast19",
+ "like": "274 tomatoes (one person who was noticed), 338-true-story-one-guy-came",
+ "fixes": "both words of the claim are on the first frame; the text to copy is a cliffhanger, not a reminder; the last line is a kind tag anyone can use (tests shares and tags)",
+ "bridge": "He was loved. Nobody told him. Your client is missed. Nobody tells them.",
+ "demo": false,
+ "tags": {
+  "hook_type": "open-question",
+  "family": "loyal-regular",
+  "voice": "female",
+  "format": "motion",
+  "experiment": "H-emotional-story"
+ }
+}

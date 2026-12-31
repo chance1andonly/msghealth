@@ -1900,5 +1900,11 @@
     "sha1": "9cc0e110d5507438c076301bfeaf6b4d4596fcef",
     "checked_at": "2026-12-31T19:30:19.141Z",
     "note": "fast cut, checks passed"
+  },
+  "343-true-story-nobody-told-him.mp4": {
+    "approved": true,
+    "sha1": "64579fed32e36ff887746b50450222cb127f7a3a",
+    "checked_at": "2026-12-31T19:33:28.064Z",
+    "note": "fast cut, checks passed"
   }
 }
