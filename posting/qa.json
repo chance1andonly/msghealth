@@ -1526,8 +1526,8 @@
   "255-new-year-band.mp4": {
     "approved": true,
     "sha1": "b54ea04e01243b1fa8df8b9a1fc8ec4236fa2767",
-    "checked_at": "2026-12-24T08:11:16.608Z",
-    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
+    "checked_at": "2026-12-31T19:12:37.240Z",
+    "note": "validated 2026-12-31 14:10 ET: pronunciation OK (ASR checked 12-24, file unchanged), frames OK and Clance only, analytics: New Year's Eve is today so the Lombardo ritual hook is timely; expires tomorrow"
   },
   "257-new-year-band-fact.mp4": {
     "approved": true,
