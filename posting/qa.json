@@ -1882,5 +1882,11 @@
     "sha1": "f2ad075ce1596d4d05834418c7bd8f1a47a45ed7",
     "checked_at": "2026-12-31T07:37:20.863Z",
     "note": "fast cut, checks passed"
+  },
+  "341-true-story-join-the-club.mp4": {
+    "approved": true,
+    "sha1": "0e6ecb873e7153077bb7bbd7084927801880fe14",
+    "checked_at": "2026-12-31T07:39:45.084Z",
+    "note": "fast cut, checks passed"
   }
 }

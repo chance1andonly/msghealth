@@ -719,3 +719,10 @@ TEST: comment prompts: 334 asks a question, 336 leaves a blank to fill. Compare 
 TEST: 337 Buckner (guilt-free return): the advice is a body move, and the last line asks viewers to send it to a coworker. Compare its shares with 333 and 334.
 TEST: 338 the lone fan: second product demo, about 2 s of app instead of 5, a different feature. Compare its watch share with 335, and its comments (easy question) with 334 and 336.
 Read on or after 2027-01-02; one reel each is only a hint.
+
+## 2026-12-31 2am batch
+LEARN: stats.json (12-30) still has no numbers for 320 or for 331 to 338, so no fix can be judged and the faults table is unchanged. Winners are the same (149, 180, 274, 198); viewers left at 9 to 22 s, on the backstory or before the lesson. 302 (395% watched) is a glitch of 126 views, not a win.
+TEST: 339 the pepperoni ban: funny guilt-free return, a text to copy, a yes/no question. Compare comments and shares with 333 and 335.
+TEST: 340 the wrong grandma: warm, third demo (one drafted text with a named day). Compare its watch share with 335 and 338.
+TEST: 341 join the club: open question carried by two famous names, a sentence to finish about the viewer's own hair. Compare comments with 336.
+Read on or after 2027-01-03; one reel each is only a hint.
