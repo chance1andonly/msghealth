@@ -1876,5 +1876,11 @@
     "sha1": "536359664c017436497642c36f1fc8612d287596",
     "checked_at": "2026-12-30T19:40:53.646Z",
     "note": "fast cut, checks passed"
+  },
+  "340-true-story-wrong-grandma.mp4": {
+    "approved": true,
+    "sha1": "f2ad075ce1596d4d05834418c7bd8f1a47a45ed7",
+    "checked_at": "2026-12-31T07:37:20.863Z",
+    "note": "fast cut, checks passed"
   }
 }

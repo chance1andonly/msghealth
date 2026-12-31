@@ -1,0 +1,153 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "She posted something embarrassing. Then Stephen King replied.",
+   "caps": [
+    "She",
+    "posted",
+    "something",
+    "embarrassing.",
+    "Then",
+    "Stephen",
+    "King",
+    "replied."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She'd written a book. Two people came to her signing.",
+   "caps": [
+    "She'd",
+    "written",
+    "a",
+    "book.",
+    "Two",
+    "people",
+    "came",
+    "to",
+    "her",
+    "signing."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So she said it. I'm a little embarrassed.",
+   "caps": [
+    "So",
+    "she",
+    "said",
+    "it.",
+    "I'm",
+    "a",
+    "little",
+    "embarrassed."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Margaret Atwood wrote, join the club.",
+   "caps": [
+    "Margaret",
+    "Atwood",
+    "wrote,",
+    "join",
+    "the",
+    "club."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She felt embarrassed, until someone said, me too.",
+   "caps": [
+    "She",
+    "felt",
+    "embarrassed,",
+    "until",
+    "someone",
+    "said,",
+    "me",
+    "too."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client feels embarrassed, when it's been too long.",
+   "caps": [
+    "Your",
+    "client",
+    "feels",
+    "embarrassed,",
+    "when",
+    "it's",
+    "been",
+    "too",
+    "long."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So say it first.",
+   "caps": [
+    "So",
+    "say",
+    "it",
+    "first."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Join the club. Everyone's overdue after the holidays.",
+   "caps": [
+    "Join",
+    "the",
+    "club.",
+    "Everyone's",
+    "overdue",
+    "after",
+    "the",
+    "holidays."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Now finish this. It's been so long, my hair...",
+   "caps": [
+    "Now",
+    "finish",
+    "this.",
+    "It's",
+    "been",
+    "so",
+    "long,",
+    "my",
+    "hair..."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

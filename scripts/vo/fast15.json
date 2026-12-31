@@ -1,0 +1,172 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "A hotel banned him for life, over a suitcase of pepperoni.",
+   "caps": [
+    "A",
+    "hotel",
+    "banned",
+    "him",
+    "for",
+    "life,",
+    "over",
+    "a",
+    "suitcase",
+    "of",
+    "pepperoni."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "No fridge. So he left it by an open window.",
+   "caps": [
+    "No",
+    "fridge.",
+    "So",
+    "he",
+    "left",
+    "it",
+    "by",
+    "an",
+    "open",
+    "window."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And went out for hours.",
+   "caps": [
+    "And",
+    "went",
+    "out",
+    "for",
+    "hours."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Forty seagulls came in.",
+   "caps": [
+    "Forty",
+    "seagulls",
+    "came",
+    "in."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Years later, he wrote, asking for, a pardon.",
+   "caps": [
+    "Years",
+    "later,",
+    "he",
+    "wrote,",
+    "asking",
+    "for",
+    "a",
+    "pardon."
+   ],
+   "gap": 0.1,
+   "speed": 1.05,
+   "show": "Years later, he wrote, asking for a pardon."
+  },
+  {
+   "say": "And they welcomed him back.",
+   "caps": [
+    "And",
+    "they",
+    "welcomed",
+    "him",
+    "back."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He felt banned, over one mess.",
+   "caps": [
+    "He",
+    "felt",
+    "banned,",
+    "over",
+    "one",
+    "mess."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client feels banned, after one haircut somewhere else.",
+   "caps": [
+    "Your",
+    "client",
+    "feels",
+    "banned,",
+    "after",
+    "one",
+    "haircut",
+    "somewhere",
+    "else."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So text this.",
+   "caps": [
+    "So",
+    "text",
+    "this."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Whoever cut it last, I'd love the next one.",
+   "caps": [
+    "Whoever",
+    "cut",
+    "it",
+    "last,",
+    "I'd",
+    "love",
+    "the",
+    "next",
+    "one."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Ever cheated on your barber?",
+   "caps": [
+    "Ever",
+    "cheated",
+    "on",
+    "your",
+    "barber?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

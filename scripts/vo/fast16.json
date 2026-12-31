@@ -1,0 +1,171 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "He got invited to Thanksgiving by a grandma. Not his grandma.",
+   "caps": [
+    "He",
+    "got",
+    "invited",
+    "to",
+    "Thanksgiving",
+    "by",
+    "a",
+    "grandma.",
+    "Not",
+    "his",
+    "grandma."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She texted the wrong number.",
+   "caps": [
+    "She",
+    "texted",
+    "the",
+    "wrong",
+    "number."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He asked, can I still get a plate?",
+   "caps": [
+    "He",
+    "asked,",
+    "can",
+    "I",
+    "still",
+    "get",
+    "a",
+    "plate?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She said, of course you can.",
+   "caps": [
+    "She",
+    "said,",
+    "of",
+    "course",
+    "you",
+    "can."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Ten years later, it's still a tradition.",
+   "caps": [
+    "Ten",
+    "years",
+    "later,",
+    "it's",
+    "still",
+    "a",
+    "tradition."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He felt welcome, because she asked.",
+   "caps": [
+    "He",
+    "felt",
+    "welcome,",
+    "because",
+    "she",
+    "asked."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client feels welcome, when you ask.",
+   "caps": [
+    "Your",
+    "client",
+    "feels",
+    "welcome,",
+    "when",
+    "you",
+    "ask."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Come in anytime? That's not asking.",
+   "caps": [
+    "Come",
+    "in",
+    "anytime?",
+    "That's",
+    "not",
+    "asking."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Thursday at four? That's asking.",
+   "caps": [
+    "Thursday",
+    "at",
+    "four?",
+    "That's",
+    "asking."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Clants, drafts the text. You approve it.",
+   "caps": [
+    "Clance",
+    "drafts",
+    "the",
+    "text.",
+    "You",
+    "approve",
+    "it."
+   ],
+   "gap": 0.1,
+   "show": "Clance drafts the text. You approve it.",
+   "speed": 0.95
+  },
+  {
+   "say": "So, who gets your first invite?",
+   "caps": [
+    "So,",
+    "who",
+    "gets",
+    "your",
+    "first",
+    "invite?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}
