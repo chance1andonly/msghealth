@@ -1892,8 +1892,8 @@
   "339-true-story-pepperoni-ban.mp4": {
     "approved": true,
     "sha1": "444907f322bdcc5a7a8b17ba059b9cd763cee805",
-    "checked_at": "2026-12-31T07:42:30.977Z",
-    "note": "fast cut, checks passed"
+    "checked_at": "2026-12-31T22:10:31.702Z",
+    "note": "already passed"
   },
   "342-true-story-slowest-marathon.mp4": {
     "approved": true,
