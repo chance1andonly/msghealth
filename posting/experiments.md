@@ -734,3 +734,9 @@ No demo in either, because 340 carries it on 2027-01-01. Read on or after 2027-0
 
 ## 2026-12-31 evening batch
 TEST: 344 penguin (tag line), 345 leaf dog (fill-in line, compare comments with 339), 346 dinner IOU (text to screenshot, compare saves with 332). Read on or after 2027-01-05; one reel each is only a hint.
+
+## 2027-01-01 2am run
+LEARN: stats.json (12-31, 8:18am Eastern) skips reels under 2 days old, so 320 and 331 to 341 still have no numbers and no fix can be judged. First ones (320, 331 to 333) are due in this morning's update: read them on 2027-01-02.
+NEW WINNER: 304 swamp polish, 1,151 views, 47% watched, 2 saves, 0 shares. Why (hint): one client, one odd object only she wants, and she stops coming. Same pattern as 274 tomatoes. Fault: ad line and KEEP after the joke, nothing to send.
+WEAKEST (hint): 263 and 277 lost the average viewer on line 2, where the voice said the story was made up. Both hints are in the faults table for the tips that start 2027-01-02.
+MADE: none. All 5 slots on Jan 1 are covered (323, 340, 343, 342, 256) and 344, 345, 346, 299, 290 are spare.

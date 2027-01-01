@@ -77,6 +77,7 @@ Each morning run, in this order:
 2. **Why it won.** One line: the family and the kind of hook (for example "a company is blunt about its own product").
 3. **What was wrong with it.** One line: what was on screen or being said when people left, and what never happened (shares, saves, comments).
 4. **New story, same family, that fault fixed.** Write it in the reel's meta.json: `"vo":"fastN"`, `"like":"which winner"`, `"fixes":"what is different"`.
+**When numbers arrive:** stats.json is updated about 8:15 Eastern and skips reels under two days old, so a reel can only be judged in the 2am run on the fourth day after it posts (posted on the 1st, read on the 5th).
 5. **Did the fix work?** When a reel with `fixes` is two days old, compare its watch share, shares and comments with the reel it is `like`. Keep the fix in the list below if it helped, cross it out if it did not. Change one or two things at a time.
 
 **Faults found so far (autopsy of 184 reels, 2026-12-29) and the current fixes:**
@@ -87,6 +88,8 @@ Each morning run, in this order:
 | 33 to 56 s long; under 30 s holds better (32% against 28%) | 26 s: `beats: 52` in the reel file |
 | Last quarter was an ad ("Clance spots who's gone quiet...") | No ad line. The end card carries the name. Only the one demo reel a day shows the app, as the answer to the story |
 | Almost no shares, saves or comments | End on something to finish, send or steal: a fill-in line, a question to ask, a message to copy |
+| Hint (263 and 277, the two weakest, 12% and 14% watched): the average viewer left on line 2, where the voice said "I made this up" or "in this made-up shop" | In tips, never say it in the first lines. Keep the "example clients" label on screen the whole time the client is shown |
+| Hint (304 and 274, both about 1,150 views, no shares): one client, one odd personal object (a green polish, tomatoes) and she stops coming. 304 lost the average viewer right after the text was read out | Open tips on one client and her one odd object, new each time. Put the joke after the text within about 2 s, then end on a line to send or finish |
 
 # True story reels
 **THE BENCHMARK (owner, 2026-12-29, on Nebraska: he loved it, "keep making videos like that").** Before queueing any reel, compare its stills with Nebraska's: as funny, as fast, a real scene for every line, and an ending people want to finish. If it is weaker, fix it first. Like it, never a copy of it: new story, new props, new ending.
