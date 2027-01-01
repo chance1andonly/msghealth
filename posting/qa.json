@@ -1904,8 +1904,8 @@
   "343-true-story-nobody-told-him.mp4": {
     "approved": true,
     "sha1": "64579fed32e36ff887746b50450222cb127f7a3a",
-    "checked_at": "2026-12-31T19:33:28.064Z",
-    "note": "fast cut, checks passed"
+    "checked_at": "2027-01-01T16:11:31.376Z",
+    "note": "already passed"
   },
   "344-true-story-penguin.mp4": {
     "approved": true,
