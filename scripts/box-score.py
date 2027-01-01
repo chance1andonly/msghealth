@@ -1,6 +1,6 @@
 """Our own music for the crate story, written to the picture: 18 bars in 37 s, so it loops. Instruments: FluidR3 GM (MIT licence)."""
 import json, re, random, subprocess, mido
-random.seed(4); BARS, DUR = 18, 37.0; B = DUR / (BARS * 4); TPB = 480
+random.seed(4); BARS, B = 22, 37 / 72; DUR = BARS * 4 * B; TPB = 480
 AT, V = json.loads(subprocess.run(['node', '-e', "global.window={};require('./src/fastbox-vo.js');console.log(JSON.stringify([window.VO_AT,window.VO_CLIPS]))"], capture_output=True, text=True, check=True).stdout)
 W = lambda l, i: AT[l] + (V[l]['chunks'][i][1] if V else 0)
 ev = []  # (time s, channel, note, velocity, length s)
@@ -11,9 +11,12 @@ burst = round(W(5, 4) / B) * B; fog, ind, hrs, back, brk, say, end = [round(x / 
 MIN = [(38, [62, 65, 69]), (38, [62, 65, 69]), (43, [62, 67, 70]), (45, [61, 64, 69])]; MAJ = [(41, [60, 65, 69]), (38, [62, 65, 69]), (46, [62, 65, 70]), (36, [60, 64, 67])]
 RIFF = [[(0, 0, 74), (0, 1, 77), (1, 1, 81), (2, 0, 80), (2, 1, 81), (3, 1, 77)], [(0, 0, 74), (0, 1, 72), (1, 1, 74), (2, 1, 69), (3, 0, 72), (3, 1, 73)], [(0, 0, 74), (0, 1, 77), (1, 1, 82), (2, 0, 81), (2, 1, 79), (3, 1, 77)], [(0, 0, 76), (1, 0, 73), (1, 1, 76), (2, 1, 79), (3, 0, 76), (3, 1, 73)]]
 HAP = [[(0, 0, 77), (0, 1, 81), (1, 1, 84), (2, 1, 81), (3, 0, 84), (3, 1, 86)], [(0, 0, 84), (1, 0, 81), (1, 1, 77), (2, 1, 81), (3, 1, 77)], [(0, 0, 82), (0, 1, 86), (1, 1, 89), (2, 0, 86), (3, 0, 82), (3, 1, 81)], [(0, 0, 79), (1, 0, 84), (1, 1, 79), (2, 1, 76), (3, 0, 79), (3, 1, 76)]]
+stop = round(36.5 / B) * B   # the band stops dead for the twist
 for bar in range(BARS):
     for b in range(4):
-        k = bar * 4 + b; t = k * B; maj = burst <= t < brk - .01 or t >= end - .01; root, ch = (MAJ if maj else MIN)[bar % 4]; quiet = fog <= t < ind; roll = hrs <= t < burst; thin = brk <= t < say
+        k = bar * 4 + b; t = k * B
+        if t >= stop - .01: continue
+        maj = burst <= t < brk - .01 or t >= end - .01; root, ch = (MAJ if maj else MIN)[bar % 4]; quiet = fog <= t < ind; roll = hrs <= t < burst; thin = brk <= t < say
         if quiet:
             n('dr', t, 76, 70); n('dr', t + B / 2, 77, 52)
             if b == 0: n('bass', t, 38, 74, B * 3.6); [n('trem', t, p, 62, B * 4) for p in (62, 63, 69)]

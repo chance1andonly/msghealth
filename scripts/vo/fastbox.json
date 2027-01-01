@@ -190,6 +190,30 @@
     "back."
    ],
    "gap": 0.3
+  },
+  {
+   "say": "Oh yeah, and that man's name was Redge Spires. And he was later convicted, of smuggling drugs.",
+   "show": "Oh yeah, and that man's name was Reg Spiers. And he was later convicted of smuggling drugs.",
+   "gap": 0.3,
+   "caps": [
+    "Oh",
+    "yeah,",
+    "and",
+    "that",
+    "man's",
+    "name",
+    "was",
+    "Reg",
+    "Spiers.",
+    "And",
+    "he",
+    "was",
+    "later",
+    "convicted",
+    "of",
+    "smuggling",
+    "drugs."
+   ]
   }
  ]
 }

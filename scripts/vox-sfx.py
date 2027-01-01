@@ -17,3 +17,5 @@ for i in range(8 * 16):
     k = int(i / 16 * R); L = 900; x[k:k + L] += (bp(r.normal(size=L), 900, 5000) * np.exp(-np.arange(L) / 160) * r.uniform(.7, 1) * 1.6)[:N - k]
 save('vox-projector', x, .5)
 N = int(2.2 * R); t = np.arange(N) / R; b = bp(r.normal(size=N), 35, 260); save('vox-rumble', b * np.minimum(1, t / .5) * np.exp(-np.maximum(0, t - .8) * 2.4))
+# a steel bar landing in its socket: a few ringing partials and a thump
+N = int(1.1 * R); t = np.arange(N) / R; save('vox-bar', sum(a * np.sin(2 * np.pi * f * t + i) * np.exp(-t * k) for i, (f, a, k) in enumerate([(183, 1, 9), (412, .8, 7), (743, .7, 8), (1187, .5, 10), (1893, .35, 13), (2741, .25, 18)])) + 1.4 * bp(r.normal(size=N), 120, 3500) * np.exp(-t * 60))
