@@ -1886,8 +1886,8 @@
   "341-true-story-join-the-club.mp4": {
     "approved": true,
     "sha1": "0e6ecb873e7153077bb7bbd7084927801880fe14",
-    "checked_at": "2026-12-31T07:39:45.084Z",
-    "note": "fast cut, checks passed"
+    "checked_at": "2027-01-01T01:10:17.679Z",
+    "note": "already passed (meta gate); refreshed 2027-01-01T01:10Z for the 8pm slot"
   },
   "339-true-story-pepperoni-ban.mp4": {
     "approved": true,
