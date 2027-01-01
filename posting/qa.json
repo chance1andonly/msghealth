@@ -1930,5 +1930,11 @@
     "sha1": "1c5dd6bf3cdbe582ea451fc46d03244a7ff8bf7b",
     "checked_at": "2027-01-01T19:46:18.540Z",
     "note": "fast cut, checks passed"
+  },
+  "348-true-story-back-seat.mp4": {
+    "approved": true,
+    "sha1": "d9419bc38b0653e59ad99cd2a0243389d2b03fe3",
+    "checked_at": "2027-01-01T19:51:00.239Z",
+    "note": "fast cut, checks passed"
   }
 }
