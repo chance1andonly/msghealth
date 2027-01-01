@@ -1,0 +1,15 @@
+{
+ "gate": "passed",
+ "vo": "fast21",
+ "like": "339-true-story-pepperoni-ban (funny, a habit)",
+ "fixes": "funny from the first frame; a fill-in line about a favorite regular (tests comments)",
+ "bridge": "People go back where someone plays along.",
+ "demo": false,
+ "tags": {
+  "hook_type": "absurd-action",
+  "family": "loyal-regular",
+  "voice": "female",
+  "format": "motion",
+  "experiment": "H-emotional-story"
+ }
+}
