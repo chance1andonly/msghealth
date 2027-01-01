@@ -1,0 +1,25 @@
+# Pictures in the collage reels (fastvox1)
+Checked 2027-01-01. Destockd's legal page: footage is from FedFlix (US government collection), believed public domain or unrestricted, not verified clip by clip. Destockd clears no model, property or trademark rights.
+
+| Our file | Film and shot | From |
+|---|---|---|
+| launch | Apollo (11) Spacecraft #107, Saturn V Rocket, AS-506, Launch and Tracking, July 16, 1969, shot_008 (archive.org/details/255-s-4655) | Destockd |
+| earth | MSC (AV) Apollo 11 MOCR Activity on Day 8, shot_018 (archive.org/details/255-fr-7693) | Destockd |
+| man | December 7th (Short Version), shot_034 (acted scene) | Destockd |
+| suitcase | December 7th (Long Version), shot_003 | Destockd |
+| agent | WELCOME HOME, shot_115 | Destockd |
+| jet | Universal Newsreel Volume 37, Release 32, shot_073 (airline name painted out) | Destockd |
+| woman | Universal Newsreel Volume 29, Release 79, shot_050 (face kept covered) | Destockd |
+| cabin | LIBRARY STOCK SHOT #1816, shot_024 | Destockd |
+| type | U.S.A, shot_033 | Destockd |
+| mail | Defend The Soil, shot_019 | Destockd |
+| crowd | THE ENEMY STRIKES, shot_017 | Destockd |
+| barber, client | KNOW YOUR ENEMY; JAPAN, shot_264 | Destockd |
+| cut0 to cut4 | The Big Picture: The Climb to Glory, shot_033 | Destockd |
+| couple | TALLEDEGA COLLEGE; NEGRO EDUCATION AND ART IN THE U.S, shot_043 (seen from behind) | Destockd |
+| cal | The President Accounts, shot_351 | Destockd |
+| write | U.S. NEWS REVIEW, NO. 3, shot_127 | Destockd |
+| moon, ground | A Trip to the Moon (1920s silent film), archive.org/details/6007_Trip_to_the_Moon_A_08_38_20_04; no licence given on the page, old enough to be out of US copyright if published before 1931, date not confirmed | Prelinger Archives |
+| chair | Mixkit 43236, see assets/footage/SOURCES.md | Mixkit |
+
+Paper textures, the card, and the vox-* sounds (scripts/vox-sfx.py) are our own. Library of Congress: not used yet, its site asked for a human check.

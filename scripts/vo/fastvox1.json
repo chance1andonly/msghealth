@@ -1,0 +1,212 @@
+{
+ "voice": "af_heart",
+ "speed": 1.13,
+ "fast": true,
+ "start": 0.15,
+ "lines": [
+  {
+   "say": "The day after the Moon landing, a twenty year old booked two seats to the Moon.",
+   "caps": [
+    "The",
+    "day",
+    "after",
+    "the",
+    "Moon",
+    "landing,",
+    "a",
+    "20",
+    "year",
+    "old",
+    "booked",
+    "two",
+    "seats",
+    "to",
+    "the",
+    "Moon."
+   ],
+   "gap": 0.18,
+   "show": "The day after the Moon landing, a 20 year old booked two seats to the Moon."
+  },
+  {
+   "say": "One for him. And one for his wife.",
+   "caps": [
+    "One",
+    "for",
+    "him.",
+    "And",
+    "one",
+    "for",
+    "his",
+    "wife."
+   ],
+   "gap": 0.12
+  },
+  {
+   "say": "But he didn't have a wife.",
+   "caps": [
+    "But",
+    "he",
+    "didn't",
+    "have",
+    "a",
+    "wife."
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "The airline needed a name. So he told them. Just put down, Missus Gates.",
+   "caps": [
+    "The",
+    "airline",
+    "needed",
+    "a",
+    "name.",
+    "So",
+    "he",
+    "told",
+    "them.",
+    "Just",
+    "put",
+    "down,",
+    "Mrs.",
+    "Gates."
+   ],
+   "gap": 0.22,
+   "show": "The airline needed a name. So he told them. Just put down, Mrs. Gates."
+  },
+  {
+   "say": "Weeks later, his card came in the mail.",
+   "caps": [
+    "Weeks",
+    "later,",
+    "his",
+    "card",
+    "came",
+    "in",
+    "the",
+    "mail."
+   ],
+   "gap": 0.18
+  },
+  {
+   "say": "Nobody ever flew. But he kept that card for almost fifty years.",
+   "caps": [
+    "Nobody",
+    "ever",
+    "flew.",
+    "But",
+    "he",
+    "kept",
+    "that",
+    "card",
+    "for",
+    "almost",
+    "50",
+    "years."
+   ],
+   "gap": 0.3,
+   "show": "Nobody ever flew. But he kept that card for almost 50 years."
+  },
+  {
+   "say": "Now look at your chair. A client walks out with no date, no card, nothing to hold on to.",
+   "caps": [
+    "Now",
+    "look",
+    "at",
+    "your",
+    "chair.",
+    "A",
+    "client",
+    "walks",
+    "out",
+    "with",
+    "no",
+    "date,",
+    "no",
+    "card,",
+    "nothing",
+    "to",
+    "hold",
+    "on",
+    "to."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "So before the cape comes off, ask. Want me to save your seat, four weeks from today?",
+   "caps": [
+    "So",
+    "before",
+    "the",
+    "cape",
+    "comes",
+    "off,",
+    "ask.",
+    "Want",
+    "me",
+    "to",
+    "save",
+    "your",
+    "seat,",
+    "four",
+    "weeks",
+    "from",
+    "today?"
+   ],
+   "gap": 0.15
+  },
+  {
+   "say": "Then write it on a card, and put it in their hand.",
+   "caps": [
+    "Then",
+    "write",
+    "it",
+    "on",
+    "a",
+    "card,",
+    "and",
+    "put",
+    "it",
+    "in",
+    "their",
+    "hand."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Oh, and Missus Gates? He found her.",
+   "caps": [
+    "Oh,",
+    "and",
+    "Mrs.",
+    "Gates?",
+    "He",
+    "found",
+    "her."
+   ],
+   "gap": 0.25,
+   "show": "Oh, and Mrs. Gates? He found her."
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.35
+  }
+ ]
+}
