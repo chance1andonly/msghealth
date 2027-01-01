@@ -23,3 +23,7 @@ Checked 2027-01-01. Destockd's legal page: footage is from FedFlix (US governmen
 | chair | Mixkit 43236, see assets/footage/SOURCES.md | Mixkit |
 
 Paper textures, the card, and the vox-* sounds (scripts/vox-sfx.py) are our own. Library of Congress: not used yet, its site asked for a human check.
+
+# fastbox (the man in the box), all from Destockd, checked 2027-01-01
+bigben: The True Glory shot_510. aus: Know Your Ally Britain shot_396. world: Movies at War shot_058. plank0, plank1 (wood texture) and grin (the face): As the City Sleeps shot_037 and shot_051. hammer: Radio Relay Stations, Taejon and Kumi, K... shot_021. india: (INDIA.) shot_007. prop: Always Prepared (Laging Handa) 1960 shot_009 (a Philippine title: country of origin not confirmed). road: Library Stock Shot #681 shot_004. clockface: Library Stock Shot #1369 shot_039. The face is a recognisable unknown man, not the man in the story.
+Music: assets/music/box-score.m4a, our own, scripts/box-score.py, FluidR3 GM sounds (MIT licence). Cake, suit, hat, crate and calendar are drawn by us.

@@ -1,0 +1,195 @@
+{
+ "voice": "af_heart",
+ "speed": 1.13,
+ "fast": true,
+ "start": 0.12,
+ "lines": [
+  {
+   "say": "This man mailed himself across the world, in a wooden box.",
+   "caps": [
+    "This",
+    "man",
+    "mailed",
+    "himself",
+    "across",
+    "the",
+    "world,",
+    "in",
+    "a",
+    "wooden",
+    "box."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "He was stuck in London, broke, and his little girl's birthday was coming up. In Australia.",
+   "caps": [
+    "He",
+    "was",
+    "stuck",
+    "in",
+    "London,",
+    "broke,",
+    "and",
+    "his",
+    "little",
+    "girl's",
+    "birthday",
+    "was",
+    "coming",
+    "up.",
+    "In",
+    "Australia."
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "So a friend built him a crate. And he climbed in.",
+   "caps": [
+    "So",
+    "a",
+    "friend",
+    "built",
+    "him",
+    "a",
+    "crate.",
+    "And",
+    "he",
+    "climbed",
+    "in."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Then, fog. The plane sat there for a whole day.",
+   "caps": [
+    "Then,",
+    "fog.",
+    "The",
+    "plane",
+    "sat",
+    "there",
+    "for",
+    "a",
+    "whole",
+    "day."
+   ],
+   "gap": 0.18
+  },
+  {
+   "say": "In India, they left him upside down, in the burning sun.",
+   "caps": [
+    "In",
+    "India,",
+    "they",
+    "left",
+    "him",
+    "upside",
+    "down,",
+    "in",
+    "the",
+    "burning",
+    "sun."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Sixty three hours. Then he crawled out, put on a suit, and hitchhiked home.",
+   "caps": [
+    "63",
+    "hours.",
+    "Then",
+    "he",
+    "crawled",
+    "out,",
+    "put",
+    "on",
+    "a",
+    "suit,",
+    "and",
+    "hitchhiked",
+    "home."
+   ],
+   "gap": 0.25,
+   "show": "63 hours. Then he crawled out, put on a suit, and hitchhiked home."
+  },
+  {
+   "say": "He made the birthday.",
+   "caps": [
+    "He",
+    "made",
+    "the",
+    "birthday."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "People will do crazy things to get back. If they have a date.",
+   "caps": [
+    "People",
+    "will",
+    "do",
+    "crazy",
+    "things",
+    "to",
+    "get",
+    "back.",
+    "If",
+    "they",
+    "have",
+    "a",
+    "date."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Your last client. Did they leave with one?",
+   "caps": [
+    "Your",
+    "last",
+    "client.",
+    "Did",
+    "they",
+    "leave",
+    "with",
+    "one?"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Next time, before they stand up, say this. Same time, four weeks from today?",
+   "caps": [
+    "Next",
+    "time,",
+    "before",
+    "they",
+    "stand",
+    "up,",
+    "say",
+    "this.",
+    "Same",
+    "time,",
+    "four",
+    "weeks",
+    "from",
+    "today?"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Give them a date. They'll find a way back.",
+   "caps": [
+    "Give",
+    "them",
+    "a",
+    "date.",
+    "They'll",
+    "find",
+    "a",
+    "way",
+    "back."
+   ],
+   "gap": 0.3
+  }
+ ]
+}
