@@ -1924,5 +1924,11 @@
     "sha1": "972ab6db34b089dcaca6c181631b425a2d0cd337",
     "checked_at": "2027-01-01T01:37:21.215Z",
     "note": "validated 2026-12-31 20:40 ET: pronunciation OK (ASR), frames OK (stills and finished file), analytics: emotional true story under 27s, animal/person hook, same style as current winners"
+  },
+  "347-true-story-search-party.mp4": {
+    "approved": true,
+    "sha1": "1c5dd6bf3cdbe582ea451fc46d03244a7ff8bf7b",
+    "checked_at": "2027-01-01T19:46:18.540Z",
+    "note": "fast cut, checks passed"
   }
 }

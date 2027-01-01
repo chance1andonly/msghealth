@@ -1,0 +1,195 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "This man left his wife on the side of the road.",
+   "caps": [
+    "This",
+    "man",
+    "left",
+    "his",
+    "wife",
+    "on",
+    "the",
+    "side",
+    "of",
+    "the",
+    "road."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And drove about a hundred miles without her.",
+   "caps": [
+    "And",
+    "drove",
+    "about",
+    "a",
+    "hundred",
+    "miles",
+    "without",
+    "her."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "At three in the morning, he pulled over to pee.",
+   "caps": [
+    "At",
+    "three",
+    "in",
+    "the",
+    "morning,",
+    "he",
+    "pulled",
+    "over",
+    "to",
+    "pee."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She got out, too.",
+   "caps": [
+    "She",
+    "got",
+    "out,",
+    "too."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He got back in. She didn't.",
+   "caps": [
+    "He",
+    "got",
+    "back",
+    "in.",
+    "She",
+    "didn't."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Her phone was still in the car.",
+   "caps": [
+    "Her",
+    "phone",
+    "was",
+    "still",
+    "in",
+    "the",
+    "car."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So she walked for hours, to the police.",
+   "caps": [
+    "So",
+    "she",
+    "walked",
+    "for",
+    "hours,",
+    "to",
+    "the",
+    "police."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He thought she was asleep in the back.",
+   "caps": [
+    "He",
+    "thought",
+    "she",
+    "was",
+    "asleep",
+    "in",
+    "the",
+    "back."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "That's how we lose clients.",
+   "caps": [
+    "That's",
+    "how",
+    "we",
+    "lose",
+    "clients."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Nobody's mad. You just kept driving.",
+   "caps": [
+    "Nobody's",
+    "mad.",
+    "You",
+    "just",
+    "kept",
+    "driving."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So check the back seat.",
+   "caps": [
+    "So",
+    "check",
+    "the",
+    "back",
+    "seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Clants, shows you who went quiet.",
+   "caps": [
+    "Clance,",
+    "shows",
+    "you",
+    "who",
+    "went",
+    "quiet."
+   ],
+   "gap": 0.1,
+   "show": "Clance, shows you who went quiet.",
+   "speed": 0.85
+  },
+  {
+   "say": "Then text them. I looked up, and you weren't here.",
+   "caps": [
+    "Then",
+    "text",
+    "them.",
+    "I",
+    "looked",
+    "up,",
+    "and",
+    "you",
+    "weren't",
+    "here."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Oh, and his wife? She forgave him.",
+   "caps": [
+    "Oh,",
+    "and",
+    "his",
+    "wife?",
+    "She",
+    "forgave",
+    "him."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

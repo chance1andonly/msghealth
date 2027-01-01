@@ -1,0 +1,186 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "Fifty people went searching for one missing woman.",
+   "caps": [
+    "Fifty",
+    "people",
+    "went",
+    "searching",
+    "for",
+    "one",
+    "missing",
+    "woman."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "On foot. On wheels. Late into the night.",
+   "caps": [
+    "On",
+    "foot.",
+    "On",
+    "wheels.",
+    "Late",
+    "into",
+    "the",
+    "night."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She was on a bus tour in Iceland.",
+   "caps": [
+    "She",
+    "was",
+    "on",
+    "a",
+    "bus",
+    "tour",
+    "in",
+    "Iceland."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "At one stop, she changed her clothes.",
+   "caps": [
+    "At",
+    "one",
+    "stop,",
+    "she",
+    "changed",
+    "her",
+    "clothes."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And nobody on the bus recognized her.",
+   "caps": [
+    "And",
+    "nobody",
+    "on",
+    "the",
+    "bus",
+    "recognized",
+    "her."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So the police got a call.",
+   "caps": [
+    "So",
+    "the",
+    "police",
+    "got",
+    "a",
+    "call."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She joined the search, too.",
+   "caps": [
+    "She",
+    "joined",
+    "the",
+    "search,",
+    "too."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Around three in the morning, it hit her.",
+   "caps": [
+    "Around",
+    "three",
+    "in",
+    "the",
+    "morning,",
+    "it",
+    "hit",
+    "her."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She was looking for herself.",
+   "caps": [
+    "She",
+    "was",
+    "looking",
+    "for",
+    "herself."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "She had no idea she was missed.",
+   "caps": [
+    "She",
+    "had",
+    "no",
+    "idea",
+    "she",
+    "was",
+    "missed."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your quiet client has no idea, either.",
+   "caps": [
+    "Your",
+    "quiet",
+    "client",
+    "has",
+    "no",
+    "idea,",
+    "either."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So text them this.",
+   "caps": [
+    "So",
+    "text",
+    "them",
+    "this."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Do I need to send a search party?",
+   "caps": [
+    "Do",
+    "I",
+    "need",
+    "to",
+    "send",
+    "a",
+    "search",
+    "party?"
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Worst case, they'll help you look.",
+   "caps": [
+    "Worst",
+    "case,",
+    "they'll",
+    "help",
+    "you",
+    "look."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

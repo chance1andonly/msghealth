@@ -1,0 +1,25 @@
+// Cut-paper props for the fast cut (owner 2027-01-01: he likes the collage look). Needs cfg.images with the keys used.
+// Everything drawn through cut() gets a white paper edge and a shadow; st(t) moves props in steps of 1/12 s.
+window.fastPaper = (S) => {
+  const { x, W, H, CX, CY, C, E, clamp, lerp, seg, type, w } = S, st = (t) => Math.floor(t * 12 + 1e-6) / 12;
+  const paper = (k, o = {}) => { const im = S.I[k]; x.drawImage(im, -60, -60, W + 120, H + 120); if (o.tint) { x.save(); x.globalCompositeOperation = 'multiply'; x.fillStyle = o.tint; x.fillRect(-W, -H, W * 3, H * 3); x.restore(); } };
+  const pic = (k, px, py, wd, rot = 0, sh = 1) => { const im = S.I[k]; x.save(); x.translate(px, py); x.rotate(rot); if (sh) { x.shadowColor = 'rgba(0,0,0,0.45)'; x.shadowBlur = 40; x.shadowOffsetY = 22; } const h = wd * im.height / im.width; x.drawImage(im, -wd / 2, -h / 2, wd, h); x.restore(); };
+  // parts: [[fill, pathFn]...]; pass 1 is the white edge with the shadow
+  const cut = (parts, edge = 9) => { x.save(); x.lineJoin = 'round'; x.save(); x.shadowColor = 'rgba(0,0,0,0.4)'; x.shadowBlur = 26; x.shadowOffsetY = 16; x.strokeStyle = x.fillStyle = '#fffdf6'; x.lineWidth = edge * 2; for (const [, p] of parts) { x.beginPath(); p(); x.stroke(); x.fill(); } x.restore(); for (const [f, p] of parts) { x.beginPath(); p(); x.fillStyle = f; x.fill(); } x.restore(); };
+  const P = { rect: (a, b, c, d, r = 0) => () => x.roundRect(a, b, c, d, r), disc: (a, b, r) => () => x.arc(a, b, r, 0, 7), oval: (a, b, c, d, r = 0) => () => x.ellipse(a, b, c, d, r, 0, 7), poly: (...pts) => () => { pts.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b))); x.closePath(); } };
+  const arm = (x0, y0, x1, y1, wd = 46) => { const d = Math.hypot(x1 - x0, y1 - y0) || 1, nx = -(y1 - y0) / d * wd / 2, ny = (x1 - x0) / d * wd / 2; return P.poly([x0 + nx, y0 + ny], [x1 + nx, y1 + ny], [x1 - nx, y1 - ny], [x0 - nx, y0 - ny]); };
+  // a paper person, feet at the origin, 620 tall. o: coat, skin, hair, long (hair), pants, mood, L/R hand points, hat, walk phase
+  const doll = (o = {}) => { const k = o.walk ? Math.sin(o.walk) * 55 : 0, L = o.L || [-120, -230], Rr = o.R || [120, -230], sk = o.skin || '#e2ab7f', hr = o.hair || '#2a1a14';
+    cut([[o.pants || '#2b3a55', arm(-38, -240, -44 + k, -16, 62)], [o.pants || '#2b3a55', arm(38, -240, 44 - k, -16, 62)], ['#1b1715', P.oval(-34 + k, -12, 48, 20)], ['#1b1715', P.oval(54 - k, -12, 48, 20)],
+      ...(o.long ? [[hr, P.rect(-92, -640, 184, 220, 80)]] : []), [sk, P.disc(...L, 30)], [sk, P.disc(...Rr, 30)], [o.coat || C.hot, arm(-78, -415, ...L, 58)], [o.coat || C.hot, arm(78, -415, ...Rr, 58)], [o.coat || C.hot, P.poly([-92, -440], [92, -440], [122, -190], [-122, -190])], [sk, P.rect(-26, -480, 52, 60)], [sk, P.oval(0, -540, 76, 88)], [hr, () => { x.arc(0, -556, 84, Math.PI, 0); x.quadraticCurveTo(20, -590, -84, -556); x.closePath(); }], ...(o.hat ? [[o.hat, P.rect(-88, -640, 176, 74, 34)], [o.hat, P.disc(0, -650, 24)]] : [])]);
+    if (o.face !== 0) { const c = C.ink; x.fillStyle = c; for (const d of [-28, 28]) { x.beginPath(); x.arc(d + (o.look || 0), -545, o.wide ? 11 : 8, 0, 7); x.fill(); } x.strokeStyle = c; x.lineWidth = 7; x.lineCap = 'round'; x.beginPath(); const m = o.mood ?? 1; if (m > 0) x.arc(0, -520, 26, 0.3, Math.PI - 0.3); else if (m < 0) x.arc(0, -478, 26, Math.PI + 0.4, -0.4); else x.ellipse(0, -500, 12, 15, 0, 0, 7); x.stroke(); } x.strokeStyle = 'rgba(0,0,0,0.18)'; x.lineWidth = 5; x.beginPath(); x.moveTo(0, -425); x.lineTo(0, -195); x.stroke(); };
+  // a light beam from a point: angle, length, spread
+  const beam = (px, py, ang, len, sp, a = 0.5, c = '255,225,140') => { x.save(); x.translate(px, py); x.rotate(ang); x.globalCompositeOperation = 'screen'; const g = x.createLinearGradient(0, 0, len, 0); g.addColorStop(0, `rgba(${c},${a})`); g.addColorStop(1, `rgba(${c},0)`); x.fillStyle = g; x.beginPath(); x.moveTo(0, -10); x.lineTo(len, -sp); x.lineTo(len, sp); x.lineTo(0, 10); x.fill(); x.restore(); };
+  const torch = (ang) => { x.save(); x.rotate(ang); cut([['#3a3f47', P.rect(-60, -16, 80, 32, 6)], [C.amber, P.poly([18, -18], [52, -32], [52, 32], [18, 18])]], 5); x.restore(); };
+  // a strip of paper with words on it, slapped down at time a
+  const strip = (t, a, s, px, py, size, o = {}) => { if (t < a) return; const k = lerp(1.9, 1, E.expo(seg(t, a, 0.25))), f = o.f || 'big', wd = S.lineW(s, size, f) + size * 0.7; x.save(); x.translate(px, py); x.rotate(o.rot ?? -0.03); x.scale(k, k); cut([[o.bg || C.amber, P.poly([-wd / 2, -size * 0.66], [wd / 2, -size * 0.7], [wd / 2 - 8, size * 0.62], [-wd / 2 + 10, size * 0.66])]], 0); type(s, 0, size * 0.33, size, { f, c: o.c || C.ink }); x.restore(); };
+  const show = (l) => window.VO_SHOW[l].split(' ');
+  // a strip whose words are line l, from word i to j, landing when word i is spoken
+  const say = (t, l, i, j, px, py, size, o) => strip(t, w(l, i) - 0.03, show(l).slice(i, j + 1).join(' ').replace(/[.,?]$/, (m) => (m === '?' ? m : '')), px, py, size, o);
+  return { st, paper, pic, cut, P, arm, doll, beam, torch, strip, say, show };
+};
