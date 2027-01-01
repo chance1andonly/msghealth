@@ -1,0 +1,15 @@
+{
+ "gate": "passed",
+ "vo": "fast20",
+ "like": "337-true-story-stand-up (a comeback), 274 tomatoes (one person who noticed)",
+ "fixes": "an animal on the first frame; ends on a tag a penguin makes easy to send",
+ "bridge": "It came back where it was looked after. So does your client.",
+ "demo": false,
+ "tags": {
+  "hook_type": "open-question",
+  "family": "reason-to-return",
+  "voice": "female",
+  "format": "motion",
+  "experiment": "H-emotional-story"
+ }
+}

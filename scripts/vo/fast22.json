@@ -1,0 +1,162 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "A teen couldn't pay for his Valentine's dinner.",
+   "caps": [
+    "A",
+    "teen",
+    "couldn't",
+    "pay",
+    "for",
+    "his",
+    "Valentine's",
+    "dinner."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He was forty dollars short.",
+   "caps": [
+    "He",
+    "was",
+    "forty",
+    "dollars",
+    "short."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "The chef quietly covered it.",
+   "caps": [
+    "The",
+    "chef",
+    "quietly",
+    "covered",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And said, pay him back someday.",
+   "caps": [
+    "And",
+    "said,",
+    "pay",
+    "him",
+    "back",
+    "someday."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Fifteen years later, the guy walked in.",
+   "caps": [
+    "Fifteen",
+    "years",
+    "later,",
+    "the",
+    "guy",
+    "walked",
+    "in."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "With a hundred dollar bill.",
+   "caps": [
+    "With",
+    "a",
+    "hundred",
+    "dollar",
+    "bill."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "People remember who didn't embarrass them.",
+   "caps": [
+    "People",
+    "remember",
+    "who",
+    "didn't",
+    "embarrass",
+    "them."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Someone's embarrassed it's been so long.",
+   "caps": [
+    "Someone's",
+    "embarrassed",
+    "it's",
+    "been",
+    "so",
+    "long."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So text them first.",
+   "caps": [
+    "So",
+    "text",
+    "them",
+    "first."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "No explaining needed. Your chair's still here.",
+   "caps": [
+    "No",
+    "explaining",
+    "needed.",
+    "Your",
+    "chair's",
+    "still",
+    "here."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Send this to someone who's good like that.",
+   "caps": [
+    "Send",
+    "this",
+    "to",
+    "someone",
+    "who's",
+    "good",
+    "like",
+    "that."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

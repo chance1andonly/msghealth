@@ -731,3 +731,6 @@ Read on or after 2027-01-03; one reel each is only a hint.
 TEST: 342 the slowest marathon (guilt-free return): a joke before the turn, a text that picks up where you left off, and a question anyone can answer in two words. Compare comments with 339 and 341.
 TEST: 343 nobody told him (loyal regular): 27 s instead of 26, a cliffhanger text, and a kind tag as the last line. Compare shares and comments with 337 and 338.
 No demo in either, because 340 carries it on 2027-01-01. Read on or after 2027-01-04; one reel each is only a hint.
+
+## 2026-12-31 evening batch
+TEST: 344 penguin (tag line), 345 leaf dog (fill-in line, compare comments with 339), 346 dinner IOU (text to screenshot, compare saves with 332). Read on or after 2027-01-05; one reel each is only a hint.

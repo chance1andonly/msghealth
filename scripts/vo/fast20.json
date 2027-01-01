@@ -1,0 +1,161 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "A penguin kept coming back to one man.",
+   "caps": [
+    "A",
+    "penguin",
+    "kept",
+    "coming",
+    "back",
+    "to",
+    "one",
+    "man."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He found it covered in oil.",
+   "caps": [
+    "He",
+    "found",
+    "it",
+    "covered",
+    "in",
+    "oil."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He cleaned it up, and fed it.",
+   "caps": [
+    "He",
+    "cleaned",
+    "it",
+    "up,",
+    "and",
+    "fed",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Then it swam away.",
+   "caps": [
+    "Then",
+    "it",
+    "swam",
+    "away."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Months later, it came back.",
+   "caps": [
+    "Months",
+    "later,",
+    "it",
+    "came",
+    "back."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "For years, it picked his beach.",
+   "caps": [
+    "For",
+    "years,",
+    "it",
+    "picked",
+    "his",
+    "beach."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your client can pick any chair.",
+   "caps": [
+    "Your",
+    "client",
+    "can",
+    "pick",
+    "any",
+    "chair."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So make yours the one that remembers.",
+   "caps": [
+    "So",
+    "make",
+    "yours",
+    "the",
+    "one",
+    "that",
+    "remembers."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Write down one thing they told you.",
+   "caps": [
+    "Write",
+    "down",
+    "one",
+    "thing",
+    "they",
+    "told",
+    "you."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Ask about it next time.",
+   "caps": [
+    "Ask",
+    "about",
+    "it",
+    "next",
+    "time."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Tag your most loyal penguin.",
+   "caps": [
+    "Tag",
+    "your",
+    "most",
+    "loyal",
+    "penguin."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}

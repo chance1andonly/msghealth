@@ -1,0 +1,15 @@
+{
+ "gate": "passed",
+ "vo": "fast22",
+ "like": "335-true-story-stayed-in-the-car (a debt repaid), 341-true-story-join-the-club (no shame)",
+ "fixes": "no lecture as the turn; a text to screenshot (tests saves)",
+ "bridge": "People remember who did not embarrass them.",
+ "demo": false,
+ "tags": {
+  "hook_type": "open-question",
+  "family": "guilt-free-return",
+  "voice": "female",
+  "format": "motion",
+  "experiment": "H-emotional-story"
+ }
+}

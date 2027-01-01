@@ -1906,5 +1906,23 @@
     "sha1": "64579fed32e36ff887746b50450222cb127f7a3a",
     "checked_at": "2026-12-31T19:33:28.064Z",
     "note": "fast cut, checks passed"
+  },
+  "344-true-story-penguin.mp4": {
+    "approved": true,
+    "sha1": "2717a1a032ea3b1fef11b6e347959d37922dd467",
+    "checked_at": "2027-01-01T01:37:20.477Z",
+    "note": "validated 2026-12-31 20:40 ET: pronunciation OK (ASR), frames OK (stills and finished file), analytics: emotional true story under 27s, animal/person hook, same style as current winners"
+  },
+  "345-true-story-leaf-dog.mp4": {
+    "approved": true,
+    "sha1": "83f66a8102abaec0166e38ef03b46f8263b93946",
+    "checked_at": "2027-01-01T01:37:27.152Z",
+    "note": "validated 2026-12-31 20:42 ET: pronunciation OK, frames OK, analytics: funny animal hook, fill-in line"
+  },
+  "346-true-story-dinner-iou.mp4": {
+    "approved": true,
+    "sha1": "972ab6db34b089dcaca6c181631b425a2d0cd337",
+    "checked_at": "2027-01-01T01:37:21.215Z",
+    "note": "validated 2026-12-31 20:40 ET: pronunciation OK (ASR), frames OK (stills and finished file), analytics: emotional true story under 27s, animal/person hook, same style as current winners"
   }
 }

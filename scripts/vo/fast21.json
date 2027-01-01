@@ -1,0 +1,168 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.1,
+ "lines": [
+  {
+   "say": "This dog pays for cookies with leaves.",
+   "caps": [
+    "This",
+    "dog",
+    "pays",
+    "for",
+    "cookies",
+    "with",
+    "leaves."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Welcome back to Save Their Seat.",
+   "caps": [
+    "Welcome",
+    "back",
+    "to",
+    "Save",
+    "Their",
+    "Seat."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He lives on a school campus in Colombia.",
+   "caps": [
+    "He",
+    "lives",
+    "on",
+    "a",
+    "school",
+    "campus",
+    "in",
+    "Colombia."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "He saw students hand over money.",
+   "caps": [
+    "He",
+    "saw",
+    "students",
+    "hand",
+    "over",
+    "money."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "So one day, he showed up with a leaf.",
+   "caps": [
+    "So",
+    "one",
+    "day,",
+    "he",
+    "showed",
+    "up",
+    "with",
+    "a",
+    "leaf."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "And the store took it.",
+   "caps": [
+    "And",
+    "the",
+    "store",
+    "took",
+    "it."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Now he's a regular.",
+   "caps": [
+    "Now",
+    "he's",
+    "a",
+    "regular."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Your regular has a thing too.",
+   "caps": [
+    "Your",
+    "regular",
+    "has",
+    "a",
+    "thing",
+    "too."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Their side part. Their team. Their kid's big game.",
+   "caps": [
+    "Their",
+    "side",
+    "part.",
+    "Their",
+    "team.",
+    "Their",
+    "kid's",
+    "big",
+    "game."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Bring it up before they do.",
+   "caps": [
+    "Bring",
+    "it",
+    "up",
+    "before",
+    "they",
+    "do."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "People go back where someone plays along.",
+   "caps": [
+    "People",
+    "go",
+    "back",
+    "where",
+    "someone",
+    "plays",
+    "along."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Finish this: my favorite regular always.",
+   "caps": [
+    "Finish",
+    "this:",
+    "my",
+    "favorite",
+    "regular",
+    "always."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Save their seat.",
+   "caps": [
+    "Save",
+    "their",
+    "seat."
+   ],
+   "gap": 0.1
+  }
+ ]
+}
