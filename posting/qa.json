@@ -1942,5 +1942,11 @@
     "sha1": "eb77b1763aae67bae9adaee123e20ffd52d198fc",
     "checked_at": "2027-01-02T04:04:43.847Z",
     "note": "approved by the owner 2027-01-01"
+  },
+  "350-true-story-bus-to-florida.mp4": {
+    "approved": true,
+    "sha1": "a618ff032cf62af032053087eca5b52a452c726e",
+    "checked_at": "2027-01-02T07:45:28.742Z",
+    "note": "collage, checks passed"
   }
 }

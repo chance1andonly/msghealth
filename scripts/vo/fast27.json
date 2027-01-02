@@ -1,0 +1,205 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "fast": true,
+ "start": 0.12,
+ "lines": [
+  {
+   "say": "This parrot only knows two words.",
+   "caps": [
+    "This",
+    "parrot",
+    "only",
+    "knows",
+    "two",
+    "words."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Too short!",
+   "caps": [
+    "Too",
+    "short!"
+   ],
+   "gap": 0.24,
+   "voice": "af_bella",
+   "speed": 0.95
+  },
+  {
+   "say": "He learned them from June. She came home from her haircut, looked in the mirror, and said it. All night.",
+   "caps": [
+    "He",
+    "learned",
+    "them",
+    "from",
+    "June.",
+    "She",
+    "came",
+    "home",
+    "from",
+    "her",
+    "haircut,",
+    "looked",
+    "in",
+    "the",
+    "mirror,",
+    "and",
+    "said",
+    "it.",
+    "All",
+    "night."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Now he says it at breakfast. He says it to the mail lady.",
+   "caps": [
+    "Now",
+    "he",
+    "says",
+    "it",
+    "at",
+    "breakfast.",
+    "He",
+    "says",
+    "it",
+    "to",
+    "the",
+    "mail",
+    "lady."
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Too short!",
+   "caps": [
+    "Too",
+    "short!"
+   ],
+   "gap": 0.26,
+   "voice": "af_bella",
+   "speed": 0.95
+  },
+  {
+   "say": "So the parrot knows. The mail lady knows. Her whole street knows.",
+   "caps": [
+    "So",
+    "the",
+    "parrot",
+    "knows.",
+    "The",
+    "mail",
+    "lady",
+    "knows.",
+    "Her",
+    "whole",
+    "street",
+    "knows."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "You know who doesn't know? Her stylist.",
+   "caps": [
+    "You",
+    "know",
+    "who",
+    "doesn't",
+    "know?",
+    "Her",
+    "stylist."
+   ],
+   "gap": 0.34
+  },
+  {
+   "say": "June just smiled, paid, and said, love it. And she never booked again.",
+   "caps": [
+    "June",
+    "just",
+    "smiled,",
+    "paid,",
+    "and",
+    "said,",
+    "love",
+    "it.",
+    "And",
+    "she",
+    "never",
+    "booked",
+    "again."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "So don't wait for the bird. Two days after every cut, text them this.",
+   "caps": [
+    "So",
+    "don't",
+    "wait",
+    "for",
+    "the",
+    "bird.",
+    "Two",
+    "days",
+    "after",
+    "every",
+    "cut,",
+    "text",
+    "them",
+    "this."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Living with it okay? Anything you'd change, I'll fix it.",
+   "caps": [
+    "Living",
+    "with",
+    "it",
+    "okay?",
+    "Anything",
+    "you'd",
+    "change,",
+    "I'll",
+    "fix",
+    "it."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Maybe it's five minutes with the scissors. And you keep June.",
+   "caps": [
+    "Maybe",
+    "it's",
+    "five",
+    "minutes",
+    "with",
+    "the",
+    "scissors.",
+    "And",
+    "you",
+    "keep",
+    "June."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Because somewhere, right now, a parrot could be talking about you.",
+   "caps": [
+    "Because",
+    "somewhere,",
+    "right",
+    "now,",
+    "a",
+    "parrot",
+    "could",
+    "be",
+    "talking",
+    "about",
+    "you."
+   ],
+   "gap": 0.3
+  }
+ ]
+}

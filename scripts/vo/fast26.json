@@ -1,0 +1,204 @@
+{
+ "voice": "af_heart",
+ "speed": 1.17,
+ "fast": true,
+ "start": 0.12,
+ "lines": [
+  {
+   "say": "This undertaker kept losing customers. No, not like that.",
+   "caps": [
+    "This",
+    "undertaker",
+    "kept",
+    "losing",
+    "customers.",
+    "No,",
+    "not",
+    "like",
+    "that."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Back then, an operator had to connect every single call.",
+   "caps": [
+    "Back",
+    "then,",
+    "an",
+    "operator",
+    "had",
+    "to",
+    "connect",
+    "every",
+    "single",
+    "call."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "And the story goes, this one was married to the other undertaker.",
+   "caps": [
+    "And",
+    "the",
+    "story",
+    "goes,",
+    "this",
+    "one",
+    "was",
+    "married",
+    "to",
+    "the",
+    "other",
+    "undertaker."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "So when people called for him? Oops. They got her husband.",
+   "caps": [
+    "So",
+    "when",
+    "people",
+    "called",
+    "for",
+    "him?",
+    "Oops.",
+    "They",
+    "got",
+    "her",
+    "husband."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "He was so mad, he invented a phone that didn't need her.",
+   "caps": [
+    "He",
+    "was",
+    "so",
+    "mad,",
+    "he",
+    "invented",
+    "a",
+    "phone",
+    "that",
+    "didn't",
+    "need",
+    "her."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "And it worked. Phone companies used his idea for decades.",
+   "caps": [
+    "And",
+    "it",
+    "worked.",
+    "Phone",
+    "companies",
+    "used",
+    "his",
+    "idea",
+    "for",
+    "decades."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "All that, for calls he never even heard. You might be missing some too.",
+   "caps": [
+    "All",
+    "that,",
+    "for",
+    "calls",
+    "he",
+    "never",
+    "even",
+    "heard.",
+    "You",
+    "might",
+    "be",
+    "missing",
+    "some",
+    "too."
+   ],
+   "gap": 0.26
+  },
+  {
+   "say": "Your hands are in somebody's hair. It rings. It stops. And your regular tries the next shop.",
+   "caps": [
+    "Your",
+    "hands",
+    "are",
+    "in",
+    "somebody's",
+    "hair.",
+    "It",
+    "rings.",
+    "It",
+    "stops.",
+    "And",
+    "your",
+    "regular",
+    "tries",
+    "the",
+    "next",
+    "shop."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "So do this. Saturday at noon, call your own shop. Hear what they hear.",
+   "caps": [
+    "So",
+    "do",
+    "this.",
+    "Saturday",
+    "at",
+    "noon,",
+    "call",
+    "your",
+    "own",
+    "shop.",
+    "Hear",
+    "what",
+    "they",
+    "hear."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "Or let Clance pick up. It answers, and books them in.",
+   "caps": [
+    "Or",
+    "let",
+    "Clance",
+    "pick",
+    "up.",
+    "It",
+    "answers,",
+    "and",
+    "books",
+    "them",
+    "in."
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "And if a stranger answers? Ask who she's married to.",
+   "caps": [
+    "And",
+    "if",
+    "a",
+    "stranger",
+    "answers?",
+    "Ask",
+    "who",
+    "she's",
+    "married",
+    "to."
+   ],
+   "gap": 0.3
+  }
+ ]
+}

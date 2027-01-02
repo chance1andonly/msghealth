@@ -45,7 +45,14 @@ window.voxKit = () => {
   let cam = [0, 0, 1, 0]; const view = (t, keys, f) => { let i = 0; while (i < keys.length - 2 && t > keys[i + 1][0]) i++; const a = keys[i], b = keys[i + 1], p = E.io(seg(t, a[0], b[0] - a[0])), old = cam; cam = [1, 2, 3, 4].map((j) => lerp(a[j], b[j], p)); cam[0] += Math.sin(t * 0.9) * 7; cam[1] += Math.cos(t * 0.7) * 6; f(); cam = old; };
   const layer = (d, f) => { const [cx, cy, z, r] = cam, k = 1 + (z - 1) * d; x.save(); x.translate(CX, H / 2); x.rotate(r * d); x.scale(k, k); x.translate(-CX - cx * d, -H / 2 - cy * d); f(); x.restore(); };
   let cfg = { clips: {} };
-  return { W, H, CX, C, E, clamp, lerp, seg, rnd, step, w, at, spr, sil, paper, foto, txt, wid, words, hl, ink, ring, line, cross, tape, pin, bg, fly, view, layer, I, mk, outline, load, F, base, get x() { return x; }, set x(v) { x = v; }, set cfg(v) { cfg = v; } };
+  // helpers shared by the reels from fast25 on
+  // a page in one flat colour with paper texture; cut paper: a shape with a cream edge and a shadow; popping confetti
+  const wash = (c, a = 0.3) => { x.save(); x.fillStyle = c; x.fillRect(-300, -300, 1700, 2600); x.globalAlpha *= a; bg('p-kraft'); x.restore(); };
+  const cutp = (path, c, o = {}) => { x.save(); x.shadowColor = 'rgba(0,0,0,0.45)'; x.shadowBlur = o.sb ?? 16; x.shadowOffsetY = o.so ?? 9; x.shadowOffsetX = 4; x.lineJoin = 'round'; x.beginPath(); path(x); if (o.edge !== 0) { x.strokeStyle = '#fbf8f0'; x.lineWidth = o.edge || 12; x.stroke(); } x.fillStyle = c; x.fill(); x.shadowColor = 'transparent'; if (o.edge !== 0) { x.beginPath(); path(x); x.fillStyle = c; x.fill(); } x.restore(); };
+  const confetti = (t, a, cx, cy, n = 90, cs = [C.red, C.yel, '#1d7f86', C.cream, '#f08a24']) => { const d = step(t) - a; if (d < 0 || d > 2.6) return; for (let i = 0; i < n; i++) { const q = rnd(i) * 6.283, v = 500 + 1300 * rnd(i + 40), k = 1 - Math.exp(-d * 2.6); x.save(); x.translate(cx + Math.cos(q) * v * k * 0.55, cy + Math.sin(q) * v * k * 0.7 - 200 * k + 480 * d * d * (0.5 + rnd(i + 9))); x.rotate(d * 9 * (rnd(i + 3) - 0.5) + i); x.scale(1, Math.cos(d * 8 + i)); x.fillStyle = cs[i % cs.length]; x.fillRect(-15, -10, 30, 20); x.restore(); } };
+  // a photo thrown on the page at time a
+  const toss = (k, t, a, px, py, wd, o = {}) => { if (t < a) return; const [dx, dy] = fly(t, a, o.dx ?? 900, o.dy ?? 300, 0.36); foto(k, o.t ?? t - a, px + dx, py + dy, wd, o); };
+  return { wash, cutp, confetti, toss, W, H, CX, C, E, clamp, lerp, seg, rnd, step, w, at, spr, sil, paper, foto, txt, wid, words, hl, ink, ring, line, cross, tape, pin, bg, fly, view, layer, I, mk, outline, load, F, base, get x() { return x; }, set x(v) { x = v; }, set cfg(v) { cfg = v; } };
 };
 window.voxReel = (make) => {
   const K = window.voxKit(), cfg = make(K), { W, H, CX, C, E, seg, lerp, clamp, rnd, I, mk, outline } = K, DUR = cfg.dur, sc = cfg.scenes; K.cfg = cfg;

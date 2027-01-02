@@ -1,0 +1,216 @@
+{
+ "voice": "af_heart",
+ "speed": 1.17,
+ "fast": true,
+ "start": 0.12,
+ "lines": [
+  {
+   "say": "This New York bus driver got bored. So he drove his bus to Florida.",
+   "caps": [
+    "This",
+    "New",
+    "York",
+    "bus",
+    "driver",
+    "got",
+    "bored.",
+    "So",
+    "he",
+    "drove",
+    "his",
+    "bus",
+    "to",
+    "Florida."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Same streets, same stops, for sixteen years.",
+   "caps": [
+    "Same",
+    "streets,",
+    "same",
+    "stops,",
+    "for",
+    "sixteen",
+    "years."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Then one day, he turned the wrong way. And he just kept going.",
+   "caps": [
+    "Then",
+    "one",
+    "day,",
+    "he",
+    "turned",
+    "the",
+    "wrong",
+    "way.",
+    "And",
+    "he",
+    "just",
+    "kept",
+    "going."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "He changed the sign to, Special.",
+   "caps": [
+    "He",
+    "changed",
+    "the",
+    "sign",
+    "to,",
+    "Special."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Thirteen hundred miles later, palm trees. And the race track.",
+   "caps": [
+    "Thirteen",
+    "hundred",
+    "miles",
+    "later,",
+    "palm",
+    "trees.",
+    "And",
+    "the",
+    "race",
+    "track."
+   ],
+   "gap": 0.22
+  },
+  {
+   "say": "Then he ran out of cash. So he asked his boss, for fifty dollars.",
+   "caps": [
+    "Then",
+    "he",
+    "ran",
+    "out",
+    "of",
+    "cash.",
+    "So",
+    "he",
+    "asked",
+    "his",
+    "boss,",
+    "for",
+    "fifty",
+    "dollars."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "He came home in handcuffs. And people loved him for it.",
+   "caps": [
+    "He",
+    "came",
+    "home",
+    "in",
+    "handcuffs.",
+    "And",
+    "people",
+    "loved",
+    "him",
+    "for",
+    "it."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Bored people don't complain. They just turn the wheel.",
+   "caps": [
+    "Bored",
+    "people",
+    "don't",
+    "complain.",
+    "They",
+    "just",
+    "turn",
+    "the",
+    "wheel."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "Your regular gets the same cut, every time. You'd never know.",
+   "caps": [
+    "Your",
+    "regular",
+    "gets",
+    "the",
+    "same",
+    "cut,",
+    "every",
+    "time.",
+    "You'd",
+    "never",
+    "know."
+   ],
+   "gap": 0.24
+  },
+  {
+   "say": "So this week, ask one of them. The usual? Or something a little different?",
+   "caps": [
+    "So",
+    "this",
+    "week,",
+    "ask",
+    "one",
+    "of",
+    "them.",
+    "The",
+    "usual?",
+    "Or",
+    "something",
+    "a",
+    "little",
+    "different?"
+   ],
+   "gap": 0.28
+  },
+  {
+   "say": "If they say the usual, fine. Now they know you've got a Florida.",
+   "caps": [
+    "If",
+    "they",
+    "say",
+    "the",
+    "usual,",
+    "fine.",
+    "Now",
+    "they",
+    "know",
+    "you've",
+    "got",
+    "a",
+    "Florida."
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Oh, and the bus driver? He got his job back. For sixteen more years.",
+   "caps": [
+    "Oh,",
+    "and",
+    "the",
+    "bus",
+    "driver?",
+    "He",
+    "got",
+    "his",
+    "job",
+    "back.",
+    "For",
+    "sixteen",
+    "more",
+    "years."
+   ],
+   "gap": 0.3
+  }
+ ]
+}
