@@ -1958,7 +1958,7 @@
   "351-tip-too-short-parrot.mp4": {
     "approved": true,
     "sha1": "a39c3ff1600045acd1b74ca619745d31d1305554",
-    "checked_at": "2027-01-02T08:01:03.558Z",
-    "note": "collage, checks passed"
+    "checked_at": "2027-01-02T19:16:03.839Z",
+    "note": "already passed (gate: passed in meta); refreshed 2027-01-02 for the 14:00 slot"
   }
 }
