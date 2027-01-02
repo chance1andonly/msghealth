@@ -744,3 +744,9 @@ MADE: none. All 5 slots on Jan 1 are covered (323, 340, 343, 342, 256) and 344, 
 ## 2027-01-01 2pm batch
 First two reels under the owner's 01-01 notes: no series title or welcome line, paper cut-out look, odder true stories.
 TEST: 347 search party (funny text to copy, no demo) and 348 left his wife behind (demo inside the story, last line returns to the story). Compare watch share with 342 and 344, and 348 with that day's other reels for the demo. Read on or after 2027-01-05; one reel each is only a hint.
+
+## 2027-01-02 2am run
+LEARN (hints, 1 reel each): first fast cuts are in. 331 Nebraska 307 views, 4.9 s, 19% watched; 332 Dull and Boring 121 views, 5.8 s, 22%; 320 117 views, 24%; 333 12 views, too few to read. All worse than the reels they were like (149 and 180, 40 to 44%). People left at the "Welcome back" line.
+TABLE: crossed out "26 s is better"; added "no greeting, line 2 makes the trouble worse" and "one person, not a town". 334 to 349 and the collage style (349 on) have no numbers yet.
+TEST: 350 bus to Florida (mad trip, one easy question to ask), 351 parrot (tip: one client, one odd object, a text to copy; compare saves and watch share with 304 and 274), 352 undertaker (demo of the AI receptionist inside the story; compare its watch share with 350).
+350 and 352 run 40 to 42 s on purpose, to test a fuller story. Read on or after 2027-01-06.

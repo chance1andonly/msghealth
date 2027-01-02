@@ -88,7 +88,9 @@ Each morning run, in this order:
 |---|---|
 | The average viewer left after 10 to 16 s, usually on the dated backstory line ("In April twenty nineteen...") | No dates or company history in the voice; put the year on screen only if it matters |
 | The surprise and the lesson came after 20 to 40 s, when most people had gone | Whole true story told by about 12 s, then straight to the viewer's own chair |
-| 33 to 56 s long; under 30 s holds better (32% against 28%) | 26 s: `beats: 52` in the reel file |
+| ~~33 to 56 s long; under 30 s holds better (32% against 28%)~~ | ~~26 s: `beats: 52`~~ Did not help (hint, 2027-01-02): 331 and 332 at 26 s were watched 19% and 22%; their models 149 and 180 were watched 44% and 40%. Length is not the lever: make every line earn the next one |
+| Hint (331, 332): the average viewer left at 4.9 and 5.8 s, during or right after "Welcome back to Save Their Seat." at 3.3 s | No greeting and no series line, ever. Line 2 must make the trouble worse |
+| Hint (331 to 333): 0 likes, shares and saves; a brand or a town is not a person | One person from the first frame, with a face on screen |
 | Last quarter was an ad ("Clance spots who's gone quiet...") | No ad line. The end card carries the name. Only the one demo reel a day shows the app, as the answer to the story |
 | Almost no shares, saves or comments | End on something to finish, send or steal: a fill-in line, a question to ask, a message to copy |
 | Hint (263 and 277, the two weakest, 12% and 14% watched): the average viewer left on line 2, where the voice said "I made this up" or "in this made-up shop" | In tips, never say it in the first lines. Keep the "example clients" label on screen the whole time the client is shown |

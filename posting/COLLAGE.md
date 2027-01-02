@@ -44,9 +44,18 @@
 6. `CHROMIUM_PATH=/usr/bin/google-chrome WORKERS=3 ENTRY=fastN.html timeout 595 node scripts/render.mjs` (up to 10 minutes for 45 s, so run it in the background if it is long), then `python3 scripts/qa.py fastN` (its KEEP block is expected) and a sheet of frames of the finished file. About -14 LUFS.
 7. Queue file `NNN-true-story-TOPIC` or `NNN-tip-TOPIC`. Caption: hook line with one emoji, two or three short sentences, a question, "True story." if it is one, "Follow @tryclance for more.", 3 to 5 hashtags with #clance. Meta tags `"format":"collage"`.
 
+- Helpers in `src/vox.js` since fast25: `wash(colour)` a flat colour page, `cutp(path, colour)` any shape as cut paper with a cream edge, `confetti`, `toss(photo, t, at, ...)` a photo thrown on the page. Copy the drawn bus, palm, phone, dial, parrot, scissors or speech bubble from fast25 to fast27 only after a few weeks.
+- A second voice: give the line its own `"voice"`, then pitch it, keeping its length: `ffmpeg -i vo-01.wav -af "asetrate=24000*1.45,aresample=24000,atempo=0.69,volume=1.2"`. Run it again after every ads-vo.py (the parrot in fast27).
+- If node cannot find playwright: `mkdir -p /home/claude/ext/msghealth && ln -sfn /usr/local/lib/node_modules_global /home/claude/ext/msghealth/node_modules` (no npm install needed, git stays clean).
+- Too dark or too tight for a cut-out: oldman-laughing, man-at-mailbox (words burned in), fan-of-checks. woman-at-mirror shows a bare back: do not use.
+
 ## Log
-**Made:** fastbox, Man in a box (349). fastvox1, Two seats to the Moon: a sample, never posted.
-**Stories told and never to repeat:** Reg Spiers in the crate; all in FAST_CUT.md.
-**Leads (check two sources first):** the two people booked on Pan Am's Moon flight waiting list (sample exists: remake without the series name and projector noise, about a list that was kept); the leads in FAST_CUT.md.
-**Main props and faces used lately:** grinning man, crate, world map, Big Ben, party hat, calendar page, paper-doll suit, hitchhiking thumb, prison bars.
-**Wanted clips:** (add here)
+**Made:** fastbox, Man in a box (349). fast25, bus to Florida (350). fast27, the "Too short!" parrot, tip (351). fast26, the undertaker and the operator, demo (352). fastvox1, Two seats to the Moon: a sample, never posted.
+**Stories told and never to repeat:** Reg Spiers in the crate; William Cimillo's bus; Almon Strowger and the operator; all in FAST_CUT.md.
+**Leads (check two sources first):**
+- NEXT: "Wrong Way" Corrigan: refused permission to fly to Ireland, he took off for California and landed in Dublin, and swore it was a mistake. Bridge: "Nobody comes back by accident." Clips: old-flying-machine, propeller-plane, small-planes-foggy-field, crowd-waving. Wait a few days, it is close to the bus.
+- Cliff Young, the potato farmer who beat professional runners in an ultramarathon. Clips: runners-front, country-road. 342 was a marathon, so wait.
+- The two people booked on Pan Am's Moon flight waiting list (sample exists: remake without the series name and projector noise, about a list that was kept); the leads in FAST_CUT.md.
+- Already told long ago, do not use: the Mona Lisa theft (106), the forgotten umbrella (296), the man who cut his own hair and hid under a hat (dogalone).
+**Main props and faces used lately:** grinning man, crate, world map, Big Ben, party hat, calendar page, paper-doll suit, hitchhiking thumb, prison bars; young man in a bus cap, bus from the front, roller sign, east coast map, palms, wallet, telegram, handcuffs, steering wheel; woman in the white hat, parrot, oval mirror, mail lady, kettle, spotlight, phone with a text, scissors; man in the top hat and his silhouette, operator in profile, candlestick phone, dial, wires, gravestone, heart, shop door, Clance call screen. Used in all four: chair, client and barber cut-outs: find new ones.
+**Wanted clips:** a modern barber or stylist at work, seen from the front; an empty salon chair from another angle; a parrot; a person looking at a phone; faces that react (surprised, annoyed, bored).

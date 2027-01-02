@@ -31,3 +31,7 @@ fastbox props, 2027-01-01: suit = Pixabay photo 3021541 and jump (orange prison 
 
 # assets/bank (2027-01-02)
 Short clips for new reels, film and shot in assets/bank/list.json (older ones: see the tables above). Destockd: US government collection (FedFlix), believed public domain or unrestricted, not verified clip by clip; no model releases. Checked by eye: no Nazi or camp material seen, no politicians, nobody we could name. Left out on purpose: the javelin clip in a 1930s stadium, Volksdeutsche film, war graves, possible famous faces.
+
+# fast25 to fast27 (2027-01-02), all from assets/bank (film and shot of each clip: assets/bank/list.json)
+rhand (bus driver stand-in): man-raises-hand. tophat (undertaker stand-in): top-hat-carriage-driver. june0 to june4: woman-in-white-hat. maillady: visitor-at-front-door. kettle: kettle-pouring. Photos: nybus city-street-bus, palms palm-beach, horses horse-race, hway highway-cars, wheel steering-wheel-dashboard, cheer women-in-crowd-cheering, cables switchboard-cables-colour, sboard phone-operators, braid hair-braiding-close, braidb hair-braiding, walkers snowy-city-walkers. Unknown people from old films, none is the person in a story.
+Bus, cap, map, palms, wallet, telegram, handcuffs, phones, dial, parrot, scissors and windows are drawn by us. Music: assets/music/fast25 to fast27-score.m4a, our own, scripts/score.py.

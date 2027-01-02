@@ -1948,5 +1948,11 @@
     "sha1": "a618ff032cf62af032053087eca5b52a452c726e",
     "checked_at": "2027-01-02T07:45:28.742Z",
     "note": "collage, checks passed"
+  },
+  "352-true-story-wrong-undertaker.mp4": {
+    "approved": true,
+    "sha1": "41b2f78e311f9175b344ee7d52a852eec1a0aa9e",
+    "checked_at": "2027-01-02T07:52:11.845Z",
+    "note": "collage, checks passed"
   }
 }
