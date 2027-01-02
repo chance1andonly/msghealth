@@ -1538,8 +1538,8 @@
   "256-quitters-day.mp4": {
     "approved": true,
     "sha1": "99c0924f94726dfd0f18091c759433d4222ecc77",
-    "checked_at": "2026-12-24T08:11:22.242Z",
-    "note": "validated 2026-12-24: rebuilt in the owner-approved paper style; same script; ASR checked, frames checked"
+    "checked_at": "2027-01-02T01:12:28.578Z",
+    "note": "validated 2027-01-01 20:15 ET: pronunciation OK (ASR), frames OK, analytics: dated New Year hook with a concrete date, last day it can run (expires 01-02), on par with recent reels"
   },
   "258-starbucks-shutdown.mp4": {
     "approved": true,
