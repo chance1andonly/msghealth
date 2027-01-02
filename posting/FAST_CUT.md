@@ -1,6 +1,6 @@
 # How to make a fast cut reel (owner approved 2026-12-29)
 
-**OWNER 2027-01-01 (overrides everything below that says otherwise):** he finds the "Save Their Seat" series title tacky. In every NEW reel: no "Welcome back to Save Their Seat", no "Save their seat." as the last line, no series header. Go from the hook straight into the story; end on the story's own last line. No typewriter or projector sound running under a reel. He likes the collage look (src/vox.js, sample src/fastbox-reel.js) and wants more energy and wilder true stories. Do not put songs from his "viral songs" folders into reels: they are commercial recordings.
+**OLD STYLE since 2027-01-01. Every new reel is a collage: read posting/COLLAGE.md first, it wins.** Here only the story gate, truth rules, story lists and "Self-improving" still count. The owner dropped the "Save Their Seat" name: never use it in a new reel or caption.
 
 Look at the approved ones before writing: `src/fast2-reel.js` to `src/fast5-reel.js`, `scripts/vo/fast2.json` to `fast5.json`, tools in `src/fastkit.js` and `src/fast.js`.
 

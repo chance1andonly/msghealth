@@ -1,5 +1,7 @@
 > BRAND: the product is now Clance (tryclance.com). Read posting/BRAND.md and posting/PRODUCT.md first.
 
+> STYLE 2027-01-01 (owner): collage reels (meta format "collage", recipe posting/COLLAGE.md) go before older styles in the order. Older reels only fill empty slots. Do not rebuild an old reel, and never add "Save Their Seat" to anything.
+
 # Niche playbook (the batch task rewrites this from posting/research.json and posting/stats.json)
 
 Updated 2026-11-23 am (research.json 2026-11-22, stats.json 2026-11-23, 65 reels, per_day 6). Judged from titles, captions and numbers only; I did not watch the videos.
