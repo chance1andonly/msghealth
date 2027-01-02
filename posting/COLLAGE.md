@@ -45,7 +45,7 @@
 7. Queue file `NNN-true-story-TOPIC` or `NNN-tip-TOPIC`. Caption: hook line with one emoji, two or three short sentences, a question, "True story." if it is one, "Follow @tryclance for more.", 3 to 5 hashtags with #clance. Meta tags `"format":"collage"`.
 
 - Helpers in `src/vox.js` since fast25: `wash(colour)` a flat colour page, `cutp(path, colour)` any shape as cut paper with a cream edge, `confetti`, `toss(photo, t, at, ...)` a photo thrown on the page. Copy the drawn bus, palm, phone, dial, parrot, scissors or speech bubble from fast25 to fast27 only after a few weeks.
-- A second voice: give the line its own `"voice"`, then pitch it, keeping its length: `ffmpeg -i vo-01.wav -af "asetrate=24000*1.45,aresample=24000,atempo=0.69,volume=1.2"`. Run it again after every ads-vo.py (the parrot in fast27).
+- A second voice: give the line its own `"voice"`, then pitch it, keeping its length: `ffmpeg -i vo-01.wav -af "asetrate=24000*1.45,aresample=24000,atempo=0.69,volume=1.2"`. Run it again after every ads-vo.py (the parrot in fast27). When qa.py mishears a word, try a comma near it, a small speed change or a spelling such as "parrott" (put the real text in "show"), fit the new wav to the old length with atempo, and only swap the sound: no new render.
 - If node cannot find playwright: `mkdir -p /home/claude/ext/msghealth && ln -sfn /usr/local/lib/node_modules_global /home/claude/ext/msghealth/node_modules` (no npm install needed, git stays clean).
 - Too dark or too tight for a cut-out: oldman-laughing, man-at-mailbox (words burned in), fan-of-checks. woman-at-mirror shows a bare back: do not use.
 

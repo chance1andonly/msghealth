@@ -82,7 +82,7 @@
    "speed": 0.95
   },
   {
-   "say": "So the parrot knows. The mail lady knows. Her whole street knows.",
+   "say": "So, the parrot knows. The mail lady knows. Her whole street knows.",
    "caps": [
     "So",
     "the",
@@ -97,7 +97,9 @@
     "street",
     "knows."
    ],
-   "gap": 0.24
+   "gap": 0.24,
+   "show": "So the parrot knows. The mail lady knows. Her whole street knows.",
+   "speed": 1.12
   },
   {
    "say": "You know who doesn't know? Her stylist.",
@@ -152,7 +154,7 @@
    "gap": 0.22
   },
   {
-   "say": "Living with it okay? Anything you'd change, I'll fix it.",
+   "say": "Living with it okay? Anything you'd, change, I'll fix it.",
    "caps": [
     "Living",
     "with",
@@ -165,7 +167,9 @@
     "fix",
     "it."
    ],
-   "gap": 0.3
+   "gap": 0.3,
+   "show": "Living with it okay? Anything you'd change, I'll fix it.",
+   "speed": 1.09
   },
   {
    "say": "Maybe it's five minutes with the scissors. And you keep June.",
@@ -185,7 +189,7 @@
    "gap": 0.28
   },
   {
-   "say": "Because somewhere, right now, a parrot could be talking about you.",
+   "say": "Because somewhere, right now, a parrott could be talking about you.",
    "caps": [
     "Because",
     "somewhere,",
@@ -199,7 +203,9 @@
     "about",
     "you."
    ],
-   "gap": 0.3
+   "gap": 0.3,
+   "show": "Because somewhere, right now, a parrot could be talking about you.",
+   "speed": 1.12
   }
  ]
 }
