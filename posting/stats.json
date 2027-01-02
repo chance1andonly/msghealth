@@ -2,6 +2,20 @@
   "by_tag": {
     "hook_type": [
       {
+        "value": "stakes",
+        "reels": 2,
+        "median_views": 137,
+        "median_share_rate": 0,
+        "median_retention": 0.293
+      },
+      {
+        "value": "joke",
+        "reels": 1,
+        "median_views": 134,
+        "median_share_rate": 0,
+        "median_retention": 0.324
+      },
+      {
         "value": "absurd-action",
         "reels": 126,
         "median_views": 125,
@@ -77,6 +91,13 @@
         "median_views": 109,
         "median_share_rate": 0,
         "median_retention": 0.239
+      },
+      {
+        "value": "open-question",
+        "reels": 2,
+        "median_views": 6,
+        "median_share_rate": 0,
+        "median_retention": 0.308
       }
     ],
     "family": [
@@ -200,18 +221,18 @@
         "median_retention": 0.281
       },
       {
+        "value": "own-the-flaw",
+        "reels": 23,
+        "median_views": 124,
+        "median_share_rate": 0,
+        "median_retention": 0.354
+      },
+      {
         "value": "loyal-regular",
         "reels": 10,
         "median_views": 124,
         "median_share_rate": 0,
         "median_retention": 0.298
-      },
-      {
-        "value": "own-the-flaw",
-        "reels": 22,
-        "median_views": 122,
-        "median_share_rate": 0,
-        "median_retention": 0.335
       },
       {
         "value": "say-their-name",
@@ -222,10 +243,10 @@
       },
       {
         "value": "guilt-free-return",
-        "reels": 4,
+        "reels": 6,
         "median_views": 121,
         "median_share_rate": 0,
-        "median_retention": 0.232
+        "median_retention": 0.293
       },
       {
         "value": "win-back",
@@ -306,7 +327,7 @@
       },
       {
         "value": "save-their-seat",
-        "reels": 1,
+        "reels": 2,
         "median_views": 117,
         "median_share_rate": 0,
         "median_retention": 0.235
@@ -417,6 +438,13 @@
         "median_retention": 0.224
       },
       {
+        "value": "remembered",
+        "reels": 1,
+        "median_views": 68,
+        "median_share_rate": 0,
+        "median_retention": 0.308
+      },
+      {
         "value": "unredeemed-gift",
         "reels": 1,
         "median_views": 63,
@@ -462,10 +490,10 @@
       },
       {
         "value": "female",
-        "reels": 96,
+        "reels": 101,
         "median_views": 121,
         "median_share_rate": 0,
-        "median_retention": 0.276
+        "median_retention": 0.284
       },
       {
         "value": "mixed",
@@ -533,6 +561,13 @@
         "median_retention": 0.315
       },
       {
+        "value": "motion",
+        "reels": 9,
+        "median_views": 121,
+        "median_share_rate": 0,
+        "median_retention": 0.293
+      },
+      {
         "value": "nature-doc",
         "reels": 1,
         "median_views": 121,
@@ -545,13 +580,6 @@
         "median_views": 120,
         "median_share_rate": 0,
         "median_retention": 0.225
-      },
-      {
-        "value": "motion",
-        "reels": 4,
-        "median_views": 117,
-        "median_share_rate": 0,
-        "median_retention": 0.185
       },
       {
         "value": "documentary",
@@ -704,15 +732,15 @@
     "length": [
       {
         "value": "30-45",
-        "reels": 154,
+        "reels": 151,
         "median_views": 122,
         "median_share_rate": 0,
         "median_retention": 0.278
       },
       {
         "value": "under30",
-        "reels": 33,
-        "median_views": 119,
+        "reels": 36,
+        "median_views": 118,
         "median_share_rate": 0,
         "median_retention": 0.299
       },
@@ -783,7 +811,7 @@
       },
       {
         "value": "F-fast-cut",
-        "reels": 1,
+        "reels": 2,
         "median_views": 117,
         "median_share_rate": 0,
         "median_retention": 0.235
@@ -794,6 +822,13 @@
         "median_views": 115,
         "median_share_rate": 0,
         "median_retention": 0.275
+      },
+      {
+        "value": "H-emotional-story",
+        "reels": 4,
+        "median_views": 68,
+        "median_share_rate": 0,
+        "median_retention": 0.308
       }
     ]
   },
@@ -810,6 +845,31 @@
         "views": 935
       },
       {
+        "file": "335-true-story-stayed-in-the-car",
+        "share_rate": 0,
+        "views": 6
+      },
+      {
+        "file": "337-true-story-stand-up",
+        "share_rate": 0,
+        "views": 137
+      },
+      {
+        "file": "336-true-story-bring-it-back",
+        "share_rate": 0,
+        "views": 165
+      },
+      {
+        "file": "334-true-story-feed-the-fish",
+        "share_rate": 0,
+        "views": 68
+      },
+      {
+        "file": "321-save-their-seat-2",
+        "share_rate": 0,
+        "views": 134
+      },
+      {
         "file": "333-true-story-bad-art",
         "share_rate": 0,
         "views": 12
@@ -823,31 +883,6 @@
         "file": "331-true-story-nebraska",
         "share_rate": 0,
         "views": 307
-      },
-      {
-        "file": "298-textlater",
-        "share_rate": 0,
-        "views": 115
-      },
-      {
-        "file": "320-save-their-seat-1",
-        "share_rate": 0,
-        "views": 117
-      },
-      {
-        "file": "294-aprilbill",
-        "share_rate": 0,
-        "views": 60
-      },
-      {
-        "file": "308-holdout",
-        "share_rate": 0,
-        "views": 128
-      },
-      {
-        "file": "307-breakupsearch",
-        "share_rate": 0,
-        "views": 112
       }
     ],
     "by_retention": [
@@ -890,7 +925,7 @@
       {
         "file": "304-swamp-polish",
         "retention": 0.468,
-        "avg_watch_s": 16.998,
+        "avg_watch_s": 16.984,
         "views": 1151
       },
       {
@@ -941,22 +976,22 @@
     ]
   },
   "account_28d": {
-    "reach": 19890,
-    "profile_views": 33
+    "reach": 19132,
+    "profile_views": 34
   },
-  "updated": "2027-01-01T13:14:29.504Z",
+  "updated": "2027-01-02T13:14:46.930Z",
   "timezone": "America/New_York",
   "metric": "views",
   "reels_analyzed": 191,
   "by_hour": [
     {
       "hour": 13,
-      "reels": 12,
-      "median_score": 126
+      "reels": 11,
+      "median_score": 137
     },
     {
       "hour": 11,
-      "reels": 16,
+      "reels": 15,
       "median_score": 125
     },
     {
@@ -970,12 +1005,12 @@
       "median_score": 122
     },
     {
-      "hour": 9,
-      "reels": 19,
-      "median_score": 121
+      "hour": 8,
+      "reels": 6,
+      "median_score": 122
     },
     {
-      "hour": 10,
+      "hour": 9,
       "reels": 19,
       "median_score": 121
     },
@@ -991,46 +1026,87 @@
     },
     {
       "hour": 17,
-      "reels": 25,
+      "reels": 26,
       "median_score": 121
     },
     {
-      "hour": 20,
-      "reels": 10,
-      "median_score": 119
-    },
-    {
-      "hour": 12,
-      "reels": 11,
+      "hour": 10,
+      "reels": 18,
       "median_score": 118
     },
     {
       "hour": 14,
-      "reels": 7,
+      "reels": 8,
       "median_score": 118
     },
     {
-      "hour": 8,
-      "reels": 6,
-      "median_score": 117
+      "hour": 12,
+      "reels": 12,
+      "median_score": 116
+    },
+    {
+      "hour": 20,
+      "reels": 10,
+      "median_score": 114
     }
   ],
   "per_day_scores": {
     "5": {
-      "reels": 5,
+      "reels": 10,
       "median_score": 117
     },
-    "9": {
-      "reels": 4,
-      "median_score": 119
-    },
     "10": {
-      "reels": 181,
+      "reels": 180,
       "median_score": 121
     }
   },
   "per_day_decision": "holding at 5 a day (the owner's maximum)",
   "reels": [
+    {
+      "file": "335-true-story-stayed-in-the-car",
+      "posted": "2026-12-31T01:15:16+0000",
+      "dur": 26.3,
+      "views": 6,
+      "retention": 0.331,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "337-true-story-stand-up",
+      "posted": "2026-12-30T22:13:00+0000",
+      "dur": 26.3,
+      "views": 137,
+      "retention": 0.293,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "336-true-story-bring-it-back",
+      "posted": "2026-12-30T19:22:02+0000",
+      "dur": 26.3,
+      "views": 165,
+      "retention": 0.379,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "334-true-story-feed-the-fish",
+      "posted": "2026-12-30T17:36:13+0000",
+      "dur": 26.3,
+      "views": 68,
+      "retention": 0.308,
+      "share_rate": 0,
+      "save_rate": 0
+    },
+    {
+      "file": "321-save-their-seat-2",
+      "posted": "2026-12-30T13:23:08+0000",
+      "dur": 30.3,
+      "views": 134,
+      "retention": 0.324,
+      "share_rate": 0,
+      "save_rate": 0
+    },
     {
       "file": "333-true-story-bad-art",
       "posted": "2026-12-30T01:16:07+0000",
@@ -2695,51 +2771,6 @@
       "retention": 0.229,
       "share_rate": 0,
       "save_rate": 0
-    },
-    {
-      "file": "113-chickfila-snow",
-      "posted": "2026-12-03T18:24:31+0000",
-      "dur": 33.7,
-      "views": 116,
-      "retention": 0.286,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "112-sriracha-farm",
-      "posted": "2026-12-03T16:22:12+0000",
-      "dur": 39.9,
-      "views": 137,
-      "retention": 0.379,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "111-snapple-lady",
-      "posted": "2026-12-03T15:16:40+0000",
-      "dur": 38.3,
-      "views": 122,
-      "retention": 0.189,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "110-stanley-fire",
-      "posted": "2026-12-03T13:16:39+0000",
-      "dur": 36.1,
-      "views": 113,
-      "retention": 0.32,
-      "share_rate": 0,
-      "save_rate": 0
-    },
-    {
-      "file": "109-harley-club",
-      "posted": "2026-12-03T01:19:51+0000",
-      "dur": 29.1,
-      "views": 119,
-      "retention": 0.328,
-      "share_rate": 0,
-      "save_rate": 0
     }
   ],
   "top_reels": [
@@ -2838,7 +2869,7 @@
         "experiment": "none"
       },
       "dur": 36.3,
-      "avg_watch_s": 16.998,
+      "avg_watch_s": 16.984,
       "retention": 0.468,
       "share_rate": 0,
       "save_rate": 0.0019,
