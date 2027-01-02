@@ -1936,5 +1936,11 @@
     "sha1": "d9419bc38b0653e59ad99cd2a0243389d2b03fe3",
     "checked_at": "2027-01-01T19:51:00.239Z",
     "note": "fast cut, checks passed"
+  },
+  "349-true-story-man-in-a-box.mp4": {
+    "approved": true,
+    "sha1": "eb77b1763aae67bae9adaee123e20ffd52d198fc",
+    "checked_at": "2027-01-02T04:04:43.847Z",
+    "note": "approved by the owner 2027-01-01"
   }
 }
